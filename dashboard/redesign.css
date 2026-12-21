@@ -865,3 +865,44 @@ html[lang="fa"] .landing-copy .landing-title { line-height: 1.45; }
 .cohort-caveat-list li { font-size: var(--text-sm); line-height: 1.8; color: var(--ink-secondary); }
 .cohort-protocol { background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius); padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; flex-wrap: wrap; }
 .cohort-protocol p { margin: 0; font-size: var(--text-xs); line-height: 1.8; flex: 1 1 420px; }
+
+/* Landing owner / publisher logos (TUMS + EMRI) */
+.landing-owner-logos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex: none;
+  padding: 6px 8px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+}
+.landing-owner-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 64px;
+  padding: 6px 8px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--white);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+}
+.landing-owner-logo img {
+  display: block;
+  width: auto;
+  height: 52px;
+  max-width: 100%;
+  object-fit: contain;
+}
+.landing-owner-logo-tums { width: 108px; }
+.landing-owner-logo-emri { width: 76px; }
+@media (max-width: 760px) {
+  .landing-owner-logos { order: 2; gap: 5px; padding: 4px 6px; }
+  .landing-owner-logo { height: 40px; padding: 4px 5px; }
+  .landing-owner-logo img { height: 30px; }
+  .landing-owner-logo-tums { width: 64px; }
+  .landing-owner-logo-emri { width: 46px; }
+}

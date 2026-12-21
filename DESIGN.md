@@ -103,12 +103,13 @@ Evidence-strength scale (one meaning everywhere): Strong = teal, Moderate = navy
 ### 4.1 Landing cover
 - Full-screen deep teal/pine gradient with a subtle dot grid; editorial title in IRANSans Black.
 - Exact institution name appears in the top pill and in the “Prepared by” block.
+- Owner/publisher logos: **TUMS** and **EMRI** appear as white badges in the landing top bar between the institution pill and language switch (`dashboard/images/logos/`). Alt text switches with the UI language; the badges collapse to compact 40 px tiles on mobile. Source/provenance: `dashboard/images/logos/SOURCE.md`.
 - Generation date is rendered from `data.generated_at` in the Persian calendar (FA) or English date (EN).
 - Five summary cards: unique studies, full-text coverage (43/64 · 67.2%), prevalence benchmarks, 95% CI effects, evidence gaps.
 - One primary CTA (“Enter interactive dashboard”) plus three shortcut ghost buttons.
 
 ### 4.2 Header
-- Sticky; compact one-row brand block + one-row six-tab pill navigation.
+- Sticky; compact one-row brand block + one-row seven-tab pill navigation.
 - Brand: eyebrow, title, institution name. The long descriptive `brand-sub` is intentionally hidden on desktop; counts are shown in the hero and landing.
 - Utilities: language switch, “Cover page”, “All refs (64)”.
 - Tabs: pill style, active = ink background + cream text; inactive = muted ink; 38 px min-height; keyboard roving tabindex.
