@@ -906,3 +906,14 @@ html[lang="fa"] .landing-copy .landing-title { line-height: 1.45; }
   .landing-owner-logo-tums { width: 64px; }
   .landing-owner-logo-emri { width: 46px; }
 }
+
+/* ECharts SVG text inherits the page RTL direction. Force LTR so right-side
+   category-axis labels extend outward into the reserved grid margin instead
+   of leftwards over the bars. Persian text shaping is unaffected. */
+.chart-box svg text,
+.chart-box-tall svg text,
+.chart-box-xl svg text,
+.chart-box-network svg text {
+  direction: ltr;
+}
+

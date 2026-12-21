@@ -166,6 +166,8 @@ def main() -> int:
         check((DASH / "vendor" / asset).exists(), f"vendored asset missing: {asset}")
     check((DASH / "data.js").read_text(encoding="utf-8").startswith("window.POLICY_BRIEF_DATA = "), "data.js must be generated as a JS assignment")
     check('"schema_version": "2.0"' in read(DASH / "data.js"), "data.js must embed schema 2.0")
+    redesign_css = read(DASH / "redesign.css")
+    check(".chart-box svg text" in redesign_css and "direction: ltr" in redesign_css, "chart SVG labels need LTR direction so right-side y-axis labels stay visible")
     for dl in ["articles_without_fulltext.xlsx", "policy_brief_materials.xlsx", "policy_brief_summary.md"]:
         check((DASH / "downloads" / dl).exists(), f"dashboard download missing: {dl}")
     check("../data/" not in app_text, "dashboard must not link outside the Pages artifact root")

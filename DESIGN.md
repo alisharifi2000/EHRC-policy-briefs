@@ -131,6 +131,7 @@ Evidence-strength scale (one meaning everywhere): Strong = teal, Moderate = navy
 - **Palette additions:** `--firoozeh #1F8A7A`, `--firoozeh-light #6FD3C7`, `--lapis #1F4668`, `--saffron #B7791F` (decorative only), `--wood #5A3A22` (rare hairline). Text contrast uses the existing dark ink/teal/gold tokens, not light turquoise on parchment.
 - **Older adults:** dignified imagery, no stereotyped cane/hunched icons; icon set uses one consistent outline family. Copy continues to address policymakers and older adults directly; the image is illustrative, not evidence about the cohort, and is not described with visible overlay text.
 - **Iconography:** Tabler Icons (MIT) outline SVGs are vendored in `dashboard/icons/`, embedded as `window.POLICY_ICONS` in `dashboard/icons.js`, and rendered with `icon(name)` as inline SVG using `currentColor` and `aria-hidden="true"`. Use for landing stat cards, notice markers, KPI category headers, action accordion markers and other scanning aids — not for every table cell/legend/chart label. Attribution: `dashboard/icons/SOURCES.md` + `LICENSE-tabler-icons.txt`.
+- **RTL chart labels:** SVG text inside chart containers is forced LTR so right-side category-axis labels extend into the reserved right margin (Persian shaping preserved). This fixes the prevalence-by-study chart and all other ECharts/D3 chart labels; verify every chart in FA mode.
 - **Pattern restraint:** one motif per screen region; no carpet/tile pattern behind data text; no more than three photos per screen.
 
 ### 4.6 Birjand Cohort page & bilingual flags
