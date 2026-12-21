@@ -1,0 +1,920 @@
+1 
+AAB, 2023; 14:E39857 
+ 
+ 
+ 
+Original Article: 
+ 
+ 
+Evaluation of Lipid Profile, Apo B/ Apo A 
+Ratio and Lpa and its Relationship with 
+Cognitive Disorders in the Older Adults: Birjand 
+Longitudinal Aging Study 
+ 
+Sara Hamdamian1,2
+, Asghar Zarban3
+, Mitra Moodi4
+, Farshad Sharifi5
+, Rasoul Raesi6,7
+, Mohammad 
+Dehghani Firoozabadi8*
+ 
+ 
+1. Social Determinants of Health Research Center, Birjand University of Medical Sciences, Birjand, Iran. 
+2. Birjand University of Medical Sciences, Birjand, Iran. 
+3. Department of Clinical Biochemistry, School of Medicine, Cardiovascular Diseases Research Center, Birjand University of Medical Sciences, 
+Birjand, Iran. 
+4. Department of Health Promotion and Education, School of Health, Social Determinants of Health Research Center, Birjand University of 
+Medical Sciences, Birjand, Iran. 
+5. Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, 
+Iran. 
+6. Department of Health Services Management, Mashhad University of Medical Sciences, Mashhad, Iran. 
+7. Department of Nursing, Torbat Jam Faculty of Medical Sciences, Torbat Jam, Iran. 
+8. Department of Neurology, School of Medicine, Cardiovascular Diseases Research Center, Birjand University of Medical Sciences, Birjand, 
+Iran. 
+ 
+ 
+ 
+Cite this article as: Hamdamian S, Zarban A, Moodi M, Sharifi F, Raesi R, Dehghani Firoozabadi M. 
+Evaluation of Lipid Profile, Apo B/ Apo A Ratio and Lpa and its Relationship with Cognitive Disorders 
+in the Older Adults: Birjand Longitudinal Aging Study. Archives of Advances in Biosciences. 2023; 
+14:E39857. https://doi.org/10.22037/aab.v14i1.39857 
+ https://journals.sbmu.ac.ir/aab/article/view/39857 
+ 
+ 
+ 
+ 
+ 
+ 
+Article info: 
+Received: 30 Oct 2022 
+Accepted: 05 Dec 2022 
+Published: 16 Mar 2023 
+ 
+* Corresponding author: 
+ 
+Mohammad Dehghani 
+Firoozabadi, MD. 
+ 
+Address: Department of 
+Neurology, School of Medicine, 
+Cardiovascular Diseases 
+Research Center, Birjand 
+University of Medical Sciences, 
+Birjand, Iran. 
+ 
+E-mail: 
+mdehghani44@yahoo.com 
+ 
+ 
+ 
+Abstract 
+ 
+Introduction: Accurate and timely diagnosis of mild cognitive disorders is essential to 
+prevent their progression to dementia. This study aimed to determine the relationship 
+among the serum levels of lipid markers of cognitive disorders in older adults in Birjand. 
+Materials and Methods: The community-based cohort study was performed on 1400 
+older adults population (60 years and older) living in urban and rural areas of Birjand, 
+among whom 242 older adults were selected by multi-stage random sampling; the MiniMental State Examination Cognitive Disorders Questionnaire was completed, and five 
+cc of blood samples were taken to assess Triglyceride, Cholesterol, Low density 
+lipoprotein, High-density lipoprotein, lipoprotein a, Apo lipoprotein A, and Apo 
+lipoprotein B. 
+Results: The mean age of participants was 70.6± 6.96 years. 55.4% were women. The 
+level of MMSE was significantly different based on the demographic information. Mean 
+serum levels of Lipid profile, Apo B/ Apo A Ratio, and LP a, were not significantly 
+different from MMSE. 
+Conclusion: The study showed a significant relationship between demographic 
+information and MMSE level, so it can be used to improve the cognitive level of older 
+adults by changing their life situation, marital status, and education. However, the 
+parameters of Lipid profile, Apo B/ Apo A Ratio, and LP a are not used to diagnose 
+cognitive disorders in older adults. 
+Keywords: Apo B/ Apo A Ratio, Apo A, Apo B, Cognitive disorders, Lipid profile, Lpa. 
+ 
+ 
+Archives of Advances 
+in Biosciences 
+
+ Hamdamian S et al 
+ 
+AAB, 2023; 14:E39857 
+2 
+Archives of Advances 
+in Biosciences 
+1. Introduction 
+n recent decades, advances in health care 
+have lowered mortality and improved 
+community life expectancy. The world's 
+older adult population is estimated to be 
+over 900 million [1], and this is 7.5 percent for Iran, 
+according to the most recent census, and in the nottoo-distant future, 40 percent of Iran's population will 
+be comprised of the elderly [2]. As people get older, 
+their physiological and psychological abilities 
+gradually decrease. As a result, they become prone to 
+cognitive disorders [3, 4], which affect the quality of 
+life of the individuals; this has a significant financial 
+burden for the health care system and patients [4]. 
+Cognitive disorders are divided into mild cognitive 
+disorders, dementia or significant cognitive disorders, 
+and acute or delirium [5]. Diagnosis is often based on 
+clinical examinations and neuropsychological tests. 
+Patient history, CT imaging, MRI, and cognitive tests 
+such as MMSE can be helpful in the diagnostic 
+processes. Accurate and simple identification of 
+cognitive problems, on the other hand, has become a 
+source of difficulty in recent years. In order to prevent 
+minor cognitive impairments from progressing to 
+dementia, it is crucial to make a precise and early 
+diagnosis [6, 7].Various studies have identified several 
+factors in the development or progression of cognitive 
+impairment, including genetic factors (mutations in 
+genes encoding amyloid precursor proteins), chronic 
+diseases, metabolic syndrome, dietary status, serum 
+folate, and metals levels [7, 8]. Other studies have 
+reported an association among the serum lipids such 
+as LDL, Apo B, and cognitive impairment [9, 10]. One 
+study found that elevated cholesterol and LDL 
+increased the risk of cognitive impairment in Chinese 
+older adults [11-13]. 
+It is vital to find a plasma biomarker involved in 
+developing cognitive disorders and making an 
+accurate diagnosis of the disease [3, 9, 14, 15]. We 
+chose the numerous lipid variables connected with 
+genetic and environmental factors in this research 
+informed by the rising trend of aging, the increase in 
+the frequency of cognitive impairments, and the 
+findings of many studies on the genetic and 
+environmental causes of cognitive deficiencies. This 
+study investigates the relationship among the serum 
+levels of lipid markers and cognitive disorders in the 
+older adults in Birjand. 
+2. Materials and Methods 
+Study population 
+This cross-sectional analysis drew upon the data of 
+the Birjand Cohort Study a large population-based 
+study designed to assess mental health and related risk 
+factors in the elderly. Baseline information was 
+gathered from 1400 older adults (60 years and older) 
+living in urban and rural areas of Birjand, among 
+whom 242 subjects were selected by multi-stage 
+random sampling [16]. Participants whose ages were 
+equal to or more than 60 and who have granted their 
+informed consent entered the study. Exclusion criteria 
+were set as follows: older adults death, older adults 
+with severe cerebral stroke, history of brain surgery, 
+mental retardation, Subdural hematoma, brain tumor, 
+brain abscess, a systemic disorder known as the cause 
+of dementia such as chronic liver or kidney disease, 
+hypothyroidism, hypercalcemia, systemic infection, 
+Vitamin B12 deficiency, implantation of a brain shunt 
+and history of normal-pressure hydrocephalus, and 
+patients with vision and hearing problems. 
+Eligible people were included in the research on the 
+initial visit after a review of their medical records and 
+adherence to the inclusion and exclusion criteria. 
+Participants (or Care-givers) were asked to fill out a 
+demographic questionnaire, containing data on age, 
+gender, marital status, education level, and life 
+situation (loneliness/ living with family). 
+After 
+obtaining 
+informed 
+consent 
+from 
+all 
+participants, the objectives of the study were 
+explained. The ethics committee of Birjand University 
+of Medical Sciences approved the present study 
+protocol (IR.BUMS.REC.1399.296). 
+Cognitive function 
+Mini-Mental State Examination (MMSE) was used 
+to assess cognitive function and impairment. A trained 
+neurology resident prepared the patient to fully 
+participate, prevented the patient’s reaction of 
+embarrassment and anger and familiarized him/her 
+with the procedure. MMSE test is a 30-point scale 
+evaluating orientation to time and place (10 points), 
+short-term and episodic long-term memory (6 points), 
+attention and concentration (5 points), language 
+naming, writing items (8 points), and visual function 
+(1 point). A total score greater than 25 (25 -30) was 
+considered normal, and values below that (≤ 24) were 
+regarded as cognitive disorders [17, 18]. This brief 
+mental evaluation test is used for rapid screening in 
+cognitive impairment. This test can be accomplished 
+in about 10 minutes which is usually carried out in the 
+clinician’s office [2, 19, 20]. 
+Blood sampling 
+Five cc of blood sample were taken from each 
+participant after over-night fasting (10 to 12 hours) 
+I 
+
+Lipid Profile, Apo B/ Apo A Ratio and Lpa and relationship with cognitive disorders 
+ 
+Archives of Advances 
+in Biosciences 
+AAB, 2023; 14:E39857 
+3 
+from the brachial vein by a laboratory expert 
+according to the hospital’s standard method. After 
+blood clotting, the serum samples were isolated (in a 
+centrifuge at 3000 rpm for 10 minutes). The serum 
+samples were then stored in a freezer a -80 °C until the 
+parameters were evaluated. 
+Measurement of lipid profile items was fulfilled 
+by Enzymatic colorimetric methods, and serum 
+concentration 
+of 
+Apolipoprotein-A 
+(apo-A), 
+Apolipoprotein-B (apo-B), and Lipoprotein-a (Lp-a) 
+were measured by Immunoturbidometric method (Pars 
+Azmoon, Tehran, Iran). Fasting serum Triglyceride 
+(TG), Total cholesterol (Chol), High-density lipoprotein 
+(HDL), and low-density lipoprotein (LDL) were 
+evaluated using the enzymatic method (Bionic, Iran). 
+Statistical analysis 
+SPSS software, version 16 (SPSS Inc, Texas, US), was 
+used to analyze the data. Kolmogorov-Smirnov test was 
+applied to evaluate the normality of the data. Values 
+were expressed as mean and standard deviation (SD), 
+median and inter-quartile range (IQR), or relative 
+frequency. Categorical values were compared among the 
+groups using the chi-square test. Independent T-test or 
+Mann-Whitney tests were performed to analyze 
+continuous parameters in case of normal or non-normal 
+distribution, respectively. Logistic regression analysis 
+was conducted to obtain odds ratio (OR) and 95% 
+confidence interval (95% CI); variables with pvalue<0.2 based on univariate logistic regression entered 
+the multivariate logistic regression model.P values <0.05 
+were considered as significant. 
+3. Results 
+The mean age of the older adults was 70.6 ±6.96 years. 
+From among the 242 older adults, 134 were female 
+(55.4%) and 108 were male (44.6%). Most of the older 
+adults were married (81.8%). 105 patients (43.4%) had 
+normal MMSE. The elderly was divided into three 
+groups in terms of age including 60 to 70, 70 to 80, and 
+more than 80 years. Other pieces of information about 
+the patients are presented in Table 1. 
+As shown in Table 2, age, gender, marital status, 
+level of education, and life situation of the older adults 
+were significantly different (P< 0.05), although serum 
+level of lipid profile parameters, Apo B/ Apo A Ratio 
+and Lp a level according to MMSE in older adults was 
+not significantly different (P> 0.05).
+ 
+Table 1. Demographic information and clinical parameters of the studied older adults 
+ Data presented as n(%), mean±std, median [Q1-Q3], aMann whitney Test, b t-test 
+Total 
+MMSE 
+Variables 
+Abnormal 
+(n=137) 
+Normal 
+(n=105) 
+108 (44.6) 
+42 (30.7) 
+66 (62.9) 
+Male 
+Gender 
+134 (55.4) 
+95 (69.3) 
+39 (37.1) 
+Female 
+70.66±6.97 
+72 ± 7.4 
+(77-66) 71 
+68.9 ± 5.97 
+(71.5 – 64) 67 
+Agea 
+198 (81.8) 
+103 (75.2) 
+95 (90.5) 
+Married 
+Marital status 
+44 (18.2) 
+34 (24.8) 
+10 (9.5) 
+Unmarried 
+138(57) 
+45 (32.8) 
+93 (88.6) 
+Literate 
+Education Level 
+104 (43) 
+92 (67.2) 
+12 (11.4) 
+Illiterate 
+209 (86.4) 
+112 (81.8) 
+97 (92.4) 
+With others 
+Life situation 
+33 (13.6) 
+25 (18.2) 
+8 (7.6) 
+Alone 
+162.36±63.44 
+159.9 ± 66 
+(178-128) 146.5 
+165.9 ± 60.3 
+(186-128)149 
+TGa 
+197.26±41.65 
+196.6 ± 36.8 
+(223.75-170) 195 
+197.9 ± 47.4 
+(230-164.5) 198 
+Cholb 
+119.86±36.05 
+119.5 ± 33.2 
+(140.5-99) 116.5 
+120.1 ± 39.6 
+(150.5 – 90) 123 
+LDLb 
+45.47±5.17 
+45.1 ± 5.4 
+(49-42) 46 
+45.8 ± 4.9 
+(50-42.5) 46 
+HDLa 
+114.01±15.46 
+113.2 ± 15.9 
+(125-106) 116 
+114.8 ± 14.8 
+(128-106)118 
+Apo Aa 
+94.32±26.13 
+92.9 ± 26 
+(113-79) 92 
+95.9 ± 26.3 
+(111-80) 96 
+Apo Bb 
+0.83±0.23 
+0.82 ± 0.24 
+(0.98-0.67) 0.82 
+0.83 ± 0.8 
+(0.99-0.68) 0.81 
+Apo B / Apo Ab 
+26.04±28.06 
+26.8 ± 27.9 
+(31.75-8.72) 17.3 
+25.1 ± 28.3 
+(27.35-7) 16.9 
+LP aa 
+
+ Hamdamian S et al 
+ 
+AAB, 2023; 14:E39857 
+4 
+Archives of Advances 
+in Biosciences 
+ 
+Table 2. Univariate and multivariate logistic regression 
+TG: Triglyceride, Chol: Cholesterol, LDL: Low density lipoprotein, HDL: High density lipoprotein, APO A: Apo 
+lipoprotein A, APO B: Apo lipoprotein B, LP a: lipoprotein a, aMann whitney Test, b t-test, Bold p-value are statistically 
+significant 
+ 
+Logistic regression was first performed with 
+individual variables; then, significant variables at the 
+0.2 level were entered into the multiple logistic 
+regression model, the results of which are shown in 
+Table 2. As can be seen, the variables of age, gender 
+and education level were significant. 
+Based on the multivariate logistic regression, age, 
+gender, and level of education (OR = 1.069, 95% CI = 
+1.016-1.124), (OR = 2.904, 95% CI = 1.497-5.631), 
+and (OR = 11.417, 95% CI = 5.549-23.492) played the 
+most crucial role in the cognitive disorders of the older 
+adults. 
+4. Discussion 
+Out of the 242 older adults participating in the 
+current study, 43.4% had a normal MMSE, while 
+56.6% had an abnormal one. In the study conducted by 
+Ahangar et al. (2019), it was reported that 60.4% is the 
+average level. Consistent with the present study, in the 
+study of Hosseini et al. (2016), 34.6% had a normal 
+MMSE, while 65.4% had abnormal MMSE levels [3, 
+21]. There are studies whose findings part company 
+with those of the current study [22-28]. Some of those 
+studies that reported the prevalence of cognitive 
+impairment include Rait et al.’s (2005) on 15051 
+Ukrainian older adults (18.3%), Wu et al.'s study 
+(2005) on 2119 Taiwanese older adults (22.22%), 
+Goswami et al.'s (2006) on 1165 Indian seniors (18%), 
+Paul et al.'s (2009) on 1268 Portuguese seniors (9.6%), 
+Rodríguez Sánchez et al.'s (2009) on 327 Spanish 
+seniors (19%), Rashid et al.’s (2011) on 1708 
+Malaysian older adults (11% ), and Kim et al.’s (2012) 
+on 1708 Malaysian older adults (20.5% ). Some 
+reasons for this discrepancy in the studies are 
+differences in the study period, age, gender frequency 
+distribution, lifestyle, geographical area, and the 
+sample size. This statistical difference might 
+potentially be explained by a different psychometric 
+procedure for classifying psychological problems in 
+various research. The abnormal MMSE level was 
+significantly higher in women than men. The results of 
+studies by Ahangar et al. (2019), Zunzunegui et al. 
+(2009), Hosseini et al. (2016), Paul et al., and Shin et 
+al. in South Korea were consistent with those of the 
+present study [3, 21, 25, 29, 30]. The higher prevalence 
+of cognitive disorders in women may be related to the 
+longer life expectancy of women than men as with an 
+increase in age, the prevalence of cognitive disorders 
+increases. 
+The abnormal MMSE level frequency distribution 
+was significantly higher in the older age group than in 
+the younger one. The results of the studies of Ahangar 
+et al. (2019) and Hosseini et al. (2016) were consistent 
+with those of this study [3, 21]. The natural cognitive 
+state of individuals depends on the entire functioning 
+of various brain systems. An increase in age and 
+degenerative changes in the central nervous system 
+Multivariate 
+Univariate 
+Variables 
+P-value 
+OR (95% CI) 
+P-value 
+OR (95% CI) 
+ 
+reference 
+-- 
+reference 
+Male 
+Gender 
+0.002 
+2.904 (1.497-5.631) 
+<0.001 
+3.828 (2.237-6.550) 
+Female 
+0.008 
+1.069 (1.016-1.124) 
+0.001 
+1.072 (1.029-1.117) 
+Agea 
+-- 
+-- 
+-- 
+reference 
+Married 
+Marital status 
+-- 
+-- 
+0.003 
+3.136 (1.469-6.693) 
+Unmarried 
+-- 
+reference 
+-- 
+reference 
+Literate 
+Education Level 
+<0.001 
+11.417 (5.549-23.492) 
+<0.001 
+15.884 (7.876-31.874) 
+Illiterate 
+-- 
+-- 
+ 
+reference 
+With others 
+Life situation 
+-- 
+-- 
+0.016 
+2.706 (1.167-6.277) 
+Alone 
+-- 
+-- 
+0.239 
+0.998 (0.994-1.002) 
+TGa 
+-- 
+-- 
+0.837 
+0.999 (0.993-1.005) 
+Cholb 
+-- 
+-- 
+0.932 
+1 (0.993-1.007) 
+LDLb 
+-- 
+-- 
+0.583 
+0.976 (0.929-1.026) 
+HDLa 
+-- 
+-- 
+0.382 
+0.994 (0.977-1.010) 
+Apo Aa 
+-- 
+-- 
+0.402 
+0.996 (0.986-1.006) 
+Apo Bb 
+-- 
+-- 
+0.863 
+0.905 (0.295-2.781) 
+Apo B / Apo Ab 
+-- 
+-- 
+0.363 
+1.002 (0.993-1.011) 
+LP aa 
+
+Lipid Profile, Apo B/ Apo A Ratio and Lpa and relationship with cognitive disorders 
+ 
+Archives of Advances 
+in Biosciences 
+AAB, 2023; 14:E39857 
+5 
+cause dysfunction of the brain and cognitive problems 
+in the individual [29]. 
+The frequency distribution of abnormal MMSE levels 
+in single individuals was significantly higher than in 
+married individuals (P< 0.05). Hosseini et al.'s (2016) 
+findings were consistent with those of this study [21]. 
+According to another research conducted in Iran, living 
+alone is associated with loneliness and depression that 
+could decline cognitive performance [21]. 
+The frequency distribution of abnormal MMSE 
+levels in the older adults was only significantly higher 
+than in the non-older adults. The results of Hosseini et 
+al. (2016) and Ahangar et al. (2019) were consistent 
+with those of the present study [3, 21]. The frequency 
+distribution of abnormal MMSE levels in illiterate 
+older adults was significantly higher than in older 
+adults with high school and university education 
+(P\u003c0.05). The study conducted by Hosseini et al. 
+(2016) was consistent with ours [21]. 
+The mean serum levels of each Apo A, ApoB, Lpa, 
+and Apo B / Apo A ratios were not significantly 
+different in terms of MMSE level in the studied older 
+adults. Bucci et al. (2016) stated that elevated serum 
+Lpa level is associated with the risk of stroke and is a 
+risk factor for this disease [31]. The older adults with 
+elevated serum Lpa may have suffered a stroke and 
+eventually died in the present study. Lpa is an 
+independent risk factor for cardiovascular disease, 
+aortic stenosis, and diabetes [9, 31]. The synthesis of 
+apolipoprotein in hepatocytes genetically influences 
+lipoprotein levels. The mean Lp a level is influenced 
+by the Apo E genotype [9]. 
+The mean serum levels of LDL, HDL, Chol, and TG 
+parameters were not significantly different in normal 
+and abnormal MMSE levels in older adults. In Liu et 
+al. (2018), and also Ahangar et al. (2019) stated that the 
+mean serum levels of cholesterol and LDL in people 
+with Alzheimer's were significantly higher than in the 
+older adults with mild cognitive disorders [3, 32]. The 
+discrepancy in the present research may be in terms of 
+social and race differences of the older people. 
+Cognitive performance depends on multiple factors 
+such as demographic characteristics, including 
+education level and mood status. Our participants 
+would be different from them. Furthermore, MMSE 
+might not have significant specificity to detect 
+cognitive dysfunction. 
+Yasuno et al.’s study on 2016 Japanese older adults, 
+Andaloro et al.’s in 2020, Cheng et al.’s in 1889 on 
+Chinese older adults and Yaffe et al.’s on 1037 Iranian 
+older adults showed a significant relationship between 
+high cholesterol and LDL and the incidence of 
+cognitive disorders [13, 33-35]. This is not consistent 
+with the results of the present study. This discrepancy 
+might be due to study time differences, sample size, 
+study population, and lifestyle in different studies. 
+Wu et al. (2019) found an association among serum 
+levels of LDL and TC with the risk of Alzheimer's 
+disease; this is not consistent with our findings [36]. 
+Among the reasons for this discrepancy are differences 
+in time, the study population in terms of age and 
+gender distribution, lifestyle, method of assessing 
+cognitive disorders, and the type of disease studied. 
+[37]. Hottman et al. (2014) stated that serum HDL 
+levels play a role in cognitive function and 
+neurodegenerative disorders [38]. Serum HDL levels 
+were positively correlated with cognitive function in 
+older adults with Alzheimer's disease [34]. Another 
+study found a significant increase in serum levels of 
+LDL, TG, and Chol in the older adults with 
+Alzheimer's disease compared to those in the healthy 
+group. The mean serum HDL levels in the older adults 
+with Alzheimer's disease significantly decreased [17]. 
+There was also a significant decrease in the control 
+group. This inconsistency between the results might be 
+due to using different cut-off ranges for MMSE in the 
+two studies. 
+Reducing 
+total 
+cholesterol 
+and 
+low-density 
+lipoprotein levels is a strategy to reduce cognitive 
+impairment in older adults [39]. Studies showed that 
+elevated serum levels of total cholesterol and lowdensity lipoprotein are associated with an increase in 
+cardiovascular disease, which in turn may increase the 
+risk of cognitive impairment. Reducing brain blood 
+circulation, atherosclerosis, atrial fibrillation, and 
+coagulation disorders can also play a role in 
+Alzheimer's disease and vascular dementia [33]. 
+The limited sample size and lack of research on 
+additional apoproteins such as Apo E are two 
+drawbacks of the present study. Such tests need 
+quantitative data with comparative value, but it is not 
+appropriate for diagnostic purposes, so perhaps it 
+would be better to use two or more tests at the same 
+time to assess the cognitive impairment of the elderly. 
+Moreover, we did not consider the association among 
+psychological disorders such as depression and 
+cognitive function. It is suggested that future research 
+assess these pathways and interrelationships. 
+5. Conclusion 
+The results of present study showed that there is a 
+significant relationship among age, gender, marital 
+
+ Hamdamian S et al 
+ 
+AAB, 2023; 14:E39857 
+6 
+Archives of Advances 
+in Biosciences 
+status, level of education, living condition, and MMSE 
+level, so MMSE can be used to improve the cognitive 
+level of the older adults by changing conditions such 
+as marital status, level of education, and life situation. 
+However, no significant relationship was found among 
+Lipid Profile, Apo B/ Apo A ratio, Lp a, and MMSE 
+level. 
+Ethical Considerations 
+Compliance with ethical guidelines 
+All ethical principles are considered in this article. 
+The participants were informed of the purpose of the 
+research and its implementation stages. They were 
+also assured about the confidentiality of their 
+information and were free to leave the study whenever 
+they wished, and if desired, the research results would 
+be available to them. A written consent has been 
+obtained from the subjects. principles of the Helsinki 
+Convention was also observed. This study was 
+approved by the Ethics Committee of the University 
+of Birjand (Code: IR.BUMS.REC.1399.296). 
+Funding 
+This research was supported by the research project 
+(No. 456214), Funded by the University of Birjand. 
+Author's contributions 
+Sara Hamdamian. and Asghar Zarban. Concept, 
+design, literature search, Data acquisition and 
+manuscript editing. 
+Mitra Moodi, Rasoul Raesi and Farshad Sharifi. Data 
+analysis, statistical analysis, and manuscript editing. 
+Mohammad Dehghani Firoozabadi. Supervision and 
+manuscript review. 
+All authors read and approved the final manuscript 
+Conflict of interest 
+The author(s) declared no potential conflicts of 
+interest. 
+Acknowledgments 
+The authors would like to thank the Vice-Chancellor 
+for Research and Technology of Birjand University of 
+Medical Sciences, Birjand, Iran, and the Social 
+Determinants of Health Research Center for their 
+support in this study and The authors would like to 
+thank Birjand University of Medical Sciences, and 
+Clinical Research Development Unit of Razi Hospital 
+for consultation/ editorial/statistical assistance (Grant 
+number:456214). 
+References 
+[1] UN U. Department of economic and social affairs. 
+Population Division; 2017. 
+[2] Louis ED, Mayer SA. Merritt’s neurology. Lippincott 
+Williams & Wilkins; 2021. 
+[3] Ahmadi Ahangar A, Saadat P, Hosseini SR, Bijani A, 
+Samaei SE, Mostafazadeh Bora M, et al. Relationship 
+of serum lipid levels and other underlying factors with 
+cognitive impairment in the elderly. Iran J Ageing. 
+2019; 13(5):534-49. [DOI: 10.32598/SIJA.13.SpecialIssue.534] 
+[4] Liu L, Huang X, Feng L, Wu Y. Internal lipid profile 
+and body lipid profile in relation to cognition: a crosssectional study in Southern China. Am J Alzheimer Dis 
+Other Demen. 2020; 35:1533317520962660. [DOI: 
+10.1177/1533317520962660] [PMID] 
+[5] McWhirter L, Ritchie C, Stone J, Carson A. Functional 
+cognitive disorders: a systematic review. Lancet 
+Psychiatry. 2020; 7(2):191-207. [DOI: 10.1016/S22150366(19)30405-5] [PMID] 
+[6] Song F, Poljak A, Smythe GA, Sachdev P. Plasma 
+biomarkers for 
+mild 
+cognitive impairment and 
+Alzheimer's disease. Brain Res Rev. 2009; 61(2):69-80. 
+[DOI: 10.1016/j.brainresrev.2009.05.003] [PMID] 
+[7] Langa KM, Levine DA. The diagnosis and management 
+of mild cognitive impairment: a clinical review. JAMA. 
+2014; 312(23):2551-61. [DOI: 10.1001/jama.2014.13806] 
+[PMID] [PMCID] 
+[8] Cooper C, Sommerlad A, Lyketsos CG, Livingston G. 
+Modifiable predictors of dementia in mild cognitive 
+impairment: a systematic review and meta-analysis. 
+Am 
+J 
+Psychiatry. 
+2015; 
+172(4):323-34. 
+[DOI: 
+10.1176/appi.ajp.2014.14070878] [PMID] 
+[9] Moriarty PM, Varvel SA, Gordts PL, McConnell JP, 
+Tsimikas S. Lipoprotein (a) mass levels increase 
+significantly according to APOE genotype: an analysis of 
+431 239 patients. Arterioscler Thromb Vasc Biol. 2017; 
+37(3):580-8. 
+[DOI: 
+10.1161/ATVBAHA.116.308704] 
+[PMID] [PMCID] 
+[10] Nandeesha H, Keshri N, Rajappa M, Menon V. 
+Association of hyperglycaemia and hyperlipidaemia 
+with cognitive dysfunction in schizophrenia spectrum 
+disorder. Arch Physiol Biochem. 2020; 129(2):1-8. [DOI: 
+10.1080/13813455.2020.1839500] [PMID] 
+[11] Ma C, Yin Z, Zhu P, Luo J, Shi X, Gao X. Blood cholesterol 
+in late-life and cognitive decline: a longitudinal study of 
+the Chinese elderly. Mol Neurodegener. 2017; 12(1):1-9. 
+[DOI: 10.1186/s13024-017-0167-y] [PMID] [PMCID] 
+[12] Panza F, Frisardi V, Seripa D, P Imbimbo B, Sancarlo D, 
+D'Onofrio G, et al. Metabolic syndrome, mild cognitive 
+impairment and dementia. Curr Alzheimer Res. 2011; 
+8(5):492-509. [DOI: 10.2174/156720511796391818] 
+
+Lipid Profile, Apo B/ Apo A Ratio and Lpa and relationship with cognitive disorders 
+ 
+Archives of Advances 
+in Biosciences 
+AAB, 2023; 14:E39857 
+7 
+[13] Yaffe K, Barrett-Connor E, Lin F, Grady D. Serum 
+lipoprotein levels, statin use, and cognitive function in 
+older women. Arch Neurol. 2002; 59(3):378-84. [DOI: 
+10.1001/archneur.59.3.378] [PMID] 
+[14] Zhao N, Liu CC, Qiao W, Bu G. Apolipoprotein 
+E, 
+receptors, 
+and 
+modulation 
+of 
+Alzheimer’s 
+disease. Biol Psychiatry. 2018; 83(4):347-57. [DOI: 
+10.1016/j.biopsych.2017.03.003] [PMID] [PMCID] 
+[15] De Luca V, Spalletta G, Souza RP, Graff A, BastosRodrigues L, Bicalho MAC. Definition of late onset 
+Alzheimer’s disease and anticipation effect of genomewide significant risk variants: pilot study of the APOE e4 
+allele. Neuropsychobiology. 2019; 77(1):8-12. [DOI: 
+10.1159/000490739] 
+[16] Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi 
+K, Miri MR, et al. Birjand longitudinal aging study 
+(BLAS): the objectives, study protocol and design (wave 
+I: baseline data gathering). J Diabetes Metab Disord. 
+2020; 19(1):551-9. [DOI: 10.1007/s40200-020-00504-5] 
+[PMID] [PMCID] 
+[17] Chen H, Du Y, Liu S, Ge B, Ji Y, Huang G. Association 
+between serum cholesterol levels and Alzheimer’s disease 
+in China: a case-control study. Int J Food Sci Nutr. 
+2019; 70(4):405-11. [DOI: 10.1080/09637486.2018.1508426] 
+[PMID] 
+[18] Ropper Allan H. Adams and Victor’s principles of 
+neurology. United States: McGraw-Hill Education; 2019. 
+[19] Lanska 
+DJ. 
+Adams 
+and 
+Victor’s 
+principles 
+of neurology. JAMA. 2010; 303(13):1311-2. [DOI: 
+10.1001/jama.2010.396] 
+[20] Moshtagh M, Salmani F, Moodi M, Miri M, Sharifi F. A 
+perspective on the sense of loneliness and its 
+determinants in Iranian older people. Psychogeriatrics. 
+2022; 22(2):252-8. [DOI: 10.1111/psyg.12809] [PMID] 
+[21] Hosseini S, Azadforuz S, Parsian H, Rezaei H, Moaudi S, 
+Bijani A. The relationship between serum copper level 
+with cognitive disorders in elderly. J Babol Univ Med Sci. 
+2016; 18(10):26-31. [DOI: 10.22088/jbums.18.10.26] 
+[22] Rait G, Fletcher A, Smeeth L, Brayne C, Stirling S, Nunes 
+M, et al. Prevalence of cognitive impairment: results 
+from the MRC trial of assessment and management of 
+older people in the community. Age Ageing. 2005; 
+34(3):242-8. [DOI: 10.1093/ageing/afi039] [PMID] 
+[23] Wu MS, Lan TH, Chen CM, Chiu HC, Lan TY. Sociodemographic and health-related factors associated with 
+cognitive impairment in the elderly in Taiwan. BMC 
+public health. 2011; 11(1):1-8. [DOI: 10.1186/1471-245811-22] [PMID] [PMCID] 
+[24] Goswami A, Reddaiah V, Kapoor S, Singh B, Dey A, 
+Dwivedi S. Prevalence and determinants of cognitive 
+impairment in rural elderly population in India. Help 
+Age India Res Dev J. 2006; 12(1):8-15. 
+[25] Paúl C, Ribeiro O, Santos P. Cognitive impairment in old 
+people living in the community. Arch Gerontol Geriatr. 
+2010; 51(2):121-4. [DOI: 10.1016/j.archger.2009.09.037] 
+[PMID] 
+[26] Rodríguez-Sánchez E, Mora-Simón S, Patino-Alonso 
+MC, García-García R, Escribano-Hernández A, GarcíaOrtiz L, et al. Prevalence of cognitive impairment in 
+individuals aged over 65 in an urban area: DERIVA 
+study. 
+BMC 
+Neurol. 
+2011; 
+11(1):1-13. 
+[DOI: 
+10.1186/1471-2377-11-147] [PMID] [PMCID] 
+[27] Rashid A, Azizah A, Rohana S. Cognitive impairment 
+among the elderly Malays living in rural Malaysia. Med 
+J Malaysia. 2012; 67(2):186-9. [PMID] 
+[28] Kim M, Park J, Lee C, Kang N, Ryu J, Jeon B, et al. 
+Prevalence of dementia and its correlates among 
+participants in the national early dementia detection 
+program during 2006-2009. Psychiatry Investig. 2012; 
+9(2):134-42. 
+[DOI: 
+10.4306/pi.2012.9.2.134] 
+[PMID] 
+[PMCID] 
+[29] Zunzunegui MV, Alvarado BE, Béland F, Vissandjee B. 
+Explaining health differences between men and women 
+in later life: a cross-city comparison in Latin America and 
+the Caribbean. Soc Sci Med. 2009; 68(2):235-42. [DOI: 
+10.1016/j.socscimed.2008.10.031] [PMID] 
+[30] Shin KR, Jung D, Jo I, Kang Y. Depression among 
+community-dwelling older adults in Korea: a prediction 
+model of depression. Arch Psychiatr Nurs. 2009; 
+23(1):50-7. [DOI: 10.1016/j.apnu.2008.03.001] [PMID] 
+[31] Bucci M, Tana C, Giamberardino M, Cipollone F. Lp (a) 
+and cardiovascular risk: investigating the hidden side of 
+the moon. Nutr Metab Cardiovasc Dis. 2016; 26(11):9806. [DOI: 10.1016/j.numecd.2016.07.004] [PMID] 
+[32] Liu Y, Zhong X, Shen J, Jiao L, Tong J, Zhao W, et al. 
+Elevated serum TC and LDL-C levels in Alzheimer’s 
+disease and mild cognitive impairment: a meta-analysis 
+study. 
+Brain 
+Res. 
+2020; 
+1727:146554. 
+[DOI: 
+10.1016/j.brainres.2019.146554] [PMID] 
+[33] Yasuno F, Tanimukai S, Sasaki M, Hidaka S, Ikejima C, 
+Yamashita F, et al. Association between cognitive 
+function and plasma lipids of the elderly after 
+controlling for apolipoprotein E genotype. Am J Geriatr 
+Psychiatry. 
+2012; 
+20(7):574-83. 
+[DOI: 
+10.1097/JGP.0b013e318211819b] [PMID] 
+[34] Cheng Y, Jin Y, Unverzagt FW, Su L, Yang L, Ma F, et al. 
+The relationship between cholesterol and cognitive 
+function is homocysteine-dependent. Clin Interv Aging. 
+2014; 9:1823-9. [DOI: 10.2147/CIA.S64766] [PMID] 
+[PMCID] 
+[35] Andaloro A, Russo M, Pastura C, Sessa E, Calatozzo P, 
+Maggio MG, et al. Is there a correlation between 
+dyslipidemia and cognitive impairment in patients with 
+multiple sclerosis? Int J Neurosci. 2020; 132(2):1-6. [DOI: 
+10.1080/00207454.2020.1807980] [PMID] 
+[36] Wu Y, Wang Z, Jia X, Zhang H, Zhang H, Li J, et al. 
+Prediction of Alzheimer’s disease with serum lipid 
+levels 
+in 
+Asian 
+individuals: 
+a 
+meta-analysis. 
+Biomarkers. 
+2019; 
+24(4):341-51. 
+[DOI: 
+10.1080/1354750X.2019.1571633] [PMID] 
+
+ Hamdamian S et al 
+ 
+AAB, 2023; 14:E39857 
+8 
+Archives of Advances 
+in Biosciences 
+[37] Huang Y. Mechanisms linking apolipoprotein E 
+isoforms with cardiovascular and neurological diseases. 
+Curr 
+Opin 
+Lipidol. 
+2010; 
+21(4):337-45. 
+[DOI: 
+10.1097/MOL.0b013e32833af368] [PMID] 
+[38] Hottman DA, Chernick D, Cheng S, Wang Z, Li L. HDL 
+and cognition in neurodegenerative disorders. Neurobiol 
+Dis. 2014; 72:22-36. [DOI: 10.1016/j.nbd.2014.07.015] 
+[PMID] 
+[39] Dumanis SB, Tesoriero JA, Babus LW, Nguyen MT, 
+Trotter JH, Ladu MJ, et al. ApoE4 decreases spine 
+density and dendritic complexity in cortical neurons 
+in vivo. J Neurosci. 2009; 29(48):15317-22. [DOI: 
+10.1523/JNEUROSCI.4026-09.2009] [PMID] [PMCID]

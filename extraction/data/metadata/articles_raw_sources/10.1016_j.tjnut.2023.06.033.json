@@ -1,0 +1,370 @@
+{
+  "doi": "10.1016/j.tjnut.2023.06.033",
+  "fetched_at": "2026-12-19T10:53:08.473612+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4381885324",
+    "openalex_url": "https://openalex.org/W4381885324",
+    "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study",
+    "authors": [
+      "Ozra Barmaki",
+      "Asieh Mansour",
+      "Mitra Moodi",
+      "Maryam Mirahmad",
+      "Hossein Fakhrzadeh",
+      "Seyed Masoud Arzaghi",
+      "Masoumeh Khorashadi",
+      "Huriye Khodabakhshi",
+      "Ali Akbar Esmaeili",
+      "Gholamreza Sharifzadeh",
+      "Asghar Zarban",
+      "Farshad Sharifi",
+      "Sayed Mahmoud Sajjadi‐Jazi"
+    ],
+    "year": 2023,
+    "publication_date": "2023-06-24",
+    "type": "article",
+    "journal": "Journal of Nutrition",
+    "issn": "0022-3166",
+    "publisher": "Elsevier BV",
+    "volume": "153",
+    "issue": "8",
+    "pages": "2312-2319",
+    "cited_by_count": 8,
+    "fwci": 1.0409,
+    "referenced_works_count": 60,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "license": null,
+    "pmid": "37356498",
+    "pmcid": null,
+    "institutions": [
+      "Shariati Hospital",
+      "Tehran University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "University of Social Welfare and Rehabilitation Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Vitamin D Research Studies",
+        "score": 0.9945999979972839,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.005100000184029341,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Neurological Disease Mechanisms and Treatments",
+        "score": 0.0,
+        "field": "Neuroscience",
+        "subfield": "Neurology",
+        "domain": "Life Sciences"
+      }
+    ],
+    "keywords": [
+      "vitamin D status",
+      "vitamin D deficiency",
+      "25-hydroxyvitamin D",
+      "cognitive function",
+      "cognitive impairment",
+      "cognitive decline",
+      "older adults",
+      "aging"
+    ],
+    "concepts": [
+      {
+        "name": "Confounding",
+        "score": 0.762,
+        "level": 2
+      },
+      {
+        "name": "Vitamin D and neurology",
+        "score": 0.655,
+        "level": 2
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.606,
+        "level": 2
+      },
+      {
+        "name": "Cognition",
+        "score": 0.591,
+        "level": 2
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.533,
+        "level": 1
+      },
+      {
+        "name": "vitamin D deficiency",
+        "score": 0.52,
+        "level": 3
+      },
+      {
+        "name": "Verbal fluency test",
+        "score": 0.495,
+        "level": 4
+      },
+      {
+        "name": "Medicine",
+        "score": 0.484,
+        "level": 0
+      },
+      {
+        "name": "Vitamin",
+        "score": 0.478,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.447,
+        "level": 0
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Nutrition",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/37356498",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 3
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2023,
+        "cited_by_count": 2
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "37356498",
+    "pmcid": null,
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37356498/",
+    "pmc_url": null,
+    "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study.",
+    "authors": [
+      "Ozra Barmaki",
+      "Asieh Mansour",
+      "Mitra Moodi",
+      "Maryam Mirahmad",
+      "Hossein Fakhrzadeh",
+      "Masoud Arzaghi",
+      "Masoumeh Khorashadi",
+      "Huriye Khodabakhshi",
+      "Ali Akbar Esmaeili",
+      "Gholamreza Sharifzadeh",
+      "Asghar Zarban",
+      "Farshad Sharifi",
+      "Sayed Mahmoud Sajjadi-Jazi"
+    ],
+    "abstract": "BACKGROUND: There is evidence of the role of vitamin D deficiency in cognitive decline. However, the results of studies regarding the relationship between the reduction of vitamin D concentrations and cognitive impairment are heterogeneous.\nOBJECTIVES: We aimed to answer the question of whether vitamin D deficiency is associated with cognitive decline in older adults.\nMETHODS: In this cross-sectional study, the baseline data of the Birjand Longitudinal Aging Study (BLAS) were analyzed. Of 1420 participants in the BLAS, 1219 participants aged ≥60 y old were included in the present study. Serum concentrations of 25-hydroxyvitamin D [25(OH)D] were measured by the enzyme-linked immunosorbent assay method. The 6-item Cognitive Impairment Test (6-CIT), Mini-Mental State Examination (MMSE), Category Fluency Test (CFT), and Abbreviated Mental Test Score (AMTS) were used to assess cognitive function. Multiple logistic regression analysis, adjusted for potential confounders, was employed to estimate the association between cognitive function and 25(OH)D concentrations.\nRESULTS: Among study participants, 905 (74.24%) had sufficient vitamin D concentrations (≥20 ng/ml), 209 (17.15%) had insufficient vitamin D concentrations (12-20 ng/ml), and 105 (8.61%) had vitamin D deficiency (&lt;12 ng/ml). There was no significant correlation between serum 25(OH)D concentrations and scores of 6-CIT (P = 0.279), AMTS (P = 0.181), MMSE (P = 0.118), and CFT (P = 0.259). Also, the prevalence of cognitive impairment had no significant relationship with vitamin D status. Finally, in the multiple logistic regression analysis, there was no association between the insufficient or deficient concentrations of 25(OH)D and impaired cognitive function both before and after adjustment for various cofounders.\nCONCLUSIONS: The present study found no significant association between vitamin D status and cognitive impairment.",
+    "journal": "The Journal of nutrition",
+    "year": 2023,
+    "volume": "153",
+    "issue": "8",
+    "pages": "2312-2319",
+    "mesh_terms": [
+      "Humans",
+      "Aged",
+      "Iran",
+      "Cross-Sectional Studies",
+      "Vitamin D",
+      "Aging",
+      "Vitamins",
+      "Cognition",
+      "Cognitive Dysfunction",
+      "Vitamin D Deficiency"
+    ],
+    "keywords": [
+      "25(OH)D",
+      "cognition",
+      "cognitive impairment",
+      "elderly",
+      "vitamin D deficiency"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "37356498",
+    "source": "MED",
+    "pmid": "37356498",
+    "pmcid": null,
+    "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study.",
+    "abstract": "Background There is evidence of the role of vitamin D deficiency in cognitive decline. However, the results of studies regarding the relationship between the reduction of vitamin D concentrations and cognitive impairment are heterogeneous. Objectives We aimed to answer the question of whether vitamin D deficiency is associated with cognitive decline in older adults. Methods In this cross-sectional study, the baseline data of the Birjand Longitudinal Aging Study (BLAS) were analyzed. Of 1420 participants in the BLAS, 1219 participants aged ≥60 y old were included in the present study. Serum concentrations of 25-hydroxyvitamin D [25(OH)D] were measured by the enzyme-linked immunosorbent assay method. The 6-item Cognitive Impairment Test (6-CIT), Mini-Mental State Examination (MMSE), Category Fluency Test (CFT), and Abbreviated Mental Test Score (AMTS) were used to assess cognitive function. Multiple logistic regression analysis, adjusted for potential confounders, was employed to estimate the association between cognitive function and 25(OH)D concentrations. Results Among study participants, 905 (74.24%) had sufficient vitamin D concentrations (≥20 ng/ml), 209 (17.15%) had insufficient vitamin D concentrations (12-20 ng/ml), and 105 (8.61%) had vitamin D deficiency ( Conclusions The present study found no significant association between vitamin D status and cognitive impairment.",
+    "journal": "The Journal of nutrition",
+    "year": 2023,
+    "cited_by_count": 7,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "Journal Article"
+    ],
+    "keywords": [
+      "Cognition",
+      "Elderly",
+      "Cognitive impairment",
+      "Vitamin D deficiency",
+      "25(oh)d"
+    ],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/37356498"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study",
+    "authors": [
+      "Ozra Barmaki",
+      "Asieh Mansour",
+      "Mitra Moodi",
+      "Maryam Mirahmad",
+      "Hossein Fakhrzadeh",
+      "Masoud Arzaghi",
+      "Masoumeh Khorashadi",
+      "Huriye Khodabakhshi",
+      "Ali Akbar Esmaeili",
+      "Gholamreza Sharifzadeh",
+      "Asghar Zarban",
+      "Farshad Sharifi",
+      "Sayed Mahmoud Sajjadi-Jazi"
+    ],
+    "journal": "The Journal of Nutrition",
+    "publisher": "Elsevier BV",
+    "year": 2023,
+    "volume": "153",
+    "issue": "8",
+    "pages": "2312-2319",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 8,
+    "reference_count": 63,
+    "licenses": [
+      "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "https://www.elsevier.com/legal/tdmrep-license",
+      "http://www.elsevier.com/open-access/userlicense/1.0/"
+    ],
+    "links": [
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S0022316623724395?httpAccept=text/xml",
+        "content_type": "text/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S0022316623724395?httpAccept=text/plain",
+        "content_type": "text/plain",
+        "intended_application": "text-mining"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1016/j.tjnut.2023.06.033"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "bronze",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+        "host_type": "publisher",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "194c9bbfc14c4cd624b3379491edbfe1b21a9e72",
+    "url": "https://www.semanticscholar.org/paper/194c9bbfc14c4cd624b3379491edbfe1b21a9e72",
+    "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study (BLAS).",
+    "year": 2023,
+    "abstract": "BACKGROUND\nThere is evidence of the role of vitamin D deficiency in cognitive decline. However, the results of studies regarding the relationship between the reduction of vitamin D levels and cognitive impairment are heterogeneous.\n\n\nOBJECTIVES\nWe aimed to answer the question of whether vitamin D deficiency is associated with cognitive decline in older adults.\n\n\nMETHODS\nIn this cross-sectional study, the baseline data of the Birjand Longitudinal Aging Study (BLAS) were analyzed. Among a total of 1420 participants in the BLAS, 1219 participants aged ≥60 years old, were included in the present study. Serum concentrations of 25-hydroxyvitamin D [25(OH)D] were measured by the enzyme-linked immunosorbent assay (ELISA) method. The Six-item Cognitive Impairment Test (6-CIT), Mini-Mental State Examination (MMSE), Category Fluency Test (CFT), and Abbreviated Mental Test Score (AMTS) were used to assess cognitive function. Multiple logistic regression analysis, adjusted for potential confounders, was employed to estimate the association between cognitive function and 25(OH)D levels.\n\n\nRESULTS\nAmong study participants, 905 (74.24%) had sufficient vitamin D levels (≥20 ng/ml), 209 (17.15%) had insufficient vitamin D levels (12-20 ng/ml), and 105 (8.61%) had vitamin D deficiency (<12 ng/ml). There was no significant correlation between serum 25(OH)D concentrations and scores of 6-CIT (p = 0.279), AMTS (p = 0.181), MMSE (p = 0.118), and CFT (p = 0.259). Also, the prevalence of cognitive impairment had no significant relationship with vitamin D status. Finally, in the multiple logistic regression analysis, there was no association between the insufficient or deficient levels of 25(OH)D and impaired cognitive function both before and after adjustment for various cofounders.\n\n\nCONCLUSION\nThe present study found no significant association between vitamin D status and cognitive impairment.",
+    "citation_count": 6,
+    "influential_citation_count": 1,
+    "is_oa": true,
+    "oa_pdf_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "oa_pdf_status": "BRONZE",
+    "tldr": "There was no association between the insufficient or deficient levels of vitamin D and impaired cognitive function both before and after adjustment for various cofounders.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "37356498",
+    "pmcid": null
+  }
+}

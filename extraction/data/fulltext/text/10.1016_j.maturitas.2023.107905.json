@@ -1,0 +1,47 @@
+{
+  "article_id": "ART-002",
+  "doi": "10.1016/j.maturitas.2023.107905",
+  "safe_id": "10.1016_j.maturitas.2023.107905",
+  "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS)",
+  "year": 2024,
+  "journal": "Maturitas",
+  "is_oa": true,
+  "oa_status": "bronze",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1016_j.maturitas.2023.107905.txt",
+  "word_count": 233,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "Complex interrelationships may exist among different types of frailty. This study aimed to evaluate the demographic and biological factors that influence the different types of frailty in community-dwelling older adults in Iran through a cross-sectional analysis of data obtained from the Birjand Longitudinal Aging Study. This study is an ongoing cohort study of people aged 60 years and over and employed a multistage stratified cluster random sampling. Anthropometric measures were obtained by nurses. The \"Fried frailty phenotype\" was defined as physical frailty. Cognitive frailty was assessed using the Mini-Mental State Examination. Social frailty was evaluated by some questions, and psychological frailty was assessed using a patient health questionnaire. Blood samples were taken after overnight fasting. All statistical analyses were performed using Stata12 (Texas, USA) and Python. Some type of frailty had been experienced by 62.27 % of the older adults. Cognitive frailty was the dominant type of frailty (55.69 %). Based on multivariate regression analysis, age, sex, education, and marital status were the influencing factors in all types of frailty. Network analysis revealed that physical, cognitive, psychological, and social frailty had synergistic effects on each other, and age and sex had dominant interactions with frailty types. Cognitive frailty was dominant compared with other types of frailty, indicating the need to detect cognitive frailty at the earliest stage and to implement an appropriate program to manage cognitive frailty in older adults."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "xml",
+      "source": "crossref",
+      "url": "https://api.elsevier.com/content/article/PII:S037851222300511X?httpAccept=text/xml",
+      "result": "INVALID_OR_NON_FULLTEXT_XML"
+    },
+    {
+      "kind": "html",
+      "source": "unpaywall",
+      "url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:24.877268+00:00"
+}

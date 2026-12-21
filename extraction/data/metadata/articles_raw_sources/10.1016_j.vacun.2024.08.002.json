@@ -1,0 +1,223 @@
+{
+  "doi": "10.1016/j.vacun.2024.08.002",
+  "fetched_at": "2026-12-19T10:49:55.455892+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4403053340",
+    "openalex_url": "https://openalex.org/W4403053340",
+    "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+    "authors": [
+      "Abdol Sattar Pagheh",
+      "Effat Alemzadeh",
+      "Eisa Nazar",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Ebrahim Miri‐Moghaddam",
+      "Mohamad Taghi Rahimi",
+      "Soroush Mohammadi",
+      "Masood Ziaee"
+    ],
+    "year": 2024,
+    "publication_date": "2024-10-02",
+    "type": "article",
+    "journal": "Vacunas (English Edition)",
+    "issn": "2445-1460",
+    "publisher": "Elsevier BV",
+    "volume": "26",
+    "issue": "1",
+    "pages": "100373-100373",
+    "cited_by_count": 1,
+    "fwci": 0.1982,
+    "referenced_works_count": 56,
+    "language": "en",
+    "abstract": "",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Mazandaran University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Shahroud University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Hepatitis B Virus Studies",
+        "score": 1.0,
+        "field": "Medicine",
+        "subfield": "Epidemiology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Hepatitis C virus research",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Hepatology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Liver Disease Diagnosis and Treatment",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Hepatology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "hepatitis B",
+      "hepatitis B surface antigen",
+      "older adults",
+      "prevalence",
+      "risk factors",
+      "hepatic steatosis",
+      "Birjand",
+      "eastern Iran"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.7,
+        "level": 0
+      },
+      {
+        "name": "Hepatitis B",
+        "score": 0.442,
+        "level": 2
+      },
+      {
+        "name": "Virology",
+        "score": 0.417,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1016/j.vacune.2025.100373",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Vacunas (English Edition)",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1016/j.vacun.2024.08.002",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Vacunas",
+        "host_type": "journal"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+    "authors": [
+      "Abdol Sattar Pagheh",
+      "Effat Alemzadeh",
+      "Eisa Nazar",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Ebrahim Miri-Moghaddam",
+      "Mohamad Taghi Rahimi",
+      "Soroush Mohammadi",
+      "Masood Ziaee"
+    ],
+    "journal": "Vacunas",
+    "publisher": "Elsevier BV",
+    "year": 2025,
+    "volume": "26",
+    "issue": "1",
+    "pages": "100373",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 1,
+    "reference_count": 75,
+    "licenses": [
+      "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "https://www.elsevier.com/legal/tdmrep-license",
+      "https://doi.org/10.15223/policy-017",
+      "https://doi.org/10.15223/policy-037",
+      "https://doi.org/10.15223/policy-012",
+      "https://doi.org/10.15223/policy-029",
+      "https://doi.org/10.15223/policy-004"
+    ],
+    "links": [
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S1576988724000803?httpAccept=text/xml",
+        "content_type": "text/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S1576988724000803?httpAccept=text/plain",
+        "content_type": "text/plain",
+        "intended_application": "text-mining"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1016/j.vacun.2024.08.002"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "6804d3008d52acd7fccabcc4a2b7c6ba2fd31468",
+    "url": "https://www.semanticscholar.org/paper/6804d3008d52acd7fccabcc4a2b7c6ba2fd31468",
+    "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+    "year": 2024,
+    "abstract": "",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": "CLOSED",
+    "tldr": null,
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

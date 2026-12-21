@@ -1,0 +1,362 @@
+{
+  "doi": "10.3389/fnut.2026.1808784",
+  "fetched_at": "2026-12-19T10:51:16.687201+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7166087944",
+    "openalex_url": "https://openalex.org/W7166087944",
+    "title": "Dietary intake adequacy among Iranian older adults: evidence from national household survey data and two population-based cohorts",
+    "authors": [
+      "A Shokri",
+      "Nasrin Omidvar",
+      "Delaram Ghodsi",
+      "Hassan Eini‐Zinab",
+      "Farshad Sharifi",
+      "Arezoo Rezazadeh"
+    ],
+    "year": 2026,
+    "publication_date": "2026-06-26",
+    "type": "article",
+    "journal": "Frontiers in Nutrition",
+    "issn": "2296-861X",
+    "publisher": "Frontiers Media",
+    "volume": "13",
+    "issue": null,
+    "pages": "1808784-1808784",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 64,
+    "language": "en",
+    "abstract": "Introduction: Iran's aging population faces significant nutritional challenges. Comprehensive data on the dietary adequacy of older adults (OAs) using multiple sources are limited. This study assessed the adequacy of energy, macro- and micronutrient intake among Iranian OAs using data from the national household survey and two population-based cohorts. Methods: To comprehensively assess dietary intake patterns and nutrient adequacy among Iranian OAs, a multi-source analysis was conducted using: (1) the Iranian Household Expenditure and Income Survey (IHEIS, 2019-2022, n = 110,765 OAs) to estimate population-level intake via the Older Adult Male Equivalent (OAME) method; and (2) individual-level data from two cohorts, the Tehran Lipid and Glucose Study (TLGS, n = 1,839) and the Birjand Longitudinal Aging Study (BLAS, n = 1,325). Nutrient Adequacy Ratios (NAR) and Mean Adequacy Ratios (MAR) were calculated. Due to methodological differences, the datasets were analyzed separately, and the findings were interpreted in a complementary manner. Results: IHEIS estimates revealed low intakes of fruits, vegetables, dairy, and meat, alongside a grain-dominant dietary pattern. Mean energy intake was below recommended levels and declined with age. Severe and persistent inadequacy was observed in the intake of several micronutrients, particularly vitamin D (NAR ≤ 0.04), vitamin A (NAR < 0.25), calcium (NAR 0.22-0.35), zinc (NAR 0.25-0.39), folate, and vitamin B12. MAR values ranged from 0.51 to 0.61, indicating that only about half of cumulative nutrient requirements were met, with consistently lower adequacy among women. Cohort data showed higher mean energy and nutrient intakes than those in IHEIS; however, substantial inter-individual variability was evident, and inadequacies in calcium, vitamin D, folate, and vitamin B12 persisted across cohorts. Discussion: The diet of Iranian OAs is characterized by low dietary diversity, a high reliance on grains, and critical inadequacies in multiple micronutrients, with notable disparities by sex and age. Integrating adequacy-based indicators with multiple data sources provides a more accurate assessment of dietary vulnerability in older populations. The convergence of findings from household and individual-level data underscores an urgent need for targeted nutritional interventions to support healthy aging in Iran.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+    "best_oa_landing_url": "https://doi.org/10.3389/fnut.2026.1808784",
+    "license": "cc-by",
+    "pmid": "42434411",
+    "pmcid": "13349781",
+    "institutions": [
+      "National Nutrition and Food Technology Research Institute",
+      "Shahid Beheshti University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutrition and Health Studies",
+        "score": 0.43309998512268066,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.3208000063896179,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.2312999963760376,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "nutritional adequacy",
+      "older adults",
+      "Iranian older adults",
+      "nutrient intake",
+      "micronutrient inadequacy",
+      "vitamin D",
+      "calcium",
+      "folic acid",
+      "vitamin B12",
+      "energy intake",
+      "dietary diversity",
+      "sex differences in nutrition",
+      "population aging",
+      "Tehran Lipid and Glucose Study"
+    ],
+    "concepts": [
+      {
+        "name": "Micronutrient",
+        "score": 0.718,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.677,
+        "level": 0
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.614,
+        "level": 1
+      },
+      {
+        "name": "Nutrient",
+        "score": 0.612,
+        "level": 2
+      },
+      {
+        "name": "Dietary Reference Intake",
+        "score": 0.5,
+        "level": 3
+      },
+      {
+        "name": "Cohort",
+        "score": 0.496,
+        "level": 2
+      },
+      {
+        "name": "Cohort study",
+        "score": 0.423,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.399,
+        "level": 1
+      },
+      {
+        "name": "Demography",
+        "score": 0.394,
+        "level": 1
+      },
+      {
+        "name": "Population",
+        "score": 0.384,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+        "landing_page_url": "https://doi.org/10.3389/fnut.2026.1808784",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "Frontiers in Nutrition",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13349781/",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42434411",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/b464e9bdc626483ab5fb38c4be661538",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "42434411",
+    "pmcid": "PMC13349781",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42434411/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13349781/",
+    "title": "Dietary intake adequacy among Iranian older adults: evidence from national household survey data and two population-based cohorts.",
+    "authors": [
+      "Ali Shokri",
+      "Nasrin Omidvar",
+      "Delaram Ghodsi",
+      "Hassan Eini-Zinab",
+      "Farshad Sharifi",
+      "Arezoo Rezazadeh"
+    ],
+    "abstract": "INTRODUCTION: Iran's aging population faces significant nutritional challenges. Comprehensive data on the dietary adequacy of older adults (OAs) using multiple sources are limited. This study assessed the adequacy of energy, macro- and micronutrient intake among Iranian OAs using data from the national household survey and two population-based cohorts.\nMETHODS: To comprehensively assess dietary intake patterns and nutrient adequacy among Iranian OAs, a multi-source analysis was conducted using: (1) the Iranian Household Expenditure and Income Survey (IHEIS, 2019-2022, n = 110,765 OAs) to estimate population-level intake via the Older Adult Male Equivalent (OAME) method; and (2) individual-level data from two cohorts, the Tehran Lipid and Glucose Study (TLGS, n = 1,839) and the Birjand Longitudinal Aging Study (BLAS, n = 1,325). Nutrient Adequacy Ratios (NAR) and Mean Adequacy Ratios (MAR) were calculated. Due to methodological differences, the datasets were analyzed separately, and the findings were interpreted in a complementary manner.\nRESULTS: IHEIS estimates revealed low intakes of fruits, vegetables, dairy, and meat, alongside a grain-dominant dietary pattern. Mean energy intake was below recommended levels and declined with age. Severe and persistent inadequacy was observed in the intake of several micronutrients, particularly vitamin D (NAR ≤ 0.04), vitamin A (NAR &lt; 0.25), calcium (NAR 0.22-0.35), zinc (NAR 0.25-0.39), folate, and vitamin B12. MAR values ranged from 0.51 to 0.61, indicating that only about half of cumulative nutrient requirements were met, with consistently lower adequacy among women. Cohort data showed higher mean energy and nutrient intakes than those in IHEIS; however, substantial inter-individual variability was evident, and inadequacies in calcium, vitamin D, folate, and vitamin B12 persisted across cohorts.\nDISCUSSION: The diet of Iranian OAs is characterized by low dietary diversity, a high reliance on grains, and critical inadequacies in multiple micronutrients, with notable disparities by sex and age. Integrating adequacy-based indicators with multiple data sources provides a more accurate assessment of dietary vulnerability in older populations. The convergence of findings from household and individual-level data underscores an urgent need for targeted nutritional interventions to support healthy aging in Iran.",
+    "journal": "Frontiers in nutrition",
+    "year": 2026,
+    "volume": "13",
+    "issue": null,
+    "pages": "1808784",
+    "mesh_terms": [],
+    "keywords": [
+      "Iran",
+      "macronutrient",
+      "mean adequacy ratio",
+      "mean energy intake",
+      "micronutrient",
+      "nutrient adequacy ratio",
+      "older adults"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "42434411",
+    "source": "MED",
+    "pmid": "42434411",
+    "pmcid": "PMC13349781",
+    "title": "Dietary intake adequacy among Iranian older adults: evidence from national household survey data and two population-based cohorts.",
+    "abstract": "Introduction Iran's aging population faces significant nutritional challenges. Comprehensive data on the dietary adequacy of older adults (OAs) using multiple sources are limited. This study assessed the adequacy of energy, macro- and micronutrient intake among Iranian OAs using data from the national household survey and two population-based cohorts. Methods To comprehensively assess dietary intake patterns and nutrient adequacy among Iranian OAs, a multi-source analysis was conducted using: (1) the Iranian Household Expenditure and Income Survey (IHEIS, 2019-2022, n = 110,765 OAs) to estimate population-level intake via the Older Adult Male Equivalent (OAME) method; and (2) individual-level data from two cohorts, the Tehran Lipid and Glucose Study (TLGS, n = 1,839) and the Birjand Longitudinal Aging Study (BLAS, n = 1,325). Nutrient Adequacy Ratios (NAR) and Mean Adequacy Ratios (MAR) were calculated. Due to methodological differences, the datasets were analyzed separately, and the findings were interpreted in a complementary manner. Results IHEIS estimates revealed low intakes of fruits, vegetables, dairy, and meat, alongside a grain-dominant dietary pattern. Mean energy intake was below recommended levels and declined with age. Severe and persistent inadequacy was observed in the intake of several micronutrients, particularly vitamin D (NAR ≤ 0.04), vitamin A (NAR Discussion The diet of Iranian OAs is characterized by low dietary diversity, a high reliance on grains, and critical inadequacies in multiple micronutrients, with notable disparities by sex and age. Integrating adequacy-based indicators with multiple data sources provides a more accurate assessment of dietary vulnerability in older populations. The convergence of findings from household and individual-level data underscores an urgent need for targeted nutritional interventions to support healthy aging in Iran.",
+    "journal": "Frontiers in nutrition",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Iran",
+      "Micronutrient",
+      "Older Adults",
+      "Macronutrient",
+      "Mean Adequacy Ratio",
+      "Nutrient Adequacy Ratio",
+      "Mean Energy Intake"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13349781/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13349781&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.3389/fnut.2026.1808784",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC13349781",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC13349781?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/42434411"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Dietary intake adequacy among Iranian older adults: evidence from national household survey data and two population-based cohorts",
+    "authors": [
+      "Ali Shokri",
+      "Nasrin Omidvar",
+      "Delaram Ghodsi",
+      "Hassan Eini-Zinab",
+      "Farshad Sharifi",
+      "Arezoo Rezazadeh"
+    ],
+    "journal": "Frontiers in Nutrition",
+    "publisher": "Frontiers Media SA",
+    "year": 2026,
+    "volume": "13",
+    "issue": null,
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "Introduction Iran’s aging population faces significant nutritional challenges. Comprehensive data on the dietary adequacy of older adults (OAs) using multiple sources are limited. This study assessed the adequacy of energy, macro- and micronutrient intake among Iranian OAs using data from the national household survey and two population-based cohorts. Methods To comprehensively assess dietary intake patterns and nutrient adequacy among Iranian OAs, a multi-source analysis was conducted using: (1) the Iranian Household Expenditure and Income Survey (IHEIS, 2019–2022, n = 110,765 OAs) to estimate population-level intake via the Older Adult Male Equivalent (OAME) method; and (2) individual-level data from two cohorts, the Tehran Lipid and Glucose Study (TLGS, n = 1,839) and the Birjand Longitudinal Aging Study (BLAS, n = 1,325). Nutrient Adequacy Ratios (NAR) and Mean Adequacy Ratios (MAR) were calculated. Due to methodological differences, the datasets were analyzed separately, and the findings were interpreted in a complementary manner. Results IHEIS estimates revealed low intakes of fruits, vegetables, dairy, and meat, alongside a grain-dominant dietary pattern. Mean energy intake was below recommended levels and declined with age. Severe and persistent inadequacy was observed in the intake of several micronutrients, particularly vitamin D (NAR ≤ 0.04), vitamin A (NAR &amp;lt; 0.25), calcium (NAR 0.22–0.35), zinc (NAR 0.25–0.39), folate, and vitamin B12. MAR values ranged from 0.51 to 0.61, indicating that only about half of cumulative nutrient requirements were met, with consistently lower adequacy among women. Cohort data showed higher mean energy and nutrient intakes than those in IHEIS; however, substantial inter-individual variability was evident, and inadequacies in calcium, vitamin D, folate, and vitamin B12 persisted across cohorts. Discussion The diet of Iranian OAs is characterized by low dietary diversity, a high reliance on grains, and critical inadequacies in multiple micronutrients, with notable disparities by sex and age. Integrating adequacy-based indicators with multiple data sources provides a more accurate assessment of dietary vulnerability in older populations. The convergence of findings from household and individual-level data underscores an urgent need for targeted nutritional interventions to support healthy aging in Iran.",
+    "cited_by_count": 0,
+    "reference_count": 73,
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "links": [
+      {
+        "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1808784/full",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.3389/fnut.2026.1808784"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+    "best_oa_landing_url": "https://doi.org/10.3389/fnut.2026.1808784",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+        "url_for_landing_page": "https://doi.org/10.3389/fnut.2026.1808784",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13349781/",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "d61350be4568bdb392beae8312116328974819ab",
+    "url": "https://www.semanticscholar.org/paper/d61350be4568bdb392beae8312116328974819ab",
+    "title": "Dietary intake adequacy among Iranian older adults: evidence from national household survey data and two population-based cohorts",
+    "year": 2026,
+    "abstract": "Introduction Iran’s aging population faces significant nutritional challenges. Comprehensive data on the dietary adequacy of older adults (OAs) using multiple sources are limited. This study assessed the adequacy of energy, macro- and micronutrient intake among Iranian OAs using data from the national household survey and two population-based cohorts. Methods To comprehensively assess dietary intake patterns and nutrient adequacy among Iranian OAs, a multi-source analysis was conducted using: (1) the Iranian Household Expenditure and Income Survey (IHEIS, 2019–2022, n = 110,765 OAs) to estimate population-level intake via the Older Adult Male Equivalent (OAME) method; and (2) individual-level data from two cohorts, the Tehran Lipid and Glucose Study (TLGS, n = 1,839) and the Birjand Longitudinal Aging Study (BLAS, n = 1,325). Nutrient Adequacy Ratios (NAR) and Mean Adequacy Ratios (MAR) were calculated. Due to methodological differences, the datasets were analyzed separately, and the findings were interpreted in a complementary manner. Results IHEIS estimates revealed low intakes of fruits, vegetables, dairy, and meat, alongside a grain-dominant dietary pattern. Mean energy intake was below recommended levels and declined with age. Severe and persistent inadequacy was observed in the intake of several micronutrients, particularly vitamin D (NAR ≤ 0.04), vitamin A (NAR < 0.25), calcium (NAR 0.22–0.35), zinc (NAR 0.25–0.39), folate, and vitamin B12. MAR values ranged from 0.51 to 0.61, indicating that only about half of cumulative nutrient requirements were met, with consistently lower adequacy among women. Cohort data showed higher mean energy and nutrient intakes than those in IHEIS; however, substantial inter-individual variability was evident, and inadequacies in calcium, vitamin D, folate, and vitamin B12 persisted across cohorts. Discussion The diet of Iranian OAs is characterized by low dietary diversity, a high reliance on grains, and critical inadequacies in multiple micronutrients, with notable disparities by sex and age. Integrating adequacy-based indicators with multiple data sources provides a more accurate assessment of dietary vulnerability in older populations. The convergence of findings from household and individual-level data underscores an urgent need for targeted nutritional interventions to support healthy aging in Iran.",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+    "oa_pdf_status": "GOLD",
+    "tldr": "The convergence of findings from household and individual-level data underscores an urgent need for targeted nutritional interventions to support healthy aging in Iran.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle",
+      "Review"
+    ],
+    "pmid": "42434411",
+    "pmcid": "13349781"
+  }
+}

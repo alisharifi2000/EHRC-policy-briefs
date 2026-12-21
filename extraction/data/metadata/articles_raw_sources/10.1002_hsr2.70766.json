@@ -1,0 +1,371 @@
+{
+  "doi": "10.1002/hsr2.70766",
+  "fetched_at": "2026-12-19T10:50:44.540444+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4410501957",
+    "openalex_url": "https://openalex.org/W4410501957",
+    "title": "Analyzing the Association of Social Capital and Sleep Quality of the Elderly Community",
+    "authors": [
+      "Maryam Mohammadi",
+      "Sahar Mohammadnabizadeh",
+      "Mehdi Varmaghani",
+      "Mitra Moodi",
+      "Farshad Shrifi",
+      "Matin Shirazinia",
+      "Hossein Fakhrzadeh",
+      "Moloud Payab",
+      "Masoumeh Khorashadizadeh",
+      "Shohreh Naderimagham"
+    ],
+    "year": 2025,
+    "publication_date": "2025-05-01",
+    "type": "article",
+    "journal": "Health Science Reports",
+    "issn": "2398-8835",
+    "publisher": "Wiley",
+    "volume": "8",
+    "issue": "5",
+    "pages": "e70766-e70766",
+    "cited_by_count": 4,
+    "fwci": 1.6576,
+    "referenced_works_count": 49,
+    "language": "en",
+    "abstract": "Purpose: Given the growing elderly population in developing countries like Iran, and the significance of social capital and sleep quality in the lives of the elderly, this study aimed to explore the relationship between social capital and sleep quality in the elderly community. Patients and Methods: This cross-sectional study was conducted on elderly individuals in Birjand city, Iran, as part of a cohort study. Sampling was carried out by selecting eligible participants based on a simple random entry criterion. To gather data, we used questionnaires on social capital and Pittsburgh Sleep Quality, which were validated for reliability. The questionnaires were administered through interviews. The data was analyzed using STATA software and appropriate descriptive and analytical tests. Results: A total of 1348 senior citizens, with an average age of 69.73 (±7.53), were involved in the research conducted. The results of this study revealed a significant association (p < 0.05) only in the fifth quintile of social capital when compared to the lowest level. These results also show that the social capital in the group that sleeps more than 6 h is stronger than the group that sleeps less than 6 h. Also, married people in each group with less sleep (RR = 0.92) or more than 6 h (RR = 0.66) had a better condition than single people. Conclusion: Improving healthcare availability, implementing intervention strategies such as community and public health initiatives, promoting healthier sleep habits, and enhancing social support are potential methods to prevent low social involvement and, consequently, poor quality of sleep-in older people.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.70766",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.70766",
+    "best_oa_landing_url": "https://doi.org/10.1002/hsr2.70766",
+    "license": "cc-by",
+    "pmid": "40391259",
+    "pmcid": "12086793",
+    "institutions": [
+      "Mashhad University of Medical Sciences",
+      "Birjand University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Non-Communicable Diseases Research Center",
+      "Endocrinology and Metabolism Clinical Sciences Institute"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Sleep and related disorders",
+        "score": 0.9688000082969666,
+        "field": "Psychology",
+        "subfield": "Experimental and Cognitive Psychology",
+        "domain": "Social Sciences"
+      },
+      {
+        "name": "Aging, Health, and Disability",
+        "score": 0.013700000010430813,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Health and Well-being Studies",
+        "score": 0.006599999964237213,
+        "field": "Psychology",
+        "subfield": "Clinical Psychology",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "social capital",
+      "sleep quality",
+      "older adults",
+      "social support",
+      "marital status",
+      "sleep duration",
+      "social engagement",
+      "community health intervention"
+    ],
+    "concepts": [
+      {
+        "name": "Social capital",
+        "score": 0.775,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.514,
+        "level": 1
+      },
+      {
+        "name": "Sleep (system call)",
+        "score": 0.459,
+        "level": 2
+      },
+      {
+        "name": "Cohort",
+        "score": 0.459,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.437,
+        "level": 0
+      },
+      {
+        "name": "Health care",
+        "score": 0.419,
+        "level": 2
+      },
+      {
+        "name": "Association (psychology)",
+        "score": 0.413,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.4,
+        "level": 0
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.385,
+        "level": 1
+      },
+      {
+        "name": "Sociology",
+        "score": 0.135,
+        "level": 0
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.70766",
+        "landing_page_url": "https://doi.org/10.1002/hsr2.70766",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "Health Science Reports",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12086793/",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40391259",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/4644e072d25a4133bc12d01a2f45b741",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 2
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "40391259",
+    "pmcid": "PMC12086793",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40391259/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12086793/",
+    "title": "Analyzing the Association of Social Capital and Sleep Quality of the Elderly Community.",
+    "authors": [
+      "Maryam Mohammadi",
+      "Sahar Mohammadnabizadeh",
+      "Mehdi Varmaghani",
+      "Mitra Moodi",
+      "Farshad Shrifi",
+      "Matin Shirazinia",
+      "Hossein Fakhrzadeh",
+      "Moloud Payab",
+      "Masoumeh Khorashadizadeh",
+      "Shohreh Naderimagham"
+    ],
+    "abstract": "PURPOSE: Given the growing elderly population in developing countries like Iran, and the significance of social capital and sleep quality in the lives of the elderly, this study aimed to explore the relationship between social capital and sleep quality in the elderly community.\nPATIENTS AND METHODS: This cross-sectional study was conducted on elderly individuals in Birjand city, Iran, as part of a cohort study. Sampling was carried out by selecting eligible participants based on a simple random entry criterion. To gather data, we used questionnaires on social capital and Pittsburgh Sleep Quality, which were validated for reliability. The questionnaires were administered through interviews. The data was analyzed using STATA software and appropriate descriptive and analytical tests.\nRESULTS: A total of 1348 senior citizens, with an average age of 69.73 (±7.53), were involved in the research conducted. The results of this study revealed a significant association ( p &lt; 0.05) only in the fifth quintile of social capital when compared to the lowest level. These results also show that the social capital in the group that sleeps more than 6 h is stronger than the group that sleeps less than 6 h. Also, married people in each group with less sleep (RR = 0.92) or more than 6 h (RR = 0.66) had a better condition than single people.\nCONCLUSION: Improving healthcare availability, implementing intervention strategies such as community and public health initiatives, promoting healthier sleep habits, and enhancing social support are potential methods to prevent low social involvement and, consequently, poor quality of sleep-in older people.",
+    "journal": "Health science reports",
+    "year": 2025,
+    "volume": "8",
+    "issue": "5",
+    "pages": "e70766",
+    "mesh_terms": [],
+    "keywords": [
+      "Birjand",
+      "elderly",
+      "sleep quality",
+      "social capital"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "40391259",
+    "source": "MED",
+    "pmid": "40391259",
+    "pmcid": "PMC12086793",
+    "title": "Analyzing the Association of Social Capital and Sleep Quality of the Elderly Community.",
+    "abstract": "Purpose Given the growing elderly population in developing countries like Iran, and the significance of social capital and sleep quality in the lives of the elderly, this study aimed to explore the relationship between social capital and sleep quality in the elderly community. Patients and methods This cross-sectional study was conducted on elderly individuals in Birjand city, Iran, as part of a cohort study. Sampling was carried out by selecting eligible participants based on a simple random entry criterion. To gather data, we used questionnaires on social capital and Pittsburgh Sleep Quality, which were validated for reliability. The questionnaires were administered through interviews. The data was analyzed using STATA software and appropriate descriptive and analytical tests. Results A total of 1348 senior citizens, with an average age of 69.73 (±7.53), were involved in the research conducted. The results of this study revealed a significant association ( p Conclusion Improving healthcare availability, implementing intervention strategies such as community and public health initiatives, promoting healthier sleep habits, and enhancing social support are potential methods to prevent low social involvement and, consequently, poor quality of sleep-in older people.",
+    "journal": "Health science reports",
+    "year": 2025,
+    "cited_by_count": 3,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Elderly",
+      "Social Capital",
+      "Sleep Quality",
+      "Birjand"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12086793/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12086793&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1002/hsr2.70766",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12086793",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12086793?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/40391259"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Analyzing the Association of Social Capital and Sleep Quality of the Elderly Community",
+    "authors": [
+      "Maryam Mohammadi",
+      "Sahar Mohammadnabizadeh",
+      "Mehdi Varmaghani",
+      "Mitra Moodi",
+      "Farshad Shrifi",
+      "Matin Shirazinia",
+      "Hossein Fakhrzadeh",
+      "Moloud Payab",
+      "Masoumeh Khorashadizadeh",
+      "Shohreh Naderimagham"
+    ],
+    "journal": "Health Science Reports",
+    "publisher": "Wiley",
+    "year": 2025,
+    "volume": "8",
+    "issue": "5",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "ABSTRACT Purpose Given the growing elderly population in developing countries like Iran, and the significance of social capital and sleep quality in the lives of the elderly, this study aimed to explore the relationship between social capital and sleep quality in the elderly community. Patients and Methods This cross‐sectional study was conducted on elderly individuals in Birjand city, Iran, as part of a cohort study. Sampling was carried out by selecting eligible participants based on a simple random entry criterion. To gather data, we used questionnaires on social capital and Pittsburgh Sleep Quality, which were validated for reliability. The questionnaires were administered through interviews. The data was analyzed using STATA software and appropriate descriptive and analytical tests. Results A total of 1348 senior citizens, with an average age of 69.73 (±7.53), were involved in the research conducted. The results of this study revealed a significant association ( p &lt; 0.05) only in the fifth quintile of social capital when compared to the lowest level. These results also show that the social capital in the group that sleeps more than 6 h is stronger than the group that sleeps less than 6 h. Also, married people in each group with less sleep (RR = 0.92) or more than 6 h (RR = 0.66) had a better condition than single people. Conclusion Improving healthcare availability, implementing intervention strategies such as community and public health initiatives, promoting healthier sleep habits, and enhancing social support are potential methods to prevent low social involvement and, consequently, poor quality of sleep‐in older people.",
+    "cited_by_count": 3,
+    "reference_count": 53,
+    "licenses": [
+      "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "links": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/hsr2.70766",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1002/hsr2.70766"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.70766",
+    "best_oa_landing_url": "https://doi.org/10.1002/hsr2.70766",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.70766",
+        "url_for_landing_page": "https://doi.org/10.1002/hsr2.70766",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12086793/",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "473340891fbb2c599588e6c4fe4124dbc983e267",
+    "url": "https://www.semanticscholar.org/paper/473340891fbb2c599588e6c4fe4124dbc983e267",
+    "title": "Analyzing the Association of Social Capital and Sleep Quality of the Elderly Community",
+    "year": 2025,
+    "abstract": "Given the growing elderly population in developing countries like Iran, and the significance of social capital and sleep quality in the lives of the elderly, this study aimed to explore the relationship between social capital and sleep quality in the elderly community.",
+    "citation_count": 4,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.70766",
+    "oa_pdf_status": "GOLD",
+    "tldr": "This study aimed to explore the relationship between social capital and sleep quality in the elderly community in Iran and found that social capital and sleep quality in the elderly community are linked.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "40391259",
+    "pmcid": "12086793"
+  }
+}

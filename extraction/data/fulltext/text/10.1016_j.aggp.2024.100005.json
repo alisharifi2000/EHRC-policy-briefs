@@ -1,0 +1,41 @@
+{
+  "article_id": "ART-036",
+  "doi": "10.1016/j.aggp.2024.100005",
+  "safe_id": "10.1016_j.aggp.2024.100005",
+  "title": "Association of hemoglobin and vitamin D status with depression and cognitive function in Iranian older adults",
+  "year": 2024,
+  "journal": "Archives of Gerontology and Geriatrics Plus",
+  "is_oa": true,
+  "oa_status": "gold",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "OpenAlex",
+  "source_url": "https://doi.org/10.1016/j.aggp.2024.100005",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1016_j.aggp.2024.100005.txt",
+  "word_count": 225,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "Depression in old age can be associated with other symptoms, such as anemia, and hypovitaminosis D, which could affect cognitive function. This research investigates the associations between depression, anemia, and vitamin D status with cognitive function in older Iranian adults. The current study was part of the community-based prospective cohort study of the Birjand Longitudinal Aging Study (BLAS). Individuals over 60 and their families were assessed through structured interviews with questionnaires such as the Patient Health Questionnaire, Mini-Mental State Examination, and lab tests such as hemoglobin and vitamin D levels. Of 1418 older adults, 21.9% (311) had cognitive dysfunction, and 46.9% (663) had moderate to severe depression. The most significant risk factors of cognitive decline included ischemic stroke (OR: 3.74), depression (OR: 2.37, 3.45), female gender (OR: 2.73), and age (OR: 1.10), Education (OR: 0.13), and Physically activity (OR: 0.37). The results identified associations between depression and cognitive dysfunction with hemoglobin mean. Despite finding relationships between vitamin D status and depression, it was not significant for cognitive dysfunction. Our results indicated that the duration of hypovitaminosis D might be more important in cognitive function. Future longitudinal research could investigate the effectiveness of clinical nutrition, dietary type, and intake in managing depression and cognitive decline by reducing the risk of vascular events in older people."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "pdf",
+      "source": "semanticscholar",
+      "url": "https://doi.org/10.1016/j.aggp.2024.100005",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "xml",
+      "source": "crossref",
+      "url": "https://api.elsevier.com/content/article/PII:S295030782400002X?httpAccept=text/xml",
+      "result": "INVALID_OR_NON_FULLTEXT_XML"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:59:02.750091+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "article_id": "ART-056",
+  "doi": "10.1016/j.nutos.2024.10.004",
+  "safe_id": "10.1016_j.nutos.2024.10.004",
+  "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+  "year": 2024,
+  "journal": "Clinical Nutrition Open Science",
+  "is_oa": true,
+  "oa_status": "gold",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "OpenAlex",
+  "source_url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1016_j.nutos.2024.10.004.txt",
+  "word_count": 222,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "Background & Aims Nowadays, research on extraskeletal effects of Vitamin D on human health is growing This study aimed to Serum vitamin D levels measurement in older adults with and without dyslipidemia: a comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS). Methods This cross-sectional study included 420 elderly people over 60 years old divided into in two equal groups with and without dyslipidemia. Data were drawn from the first phase of Birjand Longitudinal Aging Study (BLAS). A questionnaire containing demographic information and Mini nutritional assessment (MNA) was completed through interviews. Body mass index (BMI) was calculated, and after 12 hours of fasting, 5 mL of venous blood was taken to measure the serum levels of 25(OH) D and lipid profile. Results Among the elderly, 37.3%, 33.3% and 29.3% had sufficient, insufficient and deficient Vitamin D levels, respectively. A significant difference in triglyceride levels was observed between the two groups of elderly individuals with insufficient and deficient Vitamin D levels ( P =0.011). Multiple logistic regression showed that an increase in the atherogenic index of plasma (AIP) ( P = 0.005, OR=18.46) and BMI ( P = 0.001, OR=18.46) significantly increased the odds of dyslipidemia. Conclusions Vitamin D deficiency or insufficient was common among the elderly and was associated with elevated serum triglyceride levels."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "xml",
+      "source": "crossref",
+      "url": "https://api.elsevier.com/content/article/PII:S2667268524000998?httpAccept=text/xml",
+      "result": "INVALID_OR_NON_FULLTEXT_XML"
+    },
+    {
+      "kind": "html",
+      "source": "unpaywall",
+      "url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:59:04.655668+00:00"
+}

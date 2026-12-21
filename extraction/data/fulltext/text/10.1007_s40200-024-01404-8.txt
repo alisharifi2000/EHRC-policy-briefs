@@ -1,0 +1,1582 @@
+Page 1/12
+The Association between Cognitive Impairment and Body Composition among
+the Elderly: Birjand Longitudinal Aging Study
+Fatemeh Ramezani Kashal 
+: Tehran University of Medical Sciences Endocrinology and Metabolism Research Institute
+Golnoush Nouredini 
+: Tehran University of Medical Sciences Endocrinology and Metabolism Research Institute
+Zohreh Sajadi Hezaveh 
+The University of Sydney School of Health Sciences
+Hossein Fakhrzadeh 
+: Tehran University of Medical Sciences Endocrinology and Metabolism Research Institute
+Mitra Moodi 
+Birjand University of Medical Sciences
+Masoumeh Khorashadizadeh 
+Birjand University of Medical Sciences
+Huriye Khodabakhshi 
+Birjand University of Medical Sciences
+Seyed Masoud Arzaghi 
+: Tehran University of Medical Sciences Endocrinology and Metabolism Research Institute
+Mahboubeh Ebrahimpour 
+: Tehran University of Medical Sciences Endocrinology and Metabolism Research Institute
+Moloud Payab 
+: Tehran University of Medical Sciences Endocrinology and Metabolism Research Institute
+Hanieh-Sadat Ejtahed 
+(
+
+haniejtahed@yahoo.com
+)
+Tehran University of Medical Sciences Endocrinology and Metabolism Research Institute
+Farshad Sharifi 
+: Tehran University of Medical Sciences Endocrinology and Metabolism Research Institute
+Research Article
+Keywords: Cognition, obesity, body mass index, waist, elderly
+Posted Date: August 31st, 2023
+DOI: https://doi.org/10.21203/rs.3.rs-3197321/v1
+License:
+
+
+This work is licensed under a Creative Commons Attribution 4.0 International
+License.
+ 
+Read Full License
+
+Page 2/12
+Abstract
+Background: The population of older adults has been steadily increasing around the world. We aimed to assess the possible relationship between cognitive
+decline and anthropometric indices in older adults, using data from the Birjand longitudinal aging study (BLAS).
+Methods: In this cross-sectional research, the association between cognitive impairment (Six Item Cognitive Impairment Test (6-CIT)) and (Mini-Mental State
+Examination (MMSE)) and body composition indices including waist circumference (WC), body mass index (BMI), waist to height ratio (WHtR), waist to hip
+ratio (WHR), body roundness index (BRI) and a body shape index (ABSI) were assessed among 1353 elderly ≥ 60 years old, participating in the BLAS cohort
+study (September 2018 to April 2019). Ordinal and binary logistic regression were used for analysis.
+Results: According to the MMSE test, 58.3% of participants had cognitive impairment while this frequency was 64.2% based on 6-CIT test. A significant reverse
+association was observed between cognitive decline according to 6-CIT test and BMI, WHR and, WC (P<0.05). Cognitive impairment according to MMSE was
+inversely associated with WC and directly associated with WHtR and ABSI in the crude model, which disappeared after adjustment for confounders. BRI was
+not significantly related to any of the cognitive tests. According to BMI and WC, overweight and obesity could reduce the risk of cognitive impairment.
+Conclusions: Overall, the result of this study showed that the risk of cognitive decline reduced among the elderly as BMI, WC, and WHR increased.
+Key Summary Points
+Aim: The aim of this research is to investigate the relationship between cognitive impairment and anthropometric indices in older adults.
+Findings: A significant reverse association was observed between cognitive test scores and body mass index (BMI), waist-to-hip ratio (WHR) and, waist
+circumference (WC). According to BMI and WC, overweight and abdominal obesity could reduce the risk of cognitive impairment.
+Message: Further studies are required to identify the optimal body weight for preventing cognitive impairment in older adults.
+Introduction
+An essential policy goal for healthy ageing is to increase life expectancy without disability and condense age-related morbidity into a brief period before death
+[1]. This goal has become more important as the elderly population worldwide continues to grow, with the expectation that by 2030, the proportion of the
+world's population aged 60 years and over will increase from 1 billion in 2020 to 1.4 billion [2]. Cognitive impairment and obesity are two major health issues
+that can affect the elderly, resulting in diminished quality of life and increased mortality rates [3–5].
+Cognitive health is crucial to preserving independence and quality of life in the elderly [6, 7]. Unfortunately, cognitive impairment is highly prevalent among the
+elderly, with an estimated 11% of individuals aged 65 years or older affected by dementia, and approximately one-third of those aged 85 years or older
+experiencing significant cognitive decline [3]. Due to the rapid ageing of the world's population, understanding the risk factors and effective interventions for
+cognitive impairment is crucial.
+Cognitive impairment in the elderly is frequently associated with lifestyle changes such as physical inactivity, poor nutrition, and obesity [8, 9]. Obesity may
+cause alterations in brain structure and function, leading to cognitive impairment [10]. Additionally, obesity is associated with insulin resistance, inflammation,
+and oxidative stress, all of which can contribute to cognitive decline [11]. However, studies examining the association between body mass index (BMI) and
+cognitive impairment in the elderly have yielded conflicting results; both positive and negative associations have been reported [6, 7, 11–14]. Obesity may
+reduce the risk of developing cognitive impairments [15]. The relationship between body composition and cognitive impairment in the elderly population is
+complex. BMI is a commonly used measure of body fat based on height and weight; however, it does not differentiate between different types of body tissues,
+such as muscle mass and body fat [16]. In contrast, body compositions are more precise measures that consider the amount and distribution of fat, muscle,
+and bone. Consequently, body composition measures such as waist circumference, waist-to-hip ratio, and body roundness are valuable in determining central
+adiposity [17, 18]. By analyzing both BMI and body composition measures, we can obtain a more complete understanding of the relationship between body
+composition and cognitive impairment in the elderly population.
+This study investigated the relationship between body composition variables such as BMI, waist-to-hip ratio (WHR), waist-to-height ratio (WHtR), waist
+circumference (WC), and body roundness index (BRI) and cognitive impairment in the elderly. It aims to contribute to promoting healthy aging and increasing
+life expectancy without disability. The findings of this study could help in the development of effective strategies to reduce the burden of cognitive impairment
+among the elderly.
+Methods
+Design and Population
+This study was conducted using data of the enrolment phase of Birjand longitudinal aging study (BLAS) which was conducted on September 2018 to April
+2019 in Birjand, Iran. In this ongoing prospective cohort study, community-dwelling older adults over 60 years of age, residents of Birjand (excluding the rural
+areas) participated. Details of the study method have already been published [19]. Anthropometric indices, dietary habits and socio-demographic
+characteristics, and history of chronic illnesses and medications were obtained through pretested valid questionnaires, which were completed by trained
+interviewers.
+
+Page 3/12
+In the current analysis, out of 1420 participants of the first wave of BLAS, we used data from 1353 participants. exclusion criteria were anatomical defects or
+decreased strength that could affect the assessment of anthropometric indices, not providing or providing incomplete cognitive test assessment, and being
+chair or bed-ridden even if transiently.
+Anthropometric Assessment
+Weight was measured with the least amount of clothing by calibrated SECA digital scale at nearest to 0.1 kg (SECA, Germany). Height was measured with
+participants standing straight, without any head at nearest 0.1 cm (SECA, Germany). Body mass index (BMI) was calculated as weight (kg) divided by the
+square of height (m2). Waist circumference (WC) was recorded to the nearest 0.5 cm using non-stretch tape placed midway between iliac crest and lowest rib
+while participants were in the standing position. Hip circumference (HC) was measure at the distance around the largest part of the hips (the widest part of the
+buttocks). Waist to height ratio (WHtR) and waist to hip ratio (WHR) were measured by dividing WC into height and HC respectively. Body roundness index
+(BRI) and a body shape index (ABSI) were calculated using the following formulas:
+ABSI = WC/ (BMI 2/3. height ½)) [20]
+BRI = 365.2 − 365.5 × √ (1 − (((WC/(2π))^2)/ (0.5 × height)^2)) [20]
+As values were too small, the Z-score of WHtR and ABSI was used for analysis ((value-mean)/SD). WHtR, ABSI and BRI were categorized as binary variables
+using their mean as cut-off points. For BMI (≥ 25 kg/m2) [21], WC (≥ 102 cm in men and ≥ 88 in women) [22] and WHR (≥ 0.90 cm in men and ≥ 0.85 cm in
+women) [22] conventional cut-offs were considered. We also categorized WC based on the cut-off points determined by the World Health Organization (WHO):
+WC was categorized as substantially increased (≥ 102 cm (M), ≥ 88 cm (W)), increased (> 94 cm (M), > 80 cm (W)), and normal (≤ 94 cm (M), ≤ 80 cm (W))
+[22, 23]. Normal range for BMI (18.5˂BMI˂25) according to the cut-off points determined for this population [24].
+Cognitive tests
+We used two valid tests to assess the cognitive performance among the older adults. The validated Persian Mini-Mental State Examination (MMSE) was used
+in this Persian speaking community. MMSE was used to evaluate a range of cognitive domains, including orientation, memory, language, attention and
+calculation, and ability to follow simple verbal and written commands. With 30 being the highest score, a cutoff score of ≥ 24 was defined as a normal range
+for cognition, and ≤ 23 indicated cognitive impairment [25]. Six-Items Cognitive Impairment Test (6-CIT) was used as another test of cognitive function. A
+score of 0–7 indicated normal cognition, and ≥ 8 indicated cognitive impairment consistent with dementia [26, 27]. This tool was validated in a pilot study
+before the main study and had high sensitivity and specificity [27].
+Other variables
+Socio-demographic information was obtained including age, sex, smoking status, job, marital status, education status, physical activity, and history of chronic
+diseases such as diabetes and hypertension.
+Statistical Analysis
+Continuous variables were presented as mean (standard deviation [SD]), and categorical variables were presented as frequency (%). The independent-samples
+t-test was used to compare demographic and anthropometric indices between the two sex groups. For the categorical variables, the difference between the
+two groups was assessed by Chi-square or Fisher's exact test. The association of body composition indices and cognitive impairment was assessed by binary
+logistic regression, and results were expressed as odds ratio (OR) and its 95% Confidence Interval (95% CI). Ordinal logistic regression was performed to
+assess the relationship between BMI status (4 categories) and WC status (3 categories) with cognitive impairment. To perform the sensitivity analysis, we
+separated individuals who were recognized as cognitively impaired by both cognitive tests combined and by at least one of the tests, and compared the two
+groups as well. Forward approach was used to choose the variables of the final modes of regression (27) among the mentioned variables. Data analysis was
+carried out using SPSS version 26 (SPSS for Windows, SPSS Inc., Chicago, IL, USA) and STATA version 14.2 (StataCorp. 2015. Stata Statistical Software:
+Release 14. College Station, TX: StataCorp LP.), and P-value ≤ 0.05 was considered statistically significant.
+Results
+Mean age of participants was 69.79 (7.67) years, and most participants were married (81.2%). Most participants were non-smokers (92.9%) with moderate
+physical activity (49.4%). The majority of the elderly were housewife or employed (58.5%), and only a few of them had university education (n = 102, 7.5%). In
+terms of chronic diseases, diabetes was the most prevalent complication among the participants of this research (n = 333, 24.6%), and only 1.8% of them had
+Alzheimer’s disease. Comparing males (n = 651) and females (n = 702) regarding the socio-demographic characteristics, except for hip circumference (P = 
+0.83) and Alzheimer’s disease (P = 0.52), there was a significant difference between the sexes (P ≤ 0.05). The general characteristics of the participating older
+adults have been shown in Table 1.
+
+Page 4/12
+Table 1
+General characteristics of the participants.
+Variables
+ 
+Sex
+P-value
+Overall (n = 1364)
+Female (n = 702)
+Male (n = 651)
+Age (years)
+69.79 (7.67)
+69.03 (7.48)
+70.60 (7.79)
+˂0.001
+Height (cm)
+157.46 (10.29)
+150.86 (7.51)
+164.57 (7.87)
+˂0.001
+Weight (kg)
+65.43 (13.41)
+63.37 (13.57)
+67.65 (12.88)
+˂0.001
+HP (cm)
+99.76 (10.92)
+99.70 (11.06)
+99.83 (10.78)
+0.83
+BMI
+26.44 (5.35)
+27.81 (5.61)
+24.97 (4.62)
+˂0.001
+WC (cm)
+95.30 (11.93)
+97.84 (11.51)
+92.57 (11.78)
+˂0.001
+WHR
+0.97 (0.16)
+0.99 (0.16)
+0.94 (0.16)
+˂0.001
+WHtR
+0.61 (0.10)
+0.65 (0.08)
+0.56 (0.07)
+˂0.001
+ABSI
+0.09 (0.01)
+0.09 (0.01)
+0.08 (0.00)
+˂0.001
+BRI
+4.65 (1.71)
+4.69 (1.81)
+4.61 (1.60)
+0.40
+Total cal/day
+663.03 (244.74)
+606.30 (232.78)
+723.54 (242.86)
+˂0.001
+6-CIT
+11.88 (8.56)
+14.48 (8.71)
+9.07 (7.45)
+˂0.001
+MMSE
+22.61 (5.45)
+21.03 (5.41)
+24.32 (4.97)
+˂0.001
+Physical activity
+Inactive
+505 (37.3%)
+302 (43.0%)
+203 (31.2%)
+˂0.001
+Low
+180 (13.3%)
+92 (13.1%)
+88 (13.5%)
+Moderate
+668 (49.4%)
+308 (43.9%)
+I360 (55.3%)
+Marital status
+Single, divorced or widowed
+254 (18.8%)
+218 (31.1%)
+36 (5.5%)
+˂0.001
+Married
+1099 (81.2%)
+484 (68.9%)
+615 (94.5%)
+Smoking status
+Yes
+96 (7.1%)
+9 (1.3%)
+87 (13.4%)
+˂0.001
+No
+1257 (92.9%)
+693 (98.7%)
+564 (86.6%)
+Education
+Illiterate
+618 (45.7%)
+428 (61.0%)
+190 (29.2%)
+˂0.001
+School
+504 (37.3%)
+189 (26.9%)
+315 (48.4%)
+Diploma
+129 (9.5%)
+53 (7.5%)
+76 (11.7%)
+University
+102 (7.5%)
+32 (4.6%)
+70 (10.8%)
+Job status
+Retired or unemployed
+561 (41.5%)
+84 (12.0%)
+477 (73.3%)
+˂0.001
+Housewife or employed
+792 (58.5%%)
+618 (88.0%)
+174 (26.7%)
+Alzheimer’s
+Yes
+24 (1.8%)
+14 (2.0%)
+10 (1.5%)
+0.52
+No
+1329 (98.2%)
+688 (98.0%)
+641 (98.5%)
+HTN
+Yes
+158 (11.7%)
+59 (8.4%)
+99 (15.2%)
+˂0.001
+No
+1195 (88.3%)
+643 (91.6%)
+552 (84.8%)
+Diabetes
+Yes
+333 (24.6%)
+202 (28.8%)
+131 (20.1%)
+˂0.001
+No
+1020 (75.4%)
+500 (71.2%)
+520 (79.9%)
+BMI
+Normal
+552 (40.9%)
+216 (30.8%)
+336 (51.8%)
+˂0.001
+Overweight or obese
+799 (59.1%)
+486 (69.2%)
+313 (48.2%)
+WC
+Normal
+666 (49.2%)
+331 (47.2%)
+335 (51.5%)
+0.11
+Overweight or obese
+687 (50.8%)
+371 (52.8%)
+316 (48.5%)
+WHR
+Normal
+396 (29.3%)
+128 (18.2%)
+268 (41.2%)
+˂0.001
+Data represented as mean (SD) or n (%).
+HTN: hypertensive elderly; HP: hip circumference; BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio;
+ABSI: A Body Shape Index; BRI: Body Roundness Index; MMSE: Mini-Mental State Examination; 6-CIT: Six Item Cognitive Impairment Test
+
+Page 5/12
+Variables
+ 
+Sex
+P-value
+Overall (n = 1364)
+Female (n = 702)
+Male (n = 651)
+Overweight or obese
+957 (70.7%)
+574 (81.8%)
+383 (58.8%)
+WHtR
+Normal
+143 (10.7%)
+16 (2.3%)
+127 (20.0%)
+˂0.001
+Overweight or obese
+1191 (89.3%)
+683 (97.7%)
+508 (80.0%)
+ABSI
+Normal
+704 (52.0%)
+291 (41.5%)
+413 (63.4%)
+˂0.001
+Overweight or obese
+649 (48.0%)
+411 (58.5%)
+238 (36.6%)
+BRI
+Normal
+744 (55.0%)
+382 (54.4%)
+362 (55.6%)
+0.66
+Overweight or obese
+609 (45.0%)
+320 (45.6%)
+289 (74.4%)
+6-CIT
+Normal
+484 (35.8%)
+173 (24.6%)
+311 (47.8%)
+˂0.001
+Cognitive impaired
+869 (64.2%)
+529 (75.4%)
+340 (52.2%)
+MMSE
+Normal
+564 (41.7%)
+187 (26.6%)
+377 (57.9%)
+˂0.001
+Cognitive impaired
+789 (58.3%)
+515 (73.4%)
+274 (42.1%)
+Both cognitive tests combined
+(n = 1095)
+Normal
+395 (36.1%)
+128 (21.4%)
+267 (53.7%)
+˂0.001
+Cognitive impaired
+700 (63.9%)
+470 (78.6%)
+230 (46.3%)
+Data represented as mean (SD) or n (%).
+HTN: hypertensive elderly; HP: hip circumference; BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio;
+ABSI: A Body Shape Index; BRI: Body Roundness Index; MMSE: Mini-Mental State Examination; 6-CIT: Six Item Cognitive Impairment Test
+Mean BMI was 26.44 (5.35) and 59% of the participants were recognized as overweight/obese according to this variable. According to WC, 50.8% were
+determined as obese/overweight. WHR (70.7%) and WHtR (89.3%) magnified the prevalence of obesity, while the lowest prevalence of obesity was estimated
+by ABSI (48.0%) and BRI (45.0%). According to all indices, the prevalence of obesity was higher among women, except for BRI (45.6% in female vs 74.4% in
+male), although this difference was non-significant (P = 0.40).
+Mean 6-CIT score was 11.88 (8.56), and mean MMSE score was 22.61 (5.45). According to the cut-off points, 64.2% of the participants had cognitive
+impairment according to (6-CIT) test, and 58.3% had cognitive decline based on (MMSE) test. Both tests estimated women to be more cognitively declined
+(P˂0.001). It was also found that 63.9% (n = 700) of the elderly had cognitive impairment and 36.1% (n = 395) were normal, according to both the MMSE and 6CIT tests.
+The cognitive decline, which was determined by 6-CIT, was significantly and inversely associated with BMI and WC, although the effect sizes were too small. 6CIT cognitive decline results were also inversely associated with WHR, however, after adjustment for all confounders, the association turned non-significant
+(OR: 0.42; 95% CI: 0.16, 1.13; P = 0.08). ABSI and WHtR significantly increased the odds of cognitive impairment (6-CIT), in the crude model, but the direction of
+these associations was reversed and became non-significant after adjustment for confounders. In terms of MMSE, significant direct associations were
+observed between WHtR and ABSI in the crude model, which disappeared after adjustment for confounders. Cognitive impairment (MMSE) was also
+associated with WC in a reverse manner, however, the effect size was negligible (OR: 0.99; 95% CI: 0.98, 1.00; P = 0.04). The association between the body
+composition indices and cognitive impairment is represented in Table 2.
+
+Page 6/12
+Table 2
+Association of cognitive impairment (binary) and body composition indices (continuous).
+Body composition
+indices
+normal (reference)
+Cognitively impaired
+6-CIT
+MMSE
+Both tests
+At least one test
+OR
+95%
+CI
+Pvalue
+OR
+95%
+CI
+Pvalue
+OR
+95%
+CI
+Pvalue
+OR
+95%
+CI
+Pvalue
+OR
+95% CI
+Pvalue
+BMI
+Crude
+1.00 (Ref.)
+-
+0.98
+0.96;
+1.00
+0.14
+1.01
+0.99;
+1.03
+0.44
+1.00
+0.97;
+1.02
+0.77
+1.00
+0.98
+1.02
+Model
+1
+1.00 (Ref.)
+-
+0.96
+0.94;
+0.99
+0.004
+0.99
+0.96;
+1.01
+0.28
+0.97
+0.94;
+0.99
+0.01
+0.98
+0.96;
+1.01
+0.17
+Model
+2
+1.00 (Ref.)
+-
+0.96
+0.94;
+0.99
+0.002
+0.98
+0.96;
+1.01
+0.19
+0.96
+0.93;
+0.99
+0.01
+0.98
+0.95;1.01
+0.12
+Model
+3
+1.00 (Ref.)
+-
+0.97
+0.94;
+1.00
+0.08
+1.00
+0.97;
+1.03
+0.92
+0.97
+0.92;
+1.01
+0.11
+1.00
+0.96;
+1.03
+0.87
+WC
+Crude
+1.00 (Ref.)
+-
+0.99
+0.98;
+1.00
+0.02
+1.00
+0.99;
+1.01
+0.58
+0.99
+0.98;
+1.00
+0.15
+0.99
+0.98;
+1.00
+0.30
+Model
+1
+1.00 (Ref.)
+-
+0.98
+0.97;
+0.99
+0.001
+0.99
+0.98;
+1.00
+0.04
+0.98
+0.97;
+0.99
+0.01
+0.99
+0.98;
+1.00
+0.04
+Model
+2
+1.00 (Ref.)
+-
+0.98
+0.97;
+0.99
+0.001
+0.99
+0.98;
+1.00
+0.03
+0.98
+0.97;
+0.99
+0.004
+0.99
+0.98;
+1.00
+0.03
+Model
+3
+1.00 (Ref.)
+-
+0.98
+0.97;
+1.00
+0.02
+0.99
+0.98;
+1.01
+0.28
+0.98
+0.97;
+1.00
+0.06
+0.99
+0.98;
+1.01
+0.26
+WHR
+Crude
+1.00 (Ref.)
+-
+0.48
+0.24;
+0.98
+0.04
+0.91
+0.46;
+1.82
+0.80
+0.64
+0.29;
+1.41
+0.27
+0.79
+0.37;
+1.66
+0.53
+Model
+1
+1.00 (Ref.)
+-
+0.32
+0.15;
+0.69
+0.004
+0.55
+0.25;
+1.19
+0.13
+0.35
+0.14;
+0.89
+0.03
+0.54
+0.24;
+1.23
+0.14
+Model
+2
+1.00 (Ref.)
+-
+0.32
+0.14;
+0.70
+0.004
+0.54
+0.25;
+1.20
+0.13
+0.35
+0.14;
+0.89
+0.03
+0.54
+0.24;
+1.25
+0.15
+Model
+3
+1.00 (Ref.)
+-
+0.42
+0.16;
+1.13
+0.08
+0.89
+0.36;
+2.23
+0.81
+0.43
+0.12;
+1.57
+0.20
+0.91
+0.31;
+2.62
+0.86
+WHtR
+Zscore
+Crude
+1.00 (Ref.)
+-
+1.19
+1.06;
+1.33
+0.003
+1.38
+1.23;
+1.54
+˂0.001
+1.37
+1.20;
+1.56
+˂0.001
+1.31
+1.16;
+1.48
+˂0.001
+Model
+1
+1.00 (Ref.)
+-
+0.90
+0.79;
+1.04
+0.15
+1.01
+0.88;
+1.16
+0.91
+0.95
+0.81;
+1.12
+0.58
+1.00
+0.87;
+1.16
+0.95
+Model
+2
+1.00 (Ref.)
+-
+0.89
+0.77;
+1.02
+0.09
+0.99
+0.86;
+1.14
+0.85
+0.93
+0.79;
+1.10
+0.39
+0.98
+0.85;
+1.14
+0.84
+Model
+3
+1.00 (Ref.)
+-
+0.83
+0.70;
+0.99
+0.04
+0.98
+0.83;
+1.16
+0.84
+0.85
+0.67;
+1.08
+0.18
+0.95
+0.79;
+1.16
+0.64
+ABSI
+Zscore
+Crude
+1.00 (Ref.)
+-
+1.30
+1.15;
+1.47
+˂0.001
+1.32
+1.18;
+1.49
+˂0.001
+1.40
+1.22;
+1.60
+˂0.001
+1.32
+1.16;
+1.50
+˂0.001
+Model
+1
+1.00 (Ref.)
+-
+1.09
+0.96;
+1.25
+0.17
+1.07
+0.94;
+1.22
+0.30
+1.16
+0.99;
+1.36
+0.06
+1.10
+0.95;
+1.27
+0.20
+Model
+2
+1.00 (Ref.)
+-
+1.09
+0.95;
+1.24
+0.21
+1.07
+0.93;
+1.22
+0.34
+1.16
+0.99;
+1.36
+0.07
+1.09
+0.95;
+1.26
+0.23
+Model
+3
+1.00 (Ref.)
+-
+0.93
+0.79;
+1.10
+0.42
+0.94
+0.80;
+1.10
+0.43
+0.97
+0.77;
+1.23
+0.82
+0.92
+0.76;
+1.11
+0.37
+BRI
+Crude
+1.00 (Ref.)
+-
+1.04
+0.97;
+1.11
+0.28
+0.99
+0.93;
+1.06
+0.86
+1.01
+0.94;
+1.09
+0.71
+1.00
+0.93;
+1.07
+0.95
+Model
+1
+1.00 (Ref.)
+-
+1.05
+0.98;
+1.13
+0.14
+1.00
+0.93;
+1.08
+0.93
+1.02
+0.94;
+1.11
+0.55
+1.01
+0.94;
+1.09
+0.72
+Binary logistic regression was used for analysis.
+BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio; ABSI: A Body Shape Index; BRI: Body Roundness
+Index; MMSE: Mini-Mental State Examination; 6-CIT: Six Item Cognitive Impairment Test
+Model 1: adjusted for age & sex
+Model 2: adjusted for age, sex, physical activity, and smoking status
+Model 3: adjusted for age, sex, physical activity, smoking status, marital status, job, education, and calorie intake
+
+Page 7/12
+Model
+2
+1.00 (Ref.)
+-
+1.05
+0.98;
+1.13
+0.19
+1.00
+0.93;
+1.07
+0.93
+1.02
+0.94;
+1.11
+0.66
+1.01
+0.93;
+1.10
+0.93
+Model
+3
+1.00 (Ref.)
+-
+1.03
+0.94;
+1.13
+0.46
+0.96
+0.88;
+1.04
+0.35
+0.99
+0.88;
+1.12
+0.92
+0.97
+0.89;
+1.07
+0.58
+Binary logistic regression was used for analysis.
+BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio; ABSI: A Body Shape Index; BRI: Body Roundness
+Index; MMSE: Mini-Mental State Examination; 6-CIT: Six Item Cognitive Impairment Test
+Model 1: adjusted for age & sex
+Model 2: adjusted for age, sex, physical activity, and smoking status
+Model 3: adjusted for age, sex, physical activity, smoking status, marital status, job, education, and calorie intake
+The results of the regression analysis, for both tests combined and for cognitive impairment based on at least one test, revealed that cognitively impaired
+elderly were more likely to have higher ABSI and WHtR. However, this association became non-significant after adjustment for confounders, and for WHtR, the
+association was reversed too. BRI was not associated with any of the cognitive tests (P > 0.05).
+We categorized BMI and WC according to the WHO cut-off points, performed the ordinal regression analysis. Overweight and obesity determined by WC were
+both protective against cognitive decline (6-CIT) in both the crude and adjusted models. Sensitivity analysis based on both tests combined or at least one test,
+confirmed this result. On the other hand, in terms of cognitive impairment based on MMSE, obesity was observed to be a risk factor in the crude model (OR:
+1.66; 95% CI: 1.29, 2.15; P˂0.001), but turned into a protective factor after adjustment for confounders (OR: 0.60; 95% CI: 0.42, 0.87; P = 0.01). The results were
+reported in Table 3.
+
+Page 8/12
+Table 3
+Association of cognitive impairment (binary) and BMI status (4 categories) and WC status (3 categories).
+Body
+composition
+indices
+ 
+Cognitive impairment
+6-CIT
+MMSE
+Both tests
+At least one test
+OR
+95%
+CI
+Pvalue
+Ptrend
+OR
+95%
+CI
+Pvalue
+Ptrend
+OR
+95%
+CI
+Pvalue
+Ptrend
+OR
+95%
+CI
+WC
+status
+Crude
+Normal
+reference
+0.21
+reference
+˂0.001
+reference
+0.04
+ 
+overweight
+0.72
+0.52;
+0.98
+0.04
+0.93
+0.68;
+1.26
+0.65
+0.77
+0.54;
+1.09
+0.14
+0.76
+0.55;
+1.05
+obese
+1.12
+0.86;
+1.46
+0.41
+1.66
+1.29;
+2.15
+˂0.001
+1.44
+1.07;
+1.94
+0.01
+1.28
+0.97;
+1.70
+Model
+1
+Normal
+reference
+reference
+reference
+ 
+overweight
+0.55
+0.39;
+0.77
+0.001
+0.69
+0.49;
+0.98
+0.04
+0.47
+0.31;
+0.71
+˂0.001
+0.60
+0.42;
+0.86
+obese
+0.44
+0.30;
+0.63
+˂0.001
+0.60
+0.42;
+0.87
+0.01
+0.41
+0.27;
+0.64
+˂0.001
+0.52
+0.36;
+0.76
+Model
+2
+Normal
+reference
+reference
+reference
+ 
+overweight
+0.53
+0.38;
+0.76
+˂0.001
+0.67
+0.47;
+0.95
+0.02
+0.45
+0.29;
+0.68
+˂0.001
+0.58
+0.41;
+0.84
+obese
+0.42
+0.29;
+0.61
+˂0.001
+0.58
+0.40;
+0.84
+0.004
+0.39
+0.25;
+0.61
+˂0.001
+0.49
+0.34;
+0.73
+Model
+3
+Normal
+reference
+reference
+reference
+ 
+overweight
+0.67
+0.43;
+1.04
+0.07
+0.94
+0.63;
+1.42
+0.79
+0.61
+0.34;
+1.09
+0.09
+0.78
+0.50;
+1.23
+obese
+0.52
+0.32;
+0.82
+0.005
+0.79
+0.51;
+1.22
+0.29
+0.53
+0.29;
+0.98
+0.04
+0.63
+0.38;
+1.02
+BMI
+status
+Crude
+Normal
+reference
+0.05
+reference
+0.79
+reference
+0.25
+reference
+Underweight
+1.23
+0.68;
+2.21
+0.49
+1.16
+0.67;
+1.99
+0.60
+1.20
+0.64;
+2.26
+0.56
+1.14
+0.62;
+2.10
+overweight
+0.59
+0.45;
+0.76
+˂0.001
+0.71
+0.83;
+1.52
+0.01
+0.58
+0.44;
+0.78
+˂0.001
+0.63
+0.48;
+0.83
+obese
+0.88
+0.65;
+1.20
+0.43
+1.12
+0.83;
+1.52
+0.44
+1.01
+0.72;
+1.44
+0.93
+1.03
+0.74;
+1.44
+Model
+1
+Normal
+Reference
+reference
+reference
+reference
+Underweight
+1.26
+0.67;
+2.36
+0.47
+1.21
+0.66;
+2.19
+0.53
+1.40
+0.69;
+2.85
+0.35
+1.15
+0.60;
+2.22
+overweight
+0.56
+0.42;
+0.75
+˂0.001
+0.66
+0.50;
+0.88
+0.005
+0.53
+0.38;
+0.75
+˂0.001
+0.61
+0.45;
+0.82
+obese
+0.69
+0.49;
+0.98
+0.04
+0.82
+0.58;
+1.17
+0.27
+0.71
+0.47;
+1.08
+0.11
+0.81
+0.56;
+1.18
+Model
+2
+Normal
+reference
+reference
+reference
+reference
+Underweight
+1.31
+0.69;
+2.48
+0.40
+1.25
+0.68;
+2.29
+0.47
+1.50
+0.72;
+3.11
+0.27
+1.21
+0.62;
+2.36
+overweight
+0.56
+0.42;
+0.74
+˂0.001
+0.65
+0.49;
+0.87
+0.004
+0.52
+0.37;
+0.73
+˂0.001
+0.60
+0.44;
+0.81
+obese
+0.66
+0.47;
+0.95
+0.02
+0.79
+0.56;
+1.12
+0.19
+0.67
+0.44;
+1.03
+0.07
+0.78
+0.54;
+1.15
+Model
+3
+Normal
+reference
+reference
+reference
+reference
+Ordinal logistic regression was used for analysis.
+BMI: body mass index; WC: waist circumference; MMSE: Mini-Mental State Examination; 6-CIT: Six Item Cognitive Impairment Test
+Model 1: adjusted for age & sex
+Model 2: adjusted for age, sex, physical activity, and smoking status
+Model 3: adjusted for age, sex, physical activity, smoking status, marital status, job, education, and calorie intake
+
+Page 9/12
+Underweight
+1.52
+0.67;
+3.44
+0.32
+1.30
+0.64;
+2.64
+0.47
+1.45
+0.51;
+4.17
+0.48
+1.31
+0.55;
+3.14
+overweight
+0.60
+0.42;
+0.87
+0.01
+0.75
+0.53;
+1.05
+0.10
+0.53
+0.32;
+0.85
+0.01
+0.66
+0.45;
+0.96
+obese
+0.84
+0.52;
+1.31
+0.44
+0.99
+0.65;
+1.52
+0.98
+0.89
+0.48;
+1.64
+0.70
+1.05
+0.64;
+1.70
+Ordinal logistic regression was used for analysis.
+BMI: body mass index; WC: waist circumference; MMSE: Mini-Mental State Examination; 6-CIT: Six Item Cognitive Impairment Test
+Model 1: adjusted for age & sex
+Model 2: adjusted for age, sex, physical activity, and smoking status
+Model 3: adjusted for age, sex, physical activity, smoking status, marital status, job, education, and calorie intake
+Discussion
+The current study found that cognitive impairment was prevalent in the elderly population, with 64.2% according to 6-CIT test and 58.8% according to MMSE
+test. This study also identified associations between various body composition indices and cognitive impairment in older adults. Interestingly, our results
+showed that WC, BMI, and WHR had a protective effect against cognitive impairment, especially in the results of 6-CIT test. Cognitive impairment from MMSE
+test was also inversely related to WC.
+In contrast to our findings, several studies have demonstrated that a higher BMI increases the risk of developing dementia later in life [28–30]. Moreover,
+overweight individuals are more likely to experience chronic illnesses [31] and decreased physical abilities [32], which can lead to cognitive decline. This is
+partly due to obesity-related inflammation throughout the body, including the brain's hypothalamus, which can affect cognition [33, 34]. In addition, a
+longitudinal study revealed that a higher BMI is associated with lower cognitive scores and a faster decline in cognitive abilities over time [35]. However, it
+should be noted that in some studies, both being overweight and underweight were found to be significantly associated with a higher risk of cognitive
+impairment [36, 37].
+On the other hand, our finding aligns with some previous studies that investigated the correlation between body composition indices and cognitive impairment
+in elderly individuals [14, 38–43]. In a cross-sectional study of 1100 Chinese over-60s, being overweight was related with a lower incidence of cognitive
+impairment [38]. Similarly, a 9-year longitudinal cohort research found that being overweight was associated with a 25% lower incidence of dementia
+compared to having a normal weight in ≥ 75 years old individuals [14], and another cohort study discovered a 3% risk reduction in cognitive impairment for
+every 1 kg/m2 increase in baseline BMI in people over 65 [39]. The findings of our study also suggest that an increase of 1 kg/m2 in BMI is associated with a
+3% decrease in the risk of cognitive impairment (6-CIT). Additionally, an increase of 1 cm in WC was associated with a 2% risk reduction in cognitive
+impairment (6-CIT). Our results also indicate that being obese, as defined by WC, is associated with a 48% reduction in the risk of cognitive impairment.
+Similarly, being overweight, as defined by BMI, is associated with a 40% decrease in cognitive impairment risk, and being obese also reduces this risk, although
+to a lesser extent and not significantly. Considering normal range for BMI (18.5˂BMI˂25) as the reference, although non-significant, being underweight
+increased the odds of cognitive decline from both tests. On the other hand, being overweight significantly reduced the odds of cognitive impairment form both
+tests. Furthermore, Obesity could also significantly reduce the odds of cognitive decline (6-CIT), but its protective effect was weaker than that of overweight.
+being underweight according to BMI may be a risk factor for cognitive impairment in older adults, although this finding was not statistically significant.
+Consistent with our results, an investigation revealed that obesity is inversely associated with cognitive impairment in frail individuals when BMI and WC
+indices are used [15]. Additionally, overweight or obese older individuals had slower cognitive decline in a Korean cohort study with 3.7 years of follow-up [42].
+These inconsistent findings lead to a theory known as the "Obesity Paradox". This theory suggests that obesity can protect against cognitive impairment [44].
+Since our results support the obesity paradox, we looked into the underlying mechanisms. One potential mechanisms is the association between aging,
+cognitive impairment and physical frailty [30, 45], which is influenced by factors such as chronic inflammation, nutrition, vascular diseases, depression, and
+endocrine problems [46–48]. Frailty is accelerated by age and failure of complex systems in older adults, which can cause functional and cognitive
+impairment [49, 50]. Moreover, weight loss is linked to numerous frailty indicators [51], and alterations in body composition, particularly a loss in lean body
+mass, may contribute to a higher risk of cognitive impairment among older adults [52]. Moreover, underweight is associated with malnutrition and accelerated
+neurodegenerative processes, both of which contribute to a decline in cognitive function [53, 54]. Besides, a decrease in the BMI may indicate an underlying
+illness. Therefore, elderly people with a higher BMI may have better cognitive function than those with a lower BMI, who may have worse health conditions [55,
+56]. Another theory suggests that a reduced BMI due to aging could lead to metabolic and inflammatory changes that contribute to brain atrophy [57]. It has
+been shown that considerable weight reduction in individuals over 65 years of age was related to an increased risk of cognitive impairment, regardless of their
+BMI at baseline [58, 59]. A prospective cohort study reported a decreased incidence of cognitive impairment among elderly participants who were overweight
+but not obese at baseline. Additionally, those who experienced significant weight loss over a three-year period had a higher risk of cognitive impairment than
+those who maintained a constant weight status. Therefore, as we have seen in our study, significant weight loss may be associated with an increased risk of
+cognitive impairment while being overweight could be a protective factor [60]. Similarly, another cohort study with an average follow-up of 5.4 years found that
+women aged 65 to 79 years who lost more than 5% of their body weight had significantly poorer cognitive function scores [59].
+The protective effect of being overweight in elderly individuals may be due to maintaining muscle mass and bone density [55, 61], with greater energy savings
+and a stronger inflammatory response [62]. In addition, certain hormones such as extragonadal tissue-secreted estrogen and leptin produced by adipose tissue
+
+Page 10/12
+enhance cognitive function [63, 64]. Furthermore, several neuroimaging studies have found a correlation between a higher BMI and improved cognitive
+function in patients with Alzheimer's disease dementia [65], as well as increased glucose metabolism in the brain, which is associated with cognitive
+performance [66].
+In terms of body composition indices, it is unknown whether BMI or WC is a more reliable marker of obesity in older adults, and several obesity parameters,
+such as body fat percentage or waist and hip circumference, have been demonstrated to be more reliable than BMI in identifying obesity in elderly populations
+[55, 67]. Considering that BMI alone may not be the most appropriate representation of obesity in older adults, the present study used five additional indices to
+examine their association with cognitive impairment. Our findings showed that BMI, WC, and WHR, are inversely associated with cognitive impairment (6-CIT),
+which aligns with previous studies [68, 69]. These associations remained significant even after adjusting for age, sex, physical activity, and smoking status. In
+contrast, WHtR and ABSI were positively associated with cognitive impairment (6-CIT), in crude model but these associations did not exist after adjustment. In
+addition, BRI was not significantly related to any of the cognitive tests. Moreover, a study conducted in China reported no significant association between
+WHtR and cognitive impairment [70].
+It is worth noting that since this is a cross-sectional study, unintentional weight loss could result from cognitive impairment in older individuals. According to
+previous studies, this weight loss can be caused by a variety of factors including decreased appetite, difficulty in preparing foods and forgetting to eat or drink.
+Additionally, changes in taste and smell perception may affect food preferences and intake [71–73], thereby the protective effect of obesity against cognitive
+impairment may be due to reverse causality to some extent.
+However, the precise mechanisms underlying the inverse connection between obesity and cognitive decline found in our study remain uncertain, and
+additional studies are required to elucidate the possible factors underlying these findings and provide more conclusive evidence on this important topic.
+Despite the growing interest in exploring the relationship between body composition indices and cognitive impairment, available information and studies in
+this area remain limited and inconsistent, especially for indices other than BMI and WC. Therefore, further research is needed to better understand the potential
+association between these indices and cognitive function.
+Strengths and Limitations
+The strengths of this study include the use of six measurements to define obesity in the elderly population and the objective measurement of outcomes. In
+addition, a major strength of our study is the use of a large, well-designed cohort of Iranian individuals aged > 60 years. Our study had some limitations as
+well. Due to the observational design, unmeasured or unknown possible confounding factors, such as medical treatment, may confound the association
+between BMI and cognitive impairment, despite adjusting for a large number of potential confounders. Second, some confounding factors depend on selfreported data, such as smoking, without the precise amount of consumed cigarettes. Third, because the participants in our study were over 60 years old, the
+applicability of our findings to younger individuals requires additional validation. Moreover, because the present study was cross-sectional, the observed
+relationships may be sensitive to the possibility of reverse causation, indicating that weight reduction may be a precursor to dementia and no cause-and-effect
+relationship could be concluded.
+Conclusion
+Overall, the results of this study showed that the risk of cognitive impairment reduced among the elderly as BMI, WC, and WHR increased, and the results
+suggest that according to BMI and WC, overweight is associated with reduced risk of cognitive impairment. Moreover, underweight may be a risk factor for the
+cognitive impairment in older adults while it was not significant. So, weight management programs for older people should focus on helping them reach and
+keep their ideal body weight and improve their cognitive performance. This should be taken into account in future public health recommendations and clinical
+practices.
+Declarations
+Compliance with ethical standards
+Conflict of interest: The authors declare that no conflicts of interest exist.
+Ethical approval: This study was approved by the research ethical committee of Endocrinology Metabolism Research Institute of Tehran University of Medical
+Sciences (code: IR.TUMS.EMRI.REC.1396.00158).
+Statement of human and animal rights: All procedures involving human participants in this study were carried out in compliance with the ethical requirements
+of the Institutional Review Boards of the participating institutions, as well as the 1964 Helsinki Declaration and its later revisions or comparable ethical
+standards.
+Funding/Support: This research received no financial support for preparing or publishing the paper.
+Informed consent Informed: written informed consent was obtained from all participants prior to participation.
+References
+1. Fries JF, Bruce B, Chakravarty E (2011) Compression of morbidity 1980–2011: a focused review of paradigms and progress. J Aging Res 2011:261702
+2. Organisation WH i>www.who.int/news-room/fact‐sheets/detail/ageing‐and‐health.
+
+Page 11/12
+3. 2021 Alzheimer's disease facts and figures. Alzheimers Dement, 17(3): p. 327–406
+4. Arterburn DE, Crane PK, Sullivan SD (2004) The coming epidemic of obesity in elderly Americans. J Am Geriatr Soc 52(11):1907–1912
+5. Santamaría-Ulloa C, Chinnock A, Montero-López M (2022) Association between obesity and mortality in the Costa Rican elderly: a cohort study. BMC
+Public Health 22(1):1007
+6. Park MH et al (2013) Mini-Mental Status Examination as predictors of mortality in the elderly. Acta Psychiatr Scand 127(4):298–304
+7. Roberts R, Knopman DS (2013) Classification and epidemiology of MCI. Clin Geriatr Med 29(4):753–772
+8. Katayama O et al (2021) Lifestyle changes and outcomes of older adults with mild cognitive impairment: A 4-year longitudinal study. Arch Gerontol
+Geriatr 94:104376
+9. Scarmeas N, Anastasiou CA, Yannakoulia M (2018) Nutrition and prevention of cognitive impairment. Lancet Neurol 17(11):1006–1015
+10. Gunstad J et al (2010) Longitudinal examination of obesity and cognitive function: results from the Baltimore longitudinal study of aging.
+Neuroepidemiology 34(4):222–229
+11. Grillner S et al (2016) Worldwide initiatives to advance brain research. Nat Neurosci 19(9):1118–1122
+12. Zhang T et al (2018) Body mass index, waist-to-hip ratio and cognitive function among Chinese elderly: a cross-sectional study. BMJ Open 8(10):e022055
+13. Elias MF et al (2005) Obesity, diabetes and cognitive deficit: The Framingham Heart Study. Neurobiol Aging 26(Suppl 1):11–16
+14. Atti AR et al (2008) Late-life body mass index and dementia incidence: nine-year follow-up data from the Kungsholmen Project. J Am Geriatr Soc
+56(1):111–116
+15. Anaika G et al (2022) Association of Obesity with Cognitive Impairment and Depression among Oldest Old Population having Frailty syndrome. J Frailty
+Sarcopenia Falls 7(4):207–221
+16. Smith E et al (2011) A review of the association between obesity and cognitive function across the lifespan: implications for novel approaches to
+prevention and treatment. Obes Rev 12(9):740–755
+17. Turcato E et al (2000) Waist circumference and abdominal sagittal diameter as surrogates of body fat distribution in the elderly: their relation with
+cardiovascular risk factors. Int J Obes Relat Metab Disord 24(8):1005–1010
+18. Villareal DT et al (2005) Obesity in older adults: technical review and position statement of the American Society for Nutrition and NAASO, The Obesity
+Society. Am J Clin Nutr 82(5):923–934
+19. Moodi M et al (2020) Birjand longitudinal aging study (BLAS): the objectives, study protocol and design (wave I: baseline data gathering). J Diabetes
+Metabolic Disorders 19(1):551–559
+20. Nkwana MR, Monyeki KD, Lebelo SL (2021) Body roundness index, a body shape index, conicity index, and their association with nutritional status and
+cardiovascular risk factors in South African rural young adults. Int J Environ Res Public Health 18(1):281
+21. Consultation WE (2004) Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies. Lancet (London
+England) 363(9403):157–163
+22. Organization WH (2011) Waist circumference and waist-hip ratio: report of a WHO expert consultation, Geneva, 8–11 December 2008.
+23. Lean ME, Han TS, Morrison CE (1995) Waist circumference as a measure for indicating need for weight management. BMJ 311(6998):158–161
+24. Kıskaç M et al (2022) What is the optimal body mass index range for older adults? Annals of geriatric medicine and research 26(1):49
+25. Ansari NN et al (2010) Validation of a Mini-Mental State Examination (MMSE) for the Persian population: a pilot study. Appl Neuropsychol 17(3):190–195
+26. Jefferies K, Gale TM (2013) 6-CIT: six-item cognitive impairment test, in Cognitive screening instruments. Springer, pp 209–218
+27. Salarvand S, Maracy M-R (2012) Assessing relation between functional decline and cognitive impairment in hospitalized elders. Pajoohandeh J
+16(6):284–292
+28. Kivipelto M et al (2005) Obesity and vascular risk factors at midlife and the risk of dementia and Alzheimer disease. Arch Neurol 62(10):1556–1560
+29. Whitmer RA et al (2005) Obesity in middle age and future risk of dementia: a 27 year longitudinal population based study. BMJ 330(7504):1360
+30. Agarwal A, Chauhan K, Shinglot K (2013) Anthropometric indices and dietary intake: prospective determinants of geriatric cognitive impairment? Nutr
+Health 22(2):157–167
+31. Mathieu P, Lemieux I, Després JP (2010) Obesity, inflammation, and cardiovascular risk. Clin Pharmacol Ther 87(4):407–416
+32. Vincent HK, Vincent KR, Lamb KM (2010) Obesity and mobility disability in the older adult. Obes Rev 11(8):568–579
+33. Miller AA, Spencer SJ (2014) Obesity and neuroinflammation: a pathway to cognitive impairment. Brain Behav Immun 42:10–21
+34. Sellbom KS, Gunstad J (2012) Cognitive function and decline in obesity. J Alzheimers Dis 30(Suppl 2):S89–95
+35. Cournot M et al (2006) Relation between body mass index and cognitive function in healthy middle-aged men and women. Neurology 67(7):1208–1214
+36. Yuan Y et al (2021) Body mass index and mild cognitive impairment among rural older adults in China: the moderating roles of gender and age. BMC
+Psychiatry, 21
+37. Concha-Cisternas Y et al (2019) Association between adiposity levels and cognitive impairment in the Chilean older adult population. J Nutr Sci 8:e33
+38. Hou Q et al (2019) Associations between obesity and cognitive impairment in the Chinese elderly: an observational study. Clin Interv Aging 14:367–373
+39. Rodríguez-Fernández JM et al (2017) Cognitive Decline, Body Mass Index, and Waist Circumference in Community-Dwelling Elderly Participants. J Geriatr
+Psychiatry Neurol 30(2):67–76
+40. Suemoto CK et al (2015) Body mass index and cognitive function: the potential for reverse causation. Int J Obes (Lond) 39(9):1383–1389
+41. Dahl AK et al (2008) Overweight and obesity in old age are not associated with greater dementia risk. J Am Geriatr Soc 56(12):2261–2266
+
+Page 12/12
+42. Kim G, Choi S, Lyu J (2020) Body mass index and trajectories of cognitive decline among older Korean adults. Aging Ment Health 24(5):758–764
+43. Kim S, Kim Y, Park SM (2016) Body Mass Index and Decline of Cognitive Function. PLoS ONE 11(2):e0148908
+44. Hsu CL et al (2015) Elevated body mass index and maintenance of cognitive function in late life: exploring underlying neural mechanisms. Front Aging
+Neurosci 7:155
+45. Rashedi V, Rezaei M, Gharib M (2014) Prevalence of cognitive impairment in community-dwelling older adults. Basic Clin Neurosci 5(1):28–30
+46. Arts MH et al (2016) Physical Frailty and Cognitive Functioning in Depressed Older Adults: Findings From the NESDO Study. J Am Med Dir Assoc
+17(1):36–43
+47. Bonnefoy M et al (2015) Frailty and nutrition: searching for evidence. J Nutr Health Aging 19(3):250–257
+48. Semba RD et al (2006) Low serum micronutrient concentrations predict frailty among older women living in the community. J Gerontol A Biol Sci Med Sci
+61(6):594–599
+49. Dedeyne L et al (2017) Effects of multi-domain interventions in (pre)frail elderly on frailty, functional, and cognitive status: a systematic review. Clin Interv
+Aging 12:873–896
+50. Chen S et al (2018) Physical Frailty Is Associated with Longitudinal Decline in Global Cognitive Function in Non-Demented Older Adults: A Prospective
+Study. J Nutr Health Aging 22(1):82–88
+51. Bandeen-Roche K et al (2006) Phenotype of frailty: characterization in the women's health and aging studies. J Gerontol A Biol Sci Med Sci 61(3):262–
+266
+52. Burns JM et al (2010) Reduced lean mass in early Alzheimer disease and its association with brain atrophy. Arch Neurol 67(4):428–433
+53. Liu Z et al (2019) The association between body mass index, waist circumference, waist-hip ratio and cognitive disorder in older adults. J Public Health
+(Oxf) 41(2):305–312
+54. Khater MS, Abouelezz NF (2011) Nutritional status in older adults with mild cognitive impairment living in elderly homes in Cairo, Egypt. J Nutr Health
+Aging 15(2):104–108
+55. Power BD et al (2013) Changes in body mass in later life and incident dementia. Int Psychogeriatr 25(3):467–478
+56. Cronk BB, Johnson DK, Burns JM (2010) Body mass index and cognitive decline in mild cognitive impairment. Alzheimer Dis Assoc Disord 24(2):126–130
+57. Kim H et al (2015) Association between body mass index and cortical thickness: among elderly cognitively normal men and women. Int Psychogeriatr
+27(1):121–130
+58. Power BD et al (2011) Body adiposity in later life and the incidence of dementia: the health in men study. PLoS ONE 6(3):e17902
+59. Driscoll I et al (2011) Weight change and cognitive function: findings from the Women's Health Initiative Study of Cognitive Aging. Obes (Silver Spring)
+19(8):1595–1600
+60. Wu S et al (2021) Association between body mass index, its change and cognitive impairment among Chinese older adults: a community-based, 9-year
+prospective cohort study. Eur J Epidemiol 36(10):1043–1054
+61. Sullivan DH, Sun S, Walls RC (1999) Protein-energy undernutrition among elderly hospitalized patients: a prospective study. JAMA 281(21):2013–2019
+62. Goel K et al (2014) Obesity paradox in different populations: evidence and controversies. Future Cardiol 10(1):81–91
+63. Oomura Y et al (2006) Leptin facilitates learning and memory performance and enhances hippocampal CA1 long-term potentiation and CaMK II
+phosphorylation in rats. Peptides 27(11):2738–2749
+64. Cheng D et al (2014) Estrogen receptor α gene polymorphisms and risk of Alzheimer's disease: evidence from a meta-analysis. Clin Interv Aging 9:1031–
+1038
+65. Grundman M et al (1996) Low body weight in Alzheimer's disease is associated with mesial temporal cortex atrophy. Neurology 46(6):1585–1591
+66. Hu X et al (2002) Neuroanatomical correlates of low body weight in Alzheimer's disease: a PET study. Prog Neuropsychopharmacol Biol Psychiatry 26(7–
+8):1285–1289
+67. Crow RS et al (2019) Association of Obesity and Frailty in Older Adults: NHANES 1999–2004. J Nutr Health Aging 23(2):138–144
+68. Ma Y et al (2020) Higher risk of dementia in English older individuals who are overweight or obese. Int J Epidemiol 49(4):1353–1365
+69. Huang Z et al (2020) Associations of Lifestyle Factors With Cognition in Community-Dwelling Adults Aged 50 and Older: A Longitudinal Cohort Study.
+Front Aging Neurosci 12:601487
+70. Ren Z et al (2021) Associations of body mass index, waist circumference and waist-to-height ratio with cognitive impairment among Chinese older adults:
+Based on the CLHLS. J Affect Disord 295:463–470
+71. Schilp J et al (2012) High prevalence of undernutrition in Dutch community-dwelling older individuals. Nutrition 28(11–12):1151–1156
+72. Milne AC et al Protein and energy supplementation in elderly people at risk from malnutrition. Cochrane database of systematic reviews, 2009(2).
+73. Villareal DT et al (2005) Obesity in older adults: technical review and position statement of the American Society for Nutrition and NAASO, The Obesity
+Society. The American journal of clinical nutrition. 82(5):923–934

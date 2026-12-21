@@ -1,0 +1,198 @@
+{
+  "doi": "10.22037/aab.v14i1.39857",
+  "fetched_at": "2026-12-19T10:52:07.705511+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7084124555",
+    "openalex_url": "https://openalex.org/W7084124555",
+    "title": "Evaluation of Lipid Profile, Apo B/ Apo A Ratio and Lpa and its Relationship with Cognitive Disorders in the Older Adults: Birjand Longitudinal Aging Study",
+    "authors": [
+      "Sara Hamdamian",
+      "Asghar Zarban",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Rasoul Raesi",
+      "Mohammad Dehghani Firoozabadi"
+    ],
+    "year": 2023,
+    "publication_date": "2023-03-01",
+    "type": "article",
+    "journal": "Archives of Advances in Biosciences",
+    "issn": "2783-1264",
+    "publisher": "Shahid Beheshti University of Medical Sciences",
+    "volume": "14",
+    "issue": "1",
+    "pages": "1-8",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 35,
+    "language": "en",
+    "abstract": "Introduction: Accurate and timely diagnosis of mild cognitive disorders is essential to prevent their progression to dementia. This study aimed to determine the relationship among the serum levels of lipid markers of cognitive disorders in older adults in Birjand. Materials and Methods: The community-based cohort study was performed on 1400 older adults population (60 years and older) living in urban and rural areas of Birjand, among whom 242 older adults were selected by multi-stage random sampling; the Mini-Mental State Examination Cognitive Disorders Questionnaire was completed, and five cc of blood samples were taken to assess Triglyceride, Cholesterol, Low density lipoprotein, High-density lipoprotein, lipoprotein a, Apo lipoprotein A, and Apo lipoprotein B. Results: The mean age of participants was 70.6± 6.96 years. 55.4% were women. The level of MMSE was significantly different based on the demographic information. Mean serum levels of Lipid profile, Apo B/ Apo A Ratio, and LP a, were not significantly different from MMSE. Conclusion: The study showed a significant relationship between demographic information and MMSE level, so it can be used to improve the cognitive level of older adults by changing their life situation, marital status, and education. However, the parameters of Lipid profile, Apo B/ Apo A Ratio, and LP a are not used to diagnose cognitive disorders in older adults.",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://journals.sbmu.ac.ir/aab/article/download/39857/32633",
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": "https://journals.sbmu.ac.ir/aab/article/download/39857/32633",
+    "best_oa_landing_url": "https://journals.sbmu.ac.ir/aab/article/view/39857",
+    "license": "cc-by-nc",
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Mashhad University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.9940999746322632,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Lipoproteins and Cardiovascular Health",
+        "score": 0.00430000014603138,
+        "field": "Medicine",
+        "subfield": "Cardiology and Cardiovascular Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Cancer-related cognitive impairment studies",
+        "score": 9.999999747378752e-05,
+        "field": "Medicine",
+        "subfield": "Oncology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "lipid profile",
+      "lipoprotein(a)",
+      "cognitive disorders",
+      "mild cognitive impairment",
+      "older adults",
+      "dementia",
+      "Mini-Mental State Examination",
+      "serum lipids"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.642,
+        "level": 0
+      },
+      {
+        "name": "Cognition",
+        "score": 0.607,
+        "level": 2
+      },
+      {
+        "name": "Marital status",
+        "score": 0.587,
+        "level": 3
+      },
+      {
+        "name": "Lipoprotein",
+        "score": 0.531,
+        "level": 3
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.528,
+        "level": 2
+      },
+      {
+        "name": "Apolipoprotein B",
+        "score": 0.524,
+        "level": 3
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.509,
+        "level": 1
+      },
+      {
+        "name": "Cohort",
+        "score": 0.49,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.464,
+        "level": 1
+      },
+      {
+        "name": "Cohort study",
+        "score": 0.462,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://journals.sbmu.ac.ir/aab/article/download/39857/32633",
+        "landing_page_url": "https://journals.sbmu.ac.ir/aab/article/view/39857",
+        "license": "cc-by-nc",
+        "version": "publishedVersion",
+        "source_name": "Archives of Advances in Biosciences",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/4e4b85ec160e4fa59cb86db387f0915c",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": false,
+    "status": 404
+  },
+  "unpaywall": {
+    "found": false,
+    "status": 404
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "61baf990da8aa7c63868b3d69af5369d14b2b8f4",
+    "url": "https://www.semanticscholar.org/paper/61baf990da8aa7c63868b3d69af5369d14b2b8f4",
+    "title": "Evaluation of Lipid Profile, Apo B/ Apo A Ratio and Lpa and its Relationship with Cognitive Disorders in the Older Adults: Birjand Longitudinal Aging Study",
+    "year": 2023,
+    "abstract": "Introduction: Accurate and timely diagnosis of mild cognitive disorders is essential to prevent their progression to dementia. This study aimed to determine the relationship among the serum levels of lipid markers of cognitive disorders in older adults in Birjand. Materials and Methods: The community-based cohort study was performed on 1400 older adults population (60 years and older) living in urban and rural areas of Birjand, among whom 242 older adults were selected by multi-stage random sampling; the Mini-Mental State Examination Cognitive Disorders Questionnaire was completed, and five cc of blood samples were taken to assess Triglyceride, Cholesterol, Low density lipoprotein, High-density lipoprotein, lipoprotein a, Apo lipoprotein A, and Apo lipoprotein B. Results: The mean age of participants was 70.6± 6.96 years. 55.4% were women. The level of MMSE was significantly different based on the demographic information. Mean serum levels of Lipid profile, Apo B/ Apo A Ratio, and LP a, were not significantly different from MMSE. Conclusion: The study showed a significant relationship between demographic information and MMSE level, so it can be used to improve the cognitive level of older adults by changing their life situation, marital status, and education. However, the parameters of Lipid profile, Apo B/ Apo A Ratio, and LP a are not used to diagnose cognitive disorders in older adults.",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://journals.sbmu.ac.ir/aab/article/download/39857/32633",
+    "oa_pdf_status": "GOLD",
+    "tldr": "A significant relationship between demographic information and MMSE level was showed, so it can be used to improve the cognitive level of older adults by changing their life situation, marital status, and education, but the parameters of Lipid profile, Apo B/ Apo A Ratio, and LP a are not used to diagnose cognitive disorders in older adults.",
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

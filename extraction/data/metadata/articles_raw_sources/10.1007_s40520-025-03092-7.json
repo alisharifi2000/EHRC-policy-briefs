@@ -1,0 +1,388 @@
+{
+  "doi": "10.1007/s40520-025-03092-7",
+  "fetched_at": "2026-12-19T10:51:24.615267+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4411744399",
+    "openalex_url": "https://openalex.org/W4411744399",
+    "title": "Association between Dynapenic abdominal obesity and fall risk among older adults: a longitudinal study in Birjand",
+    "authors": [
+      "Hadiseh Rahimi Chaksari",
+      "Pouya Ebrahimi",
+      "Tahereh Yavari",
+      "Farshad Sharifi",
+      "Pedram Ramezai",
+      "Reza Pirdehghan",
+      "Fatemeh Naderi",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahim Pour"
+    ],
+    "year": 2025,
+    "publication_date": "2025-06-28",
+    "type": "article",
+    "journal": "Aging Clinical and Experimental Research",
+    "issn": "1594-0667",
+    "publisher": "Springer Science+Business Media",
+    "volume": "37",
+    "issue": "1",
+    "pages": "201-201",
+    "cited_by_count": 8,
+    "fwci": 5.4998,
+    "referenced_works_count": 49,
+    "language": "en",
+    "abstract": "INTRODUCTION: Dynapenic abdominal obesity (DAO) is the coexistence of obesity and dynapenia, defined as muscle weakness. Both abdominal obesity and dynapenia may contribute to falls in older adults. This study assesses the relationship between DAO and the risk of falls in the population ≥ over 60 who participated in the Birjand Longitudinal Aged Study (BLAS) trial. METHODS: This prospective cohort study involves 1,418 elderly participants aged ≥ 60. The sample, representative of the aged population BLAS program, was selected using stratified random cluster sampling. Data on fall events - including the date, time, cause, and associated injuries - were collected through a structured researcher-designed data collection form via telephone contact with the participants or their families. Clinical examination findings and paraclinical test results per the study protocol were also available to researchers. RESULTS: Of the 1,418 participants, 697 (51.71%) were women, and 651 (48.29%) were men, with a mean age of 69.73. The presence of DAO was significantly associated with a higher risk of falls, with a coefficient of OR = 2.65 (CI 95% 1.03-6.84, P = 0.044). Among the participants, 757(56.2%), 422 (31.3%), and 169 (12.5%) fell in the age groups between 60 and 69, 70-79, and ≥ 80 years, respectively. Male gender (OR: 0.45, 95%CI: 0.23-0.90, P-value: 0.23), on the other hand, was linked to a lower risk of falls, and this association was statistically significant. Furthermore, a higher risk of falls was observed among those with higher scores on the \"Time to Get Up and Go\" test (OR: 1.80, 95%CI: 1.11-2.92, P-value: 0.16), as well as those with depression (OR: 2.13, 95%CI: 1.30-3.49, P-value: 0.003), and anemia (OR: 1.89, 95%CI: 1.02-3.50, P-value: 0.043), with coefficients of 0.59, 0.75, and 0.63, respectively, all of which were statistically significant. CONCLUSION: This study's findings suggest that DAO is a significant risk factor for falls in elderly individuals. Moreover, the male gender appears to be protected against falls. In contrast, factors such as depression, higher risk based on the Time to \"Get Up and go\" test, and anemia are associated with elevated risk. These factors may be crucial in understanding the relationship between Dynapenic abdominal obesity and fall risk in the elderly. They can help stratify aged adults to prevent falls more efficiently. CLINICAL TRIAL NUMBER: Not applicable.",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-025-03092-7",
+    "license": "cc-by",
+    "pmid": "40580265",
+    "pmcid": "12206166",
+    "institutions": [
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Tehran University of Medical Sciences",
+      "Tehran Heart Center",
+      "Cardiovascular Diseases Research Institute",
+      "Shariati Hospital",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Shahid Beheshti University of Medical Sciences",
+      "Isfahan University of Medical Sciences",
+      "Birjand University of Medical Sciences",
+      "Non-Communicable Diseases Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Balance, Gait, and Falls Prevention",
+        "score": 0.95169997215271,
+        "field": "Health Professions",
+        "subfield": "Physical Therapy, Sports Therapy and Rehabilitation",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.04170000180602074,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Frailty in Older Adults",
+        "score": 0.004800000227987766,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "abdominal obesity",
+      "dynapenia",
+      "muscle weakness",
+      "fall risk",
+      "falls in older adults",
+      "older adults",
+      "depression",
+      "anemia",
+      "walking speed",
+      "sex differences",
+      "fall-related injuries",
+      "fall-related hospitalization"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.742,
+        "level": 0
+      },
+      {
+        "name": "Abdominal obesity",
+        "score": 0.671,
+        "level": 4
+      },
+      {
+        "name": "Obesity",
+        "score": 0.539,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.535,
+        "level": 2
+      },
+      {
+        "name": "Demography",
+        "score": 0.52,
+        "level": 1
+      },
+      {
+        "name": "Population",
+        "score": 0.492,
+        "level": 2
+      },
+      {
+        "name": "Prospective cohort study",
+        "score": 0.478,
+        "level": 2
+      },
+      {
+        "name": "Cohort",
+        "score": 0.455,
+        "level": 2
+      },
+      {
+        "name": "Cohort study",
+        "score": 0.444,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.423,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+        "landing_page_url": "https://doi.org/10.1007/s40520-025-03092-7",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "Aging Clinical and Experimental Research",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206166/pdf/40520_2025_Article_3092.pdf",
+        "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/12206166",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40580265",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 7
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "40580265",
+    "pmcid": "PMC12206166",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40580265/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206166/",
+    "title": "Association between Dynapenic abdominal obesity and fall risk among older adults: a longitudinal study in Birjand.",
+    "authors": [
+      "Hadiseh Rahimi Chaksari",
+      "Pouya Ebrahimi",
+      "Tahereh Yavari",
+      "Farshad Sharifi",
+      "Pedram Ramezai",
+      "Reza Pirdehghan",
+      "Fatemeh Naderi",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahim Pour"
+    ],
+    "abstract": "INTRODUCTION: Dynapenic abdominal obesity (DAO) is the coexistence of obesity and dynapenia, defined as muscle weakness. Both abdominal obesity and dynapenia may contribute to falls in older adults. This study assesses the relationship between DAO and the risk of falls in the population ≥ over 60 who participated in the Birjand Longitudinal Aged Study (BLAS) trial.\nMETHODS: This prospective cohort study involves 1,418 elderly participants aged ≥ 60. The sample, representative of the aged population BLAS program, was selected using stratified random cluster sampling. Data on fall events - including the date, time, cause, and associated injuries - were collected through a structured researcher-designed data collection form via telephone contact with the participants or their families. Clinical examination findings and paraclinical test results per the study protocol were also available to researchers.\nRESULTS: Of the 1,418 participants, 697 (51.71%) were women, and 651 (48.29%) were men, with a mean age of 69.73. The presence of DAO was significantly associated with a higher risk of falls, with a coefficient of OR = 2.65 (CI 95% 1.03-6.84, P = 0.044). Among the participants, 757(56.2%), 422 (31.3%), and 169 (12.5%) fell in the age groups between 60 and 69, 70-79, and ≥ 80 years, respectively. Male gender (OR: 0.45, 95%CI: 0.23-0.90, P-value: 0.23), on the other hand, was linked to a lower risk of falls, and this association was statistically significant. Furthermore, a higher risk of falls was observed among those with higher scores on the \"Time to Get Up and Go\" test (OR: 1.80, 95%CI: 1.11-2.92, P-value: 0.16), as well as those with depression (OR: 2.13, 95%CI: 1.30-3.49, P-value: 0.003), and anemia (OR: 1.89, 95%CI: 1.02-3.50, P-value: 0.043), with coefficients of 0.59, 0.75, and 0.63, respectively, all of which were statistically significant.\nCONCLUSION: This study's findings suggest that DAO is a significant risk factor for falls in elderly individuals. Moreover, the male gender appears to be protected against falls. In contrast, factors such as depression, higher risk based on the Time to \"Get Up and go\" test, and anemia are associated with elevated risk. These factors may be crucial in understanding the relationship between Dynapenic abdominal obesity and fall risk in the elderly. They can help stratify aged adults to prevent falls more efficiently.\nCLINICAL TRIAL NUMBER: Not applicable.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2025,
+    "volume": "37",
+    "issue": "1",
+    "pages": "201",
+    "mesh_terms": [
+      "Humans",
+      "Accidental Falls",
+      "Aged",
+      "Male",
+      "Female",
+      "Obesity, Abdominal",
+      "Longitudinal Studies",
+      "Prospective Studies",
+      "Risk Factors",
+      "Middle Aged",
+      "Aged, 80 and over",
+      "Muscle Weakness"
+    ],
+    "keywords": [],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "40580265",
+    "source": "MED",
+    "pmid": "40580265",
+    "pmcid": "PMC12206166",
+    "title": "Association between Dynapenic abdominal obesity and fall risk among older adults: a longitudinal study in Birjand.",
+    "abstract": "Introduction Dynapenic abdominal obesity (DAO) is the coexistence of obesity and dynapenia, defined as muscle weakness. Both abdominal obesity and dynapenia may contribute to falls in older adults. This study assesses the relationship between DAO and the risk of falls in the population ≥ over 60 who participated in the Birjand Longitudinal Aged Study (BLAS) trial. Methods This prospective cohort study involves 1,418 elderly participants aged ≥ 60. The sample, representative of the aged population BLAS program, was selected using stratified random cluster sampling. Data on fall events - including the date, time, cause, and associated injuries - were collected through a structured researcher-designed data collection form via telephone contact with the participants or their families. Clinical examination findings and paraclinical test results per the study protocol were also available to researchers. Results Of the 1,418 participants, 697 (51.71%) were women, and 651 (48.29%) were men, with a mean age of 69.73. The presence of DAO was significantly associated with a higher risk of falls, with a coefficient of OR = 2.65 (CI 95% 1.03-6.84, P = 0.044). Among the participants, 757(56.2%), 422 (31.3%), and 169 (12.5%) fell in the age groups between 60 and 69, 70-79, and ≥ 80 years, respectively. Male gender (OR: 0.45, 95%CI: 0.23-0.90, P-value: 0.23), on the other hand, was linked to a lower risk of falls, and this association was statistically significant. Furthermore, a higher risk of falls was observed among those with higher scores on the \"Time to Get Up and Go\" test (OR: 1.80, 95%CI: 1.11-2.92, P-value: 0.16), as well as those with depression (OR: 2.13, 95%CI: 1.30-3.49, P-value: 0.003), and anemia (OR: 1.89, 95%CI: 1.02-3.50, P-value: 0.043), with coefficients of 0.59, 0.75, and 0.63, respectively, all of which were statistically significant. Conclusion This study's findings suggest that DAO is a significant risk factor for falls in elderly individuals. Moreover, the male gender appears to be protected against falls. In contrast, factors such as depression, higher risk based on the Time to \"Get Up and go\" test, and anemia are associated with elevated risk. These factors may be crucial in understanding the relationship between Dynapenic abdominal obesity and fall risk in the elderly. They can help stratify aged adults to prevent falls more efficiently. Clinical trial number Not applicable.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2025,
+    "cited_by_count": 4,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12206166/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12206166&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40520-025-03092-7",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12206166",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12206166?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/40580265"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Association between Dynapenic abdominal obesity and fall risk among older adults: a longitudinal study in Birjand",
+    "authors": [
+      "Hadiseh Rahimi Chaksari",
+      "Pouya Ebrahimi",
+      "Tahereh Yavari",
+      "Farshad Sharifi",
+      "Pedram Ramezai",
+      "Reza Pirdehghan",
+      "Fatemeh Naderi",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahim Pour"
+    ],
+    "journal": "Aging Clinical and Experimental Research",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2025,
+    "volume": "37",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "Abstract Introduction Dynapenic abdominal obesity (DAO) is the coexistence of obesity and dynapenia, defined as muscle weakness. Both abdominal obesity and dynapenia may contribute to falls in older adults. This study assesses the relationship between DAO and the risk of falls in the population ≥ over 60 who participated in the Birjand Longitudinal Aged Study (BLAS) trial. Methods This prospective cohort study involves 1,418 elderly participants aged ≥ 60. The sample, representative of the aged population BLAS program, was selected using stratified random cluster sampling. Data on fall events — including the date, time, cause, and associated injuries — were collected through a structured researcher-designed data collection form via telephone contact with the participants or their families. Clinical examination findings and paraclinical test results per the study protocol were also available to researchers. Results Of the 1,418 participants, 697 (51.71%) were women, and 651 (48.29%) were men, with a mean age of 69.73. The presence of DAO was significantly associated with a higher risk of falls, with a coefficient of OR = 2.65 (CI 95% 1.03–6.84, P = 0.044). Among the participants, 757(56.2%), 422 (31.3%), and 169 (12.5%) fell in the age groups between 60 and 69, 70–79, and ≥ 80 years, respectively. Male gender (OR: 0.45, 95%CI: 0.23–0.90, P-value: 0.23), on the other hand, was linked to a lower risk of falls, and this association was statistically significant. Furthermore, a higher risk of falls was observed among those with higher scores on the “Time to Get Up and Go” test (OR: 1.80, 95%CI: 1.11–2.92, P-value: 0.16), as well as those with depression (OR: 2.13, 95%CI: 1.30–3.49, P-value: 0.003), and anemia (OR: 1.89, 95%CI: 1.02–3.50, P-value: 0.043), with coefficients of 0.59, 0.75, and 0.63, respectively, all of which were statistically significant. Conclusion This study’s findings suggest that DAO is a significant risk factor for falls in elderly individuals. Moreover, the male gender appears to be protected against falls. In contrast, factors such as depression, higher risk based on the Time to “Get Up and go” test, and anemia are associated with elevated risk. These factors may be crucial in understanding the relationship between Dynapenic abdominal obesity and fall risk in the elderly. They can help stratify aged adults to prevent falls more efficiently. Clinical trial number Not applicable. Graphical Abstract",
+    "cited_by_count": 6,
+    "reference_count": 50,
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40520-025-03092-7/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40520-025-03092-7"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "best_oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-025-03092-7",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+        "url_for_landing_page": "https://doi.org/10.1007/s40520-025-03092-7",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206166/pdf/40520_2025_Article_3092.pdf",
+        "url_for_landing_page": "https://www.ncbi.nlm.nih.gov/pmc/articles/12206166",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "e3b309d6978f893359c5aa78aa086cbbdbf12405",
+    "url": "https://www.semanticscholar.org/paper/e3b309d6978f893359c5aa78aa086cbbdbf12405",
+    "title": "Association between Dynapenic abdominal obesity and fall risk among older adults: a longitudinal study in Birjand",
+    "year": 2025,
+    "abstract": "Dynapenic abdominal obesity (DAO) is the coexistence of obesity and dynapenia, defined as muscle weakness. Both abdominal obesity and dynapenia may contribute to falls in older adults. This study assesses the relationship between DAO and the risk of falls in the population ≥ over 60 who participated in the Birjand Longitudinal Aged Study (BLAS) trial. This prospective cohort study involves 1,418 elderly participants aged ≥ 60. The sample, representative of the aged population BLAS program, was selected using stratified random cluster sampling. Data on fall events — including the date, time, cause, and associated injuries — were collected through a structured researcher-designed data collection form via telephone contact with the participants or their families. Clinical examination findings and paraclinical test results per the study protocol were also available to researchers. Of the 1,418 participants, 697 (51.71%) were women, and 651 (48.29%) were men, with a mean age of 69.73. The presence of DAO was significantly associated with a higher risk of falls, with a coefficient of OR = 2.65 (CI 95% 1.03–6.84, P = 0.044). Among the participants, 757(56.2%), 422 (31.3%), and 169 (12.5%) fell in the age groups between 60 and 69, 70–79, and ≥ 80 years, respectively. Male gender (OR: 0.45, 95%CI: 0.23–0.90, P-value: 0.23), on the other hand, was linked to a lower risk of falls, and this association was statistically significant. Furthermore, a higher risk of falls was observed among those with higher scores on the “Time to Get Up and Go” test (OR: 1.80, 95%CI: 1.11–2.92, P-value: 0.16), as well as those with depression (OR: 2.13, 95%CI: 1.30–3.49, P-value: 0.003), and anemia (OR: 1.89, 95%CI: 1.02–3.50, P-value: 0.043), with coefficients of 0.59, 0.75, and 0.63, respectively, all of which were statistically significant. This study’s findings suggest that DAO is a significant risk factor for falls in elderly individuals. Moreover, the male gender appears to be protected against falls. In contrast, factors such as depression, higher risk based on the Time to “Get Up and go” test, and anemia are associated with elevated risk. These factors may be crucial in understanding the relationship between Dynapenic abdominal obesity and fall risk in the elderly. They can help stratify aged adults to prevent falls more efficiently. Not applicable. The associated factors with the risk of falls in aged adult participants The associated factors with the risk of falls in aged adult participants",
+    "citation_count": 6,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+    "oa_pdf_status": "HYBRID",
+    "tldr": "It is suggested that DAO is a significant risk factor for falls in elderly individuals and the male gender appears to be protected against falls, in contrast, factors such as depression, higher risk based on the Time to “Get Up and go” test, and anemia are associated with elevated risk.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "40580265",
+    "pmcid": "12206166"
+  }
+}

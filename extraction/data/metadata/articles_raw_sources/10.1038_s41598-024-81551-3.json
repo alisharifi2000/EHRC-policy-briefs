@@ -1,0 +1,391 @@
+{
+  "doi": "10.1038/s41598-024-81551-3",
+  "fetched_at": "2026-12-19T10:53:01.712628+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4404982324",
+    "openalex_url": "https://openalex.org/W4404982324",
+    "title": "The role of nitric oxide, insulin resistance, and vitamin D in cognitive function of older adults",
+    "authors": [
+      "Samaneh Nakhaee",
+      "Rasul Azadi",
+      "Hamid Salehinia",
+      "Mitra Moodi",
+      "Asghar Zarban",
+      "Farshad Sharifi",
+      "Masoumeh Khorashadizadeh",
+      "Khadijeh Farrokhfall"
+    ],
+    "year": 2024,
+    "publication_date": "2024-12-03",
+    "type": "article",
+    "journal": "Scientific Reports",
+    "issn": "2045-2322",
+    "publisher": "Nature Portfolio",
+    "volume": "14",
+    "issue": "1",
+    "pages": "30020-30020",
+    "cited_by_count": 12,
+    "fwci": 1.8712,
+    "referenced_works_count": 54,
+    "language": "en",
+    "abstract": "Aging is accompanied by possible cognitive impairment, as well as a reduction in nitric oxide (NO) bioavailability, insulin resistance, and vitamin D deficiency. Among these Nitric oxide exhibits a dual role in brain biology, where both low and high levels can have detrimental effects on memory and neurotoxicity. In this study we aimed to investigate the role of nitric oxide, insulin resistance, and vitamin D in cognitive function of elderly individuals. This case-control study involved participants aged ≥ 60 years who were under observation in the Birjand Longitudinal Aging Study. A total of 40 participants were selected as controls, while 64 participants with cognitive impairment were identified as cases. The cases were further subdivided according to their Mini-Mental State Examination (MMSE) scores into two groups: mild and moderate cognitive impairment. Cognitive function in both cases and controls was assessed using the MMSE. The levels of total NOx, vitamin D, insulin, and blood glucose were measured using ELISA and spectrophotometric immunoassays. Insulin resistance indices, such as homeostasis model assessment of insulin resistance (HOMA-IR) and quantitative insulin sensitivity check index (QUICKI) were calculated. Serum NOx levels were significantly lower in participants with cognitive impairment compared to the control group (p < 0.01). However, the mean (SD) levels of serum vitamin D, insulin, and glucose, as well as the insulin resistance markers, showed no significant differences between the groups. A positive correlation was observed between serum NOx levels and MMSE scores. NO may be an essential factor for normal brain function, as serum NOx levels were significantly higher in controls compared to those with cognitive impairment, and there was a positive correlation with MMSE scores. Other metabolic and nutritional markers, including vitamin D and insulin resistance, did not demonstrate a significant effect.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1038/s41598-024-81551-3",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1038/s41598-024-81551-3",
+    "license": "cc-by",
+    "pmid": "39622897",
+    "pmcid": "11612286",
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.9672999978065491,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Neurological Disease Mechanisms and Treatments",
+        "score": 0.01269999984651804,
+        "field": "Neuroscience",
+        "subfield": "Neurology",
+        "domain": "Life Sciences"
+      },
+      {
+        "name": "Nitric Oxide and Endothelin Effects",
+        "score": 0.009700000286102295,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "nitric oxide",
+      "insulin resistance",
+      "vitamin D",
+      "cognitive impairment",
+      "older adults",
+      "aging",
+      "nitric oxide bioavailability",
+      "HOMA-IR",
+      "QUICKI",
+      "Mini-Mental State Examination",
+      "memory",
+      "blood glucose",
+      "serum insulin"
+    ],
+    "concepts": [
+      {
+        "name": "Insulin resistance",
+        "score": 0.893,
+        "level": 3
+      },
+      {
+        "name": "Nitric oxide",
+        "score": 0.725,
+        "level": 2
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.722,
+        "level": 1
+      },
+      {
+        "name": "Endocrinology",
+        "score": 0.624,
+        "level": 1
+      },
+      {
+        "name": "Insulin",
+        "score": 0.618,
+        "level": 2
+      },
+      {
+        "name": "Quantitative insulin sensitivity check index",
+        "score": 0.533,
+        "level": 5
+      },
+      {
+        "name": "Medicine",
+        "score": 0.503,
+        "level": 0
+      },
+      {
+        "name": "Diabetes mellitus",
+        "score": 0.474,
+        "level": 2
+      },
+      {
+        "name": "Insulin sensitivity",
+        "score": 0.117,
+        "level": 4
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1038/s41598-024-81551-3",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "Scientific Reports",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11612286/pdf/41598_2024_Article_81551.pdf",
+        "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11612286",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39622897",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/feb08f4abb1f4566a905554d2ac33f74",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 5
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 7
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "39622897",
+    "pmcid": "PMC11612286",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39622897/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11612286/",
+    "title": "The role of nitric oxide, insulin resistance, and vitamin D in cognitive function of older adults.",
+    "authors": [
+      "Samaneh Nakhaee",
+      "Rasul Azadi",
+      "Hamid Salehinia",
+      "Mitra Moodi",
+      "Asghar Zarban",
+      "Farshad Sharifi",
+      "Masoumeh Khorashadizadeh",
+      "Khadijeh Farrokhfall"
+    ],
+    "abstract": "Aging is accompanied by possible cognitive impairment, as well as a reduction in nitric oxide (NO) bioavailability, insulin resistance, and vitamin D deficiency. Among these Nitric oxide exhibits a dual role in brain biology, where both low and high levels can have detrimental effects on memory and neurotoxicity. In this study we aimed to investigate the role of nitric oxide, insulin resistance, and vitamin D in cognitive function of elderly individuals. This case-control study involved participants aged ≥ 60 years who were under observation in the Birjand Longitudinal Aging Study. A total of 40 participants were selected as controls, while 64 participants with cognitive impairment were identified as cases. The cases were further subdivided according to their Mini-Mental State Examination (MMSE) scores into two groups: mild and moderate cognitive impairment. Cognitive function in both cases and controls was assessed using the MMSE. The levels of total NOx, vitamin D, insulin, and blood glucose were measured using ELISA and spectrophotometric immunoassays. Insulin resistance indices, such as homeostasis model assessment of insulin resistance (HOMA-IR) and quantitative insulin sensitivity check index (QUICKI) were calculated. Serum NOx levels were significantly lower in participants with cognitive impairment compared to the control group (p &lt; 0.01). However, the mean (SD) levels of serum vitamin D, insulin, and glucose, as well as the insulin resistance markers, showed no significant differences between the groups. A positive correlation was observed between serum NOx levels and MMSE scores. NO may be an essential factor for normal brain function, as serum NOx levels were significantly higher in controls compared to those with cognitive impairment, and there was a positive correlation with MMSE scores. Other metabolic and nutritional markers, including vitamin D and insulin resistance, did not demonstrate a significant effect.",
+    "journal": "Scientific reports",
+    "year": 2024,
+    "volume": "14",
+    "issue": "1",
+    "pages": "30020",
+    "mesh_terms": [
+      "Humans",
+      "Insulin Resistance",
+      "Vitamin D",
+      "Aged",
+      "Male",
+      "Female",
+      "Nitric Oxide",
+      "Cognition",
+      "Case-Control Studies",
+      "Cognitive Dysfunction",
+      "Middle Aged",
+      "Vitamin D Deficiency",
+      "Insulin",
+      "Blood Glucose",
+      "Aged, 80 and over",
+      "Aging"
+    ],
+    "keywords": [
+      "Cognition impairment",
+      "Insulin resistance",
+      "MMSE",
+      "Nitric oxide"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "39622897",
+    "source": "MED",
+    "pmid": "39622897",
+    "pmcid": "PMC11612286",
+    "title": "The role of nitric oxide, insulin resistance, and vitamin D in cognitive function of older adults.",
+    "abstract": "Aging is accompanied by possible cognitive impairment, as well as a reduction in nitric oxide (NO) bioavailability, insulin resistance, and vitamin D deficiency. Among these Nitric oxide exhibits a dual role in brain biology, where both low and high levels can have detrimental effects on memory and neurotoxicity. In this study we aimed to investigate the role of nitric oxide, insulin resistance, and vitamin D in cognitive function of elderly individuals. This case-control study involved participants aged ≥ 60 years who were under observation in the Birjand Longitudinal Aging Study. A total of 40 participants were selected as controls, while 64 participants with cognitive impairment were identified as cases. The cases were further subdivided according to their Mini-Mental State Examination (MMSE) scores into two groups: mild and moderate cognitive impairment. Cognitive function in both cases and controls was assessed using the MMSE. The levels of total NOx, vitamin D, insulin, and blood glucose were measured using ELISA and spectrophotometric immunoassays. Insulin resistance indices, such as homeostasis model assessment of insulin resistance (HOMA-IR) and quantitative insulin sensitivity check index (QUICKI) were calculated. Serum NOx levels were significantly lower in participants with cognitive impairment compared to the control group (p < 0.01). However, the mean (SD) levels of serum vitamin D, insulin, and glucose, as well as the insulin resistance markers, showed no significant differences between the groups. A positive correlation was observed between serum NOx levels and MMSE scores. NO may be an essential factor for normal brain function, as serum NOx levels were significantly higher in controls compared to those with cognitive impairment, and there was a positive correlation with MMSE scores. Other metabolic and nutritional markers, including vitamin D and insulin resistance, did not demonstrate a significant effect.",
+    "journal": "Scientific reports",
+    "year": 2024,
+    "cited_by_count": 8,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Nitric oxide",
+      "Insulin resistance",
+      "Mmse",
+      "Cognition Impairment"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11612286/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11612286&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1038/s41598-024-81551-3",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC11612286",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC11612286?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/39622897"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "The role of nitric oxide, insulin resistance, and vitamin D in cognitive function of older adults",
+    "authors": [
+      "Samaneh Nakhaee",
+      "Rasul Azadi",
+      "Hamid Salehinia",
+      "Mitra Moodi",
+      "Asghar Zarban",
+      "Farshad Sharifi",
+      "Masoumeh Khorashadizadeh",
+      "Khadijeh Farrokhfall"
+    ],
+    "journal": "Scientific Reports",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2024,
+    "volume": "14",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "Abstract Aging is accompanied by possible cognitive impairment, as well as a reduction in nitric oxide (NO) bioavailability, insulin resistance, and vitamin D deficiency. Among these Nitric oxide exhibits a dual role in brain biology, where both low and high levels can have detrimental effects on memory and neurotoxicity. In this study we aimed to investigate the role of nitric oxide, insulin resistance, and vitamin D in cognitive function of elderly individuals. This case-control study involved participants aged ≥ 60 years who were under observation in the Birjand Longitudinal Aging Study. A total of 40 participants were selected as controls, while 64 participants with cognitive impairment were identified as cases. The cases were further subdivided according to their Mini-Mental State Examination (MMSE) scores into two groups: mild and moderate cognitive impairment. Cognitive function in both cases and controls was assessed using the MMSE. The levels of total NOx, vitamin D, insulin, and blood glucose were measured using ELISA and spectrophotometric immunoassays. Insulin resistance indices, such as homeostasis model assessment of insulin resistance (HOMA-IR) and quantitative insulin sensitivity check index (QUICKI) were calculated. Serum NOx levels were significantly lower in participants with cognitive impairment compared to the control group ( p &lt; 0.01). However, the mean (SD) levels of serum vitamin D, insulin, and glucose, as well as the insulin resistance markers, showed no significant differences between the groups. A positive correlation was observed between serum NOx levels and MMSE scores. NO may be an essential factor for normal brain function, as serum NOx levels were significantly higher in controls compared to those with cognitive impairment, and there was a positive correlation with MMSE scores. Other metabolic and nutritional markers, including vitamin D and insulin resistance, did not demonstrate a significant effect.",
+    "cited_by_count": 10,
+    "reference_count": 57,
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://www.nature.com/articles/s41598-024-81551-3.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41598-024-81551-3",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41598-024-81551-3.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1038/s41598-024-81551-3"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1038/s41598-024-81551-3",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://doi.org/10.1038/s41598-024-81551-3",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11612286/pdf/41598_2024_Article_81551.pdf",
+        "url_for_landing_page": "https://www.ncbi.nlm.nih.gov/pmc/articles/11612286",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "dcbef44ea862703f781cfa45517bf06bb970ac97",
+    "url": "https://www.semanticscholar.org/paper/dcbef44ea862703f781cfa45517bf06bb970ac97",
+    "title": "The role of nitric oxide, insulin resistance, and vitamin D in cognitive function of older adults",
+    "year": 2024,
+    "abstract": "Aging is accompanied by possible cognitive impairment, as well as a reduction in nitric oxide (NO) bioavailability, insulin resistance, and vitamin D deficiency. Among these Nitric oxide exhibits a dual role in brain biology, where both low and high levels can have detrimental effects on memory and neurotoxicity. In this study we aimed to investigate the role of nitric oxide, insulin resistance, and vitamin D in cognitive function of elderly individuals. This case-control study involved participants aged ≥ 60 years who were under observation in the Birjand Longitudinal Aging Study. A total of 40 participants were selected as controls, while 64 participants with cognitive impairment were identified as cases. The cases were further subdivided according to their Mini-Mental State Examination (MMSE) scores into two groups: mild and moderate cognitive impairment. Cognitive function in both cases and controls was assessed using the MMSE. The levels of total NOx, vitamin D, insulin, and blood glucose were measured using ELISA and spectrophotometric immunoassays. Insulin resistance indices, such as homeostasis model assessment of insulin resistance (HOMA-IR) and quantitative insulin sensitivity check index (QUICKI) were calculated. Serum NOx levels were significantly lower in participants with cognitive impairment compared to the control group (p < 0.01). However, the mean (SD) levels of serum vitamin D, insulin, and glucose, as well as the insulin resistance markers, showed no significant differences between the groups. A positive correlation was observed between serum NOx levels and MMSE scores. NO may be an essential factor for normal brain function, as serum NOx levels were significantly higher in controls compared to those with cognitive impairment, and there was a positive correlation with MMSE scores. Other metabolic and nutritional markers, including vitamin D and insulin resistance, did not demonstrate a significant effect.",
+    "citation_count": 12,
+    "influential_citation_count": 1,
+    "is_oa": true,
+    "oa_pdf_url": "https://doi.org/10.1038/s41598-024-81551-3",
+    "oa_pdf_status": "GOLD",
+    "tldr": "NO may be an essential factor for normal brain function, as serum NOx levels were significantly higher in controls compared to those with cognitive impairment, and there was a positive correlation with MMSE scores.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "39622897",
+    "pmcid": "11612286"
+  }
+}

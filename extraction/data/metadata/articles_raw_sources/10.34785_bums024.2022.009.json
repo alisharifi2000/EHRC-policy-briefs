@@ -1,0 +1,181 @@
+{
+  "doi": "10.34785/bums024.2022.009",
+  "fetched_at": "2026-12-19T10:53:18.512730+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W6946551271",
+    "openalex_url": "https://openalex.org/W6946551271",
+    "title": "Assessment of tetanus immunity in elderly people over 60 years old in Birjand, Iran, 2018-2019",
+    "authors": [
+      "Habiballah  Ebrahimzade",
+      "Pouria  Mohammadparast_Tabas",
+      "Zabihullah Mohaqiq",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Mohsen Foadoddini",
+      "Mohsen  Naseri"
+    ],
+    "year": 2022,
+    "publication_date": "2022-08-17",
+    "type": "article",
+    "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn": null,
+    "publisher": null,
+    "volume": "29",
+    "issue": "1",
+    "pages": "73-79",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 0,
+    "language": "en",
+    "abstract": "Tetanus is a neurological disease associated with increased muscle contraction and spasm in patients. The risk and progression of the disease are higher in elderly patients. Numerous elderly people in our country, especially in rural areas, lack tetanus vaccination in childhood. Due to the weakness of the immune system in the elderly, this study aimed to assess the tetanus immunity in the elderly over 60 years old in Birjand, Iran, 2018-2019. In this cross-sectional descriptive study, the level of tetanus antibody was measured in serum samples of 186 individuals from the elderly population of Birjand in 2018-2019. The mean level of tetanus antibody was estimated at 0.355±0.63 IU/ml, showing that 132 (71%) cases lacked immunity against tetanus (95% CI: 0.23-0.36). In the present study, the level of tetanus antibody decreased significantly with aging (P=0.002), and a significant difference was observed between the job and the level of tetanus antibody (P=0.003). The mean level of tetanus antibody increased significantly in individuals with an increase in education level (P=0.018). However, the mean level of tetanus antibody showed no significant difference with the living place (P=0.232) and gender (P=0.872). In this study, more than 70% of the elderly lacked immunity against tetanus, indicating the need for more attention in providing more health services to the elderly.",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.34785/bums024.2022.009",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.34785/bums024.2022.009",
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Diphtheria, Corynebacterium, and Tetanus",
+        "score": 0.9965999722480774,
+        "field": "Medicine",
+        "subfield": "Infectious Diseases",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Vaccine Coverage and Hesitancy",
+        "score": 0.0012000000569969416,
+        "field": "Social Sciences",
+        "subfield": "Health",
+        "domain": "Social Sciences"
+      },
+      {
+        "name": "Botulinum Toxin and Related Neurological Disorders",
+        "score": 0.000699999975040555,
+        "field": "Medicine",
+        "subfield": "Clinical Neurology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "tetanus",
+      "tetanus immunity",
+      "older adults",
+      "immunosenescence",
+      "tetanus vaccination",
+      "vaccination coverage",
+      "educational attainment",
+      "occupational differences",
+      "Birjand"
+    ],
+    "concepts": [
+      {
+        "name": "Tetanus",
+        "score": 0.932,
+        "level": 3
+      },
+      {
+        "name": "Medicine",
+        "score": 0.892,
+        "level": 0
+      },
+      {
+        "name": "Immunity",
+        "score": 0.694,
+        "level": 3
+      },
+      {
+        "name": "Vaccination",
+        "score": 0.655,
+        "level": 2
+      },
+      {
+        "name": "Antibody",
+        "score": 0.542,
+        "level": 2
+      },
+      {
+        "name": "Disease",
+        "score": 0.494,
+        "level": 2
+      },
+      {
+        "name": "Immunology",
+        "score": 0.482,
+        "level": 1
+      },
+      {
+        "name": "Elderly people",
+        "score": 0.457,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.442,
+        "level": 2
+      },
+      {
+        "name": "Pediatrics",
+        "score": 0.441,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/939b0071311b4079aa6a01fc16a33a7b",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.34785/bums024.2022.009",
+        "license": null,
+        "version": null,
+        "source_name": "International Institute for the Study of Kurdish Societies (IISKS)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": false,
+    "status": 404
+  },
+  "unpaywall": {
+    "found": false,
+    "status": 404
+  },
+  "semanticscholar": {
+    "found": false,
+    "status": 404
+  }
+}

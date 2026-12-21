@@ -1,0 +1,89 @@
+{
+  "article_id": "ART-003",
+  "doi": "10.1007/s40200-025-01784-5",
+  "safe_id": "10.1007_s40200-025-01784-5",
+  "title": "Association between vitamin D deficiency and general and abdominal obesity in older adults: insights from baseline data of the Birjand Longitudinal Aging Study (BLAS)",
+  "year": 2025,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.1007/s40200-025-01784-5",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-025-01784-5.txt",
+  "word_count": 314,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "INTRODUCTION: Obesity has become a global health issue, straining healthcare systems. This study investigates the correlation between vitamin D status and general and abdominal obesity in the older population of Iran.\nMETHODS: This cross-sectional study uses data from the initial phase of the Birjand Longitudinal Aging Study (BLAS). We assessed the association of vitamin D levels and general and abdominal obesity while adjusting for various sociodemographic factors and lifestyle behaviours like frequency of physical activity and certain food consumption. Blood samples were taken after at least 12 h of fasting to measure serum 25(OH)D levels. The significance level was set at &lt; 0.1.\nRESULTS: Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels. Analysis revealed that individuals in the highest quartile of vitamin D had a 31% lower likelihood of abdominal obesity (OR=0.69, CI=0.46-1.03, p=0.074). Conversely, participants with vitamin D insufficiency or deficiency showed a 34% and 42% higher likelihood of abdominal obesity, respectively, based on ATP III criteria (insufficiency: OR=1.34, CI=0.96-1.87, p=0.086; deficiency: OR=1.42, CI=0.99-2.02, p=0.055). Additionally, those with vitamin D insufficiency had a 51% greater odds of general obesity according to ATP III standards (OR=1.51, CI=1.08-2.10, p=0.015). Moreover, vitamin D-insufficient individuals had a 37% and 31% higher odds of abdominal obesity based on IDF and Azizi criteria, respectively (IDF: OR=1.37, CI=0.96-1.97, p=0.081; Azizi: OR=1.31, CI=0.98-1.74, p=0.063).\nCONCLUSION: Vitamin D deficiency appears to be related to abdominal obesity, while insufficiency is connected to both general and abdominal obesity in older adults from Birjand."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12623526&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    },
+    {
+      "kind": "xml",
+      "source": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12623526/fullTextXml",
+      "result": "HTTP_404"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12623526&blobtype=pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623526/pdf/40200_2025_Article_1784.pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC12623526?pdf=render",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01784-5.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "pmc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623526/",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC12623526",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://doi.org/10.1007/s40200-025-01784-5",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "unpaywall",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/12623526",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:37.607008+00:00"
+}

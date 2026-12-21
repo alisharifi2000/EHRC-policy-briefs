@@ -1,0 +1,257 @@
+{
+  "doi": "10.1186/s41110-025-00408-5",
+  "fetched_at": "2026-12-19T10:48:36.703478+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4417279491",
+    "openalex_url": "https://openalex.org/W4417279491",
+    "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+    "authors": [
+      "Zohreh Sajadi Hezaveh",
+      "Mitra Moodi",
+      "Hossein Fakhrzadeh",
+      "Seyed Masoud Arzaghi",
+      "Aliakbar Esmaeili",
+      "Huriye Khodabakhshi",
+      "Zhaleh Shadman",
+      "Masoumeh Khorashadizadeh",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2025,
+    "publication_date": "2025-12-12",
+    "type": "article",
+    "journal": "Nutrire",
+    "issn": "1519-8928",
+    "publisher": "Springer Science+Business Media",
+    "volume": "50",
+    "issue": "2",
+    "pages": "100",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 41,
+    "language": "en",
+    "abstract": "",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "The University of Sydney",
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "AU",
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.9682999849319458,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Food composition and properties",
+        "score": 0.022600000724196434,
+        "field": "Nursing",
+        "subfield": "Nutrition and Dietetics",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health Studies",
+        "score": 0.0017000000225380063,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "white bread",
+      "whole grain bread",
+      "bread consumption",
+      "depression",
+      "older adults",
+      "dietary habits",
+      "dietary fiber",
+      "depressive symptoms"
+    ],
+    "concepts": [
+      {
+        "name": "Depression (economics)",
+        "score": 0.749,
+        "level": 2
+      },
+      {
+        "name": "Consumption (sociology)",
+        "score": 0.666,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.619,
+        "level": 2
+      },
+      {
+        "name": "White (mutation)",
+        "score": 0.584,
+        "level": 3
+      },
+      {
+        "name": "Odds",
+        "score": 0.579,
+        "level": 3
+      },
+      {
+        "name": "Demography",
+        "score": 0.511,
+        "level": 1
+      },
+      {
+        "name": "Medicine",
+        "score": 0.493,
+        "level": 0
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.454,
+        "level": 1
+      },
+      {
+        "name": "Depressive symptoms",
+        "score": 0.45,
+        "level": 3
+      },
+      {
+        "name": "Odds ratio",
+        "score": 0.416,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1186/s41110-025-00408-5",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Nutrire",
+        "host_type": "journal"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+    "authors": [
+      "Zohreh Sajadi Hezaveh",
+      "Mitra Moodi",
+      "Hossein Fakhrzadeh",
+      "Seyed Masoud Arzaghi",
+      "Aliakbar Esmaeili",
+      "Huriye Khodabakhshi",
+      "Zhaleh Shadman",
+      "Masoumeh Khorashadizadeh",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Nutrire",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2025,
+    "volume": "50",
+    "issue": "2",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 0,
+    "reference_count": 45,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s41110-025-00408-5.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1186/s41110-025-00408-5",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s41110-025-00408-5.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences",
+        "award": "1401-3-221-62924"
+      },
+      {
+        "name": "Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences",
+        "award": "1401-3-221-62924"
+      }
+    ],
+    "url": "https://doi.org/10.1186/s41110-025-00408-5"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "31e2c53f9f81553e835b7280198ab780e425808d",
+    "url": "https://www.semanticscholar.org/paper/31e2c53f9f81553e835b7280198ab780e425808d",
+    "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+    "year": 2025,
+    "abstract": "",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": null,
+    "tldr": "It could be concluded that although higher consumption of white bread could be linked to an increased risk of depression, whole-grain bread displayed no significant association, suggesting that bread type may be associated with depressive symptoms, warranting further investigation.",
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

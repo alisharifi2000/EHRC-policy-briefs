@@ -1,0 +1,83 @@
+{
+  "article_id": "ART-064",
+  "doi": "10.1007/s40200-025-01584-x",
+  "safe_id": "10.1007_s40200-025-01584-x",
+  "title": "Assessment of gut microbiota in the elderly with sarcopenic obesity: a case-control study",
+  "year": 2025,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.1007/s40200-025-01584-x",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-025-01584-x.txt",
+  "word_count": 274,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "OBJECTIVES: Sarcopenic obesity is a multifactorial disorder commonly found in elderly individuals. One contributing factor is gut microbiota dysbiosis. This study compared the abundance of certain bacteria in elderly individuals with obesity and sarcopenic obesity.\nMETHODS: The study included 50 elderly individuals over 65 with a body mass index (BMI) of over 30 kg/m², both sexes. Participants were divided into two groups, each with 25 individuals, based on the diagnosis of sarcopenia using the EWGSOP2 criteria. Individuals with underlying diseases, those using antibiotics, and those with a history of gastrointestinal surgery were excluded. Stool samples were stored at -80 °C, and DNA was extracted using standard kits. Bacterial DNA sample quality was assessed using a Nanodrop device. Bacterial frequency was measured using qPCR. The log cfu for each bacteria was calculated and compared in both groups using an independent t-test. Spearman measured the correlation between bacterial genera and physical performance in SPSS 26.\nRESULTS: The case group had a significantly higher average age (70.96) than the control group (68.32). The average BMI was the same in both groups. The frequency of Escherichia (p-value = 0.046) and Bifidobacterium (p-value = 0.017) was significantly higher in the case group. There was no significant difference in the frequency of Lactobacillus and Akkermansia .\nCONCLUSION: The study uncovered substantial differences in gut microbiota composition between elderly individuals experiencing sarcopenic obesity and those with obesity alone. The findings suggest that dysbiosis, characterized by an excessive presence of Bifidobacterium , Escherichi a, and Akkermansia , may be associated with sarcopenic obesity.\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-025-01584-x."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11909374&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    },
+    {
+      "kind": "xml",
+      "source": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11909374/fullTextXml",
+      "result": "HTTP_404"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11909374&blobtype=pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11909374/pdf/40200_2025_Article_1584.pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC11909374?pdf=render",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01584-x.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "pmc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11909374/",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC11909374",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://doi.org/10.1007/s40200-025-01584-x",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:59:16.688971+00:00"
+}

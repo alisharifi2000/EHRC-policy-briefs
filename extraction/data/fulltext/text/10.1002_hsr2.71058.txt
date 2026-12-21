@@ -1,0 +1,1425 @@
+Page 1/23
+Exploring the Relationship among Malnutrition,
+Intake of Various Food Groups, and Sarcopenia in
+Elderly Population: A Cross-Sectional Analysis
+Mohammad Mehdi Mousavi Nasab 
+Shahid Beheshti University of Medical Sciences
+Armin Khavandegar 
+Tehran University of Medical Sciences
+Hossein Fakhrzadeh 
+Tehran University of Medical Sciences
+Mitra Moodi 
+Birjand University of Medical Sciences
+Keyvan Karimi 
+Tehran University of Medical Sciences
+Sarmad Salehi 
+Tehran University of Medical Sciences
+Masoumeh Khorashadizadeh 
+Birjand University of Medical Sciences
+Hanieh-Sadat Ejtahed 
+Tehran University of Medical Sciences
+Farshad Sharifi 
+Tehran University of Medical Sciences
+Article
+Keywords: Sarcopenia, Malnutrition, Muscle strength, Older adults, Dietary intake
+Posted Date: May 3rd, 2024
+DOI: https://doi.org/10.21203/rs.3.rs-4320851/v1
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.  
+Read Full License
+
+Page 2/23
+Additional Declarations: No competing interests reported.
+
+Page 3/23
+Abstract
+Malnutrition and specific food groups may cause sarcopenia in elderly persons. This study examined
+this possible link. Cross-sectional analysis of an ongoing cohort study was performed in this study. Data
+from 1344 elderly people was collected from September 2018 to April 2019. Gait speed, handgrip
+strength, and muscle mass determined sarcopenia and likely sarcopenia. A Mini Nutritional Assessment
+(MNA) questionnaire was used to assess malnutrition. In the crude models, consumption of animal
+protein sources (OR = 0.59, 95%CI = 0.37 to 0.96) as well as fruits and vegetables (OR = 0.52, 95%CI = 
+0.32 to 0.85) had a significant preventive effect on sarcopenia. Milk and dairy products also reduced the
+risk of sarcopenia by 37% (OR = 0.63, 95%CI = 0.41 to 0.98). After correcting for confounders, most
+relationships disappeared and no dietary group predicted sarcopenia. Malnutrition was a risk factor for
+sarcopenia in the crude model (OR = 2.82, 95%CI = 1.93 to 4.12) and after age and sex adjustment (aOR 
+= 2.05, 95%CI = 1.33 to 3.15). Besides, malnutrition was a risk factor for probable sarcopenia in the fully
+adjusted model for all confounding factors (aOR = 1.36, 95%CI = 1.03 to 1.81). Malnutrition may enhance
+geriatric sarcopenia risk. Consuming animal protein, fruits, vegetables, and dairy products protected
+against sarcopenia slightly. Long-term studies are needed to confirm these findings.
+1. Introduction
+Sarcopenia stands out as a prominent health concern among older individuals. This degenerative
+condition of the skeletal muscles gradually impairs muscle strength and functionality and elevates the
+risks of disability, falls, fall-related injuries, hospitalization, loss of independence, and mortality 1.
+Besides, sarcopenia has an impact on both the quantity and quality of muscle mass, as well as physical
+performance 2. According to the World Health Organization (WHO), the proportion of the world's
+population over 60 years will reach nearly 22% by the year 2050 3. The approximate incidence of
+sarcopenia in Western nations ranges from 1–29% 4, while in Asian countries, it ranges from 2–46% 5. In
+Iran, the prevalence rate of sarcopenia ranges from 16.5–32.5% 6. With the growing global aging
+population and considering that sarcopenia poses a substantial burden on a global scale, this issue has
+become an important area of study.
+Malnutrition and sarcopenia usually coexist among the elderly 7. Malnutrition is a state of imbalance in
+energy, protein, and other essential nutrients, resulting in adverse consequences on body structure,
+physical function, and clinical prognosis 8. The etiology of malnutrition among older adults is influenced
+by various factors, ranging from reduced appetite and food intake to social and economic factors, as
+well as cognitive impairment 9. Studies have demonstrated that decreases in handgrip strength are
+prevalent in those afflicted with sarcopenia, as well as those who suffer from malnutrition 10,11.
+Moreover, low gait speed, as an indicator of sarcopenia, is associated with malnutrition among the
+community-dwelling older population 12,13.
+
+Page 4/23
+Sarcopenia can be influenced by the quantity and quality of food and the amount of energy consumed.
+Decreasing energy consumption and inadequate nutrition can result in the development of muscle
+atrophy, reduced muscle mass, muscle fatigue, weakness, and fragility 14. Sufficient intake of protein
+sources, including dairy and beans enhances muscle strength and mass in healthy older adults 15,16.
+Contradictory results have been reported regarding the interrelationship between sarcopenia and fruit,
+vegetable, and dietary fiber intake 17–19. Although there is an acknowledged connection between specific
+food group intake and sarcopenia, the direction and significance of these associations remain unclear.
+The coexistence of malnutrition and sarcopenia underscores the pivotal role of nutrition in this context.
+The objective of this study is to evaluate the association between malnutrition as well as various food
+groups' consumption and two main outcomes (i.e., sarcopenia and probable sarcopenia), using the data
+from the first phase of the Birjand Longitudinal Aging Study (BLAS).
+2. Methods
+2.1. Study Design, Setting, and Participants
+The present article provides a cross-sectional analysis of data obtained from the ongoing cohort study
+known as BLAS. The initial stage of the study was carried out from October 2018 to April 2019. The
+research utilized a multistage stratified cluster random sampling technique to enlist participants, who
+accurately represented the demographic of individuals aged
+60, residing in urban areas of Birjand
+County 20. This study's inclusion criteria were participants residing in Birjand and aged
+60. Exclusions
+were made for participants with mobility limitations and those with missing data on dietary intakes, gait
+speed, and handgrip strength.
+2.2. Gait Speed, Handgrip Strength, and Muscle Mass
+Assessment
+The researchers measured the maximum gait speed over a distance of 15 feet (4.57 m) and reported the
+results in meters per second (m/s). The average gait speed was then recorded based on three
+consecutive attempts. The threshold for a low gait speed was determined at the average
+0.8 m/s 2. An
+Electronic Hand Dynamometer Saehan, manufactured in Seoul, Korea, was used to assess the
+participants' handgrip strength. Device adjustments for each participant's hand size were performed
+before the handgrip assessment. The participants completed the assessment while maintaining a
+seated posture and a 90-degree angle between their arms and forearm. The handgrip force was
+evaluated on three separate postures for each hand, with a two-minute interval between all three
+measurements. Grip strength was measured by recording the highest value obtained from both hands
+among the six repeats. In the present analysis, grip strength measurements<27 kilograms (kg) for males
+and < 16 kg for females were categorized as indicative of low grip strength 2.
+≥
+≥
+≤
+
+Page 5/23
+Assessing skeletal muscle mass quality involved measuring appendicular skeletal muscle mass (ASMM)
+using bioelectrical impedance analysis (BIA). Based on the criteria established by the European Working
+Group on Sarcopenia in Older People-2 (EWGSOP2), low muscle mass was operationally defined as an
+appendicular skeletal muscle mass (ASM) value < 20 kg for males and < 15 kg for females 2.
+2.3. Cutoff Point for Diagnosis of Sarcopenia
+According to the EWGSOP2 2, probable sarcopenia is characterized by low hand grip strength.
+Sarcopenia was identified through documented diminished muscle quality and quantity (low ASMM) in
+addition to low hand grip strength. Severe sarcopenia was characterized by diminished muscle strength
+(low hand grip strength), and reduced muscle quantity (low ASMM), accompanied by impaired physical
+performance (low gait speed). Due to a scarcity of patients with severe sarcopenia in the current study,
+data from this category were combined into the sarcopenia Group.
+2.4. Nutritional assessment
+The Mini Nutritional Assessment (MNA) was employed to assess the individuals' nutritional status. The
+MNA has 16 items in two main categories screening and assessment. The MNA categorized the
+participants' nutritional status into well-nourished (score > 23.5), at risk for malnutrition (17 to 23.5), and
+malnourished (score < 17). This instrument has been demonstrated to be one of the most beneficial
+screening tools for the Iranian population 21.
+Using a semi-quantitative food questionnaire, this study assessed the consumption of five food groups,
+encompassing meats (red meat, poultry, fish, eggs), dairy products (milk, cheese, yogurt), fruits and
+vegetables, beans (lentils, peas, kidney beans, etc.), and cereal/cereal products. The information on the
+daily and weekly frequency of food items consumption and the quantity of the food items based on
+serving size were collected in this study.
+2.5. Other variables
+The research utilized extensive questionnaires to collect data on the sociodemographic attributes of the
+participants, encompassing age, gender, educational background, marital status, smoking status,
+Vitamin D supplementation, sleeping status, nutritional status, employment status, and Body Mass Index
+(BMI). Chronic diseases, including diabetes and hypertension, were ascertained via self-reports or
+reports from an informant regarding clinician-diagnosed illnesses. The educational attainment was
+categorized into illiteracy, primary education, secondary education, attainment of a diploma, and
+acquisition of an academic degree. Additionally, a validated questionnaire was employed to evaluate the
+smoking status of participants by inquiring about their present smoking habits.
+The Longitudinal Ageing Study Amsterdam Physical Activity Questionnaire (LAPAQ) was utilized to
+measure Metabolic Equivalent (MET) in our research study 22. The LAPAQ instrument evaluates the
+frequency and duration of particular activities in older individuals during the preceding two-week period.
+This assessment yields significant insights into physical activity levels and allows for estimating the
+
+Page 6/23
+corresponding MET values. Circumference of the waist measurements was conducted to account for its
+potential confounding influence on both hand grip strength and gait speed. The study employed a
+nationally validated version of the Patient Health Questionnaire-9 (PHQ-9) to screen depression 23,24.
+2.6. Ethical consideration
+The study protocol received approval from the research ethical board of the Endocrinology Metabolism
+Research Institute at Tehran University of Medical Sciences, with the assigned code
+IR.TUMS.EMRI.REC.1396.00158. Before the participants’ involvement, all individuals were provided with
+comprehensive information regarding the purpose and methodology of the research project and
+subsequently provided their informed consent by signing the necessary documentation. We confirm that
+all methods were performed in accordance with the relevant guidelines and regulations.
+2.7. Statistical Analysis
+The study employed the weighted mean ± standard deviation (SD) to analyze continuous variables and
+utilized the one-way ANOVA for comparative purposes. The presentation of categorical variables
+involved expressing them as weighted percentages and subjecting them to comparison through the chisquare test. The researchers utilized a multivariate logistic regression model to investigate the
+relationship between the food groups, malnutrition, and sarcopenia status. Two models were formulated
+to consider possible confounding variables. Model 1 was adjusted for age and sex as covariates.
+Regarding Model 2, the analysis incorporated potential confounders, including marital status, education,
+physical activity, smoking, polypharmacy, BMI, cancer, kidney stones, liver dysfunction, and vitamin D
+consumption. The stepwise backward selection procedure was performed using the statistical software
+STATA to determine the final variables for Model 2. In this method, a critical value for variable deletion
+was set as a p-value greater than 0.2 in each step. After undergoing the aforementioned procedure, age,
+sex, and BMI were chosen as the ultimate factors in the model. The findings obtained from the
+regression analyses were reported as odds ratios (OR) accompanied by 95% confidence intervals (CI).
+The threshold for determining statistical significance was established at a P-value of less than 0.05. The
+analyses were conducted utilizing STATA, version 14.
+3. Results
+3.1. Baseline characteristics
+This study comprised 1344 participants, 647 males and 697 females. The number (frequency) of
+sarcopenia and probable sarcopenia among 1344 participants was 136 (10.11%) and 417 (31.02%),
+respectively. Table 1 represents the baseline characteristics of the participants categorized as robust,
+probable sarcopenia, and sarcopenia. While the mean age of total participants was 69.7 ± 7.5, the mean
+age of elderly with sarcopenia and probable sarcopenia was significantly higher (p < 0.001). We observed
+a significantly greater number of females, non-married, lower education, lower BMI, and malnourished
+participants among the participants with sarcopenia and probable sarcopenia compared with robust
+
+Page 7/23
+controls. The percentage of people living alone and with low physical activity was significantly higher in
+the sarcopenia and probable sarcopenia groups. Vitamin D3 consumption, sleeping status, and smoking
+were not significantly different among the three groups. As unveiled in Table 2, although non-significant,
+the majority of sarcopenic elderly consumed the smallest amount of animal protein sources (meats,
+milk, and milk products). The other food groups were not consumed in remarkably different amounts
+among the three groups (p > 0.05).
+
+Page 8/23
+Table 1
+Characteristics of the study participants
+ 
+N (%)
+Robust N
+(%)
+Probable
+Sarcopenia N (%)
+Sarcopenia N
+(%)
+pvalue
+Gender
+ 
+ 
+ 
+ 
+0.016
+Men
+647 (48.1)
+396
+(50.06)
+201 (48.2)
+50 (36.7)
+Women
+697 (51.8)
+395 (49.9)
+216 (51.8)
+86 (63.2)
+Age (mean ± SD)
+69.7 ± 7.5
+67.7 ± 6.1
+71.3 ± 8.2
+75.9 ± 8.1
+< 
+0.001
+BMI (mean ± SD)
+26.4 ± 5.3
+26.7 ± 5.1
+27.3 ± 5.2
+22.06 ± 4.6
+< 
+0.001
+Marital status
+ 
+ 
+ 
+ 
+< 
+0.001
+Married
+1,098(81.7)
+683(86.3)
+328(78.8)
+87(63.9)
+Non-married
+245(18.2)
+108(13.6)
+88(21.1)
+49(36.03)
+Educational Level
+ 
+ 
+ 
+ 
+< 
+0.001
+Illiterate
+606 (45.09)
+278 (35.1)
+223 (53.4)
+105 (77.2)
+primary school
+422 (31.4)
+263 (33.2)
+136 (32.6)
+23 (16.9)
+high school
+75 (5.5)
+59 (7.4)
+13 (3.1)
+3 (2.2)
+diploma
+133 (9.9)
+109 (13.7)
+22 (5.2)
+2 (1.4)
+academic
+108 (8.04)
+82 (10.3)
+23 (5.5)
+3 (2.2)
+Living status
+ 
+ 
+ 
+ 
+0.176
+Alone
+161 (11.9)
+84 (10.6)
+57 (13.6)
+20 (14.7)
+lives with others
+1,183
+(88.0)
+707 (89.3)
+360 (86.3)
+116 (85.2)
+Smoking
+ 
+ 
+ 
+ 
+0.283
+Yes
+96 (7.1)
+59 (7.4)
+24 (5.7)
+13 (9.5)
+No
+1,248
+(92.8)
+732 (92.5)
+393 (94.2)
+123 (90.4)
+Sleeping Status
+ 
+ 
+ 
+ 
+0.317
+Very good
+100 (7.4)
+52 (6.5)
+34 (8.1)
+14 (10.2)
+Relatively good
+924 (68.7)
+550 (69.5)
+280 (67.1)
+94 (69.1)
+Relatively bad
+285 (21.2)
+173 (21.8)
+87 (20.8)
+25 (18.3)
+
+Page 9/23
+ 
+N (%)
+Robust N
+(%)
+Probable
+Sarcopenia N (%)
+Sarcopenia N
+(%)
+pvalue
+Very bad
+35 (2.6)
+16 (2.02)
+16 (3.8)
+3 (2.2)
+Vitamin D3
+consumption
+ 
+ 
+ 
+ 
+0.432
+Yes
+1,187
+(88.3)
+706 (89.2)
+362 (86.8)
+119 (87.5)
+No
+157 (11.6)
+85 (10.7)
+55 (13.1)
+17 (12.5)
+nutritional status
+ 
+ 
+ 
+ 
+< 
+0.001
+Well-nourished
+988 (73.5)
+622 (78.6)
+289 (69.3)
+77 (56.6)
+At risk of
+malnutrition
+341 (25.3)
+165 (20.8)
+123 (29.5)
+53 (38.9)
+malnourished
+15 (1.1)
+4 (0.5)
+5 (1.2)
+6 (4.4)
+Polypharmacy
+ 
+ 
+ 
+ 
+0.155
+No
+1,140
+(84.8)
+677 (85.5)
+343 (82.2)
+120 (88.2)
+Yes
+204 (15.1)
+114 (14.4)
+74 (17.7)
+16 (11.7)
+ADL
+ 
+ 
+ 
+ 
+< 
+0.001
+Dependent
+426 (31.7)
+187 (23.6)
+179 (42.9)
+60 (44.1)
+Independent
+918 (68.3)
+604 (76.3)
+238 (57.07)
+76 (55.8)
+Physical activity
+ 
+ 
+ 
+ 
+< 
+0.001
+Low activity
+352 (26.2)
+157 (19.8)
+144 (34.5)
+51 (37.5)
+Sufficient activity
+992 (73.8)
+634 (80.2)
+273 (65.5)
+85 (62.5)
+Cancer
+ 
+ 
+ 
+ 
+0.917
+No
+1,313
+(98.2)
+775 (98.3)
+406 (98.07)
+132 (98.5)
+Yes
+23 (1.7)
+13 (1.6)
+8 (1.9)
+2 (1.4)
+Liver Dysfunction
+ 
+ 
+ 
+ 
+0.317
+No
+1,323
+(99.2)
+776 (99.3)
+411 (98.8)
+136 (100)
+ 
+Yes
+10 (0.7)
+5 (0.6)
+5 (1.2)
+0 (0)
+ 
+Kidney stone
+ 
+ 
+ 
+ 
+0.550
+
+Page 10/23
+ 
+N (%)
+Robust N
+(%)
+Probable
+Sarcopenia N (%)
+Sarcopenia N
+(%)
+pvalue
+No
+1,192
+(89.1)
+705 (89.4)
+365 (87.9)
+122 (91.04)
+ 
+Yes
+145 (10.8)
+83 (10.5)
+50 (12.05)
+12 (8.9)
+ 
+
+Page 11/23
+Table 2
+Food groups intake )serving per week( according to sarcopenia status
+ 
+N (%)
+Robust: N
+(%)
+Probable
+Sarcopenia: N (%)
+Sarcopenia: N
+(%)
+Pvalue
+Animal protein
+sources*
+ 
+ 
+ 
+ 
+0.147
+tertile1
+473
+(35.5)
+264 (33.8)
+152 (36.8)
+57 (41.9)
+tertile2
+489
+(36.7)
+283 (36.2)
+157 (38.1)
+49 (36.03)
+tertile3
+367
+(27.6)
+234 (29.9)
+103 (25)
+30 (22.06)
+Milk and milk
+products**
+ 
+ 
+ 
+ 
+0.235
+tertile1
+545
+(40.5)
+309
+(39.06)
+171 (41.01)
+65 (47.7)
+tertile2
+367
+(27.3)
+212 (26.8)
+120 (28.7)
+35 (25.7)
+tertile3
+432
+(32.1)
+270 (34.1)
+126 (30.2)
+36 (26.4)
+Fruits and
+vegetables
+ 
+ 
+ 
+ 
+0.081
+tertile1
+579
+(43.2)
+332 (42.1)
+175 (42.07)
+72 (53.3)
+tertile2
+392
+(29.3)
+226 (28.7)
+129 (31.01)
+37 (27.4)
+tertile3
+367
+(27.4)
+229 (29.1)
+112 (26.9)
+26 (19.2)
+Beans
+ 
+ 
+ 
+ 
+0.728
+tertile 1
+1,229
+(91.4)
+725 (91.6)
+378 (90.6)
+126 (92.6)
+tertile 3
+115 (8.5)
+66 (8.3)
+39 (9.3)
+10 (7.3)
+Cereals and cereal
+products
+ 
+ 
+ 
+ 
+0.541
+tertile1
+451
+(33.5)
+253 (31.9)
+149 (35.7)
+49 (36.03)
+tertile2
+453
+(33.7)
+266 (33.6)
+140 (33.5)
+47 (34.5)
+
+Page 12/23
+ 
+N (%)
+Robust: N
+(%)
+Probable
+Sarcopenia: N (%)
+Sarcopenia: N
+(%)
+Pvalue
+tertile3
+440
+(32.7)
+272 (34.3)
+128 (30.7)
+40 (29.4)
+*Animal protein sources including meat, poultry, fish, eggs
+** Milk, cheese, yogurt
+3.2. Logistic regression of the association between food
+group intake and sarcopenia
+Table 3 depicts the regression models for the association between 2nd and 3rd tertile food group intake
+in each five food groups and sarcopenia/ probable sarcopenia when compared with 1st tertile. As
+depicted in Table 3, consuming beans and cereals/cereal products was not significantly associated with
+sarcopenia in any of the models, even when adjusted for confounding factors (p > 0.05).
+
+Page 13/23
+Table 3
+Odds ratios for the association between food group intake and sarcopenia(robust vs. sarcopenia and
+probable sarcopenia)
+Food groups (servings/week)*
+sarcopenia
+Probable sarcopenia
+OR
+95% CI
+P
+OR
+95% CI
+P
+Meats or animal
+protein sources
+Tertile1
+Crude
+1
+-
+-
+1
+-
+-
+Tertile2
+0.80
+(0.53–
+1.22)
+0.300
+0.96
+(0.73–
+1.27)
+0.794
+Tertile3
+0.59
+(0.37–
+0.96)
+0.032
+0.76
+(0.56–
+1.04)
+0.085
+Tertile1
+Model
+1
+1
+-
+-
+1
+-
+-
+Tertile2
+0.74
+(0.46–
+1.18)
+0.204
+0.96
+(0.72–
+1.28)
+0.762
+Tertile3
+0.60
+(0.36–
+1.03)
+0.064
+0.77
+(0.56–
+1.06)
+0.115
+Tertile1
+Model
+2
+1
+-
+-
+1
+-
+-
+Tertile2
+1.14
+(0.67–
+1.93)
+0.625
+1.10
+(0.82–
+1.48)
+0.541
+Tertile3
+0.94
+(0.51–
+1.75)
+0.852
+1.01
+(0.73–
+1.42)
+0.935
+Milk and milk
+products
+Tertile1
+Crude
+1
+-
+-
+1
+-
+-
+Tertile2
+0.78
+(0.50–
+1.23)
+0.288
+1.02
+(0.76–
+1.37)
+0.879
+Tertile3
+0.63
+(0.41–
+0.98)
+0.042
+0.84
+(0.64–
+1.12)
+0.236
+Tertile1
+Model
+1
+1
+-
+-
+1
+-
+-
+Tertile2
+0.72
+(0.44–
+1.20)
+0.210
+1.02
+(0.75–
+1.38)
+0.900
+Tertile3
+0.51
+(0.31–
+0.84)
+0.008
+0.79
+(0.59–
+1.06)
+0.118
+Tertile1
+Model
+2
+1
+-
+-
+1
+-
+-
+Tertile2
+0.85
+(0.48–
+1.50)
+0.580
+1.15
+(0.84–
+1.57)
+0.370
+Tertile3
+0.67
+(0.38–
+1.20)
+0.183
+0.97
+(0.71–
+1.32)
+0.834
+Fruit and
+vegetables
+Tertile1
+Crude
+1
+-
+-
+1
+-
+-
+
+Page 14/23
+Food groups (servings/week)*
+sarcopenia
+Probable sarcopenia
+OR
+95% CI
+P
+OR
+95% CI
+P
+Tertile2
+0.75
+(0.49–
+1.16)
+0.201
+1.08
+(0.82–
+1.44)
+0.582
+Tertile3
+0.52
+(0.32–
+0.85)
+0.008
+0.93
+(0.69–
+1.24)
+0.614
+Tertile1
+Model
+1
+1
+-
+-
+1
+-
+-
+Tertile2
+0.83
+(0.51–
+1.35)
+0.459
+1.15
+(0.85–
+1.54)
+0.364
+Tertile3
+0.69
+(0.40–
+1.17)
+0.170
+1.03
+(0.76–
+1.39)
+0.862
+Tertile1
+Model
+2
+1
+-
+-
+1
+-
+-
+Tertile2
+0.96
+(0.55–
+1.65)
+0.869
+1.07
+(0.80–
+1.44)
+0.644
+Tertile3
+0.95
+(0.52–
+1.73)
+0.854
+1.03
+(0.74–
+1.44)
+0.860
+Beans
+Tertile1
+Crude
+1
+-
+-
+1
+-
+-
+Tertile2
+-
+-
+-
+1
+-
+-
+Tertile3
+0.87
+(0.44–
+1.74)
+0.697
+1.13
+(0.75–
+1.72)
+0.554
+Tertile1
+Model
+1
+1
+-
+-
+1
+-
+-
+Tertile2
+-
+-
+-
+1
+-
+-
+Tertile3
+0.71
+(0.33–
+1.49)
+0.363
+1.05
+(0.69–
+1.61)
+0.817
+Tertile1
+Model
+2
+1
+-
+-
+1
+-
+-
+Tertile2
+-
+-
+-
+1
+-
+-
+Tertile3
+0.71
+(0.31–
+1.63)
+0.419
+1.12
+(0.72–
+1.73)
+0.620
+Cereals and
+cereal products
+Tertile1
+Crude
+1
+-
+-
+1
+-
+-
+Tertile2
+0.91
+(0.59–
+1.41)
+0.680
+0.89
+(0.67–
+1.19)
+0.444
+Tertile3
+0.76
+(0.48–
+1.19)
+0.232
+0.80
+(0.60–
+1.07)
+0.132
+Tertile1
+Model
+1
+1
+-
+-
+1
+-
+-
+
+Page 15/23
+Food groups (servings/week)*
+sarcopenia
+Probable sarcopenia
+OR
+95% CI
+P
+OR
+95% CI
+P
+Tertile2
+1.19
+(0.73–
+1.94)
+0.485
+0.95
+(0.70–
+1.28)
+0.734
+Tertile3
+0.87
+(0.52–
+1.45)
+0.584
+0.90
+(0.66–
+1.22)
+0.491
+Tertile1
+Model
+2
+1
+-
+-
+1
+-
+-
+Tertile2
+1.36
+(0.79–
+2.35)
+0.265
+0.91
+(0.67–
+1.23)
+0.532
+Tertile3
+0.77
+(0.44–
+1.36)
+0.365
+0.87
+(0.64–
+1.18)
+0.378
+Model 1: adjusted for sex and age
+Model 2: adjusted for all covariates including Sex, Age, marital status, education, physical activity,
+smoking, polypharmacy, BMI, cancer, kidney stone, liver dysfunction, vitamin D consumption
+*Tertile1 assumed as the reference group for comparison
+The 3rd tertile of animal protein sources intake, compared with the 1st tertile in the crude model, had a
+significant preventive relation with sarcopenia (OR = 0.59, 95%CI = 0.37 to 0.96, p = 0.032), however, after
+adjustment, the latter associations were diminished (p > 0.05).
+Regarding the milk and milk products group, in the crude model, the 3rd tertile of consumption, when
+compared to the 1st tertile, reduced the risk of sarcopenia by 37% (OR = 0.63, 95% CI = 0.41 to 0.98, p = 
+0.042), the association remained after adjustments for sex and age (aOR = 0.51, 95%CI = 0.31 to 0.84, p 
+= 0.008); but after further adjustment for the all confounding factors, no significant association was
+obtained (p > 0.05).
+In the fruit and vegetable group, consumption of these foods presented a significant protective
+association in the crude model (OR = 0.52, 95% CI = 0.32 to 0.85, p = 0.008), which was no longer
+significant in the any of two adjusted models (p > 0.05).
+None of the food groups had a significant association with probable sarcopenia (p > 0.05). Despite being
+statistically non-significant, the third tertile of all food groups’ consumption was more protective of
+probable sarcopenia compared to the second tertile, in both the crude and adjusted models.
+3.3. Logistic regression of the association between
+nutritional status and sarcopenia
+Table 4 shows odds ratios for the association between nutritional status and sarcopenia/ probable
+sarcopenia. Considering well-nourished participants as the reference group, malnutrition was a risk
+factor for sarcopenia in the crude model (OR = 2.82, 95%CI = 1.93 to 4.12, p < 0.001). Malnutrition
+
+Page 16/23
+remained a risk factor for sarcopenia when adjusted for age and sex (aOR = 2.05, 95%CI = 1.33 to 3.15, p 
+= 0.001). However, the association became statistically insignificant when adjusted for all confounding
+factors (p > 0.05).
+Table 4
+Odds ratios for the association between nutritional status and sarcopenia (robust vs. sarcopenia and
+probable sarcopenia)
+ 
+Sarcopenia
+Probable sarcopenia
+Nutritional status
+ 
+OR
+95% CI
+P
+OR
+95% CI
+P
+Well-nourished
+reference
+1
+-
+-
+1
+-
+-
+At risk of malnutrition and
+malnourished*
+Crude
+2.82
+(1.93–
+4.12)
+< .001
+1.63
+(1.25–
+2.13)
+< .0001
+Model 1
+2.05
+(1.33–
+3.15)
+0.001
+1.46
+(1.10–
+1.93)
+0.008
+Model 2
+1.55
+(0.97–
+2.50)
+0.066
+1.36
+(1.03–
+1.81)
+0.032
+*We merged two subgroups (at risk of malnourished and malnourished) and assumed one group in
+the models
+Malnutrition had a significant association with probable sarcopenia in the crude model (OR = 1.63,
+95%=1.25 to 2.13, p < 0.001), and after adjustment for age and sex (aOR = 1.46, 95%CI = 1.10 to 1.93, p = 
+0.008). Even after further adjustments, the association remained significant (aOR = 1.36, 95%CI = 1.03 to
+1.81, p = 0.032).
+4. Discussion
+Hereby, we realized that sarcopenia and probable sarcopenia groups were more likely female, nonmarried participants with lower educational levels, physical activity, and BMI. Besides, participants with
+malnutrition were more likely to develop sarcopenia.
+The five food groups comprising animal protein sources, milk and dairy products, cereals/cereal
+products, beans, and fruits and vegetables, did not exhibit a statistically significant association with
+probable sarcopenia. However, our research findings also showed a significant protective association
+with sarcopenia when comparing the 3rd tertile of animal protein intake with the 1st tertile in the crude
+models of animal protein sources, milk and dairy products, and fruits and vegetables; except for the
+latter, the other two remained significantly protective when adjusted for age and sex. Nevertheless, none
+remained significant, when adjusted for all confounding factors.
+The primary research question examined the impact of malnutrition on sarcopenia. Our study revealed a
+significantly higher frequency of sarcopenia and probable sarcopenia in malnourished participants in
+
+Page 17/23
+crude and even after controlling for age and sex. Unlike sarcopenia, the association remained significant,
+when adjusted for all confounding factors in probable sarcopenia, with a 36% increase in the odds of
+probable sarcopenia. This finding aligns with a study by Kamijo et al. 25, highlighting the indirect
+association between malnutrition and inflammation. Specifically, their study demonstrated a significantly
+elevated level of the inflammatory cytokine IL-16, which is strongly linked to muscle frailty. Additionally,
+the study reveals a considerably low level of albumin, which is known to positively affect muscle mass.
+BMI also serves as a tool to assess an individual's nutritional status. Our research findings indicated that
+patients with sarcopenia had a lower BMI compared to the robust group. Additionally, several other
+studies have demonstrated a negative correlation between BMI and sarcopenia 26–28. However, certain
+studies have indicated the existence of a phenomenon known as sarcopenic obesity. Several studies
+have indicated that in cases of obesity, there is an observed elevation in inflammatory cytokines such as
+IL-6 and TNF-α. At the same time, the levels of chemokines like adiponectin tend to decrease 29
+Throughout this process, the presence of inflammatory cytokines leads to a decrease in the
+responsiveness of myocytes to insulin-like growth factor 1 (IGF1), thereby hindering the activation of
+muscle anabolic pathways 30.
+Probable sarcopenia, characterized by diminished muscle strength, is a feasible metric to utilize based
+on population contexts 2. The factors that contribute to the likelihood of probable sarcopenia include
+advanced age, lack of physical exercise, and the presence of other medical conditions which have been
+adjusted in the analysis 31–33. Our research findings indicated a substantial association between
+malnutrition and probable sarcopenia. However, this relation is more pronounced in the crude model by
+an increased likelihood of 63% for malnourished individuals.
+Our study suggests a strong difference between the 1st and the 3rd tertile of animal protein and
+milk/dairy products intake among the elderly suffering from sarcopenia. A study conducted in South
+Korea found that diets containing meat, eggs, and milk were protective against muscle loss 34. The
+potential reason for weak muscle strength and reduced muscle mass may be attributable to a decrease
+in protein synthesis resulting from inadequate nutritional intake. This could potentially establish a causal
+relationship between low protein consumption and low handgrip strength 35. This study also showed that
+there is no statistically significant association between consuming animal-source protein and preventing
+the occurrence of probable sarcopenia. This similar finding can be observed in a research study
+conducted in Iran 36.
+It is noteworthy to acknowledge studies with contrary findings. A cross-sectional study of 3,302
+participants with a mean age of 72 years, posits that high levels of consuming animal-derived protein
+may contribute to the progression of sarcopenia during adulthood, The absence of a dedicated resource
+for animal protein may explain the contrasting results among studies 37. Nevertheless, the authors
+elaborated that the correlation was solely identified with a 'high' protein intake. This finding indicates that
+the conventional link between protein consumption and muscle mass does not entirely elucidate the
+observed relationship. It implies the presence of a unique association specific to the sarcopenic
+
+Page 18/23
+phenotype. Nonetheless, there is a contentious debate over the correlation between dietary protein
+intake and the enhancement or decline of muscle mass in numerous studies 35,38–40, necessitating
+additional investigation. In the present research, after accounting for confounding variables, the
+statistically significant association was also no longer present.
+Milk and dairy products have a significant and beneficial impact on sarcopenia. This favorable effect is
+shown after controlling for age and sex. The recent systematic review conducted by Cuesta-Triana et al.,
+has obtained results that are consistent with our investigation 41.
+Correspondingly, a study conducted by Kim et al. believes that a diet based on fruit and vegetables can
+effectively prevent sarcopenia 42. Our study results indicate that there is no significant association
+between the consumption of fruits and vegetables and sarcopenia or probable sarcopenia in the
+adjusted models. Similar findings have been reported in a paper conducted by Esmaeily et al. 36.
+However, a study conducted in Korea yielded a significant association between this food group intake
+and sarcopenia, suggesting that the sarcopenic group had much lower consumption of fruits and
+vegetables. Individuals with the highest level of fiber consumption had a reduced likelihood of
+sarcopenia 43. This protective effect might be due to the consumption of a nutritious diet enriched in
+fruits, vegetables, and nuts, which include antioxidants, vitamin C, and vitamin E, that can help eliminate
+reactive oxygen species (ROS) and prevent or reduce muscle injury 44. The divergent outcomes can be
+attributed to factors such as varying methodology (e.g., the definition of sarcopenia) or the particular
+setting in which the research was carried out. More precisely, the varieties of vegetables ingested by
+various populations can exhibit significant variations.
+Our study also found that the consumption of beans does not have a statistically significant association
+with sarcopenia. However, a study conducted in Korea suggested that beans and bean products have a
+significant impact on muscle mass and strength 45. Contrary to our results, in one study conducted by
+Davis et al., the protective effect of cereals on skeletal muscle mass was observed 46. Lim et al, also
+indicated that sarcopenic patients had significantly lower cereals consumption 47.
+An advantage of the current study is that the participants were chosen from the cohort study and picked
+within the same region, ensuring a comprehensive representation of older persons in Birjand County. In
+addition, the most recent EWGSOP definition was utilized to identify both probable sarcopenia and
+sarcopenia.
+There are some constraints in this study. Since this study is a domestic cross-sectional study, it is unable
+to establish a cause-effect relationship between sarcopenia and food intake status. Moreover, assessing
+an individual's typical dietary consumption is challenging due to the complexity of dietary patterns. We
+had not conducted a comprehensive assessment of the individuals' dietary intake and instead inquired
+about specific primary food categories. There is a potential for inaccuracies in the reporting and more
+comprehensive investigations are required.
+
+Page 19/23
+5. Conclusion
+To summarize, this investigation revealed that malnutrition, as shown by MNA, has a significant
+association with both sarcopenia and probable sarcopenia. However, its relationship with sarcopenia is
+more pronounced. Animal protein sources such as meat, eggs, milk, and milk products may exhibit a
+modest protective effect on sarcopenia. It is recommended to investigate the dietary factors associated
+with sarcopenia through longitudinal studies, aiming to derive a conclusive and distinct understanding of
+the relationship.
+Declarations
+Funding:
+Vice-chancellor for research of Endocrinology and Metabolism Research Institute of Tehran University of
+Medical Sciences provided the funding for this research (grant code: 1401-3-221-62924).
+Author contribution:
+MMMN, A.Kh., and H.F contributed to writing the original draft. M.M., K.K., S.S., and M.Kh. Contributed to
+manuscript revision. K.K., M.M., and M.Kh contributed to the methodology and formal analysis. H.E. and
+F.Sh supervised the whole process. All authors have Substantial contributions to the conception or
+design of the work; or the acquisition, analysis, or interpretation of data for the work; AND drafting the
+work or reviewing it critically for important intellectual content; AND final approval of the version to be
+published; AND agreement to be accountable for all aspects of the work in ensuring that questions
+related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.
+Acknowledgment: 
+We would like to express our appreciation to the participants of the BLAS cohort study and all healthcare
+workers who helped with the data acquisition.
+Competing interests:
+The authors declare that they have no conflicting interests.
+Availability of data and materials:
+All essential data have been included in this manuscript. Further data can be accessed
+via the corresponding author upon reasonable request.
+References
+1. Senior, H. E., Henwood, T. R., Beller, E. M., Mitchell, G. K. & Keogh, J. W. Prevalence and risk factors of
+sarcopenia among adults living in nursing homes. Maturitas 82, 418–423 (2015).
+
+Page 20/23
+2. Cruz-Jentoft, A. J. et al. Sarcopenia: revised European consensus on definition and diagnosis. Age
+and ageing 48, 16–31 (2019).
+3. Organization, W. H. Ageing and health, <https://www.who.int/news-room/fact-sheets/detail/ageingand-health> (2022).
+4. Cruz-Jentoft, A. J. et al. Prevalence of and interventions for sarcopenia in ageing adults: a
+systematic review. Report of the International Sarcopenia Initiative (EWGSOP and IWGS). Age and
+ageing 43, 748–759 (2014).
+5. Chen, L.-K. et al. Sarcopenia in Asia: consensus report of the Asian Working Group for Sarcopenia.
+Journal of the American Medical Directors Association 15, 95–101 (2014).
+6. Shafiee, G., Heshmat, R., Ostovar, A., Nabipour, I. & Larijani, B. Sarcopenia disease in Iran: an
+overview. Journal of Diabetes & Metabolic Disorders 18, 665–674 (2019).
+7. Nishioka, S. et al. Prevalence and Associated Factors of Coexistence of Malnutrition and Sarcopenia
+in Geriatric Rehabilitation. Nutrients 13, 3745 (2021).
+8. Elia, M., British Association for, P. & Enteral Nutrition Advisory Group on, M. Guidelines for detection
+and management of malnutrition. 1 volume (BAPEN Maidenhead, 2000).
+9. Vandewoude, M. F., Alish, C. J., Sauer, A. C. & Hegazi, R. A. Malnutrition-sarcopenia syndrome: is this
+the future of nutrition screening and assessment for older adults? Journal of aging research 2012
+(2012).
+10. Norman, K., Stobäus, N., Gonzalez, M. C., Schulzke, J.-D. & Pirlich, M. Hand grip strength: outcome
+predictor and marker of nutritional status. Clinical nutrition 30, 135–142 (2011).
+11. Cruz-Jentoft, A. J. et al. Sarcopenia: European consensus on definition and diagnosis: Report of the
+European Working Group on Sarcopenia in Older People. Age and ageing 39, 412–423 (2010).
+12. Misu, S. et al. Association between gait abnormality and malnutrition in a community-dwelling
+elderly population. Geriatrics & Gerontology International 17, 1155–1160 (2017).
+13. Teros, M. T. L. et al. Incidence of the Risk of Malnutrition and Excess Fat Mass, Low Total Lean
+Tissue, and Gait Speed as Independent Associated Factors in Community-Dwelling Older Adults.
+(2023).
+14. Papadopoulou, S. K. Sarcopenia: A contemporary health problem among older adult populations.
+Nutrients 12, 1293 (2020).
+15. Baum, J. I. & Wolfe, R. R. in Healthcare. 529–543 (MDPI).
+16. Reidy, P. T. & Rasmussen, B. B. Role of ingested amino acids and protein in the promotion of
+resistance exercise–induced muscle protein anabolism. The Journal of nutrition 146, 155–183
+(2016).
+17. Montiel-Rojas, D. et al. Dietary fibre may mitigate sarcopenia risk: findings from the NU-AGE cohort
+of older European adults. Nutrients 12, 1075 (2020).
+18. Kim, J., Lee, Y., Kye, S., Chung, Y.-S. & Kim, K.-M. Association of vegetables and fruits consumption
+with sarcopenia in older adults: the Fourth Korea National Health and Nutrition Examination Survey.
+
+Page 21/23
+Age and ageing 44, 96–102 (2015).
+19. Koyanagi, A. et al. Fruit and vegetable consumption and sarcopenia among older adults in low-and
+middle-income countries. Nutrients 12, 706 (2020).
+20. Moodi, M. et al. Birjand longitudinal aging study (BLAS): the objectives, study protocol and design
+(wave I: baseline data gathering). Journal of Diabetes & Metabolic Disorders 19, 551–559 (2020).
+21. Amirkalali, B. et al. Evaluation of the Mini Nutritional Assessment in the elderly, Tehran, Iran. Public
+Health Nutr 13, 1373–1379 (2010). https://doi.org:10.1017/s1368980010000303
+22. Stel, V. S. et al. Comparison of the LASA Physical Activity Questionnaire with a 7-day diary and
+pedometer. Journal of clinical epidemiology 57, 252–258 (2004).
+23. Dadfar, M., Kalibatseva, Z. & Lester, D. Reliability and validity of the Farsi version of the Patient
+Health Questionnaire-9 (PHQ-9) with Iranian psychiatric outpatients. Trends in psychiatry and
+psychotherapy 40, 144–151 (2018).
+24. Ardestani, M. S., Ashtiani, R. D., Rezaei, Z., Vasegh, S. & Gudarzi, S. S. Validation of Persian version of
+PHQ-9 for diagnosis of major depressive episode in psychiatric wards in IRAN. Int J Appl Behav Sci
+5, 1–8 (2019).
+25. Kamijo, Y., Kanda, E., Ishibashi, Y. & Yoshida, M. Sarcopenia and frailty in PD: impact on mortality,
+malnutrition, and inflammation. Peritoneal Dialysis International 38, 447–454 (2018).
+26. Su, Y., Hirayama, K., Han, T.-f., Izutsu, M. & Yuki, M. Sarcopenia prevalence and risk factors among
+Japanese community dwelling older adults living in a snow-covered city according to EWGSOP2.
+Journal of clinical medicine 8, 291 (2019).
+27. Fukuoka, Y. et al. Importance of physical evaluation using skeletal muscle mass index and body fat
+percentage to prevent sarcopenia in elderly Japanese diabetes patients. Journal of diabetes
+investigation 10, 322–330 (2019).
+28. Chen, F. et al. Risk factors for sarcopenia in the elderly with type 2 diabetes mellitus and the effect of
+metformin. Journal of Diabetes Research 2020 (2020).
+29. Giordano, A. et al. Obese adipocytes show ultrastructural features of stressed cells and die of
+pyroptosis. Journal of lipid research 54, 2423–2436 (2013).
+30. Hamrick, M. W. Role of the cytokine-like hormone leptin in muscle-bone crosstalk with aging.
+Journal of bone metabolism 24, 1–8 (2017).
+31. Wearing, J., Konings, P., de Bie, R. A., Stokes, M. & De Bruin, E. D. Prevalence of probable sarcopenia
+in community-dwelling older Swiss people–a cross-sectional study. BMC geriatrics 20, 1–8 (2020).
+32. Swan, L., Warters, A. & O’Sullivan, M. Socioeconomic inequality and risk of sarcopenia in communitydwelling older adults. Clinical Interventions in Aging, 1119–1129 (2021).
+33. Dodds, R., Murray, J., Robinson, S. & Sayer, A. The identification of probable sarcopenia in early old
+age based on the SARC-F tool and clinical suspicion: findings from the 1946 British birth cohort.
+European Geriatric Medicine 11, 433–441 (2020).
+
+Page 22/23
+34. Yang, L. J. et al. Nutrition, Physical Exercise, and the Prevalence of Sarcopenia in Elderly Residents
+in Nursing Homes in China. Med Sci Monit 25, 4390–4399 (2019).
+https://doi.org:10.12659/msm.914031
+35. Tak, Y. J. et al. Association of handgrip strength with dietary intake in the Korean population:
+findings based on the seventh Korea National Health and Nutrition Examination Survey (KNHANES
+VII-1), 2016. Nutrients 10, 1180 (2018).
+36. Esmaeily, Z. et al. Association between Healthy Eating Index-2015 scores and probable sarcopenia
+in community-dwelling Iranian older adults: a cross-sectional study. J Nutr Sci 10, e20 (2021).
+https://doi.org:10.1017/jns.2021.12
+37. Ni Lochlainn, M., Bowyer, R. C. E., Welch, A. A., Whelan, K. & Steves, C. J. Higher dietary protein intake
+is associated with sarcopenia in older British twins. Age and Ageing 52 (2023).
+https://doi.org:10.1093/ageing/afad018
+38. Alemán-Mateo, H. et al. Nutrient-rich dairy proteins improve appendicular skeletal muscle mass and
+physical performance, and attenuate the loss of muscle strength in older men and women subjects:
+a single-blind randomized clinical trial. Clinical interventions in aging, 1517–1525 (2014).
+39. Campbell, W. W., Crim, M. C., Young, V. R., Joseph, L. J. & Evans, W. J. Effects of resistance training
+and dietary protein intake on protein metabolism in older adults. American Journal of PhysiologyEndocrinology and Metabolism 268, E1143-E1153 (1995).
+40. Zhu, K. et al. Two-year whey protein supplementation did not enhance muscle mass and physical
+function in well-nourished healthy older postmenopausal women. The Journal of nutrition 145,
+2520–2526 (2015).
+41. Cuesta-Triana, F., Verdejo-Bravo, C., Fernández-Pérez, C. & Martín-Sánchez, F. J. Effect of Milk and
+Other Dairy Products on the Risk of Frailty, Sarcopenia, and Cognitive Performance Decline in the
+Elderly: A Systematic Review. Adv Nutr 10, S105-s119 (2019).
+https://doi.org:10.1093/advances/nmy105
+42. Kim, J., Lee, Y., Kye, S., Chung, Y. S. & Kim, K. M. Association of vegetables and fruits consumption
+with sarcopenia in older adults: the Fourth Korea National Health and Nutrition Examination Survey.
+Age Ageing 44, 96–102 (2015). https://doi.org:10.1093/ageing/afu028
+43. Oh, S. E. & Park, Y. J. Associations of fiber intake and acid-base load in diet with risk of sarcopenia in
+Korean postmenopausal women: Based on the Korea National Health and Nutrition Examination
+Survey (2008 ~ 2011). Journal of the Korean Society of Food Science and Nutrition 48, 352–361
+(2019).
+44. Kim, J.-S., Wilson, J. M. & Lee, S.-R. Dietary implications on mechanisms of sarcopenia: roles of
+protein, amino acids and antioxidants. The Journal of nutritional biochemistry 21, 1–13 (2010).
+45. Kim, S. A., Ha, J., Lim, B., Kim, J. M. & Shin, S. The Association between Major Dietary Pattern and
+Low Muscle Mass in Korean Middle-Aged and Elderly Populations: Based on the Korea National
+Health and Nutrition Examination Survey. Nutrients 12 (2020). https://doi.org:10.3390/nu12113543
+
+Page 23/23
+46. Davis, J. A. et al. The role of diet quality and dietary patterns in predicting muscle mass and function
+in men over a 15-year period. Osteoporos Int 32, 2193–2203 (2021).
+https://doi.org:10.1007/s00198-021-06012-3
+47. Lim, H. S. Association of Dietary Variety Status and Sarcopenia in Korean Elderly. J Bone Metab 27,
+143–149 (2020). https://doi.org:10.11005/jbm.2020.27.2.143

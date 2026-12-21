@@ -1,0 +1,902 @@
+RESEARCH
+Open Access
+Nutrition assessment and geriatric
+associated conditions among free living
+elderly people in Birjand, East of Iran: a
+cross-sectional study
+Fatemeh Hoseinzadeh-Chahkandak1†, Mehran Rahimlou2†, Fatemeh Salmani3,4, Elham Ansarifar1, Mitra Moodi1,
+Farshad Sharifi5 and Tayebeh Zeinali1*
+Abstract
+Background: Few data are available on the nutritional status of Iranian geriatric population. The present study
+aimed to determine the nutritional status of older adults’ population in Birjand, East of Iran.
+Methods: The community-based cohort study was performed on older adults population (60 years and older)
+living in urban and rural areas of Birjand. The mini nutritional assessment (MNA) questionnaire was used to assess
+nutritional status. Anthropometric and biochemical evaluation were also performed for all of the participants.
+Results: A total of 1417 geriatric person were enrolled in this study, which, most of them were female (51.9 %).
+According to MNA tool, most of the participants (73.3 %) had normal nutrition (MNA score ≥24). Malnourished
+(MNA score < 17) and at high risk of malnutrition (MNA score: 17- 23.5) were constituted 0.9 % and 25.8 % of the
+participants, respectively. Marital status, occupation, period of education and family member were associated with
+nutritional status. Multiple logistic regression showed that with increase of body mass index (BMI) (OR = 0.96),
+education years (OR = 0.95), hemoglobin (OR = 0.86) and lymphocyte (OR = 0.98), the odds of malnutrition
+decreased, but with increase of age the odds (1.03) of malnutrition is also elevated.
+Conclusions: MNA could successfully forecast the risk of malnutrition and malnourished people. Sociodemographic
+factors are associated with the nutritional status.
+Keywords: Nutrition assessment, Aged, Malnutrition, Nutritional status, Association
+Background
+Due to the development of health services and rising life
+expectancy, the mean age of the population in different
+countries has increased [1, 2]. In some countries, such as
+Japan, a large part of the country’s population is older
+adults [3]. According to the national organizations
+reports, by 2025 in developing countries, the population
+of the older adults will reach more than 840 million [4].
+In the latest national assessment of the Iranian population, 14.7 % of the Iranian population is older adults and
+according to statistical forecasts, by 2050, more than
+23 % of the Iranian population (equivalent to 26 million
+people) will expected to be older adults [5, 6].
+One of the most important issues of the older adults,
+especially in poor and low-income countries, is malnutrition [7]. The results of studies have shown that depending on the health status of the older adults and
+© The Author(s). 2021 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License,
+which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give
+appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if
+changes were made. The images or other third party material in this article are included in the article's Creative Commons
+licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons
+licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain
+permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.
+The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the
+data made available in this article, unless otherwise stated in a credit line to the data.
+* Correspondence: ta.zeinaly@gmail.com
+1Social Determinants of Health Research Center, Department of Public
+health, School of Health, Birjand University of Medical sciences, Birjand, Iran
+Full list of author information is available at the end of the article
+Hoseinzadeh-Chahkandak et al. BMC Geriatrics (2021) 21:612 
+https://doi.org/10.1186/s12877-021-02518-x
+
+their mobility, the prevalence of malnutrition is between
+15 % and 85 % [6]. Malnutrition observed in the older
+adults is generally protein energy malnutrition and can
+cause other side effects such as anemia, weakened
+muscle activity, reduced bone density, impaired immune
+function, poor wound healing and depression [8].
+Aging causes significant changes in various organs of
+the body, especially the gastrointestinal tract. These
+changes include decreased salivation, difficulty swallowing, gastrointestinal upset, and constipation that affect
+food intake. On the other hand, some social factors such
+as loneliness, dementia and depression also reduce food
+intake [9].
+Various tools have been designed and evaluated for
+malnutrition screening in adults over the years. Mini nutritional assessment (MNA) is one of detailed and valid
+methods developed for assessing and evaluating the nutritional condition of older adults that is used in the
+many of studies [10–13]. The tool assesses a variety of
+items, including anthropometric, nutritional, and health
+status, and gives each person an overall score. Based on
+the overall score, individuals are classified from a range
+of ‘well nourished’ (scores higher than 24) to ‘at risk for
+undernutrition’ (scores from 17 to 23.5) and ‘undernourished’ (scores lower than 17) [14].
+Considering the importance of assessing the extent of
+malnutrition among the older adults and considering
+that in the southern and eastern regions of Iran for reasons such as low income, drought and social factors, the
+nutritional conditions of the older adults are unsuitable,
+the present study designed to assess the severity of malnutrition in the older adults population in Birjand with
+MNA tool.
+Methods
+Study design and population
+The information required for this study was recorded
+among the participants in the Birjand cohort study,
+which was a community based prospective cohort study
+with at least 10 years follow up of participants. Details of
+the method of this cohort have already been published
+[1]. In summary, this community-based cohort study
+was performed on an older adults population (60 years
+and older) living in urban and rural areas of Birjand, a
+city in eastern Iran.
+Multistage stratified cluster sampling was used for
+participant’s selection. For participant’s selection, using
+postal codes, seventy clusters were identified and 20 elderlies from each cluster were randomly selected. Older
+adults living in rural areas were also randomly selected
+from ten rural health centers. All older adults aged 60
+years and above residents of Birjand were included in
+the study. The study excluded those who had completely
+bedridden, serious cognitive diseases like Alzheimer’s or
+Parkinson’s, or who had a very low standard of living
+(less than 6 months). Figure 1 shows the flow diagram of
+participant selection.
+Sociodemographic assessment
+To obtain sociodemographic information, detailed questionnaires were used (e.g., sex, date of birth, phone numbers, years of academic learning, and job). The required
+information concerning the diagnosis of previous illness
+was obtained from self-reported or informant-reported
+clinicians.
+Nutritional questionnaire
+The MNA questionnaire was used to assess nutritional
+status, which contained 18 questions in four general
+areas
+included:
+1-Anthropometric
+measurements
+(weight, height, and weight loss); 2- Global assessment
+(six questions related to lifestyle, medication, and mobility); 3- Dietary questionnaire (eight questions, related to
+number of meals, food and fluid intake, and autonomy
+of feeding); 4- Subjective assessment (self-perception of
+health and nutrition).
+Finally, based on the scores obtained, people are classified into three subgroups in terms of nutritional status,
+including
+participants
+with
+good
+nutritional
+status
+scored higher than 24, those at risk of malnutrition
+(score from 17 to 23.5) and the older adults with malnutrition with a score < 17 [15].
+Anthropometric measurements
+Anthropometric measurements included: weight, height
+and body mass index (BMI). Participants’ weight and
+height were evaluated with seca measurement device
+(GmbH, Germany). BMI, often known as Quetelet’s
+index, was computed as weight (kg) divided by height
+squared (m2). The BMI was also categorised using
+World Health Organization (WHO) guidelines.
+Laboratory sampling and examination
+Blood samples were obtained from all subjects after 12 h
+of fasting in order to evaluate blood variables. Blood
+samples were immediately transferred to the central laboratory of Birjand University of Medical Sciences. Clot
+blood samples were centrifuged in a 6000 SM centrifuge
+and the serum was extracted. The serum was separated
+into two micro-tubes, one for log-term bio-banking and
+the other for further biochemistry tests. Cell blood count
+(CBC) was analyzed by automated haematology analyzer.
+Serum concentration of total cholesterol was also measured by Enzymatic (CHOD-PAP) colorimetric method.
+Serum concentration of fasting blood sugar (FBS) was
+also evaluated by the enzymatic colorimetric method
+(Pars Azmoon, Tehran, Iran).
+Hoseinzadeh-Chahkandak et al. BMC Geriatrics (2021) 21:612 
+Page 2 of 8
+
+Statistical analysis
+SPSS 20 was used to analyze the data (SPSS for Windows, SPSS Inc., Chicago, IL, USA). All values are reported as mean ± standard deviation (SD) for continuous
+variables or frequency (%) for categorical variables. The
+frequency of baseline variables including age-groups,
+body mass index (BMI) and MNA score were evaluated
+using Person’s Chi-square or Fisher`s exact test among
+participants. We also used the One-Way ANOVA to
+compare MNA score between well-nourished, at risk of
+malnutrition, and malnourished participants. The simple
+and multiple logistic regression analysis were used to estimate the relationship between some demographic,
+blood parameters factors and nutritional status. P-values
+less
+than
+0.05
+were
+considered
+to
+be
+statistically
+significant.
+Results
+A total of 1417 geriatric persons (age > 60) were participated in present study. The age of participants was
+69.73 ± 7.56 (mean ± SD). Most of the participated geriatrics were females (51.9 %). According to MNA evaluation, most of the participants (1039 −73.3 %) had
+normal
+nutrition
+(MNA
+score ≥24).
+Malnourished
+(MNA score < 17) and at high risk of malnutrition
+(MNA score: 17- 23.5) were constituted 0.9 % (13) and
+25.8 % (365) of the participants, respectively. Since, the
+frequency of malnourished people was low; they were
+Fig. 1 Flow diagram of participants selection
+Hoseinzadeh-Chahkandak et al. BMC Geriatrics (2021) 21:612 
+Page 3 of 8
+
+mixed with at risk of malnutrition to evaluate the effect
+of socio-demographic and other variables on the status
+of nutrition. The mean of MNA score was 24.56 ± 2.30
+with a range of eight to 30. Table 1 presents the demographic status of the geriatrics according to the nutritional
+status.
+According
+to
+sex,
+males
+were
+less
+malnourished (malnourished and at high risk of malnutrition) than females (p < 0.001). Marital status of normal
+and malnourished people was also different (p < 0.05).
+Nutritional status and occupation (p < 0.001) were significantly associated. Moreover, period of education and
+family member were lower in malnourished and at risk
+people (p < 0.05).
+The average consumption of meat, chicken, egg and
+legumes were significantly higher in normal nourished
+people (p < 0.05), but fish usage was the same in normal
+and malnourished people (p > 0.05) (Table 2). Among
+the dairy, the average consumption of cheese and yogurt
+were significantly higher in normal nourished people
+(p < 0.0001). Vegetables consumers were higher in normal nourished people (p < 0.0001).
+The blood parameters, including red blood cell count
+(RBC), hemoglobin [1], hematocrit (HCT), mean corpuscular volume (MCV), mean corpuscular hemoglobin
+(MCH), mean corpuscular hemoglobin concentration
+(MCHC), and platelet, had significant difference (p <
+0.05) according to the nutritional status as all of them
+except platelet was higher in the normal people (Table 3).
+Despite the similarity of white blood cell count (WBC)
+in two groups, neutrophil and lymphocyte were different
+(p < 0.05). The average of cholesterol and FBS was similar in both groups of normal and malnourished people
+(p > 0.05) (Table 3). According to Table 3, the history of
+previously diagnosed disease, including diabetes mellitus
+(DM), hypertension (HTN), gout (GOT), and hyperlipidemia (HLP) were significantly associated with status of
+nutrition, but non-alcoholic fatty liver (NFL) showed no
+association with nutritional status. Some factors, such as
+age, sex, education year, family member, RBC, HB, HCT,
+neutrophil, lymphocyte and BMI were entered into the
+logistic regression model to determine the best predicting model for malnutrition with forward method.
+According to Table 4 in simple logistic regression, age
+(OR = 1.04; CI = 1.023–1.055), sex, BMI, education year,
+HB and lymphocyte were significantly associated with
+the odds of malnutrition (p < 0.05). Multiple logistic regression with simultaneous evaluation of all predictors
+determined that with increase of age the odds ratio of
+malnutrition is also elevated (OR = 1.03). Females are
+more likely to develop malnutrition (OR = 1.72). With
+increase of BMI (OR = 0.96), education years (OR =
+0.95), HB (OR = 0.86) and lymphocyte (OR = 0.98), the
+odds of malnutrition was decreased.
+Discussion
+The older adults defines as people aged ≥60 years old by
+the United Nations, and the category also applies to
+Iranian population [16]. In order to decrease the risk of
+malnutrition in the older adults, documented data on
+their nutritional status requires [17]. The MNA had
+Table 1 Demographic profiles of the geriatrics according to the nutritional status
+Variable
+Normal (n = 1039)
+Malnourished and at high risk (n = 378)
+P value
+Sex
+female
+494
+241
+0.001
+male
+545
+137
+Marital status
+married
+868
+285
+0.009
+single
+16
+5
+widow
+155
+88
+Occupation
+retired
+428
+98
+0.001
+employee
+5
+1
+farmer
+31
+9
+free
+107
+25
+housewives
+420
+222
+unemployed
+46
+23
+other
+2
+0
+Mean ± SE
+Education period
+4.83 ± 0.16
+2.96 ± 0.22
+0.0001
+Number of children
+5.01 ± 0.063
+5.23 ± 0.10
+0.078
+Number of family member
+2.62 ± 0.037
+2.43 ± 0.06
+0.008
+Hoseinzadeh-Chahkandak et al. BMC Geriatrics (2021) 21:612 
+Page 4 of 8
+
+been validated for the prognosis of the nutrition situation in older adult’s studies in different population from
+community level to hospitalized patients [11, 18–23].
+Most of the participants of the current study had normal nutrition. Abdollahzade et al. (2018) investigated the
+status of nutrition in older adults referred to Shiraz Jahanidegan Council and observed that most of the participants (86.1 %) were categorized as older adults with
+normal nutritional status, 12.8 % and 1/1 % of them were
+at risk of malnutrition, and malnourished, respectively
+[24], which agreed to the present study. Prevalence of
+malnutrition in the Iranian older adults reported in various studies [6, 12, 25–28] from 0 % in Tabriz [29] to
+12 % in Khorasan-Razavi provinces [30]. According to a
+meta-analysis in Iranian elderly, the overall prevalence of
+malnutrition was estimated as 12.2 %. It was 21.6 % and
+9.2 % in the older adults residents of nursing homes and
+those living in home, respectively [6]. Other countries
+reported similar values of malnutrition as 2 % in Taiwan
+[31], 3.3 % in Spanish older adults [32], 14 % in South
+Table 2 Mean of consumption of different food groups in older adults population (meals/week)
+Type of
+food
+Mean ± SD
+P
+value
+Normal (n = 1039)
+Malnourished and at high risk (n = 378)
+Meat
+1.81 ± 1.13
+1.62 ± 1.14
+0.005
+Chicken
+2.16 ± 1.06
+1.94 ± 1.19
+0.001
+Fish
+0.28 ± 0.54
+0.25 ± 0.52
+0.316
+Egg
+2.47 ± 1.65
+2.15 ± 1.70
+0.001
+Legumes
+1.03 ± 0.64
+0.83 ± 0.71
+0.000
+Milk
+2.92 ± 2.53
+2.65 ± 2.48
+0.07
+Cheese
+4.84 ± 2.18
+3.71 ± 2.32
+0.000
+Yogurt
+3.74 ± 2.24
+2.78 ± 2.24
+0.000
+Fruit
+3.58 ± 1.97
+3.34 ± 2.53
+0.061
+Vegetables
+3.14 ± 2.32
+2.30 ± 2.34
+0.000
+Table 3 Blood parameters (Mean ± SE) and history of diseases (frequency) of older adults
+Mean ± SE
+Normal (n = 1039)
+Malnourished and at high risk (n = 378)
+WBC (E3/µL)
+6.23 ± 0.05
+6.39 ± 0.09
+0.095
+RBC (E6/µL)
+4.89 ± 0.01
+4.77 ± 0.03
+0.0001
+Hemoglobin (g/dl)
+14.36 ± 0.05
+13.75 ± 0.09
+0.0001
+HCT (%)
+42.02 ± 0.12
+40.56 ± 0.23
+0.0001
+MCV (fL)
+86.10 ± 0.16
+85.30 ± 0.30
+0.014
+MCH (pg)
+29.42 ± 0.07
+29.07 ± 0.20
+0.039
+MCHC (%)
+34.16 ± 0.05
+33.89 ± 0.08
+0.005
+Platelet (E3/µL)
+225.35 ± 2.05
+237.03 ± 4.07
+0.005
+Neutrophil (%)
+52.75 ± 0.30
+54.08 ± 0.53
+0.025
+Lymphocyte (%)
+37.72 ± 0.28
+36.53 ± 0.50
+0.035
+Monocyte (%)
+6.62 ± 0.08
+6.42 ± 0.14
+0.236
+Eosinophil (%)
+2.97 ± 0.05
+2.90 ± 0.07
+0.507
+Cholesterol (mg/dl)
+198.12 ± 1.32
+194.87 ± 2.10
+0.199
+FBS (mg/dl)
+109.27 ± 1.05
+113.14 ± 2.30
+0.082
+n(%)
+DM
+238(22.9 %)
+113(29.9 %)
+0.007
+HTN
+417(40.1 %)
+189 (50 %)
+0.001
+GOT
+6 (0.6 %)
+9(2.4 %)
+0.003
+HLP
+308(29.7 %)
+149(39.6 %)
+< 0.001
+NFL
+107(10.3 %)
+50(13.3 %)
+0.20
+Hoseinzadeh-Chahkandak et al. BMC Geriatrics (2021) 21:612 
+Page 5 of 8
+
+India [33]. About 27.2 % of community-dwelling older
+male were at risk of malnutrition and malnourished by
+MNA in Turkey [34]. It was reported as 29.7 % for female in Turkey [35] which was similar to the current
+study. In a Malaysian study, 55.2 % of the hospitalized
+older adults were malnourished [36], which was higher
+than the current study that may be related to performing
+the current study at the community level not the hospital. According to a case-control study in the older
+adults diabetic patients, 6.5 % of participants (12 % of
+diabetic and 1 % of non-diabetic patients) were malnourished, 48.5 % (56.6 % of diabetic and 40.5 % of nondiabetic patients) and 45 % (31.5 % of diabetic and 58.5 %
+of non-diabetic patients) of them were at risk of malnutrition and normal, respectively [37]. The changes in
+aging process including decreases taste, smell and physical activity, problems of dental health are among the
+main promoters of malnutrition [38]. Aging by changing
+in gastrointestinal system, including decrease of gastric
+acid secretion, limited absorption of macro and micronutrients could leads to malnutrition [18, 39].
+The results of the current study showed that females
+are more malnourished than men. It was also observed
+in different studies [12, 13, 27, 30, 34, 35, 37, 40–42]. It
+showed that women had a higher rate of risk of malnutrition. Marital status had a significant effect on the nutrition of older adults. This finding was supported by
+other studies that showed better eating habits and appetite in married group than single (single or widowed)
+ones [27, 30, 43]. There was also a significant association
+between malnutrition and occupation in the present
+study. Abdollahzade et al. (2018) didn’t find any significant relationship between age, gender, marital status,
+former occupation, and malnutrition [24]. Some studies
+showed that unemployed older adults were more malnourished than employed ones [12, 30, 41, 44]. It may be
+related to activity of older adults in the community and
+having social support and also the better status of income of employed older adults.
+Furthermore, geriatric people with lower education
+years were more malnourished than higher periods of
+education. Kucukerdonmez et al. (2017) investigated the
+nutritional status of older adults according to their living
+situation and observed that higher education increased
+MNA score. Other studies of prevalence of malnutrition
+in older adults showed that a significant association
+existed between the educational period of older adults
+and malnutrition [12, 24, 26, 27, 30, 41, 44]. It may be
+related to higher knowledge of the educated people regarding healthy lifestyle and searching for good nutrition. The findings of the present study showed that
+geriatric people who live with the family had normal nutrition. Rate of malnutrition was higher in the older
+adults participants that lived alone in Turkey [13] and
+Iran [12, 25, 30]. Loneliness can be lead to less appetite
+and decrease of food consumption. Socially active people
+had a higher rate of consuming food [45]. Eating food
+with someone accompany increased the feel of healthiness [46]. This finding was observed in other studies as
+well that geriatric people who lived with their family had
+normal nutrition [47].
+Results of the present study showed that the average
+of consumption of proteins, milk and dairy products and
+vegetables were higher in older adults with normal nutrition status. A higher rate of fiber’s use significantly reduced the risk of frailty in older adults and protein
+intakes were not related with the risk of frailty [48].
+Moreover, higher intakes of milk drinks reduced the risk
+of frailty in Chinese older adults, but this association
+was disappeared for vegetables, fruits, meat and fish
+products dietary patterns [49]. Elderly’s malnutrition
+could be avoided by increasing the consumptions of
+foods enriched in carotenoids and vitamins like vegetable foods [50].
+The blood parameters, such as RBC, HB, HCT, MCV,
+MCH, MCHC, and lymphocyte were lower in malnourished older adults, but platelet and neutrophil were
+higher. It was proposed that HB and lymphocyte are
+suitable
+indicator
+of
+malnutrition
+[51–53].
+Agecorrelated immune dysregulation like reduced lymphocyte proliferation was related to malnutrition [54]. Other
+studies revealed a significant correlation between MNA
+Table 4 Simple and multiple logistic regression models for malnourished older adults population
+Simple Logistic regression
+Multiple Logistic regression
+Predictors
+beta
+SE
+OR
+CI95 %
+beta
+SE
+OR
+CI95 %
+0.025
+0.975
+0.025
+0.975
+Age (years)
+0.038
+0.008
+1.04
+1.023
+1.055
+0.030
+0.01
+1.03
+1.014
+1.048
+BMI (kg/m2)
+-0.034
+0.012
+0.967
+0.944
+0.990
+-0.036
+0.013
+0.96
+0.940
+0.989
+Education period
+-0.083
+0.014
+0.921
+0.896
+0.946
+-0.050
+0.015
+0.95
+0.924
+0.979
+Sex
+0.663
+0.124
+1.941
+1.523
+2.473
+0.54
+0.153
+1.72
+1.271
+2.316
+HB (%)
+-0.240
+0.040
+0.787
+0.728
+0.850
+-0.154
+0.043
+0.86
+0.788
+0.934
+Lymphocyte
+-0.014
+0.007
+0.986
+0.974
+0.999
+-0.015
+0.007
+0.98
+0.972
+0.998
+Hoseinzadeh-Chahkandak et al. BMC Geriatrics (2021) 21:612 
+Page 6 of 8
+
+and lymphocyte count [53, 55]. It was observed that
+none of biochemical marker could propose a suitable
+screening test for nutrition [56]. Diabetes, hypertension
+and cardiovascular disease were among the prevalent
+chronic diseases of malnourished older adults in Bakhtiari et al. [12] while in the current study, diabetes and
+hypertension were seen frequently in malnourished older
+adults. Lower food intakes and metabolic disorders of
+geriatric people had negative effects on the health status
+of them and lead to progress of diseases [12]. Age and
+educational period had association with poor nutrition
+[12] like the current study. Kucukerdonmez et al. (2017)
+reported age, gender, education period and BMI as the
+predictors of MNA scores [13] which was according to
+current study.
+Strength and limitation
+The first strength of this study is the community based
+study on the large sample of representativeness. This
+helps to clarify the nutrition status of older adults accompanying with their laboratory assessment. We can
+mention the data of this study as a baseline for programming the interventional nutritional studies as the second
+strength point of the study. The most important limitation of the study is the absence of frail and bedridden
+older adults. Moreover, the details of food intakes were
+not assumed.
+Conclusions
+According to present study, older adults in SouthKhorasan province had a good nutritional status; however there were some malnourished people that need to
+provide nutritional support. Females, single, illiterate,
+unemployed, and older adults who lived alone were
+more malnourished. Increase of age elevates the odds of
+malnutrition. Females are more likely to develop malnutrition. Elevation of BMI, education years, HB and
+lymphocyte decreased the odds of malnutrition. MNA
+could forecast the risk of malnutrition and malnourished
+people and suggested to be employed as a monitoring
+questionnaire for nutrition of the older adults.
+Abbreviations
+MNA: mini nutritional assessment; BMI: body mass index; HB: hemoglobin;
+WHO: World Health Organization; CBC: Cell blood count; FBS: fasting blood
+sugar; SD: standard deviation; RBC: red blood cell count; HCT: hematocrit;
+MCV: mean corpuscular volume; MCH: mean corpuscular hemoglobin;
+MCHC: mean corpuscular hemoglobin concentration; WBC: white blood cell
+count; DM: diabetes mellitus; HTN: hypertension; GOT: gout;
+HLP: hyperlipidemia; NFL: non-alcoholic fatty liver
+Acknowledgements
+The authors thanks Birjand University of Medical Sciences and Endocrinology
+and Metabolism Research Institute of Tehran University of Medical Sciences
+for support of this study.
+Authors’ contributions
+FH, MM and FSh: design of study and acquisition of data; MR, TZ and EA:
+drafting the manuscript. FS: data analysis; All authors assisted in revising the
+text and approved the final manuscript.
+Funding
+Not applicable.
+Availability of data and materials
+The datasets used and analyzed in this study are available from the
+corresponding author on reasonable request.
+Declarations
+Ethics approval and consent to participate
+This study was conducted according to the guidelines established in the
+Declaration of Helsinki and approved by the Institutional Review Board of
+Birjand University of Medical Sciences (Ethical Code: IR.BUMS.Rec.1397.282)
+and Endocrinology and Metabolism Research Institute of Tehran University
+of Medical Sciences (Ethical Code: IR.TUMS.EMRI.REC.1396.00158). Informed
+consent was obtained from the participants of study.
+Consent for publication
+Not applicable.
+Competing interest
+None of the authors has a conflict of interest to declare.
+Author details
+1Social Determinants of Health Research Center, Department of Public
+health, School of Health, Birjand University of Medical sciences, Birjand, Iran.
+2Department of Nutrition, School of Medicine, Zanjan University of Medical
+sciences, Zanjan, Iran. 3Social Determinants of Health Research Center,
+Department of Epidemiology and Biostatistics, School of Health, Birjand
+University of Medical Sciences, Birjand, Iran. 4Cardiovascular Diseases
+Research Center, Birjand University of Medical Sciences, Birjand, Iran. 5Elderly
+Health Research Center, Endocrinology and Metabolism Population Sciences
+Institute, Tehran University of Medical Sciences, Tehran, Iran.
+Received: 15 June 2021 Accepted: 4 October 2021
+References
+1.
+Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri MR, et al.
+Birjand longitudinal aging study (BLAS): the objectives, study protocol and
+design (wave I: baseline data gathering). Journal of Diabetes & Metabolic
+Disorders. 2020;19(1):551–9.
+2.
+Motih Haghshenas N. Sociological aspects of aging populations and active
+aging challenges in Iran. Journal of Sociological Studies of Iran. 2011;1:133–
+47.
+3.
+Kariya N, Sakon N, Komano J, Tomono K, Iso H. Current prevention and
+control of health care-associated infections in long-term care facilities for
+the elderly in Japan. Journal of infection and chemotherapy. 2018;24(5):347–
+52.
+4.
+Noroozian M. The elderly population in iran: an ever growing concern in
+the health system. Iranian journal of psychiatry and behavioral sciences.
+2012;6(2):1.
+5.
+Nabavi SH, Aslani T, Ghorbani S, Mortazavi SH, Taherpour M, Sajadi S. The
+prevalence of malnutrition and its related factors among the elderly of
+Bojnourd, 2014. Journal of Kermanshah University of Medical Sciences. 2015;
+19(1).
+6.
+Gorji HA, Alikhani M, Mohseni M, Moradi-Joo M, Ziaiifar H, Moosavi A. The
+prevalence of malnutrition in Iranian elderly: a review article. Iranian J Public
+Health. 2017;46(12):1603–10.
+7.
+Donini LM, Scardella P, Piombo L, Neri B, Asprino R, Proietti A, et al.
+Malnutrition in elderly: social and economic determinants. The journal of
+nutrition, health & aging. 2013;17(1):9–15.
+8.
+Win AZ, Ceresa C, Arnold K, Allison T. High prevalence of malnutrition
+among elderly veterans in home based primary care. The journal of
+nutrition, health & aging. 2017;21(6):610–3.
+Hoseinzadeh-Chahkandak et al. BMC Geriatrics (2021) 21:612 
+Page 7 of 8
+
+9.
+Krok-Schoen J, Price AA, Luo M, Kelly O, Taylor CA. Low dietary protein
+intakes and associated dietary patterns and functional limitations in an
+aging population: a NHANES analysis. The journal of nutrition, health &
+aging. 2019;23(4):338–47.
+10.
+Guigoz Y, Vellas B, Garry PJ. Assessing the nutritional status of the elderly:
+The Mini Nutritional Assessment as part of the geriatric evaluation. Nutrition
+reviews. 1996;54(1):S59.
+11.
+Guigoz Y. The mini - nutritional assessment (mna®) review of the literature –
+what does it tell us? The Journal of Nutrition, Health & Aging. 2006;10(6).
+12.
+Bakhtiari A, Pourali M, Omidvar S. Nutrition assessment and geriatric
+associated conditions among community dwelling Iranian elderly people.
+BMC Geriatrics. 2020;20:278
+13.
+Kucukerdonmez O, Navruz varli S, Koksal E. Comparison of nutritional status
+in the elderly according to living situations. J Nutr Health Agin. 2017;21(1).
+14.
+Amirkalali B, Sharifi F, Fakhrzadeh H, Mirarefin M, Ghaderpanahi M, Larijani B.
+Evaluation of the mini nutritional assessment in the elderly, Tehran, Iran.
+Public health nutrition. 2010;13(9):1373–9.
+15.
+Guigoz Y, Vellas B, Garry P. Mini nutritional assessment: a practical
+assessment tool for grading the nutritional state of elderly patients. The
+mini nutritional assessment: MNA Nutrition in the elderly. 1997:15–60.
+16.
+United Nations. Department of Economic and Social Affairs, Population
+Division. World population ageing 2015 [updated November 22, 2015; cited
+2015]. Available from: https://www.un.org/en/development/desa/popula
+tion/publications/pdf/ageing/WPA2015_Report.pdf.
+17.
+Chen ST, Ngoh HJ, Harith S. Prevalence of malnutrition among
+institutionalized elderly people in Northern Peninsular Malaysia: gender,
+ethnicity and age-specific. Sains Malaysiana. 2012;41(1):141–8.
+18.
+Abd Aziz NAS, Teng NIMF, Abdul Hamid MR, Ismail NH. Assessing the
+nutritional status of hospitalized elderly. Clin Interv Aging. 2017 12:1615–25.
+19.
+DiMaria-Ghalili RA. Integrating nutrition in the comprehensive geriatric
+assessment. Nutr Clin Pract. 2014;29(4):420–7.
+20.
+Cereda E. Mini nutritional assessment. Curr Opin Clin Nutr Metab Care. 2012;
+15(1):29–41.
+21.
+Field LB, Hand RK. Differentiating malnutrition screening and assessment: a
+nutrition care process perspective. J Acad Nutr Diet. 2015;115(5):824–8.
+22.
+Marshall S, Young A, Bauer J, Isenring E. Malnutrition in geriatric
+rehabilitation: prevalence, patient outcomes, and criterion validity of the
+scored patient-generated subjective global assessment and the mini
+nutritional assessment. J Acad Nutr Diet. 2016;116(5).
+23.
+Harris D, Haboubi N. Malnutrition screening in the elderly population.
+Journal of the royal society of medicine 2005;98:411–4.
+24.
+Abdollahzade SM, Eftekhari MH, Almasi-Hashiani A. The Prevalence of
+Malnutrition in Elderly Members of Jahandidegan Council, Shiraz, Iran. Int J
+Nutr Sci 2018;3(2):86–91.
+25.
+Lashkarboloki F,,, Aryaei M, ,, Djazayery S, al. e. Association of demographic,
+socio-economic features and some health problems with nutritional status
+in elderly. Iranian J Nutr Sci Food Technol 2015;9:27–34.
+26.
+Eshaghi SR, Babak A, Manzori L, al. e. The nutritional status of the elderly
+and their associated factors in Isfahan. Iranian J Ageing. 2007;2:340-5.
+27.
+Azizi Zeinalhajlou A, Matlabi H, Sahebihagh MH, al. e. Nutritional Status of
+the Communitydwelling Elderly in Tabriz, Iran. Elderly Health J. 2017;3:80 –
+6.
+28.
+Malek Mahdavi A, Mahdavi R, Lotfipour M, Asghari Jafarabadi M, Faramarzi E.
+Evaluation of the Iranian Mini Nutritional Assessment Short-Form in
+Community-dwelling Elderly. Health Promot Perspect. 2015;5(2):98–103.
+29.
+Saghafi-Asl M, Vaghef-Mehrabany E. Comprehensive comparison of
+malnutrition and its associated factors between nursing home and
+community dwelling elderly: A case-control study from Northwestern Iran.
+Clin Nutr ESPEN. 2017;21:51–8.
+30.
+Aliabadi M, Kimiagar M, Ghayour-Mobarhan M, Taghi Shakeri M, Nematy M,
+Akbar Ilaty A, et al. Prevalence of malnutrition in free living elderly people in
+Iran: a cross-sectional study. Asia Pac J Clin Nutr. 2008;17(2):285–9.
+31.
+Tsai A, Ho CS, Chang MC. Assessing the prevalence of malnutrition with the
+Mini Nutritional Assessment (MNA) in a nationally representative sample of
+elderly Taiwanese. J Nutr Health Aging. 2008;12:239–43.
+32.
+Ramon J, Subira C. Prevalence of malnutrition in the elderly Spanish
+population. Med Clin (Barc). 2001;117:766–70.
+33.
+Vedantam A, Subramanian V, Rao NV, John K. Malnutrition in free-living
+elderly in rural south India: prevalence and risk factors. Public Health Nutr.
+2010;13:1328–32.
+34.
+Bahat G, Muratlı S, İlhan B, Tufan A, Tufan F, Aydin Y, et al. Body mass index
+and functional status in community dwelling older Turkish males. The
+Aging Male. 2015;18(4):228–32.
+35.
+Bahat G, Tufan A, Aydin Y, Tufan F, Bahat Z, Selcuk Akpinar T, et al. The
+relationship of body mass index and the functional status of communitydwelling female older people admitting to a geriatric outpatient clinic.
+Aging Clin Exp Res. 2015;27(3):303–8.
+36.
+Harith S, Shahar S, Yusoff NAM, Kamaruzzaman SB, Hua PPJ. The magnitude
+of malnutrition among hospitalized elderly patients in University Malaya
+Medical Centre. Health Environ J. 2010;1(2):64–72.
+37.
+Ayub LH, Ismail KH. Malnutrition in Elderly Diabetic Patients: A Case-Control
+Study Iraqi J Comm Med. 2018 4:128–32.
+38.
+Cederholm T, Bosaeus I, Barazzoni R, al. e. Diagnostic criteria for malnutrition
+- an ESPEN Consensus Statement. Clin Nutr 2015;34(3):335–40.
+39.
+Amarya S, Singh K, M. S. Changes during aging and their association with
+malnutrition. J Clin Gerontol Geriatr. 2015;6(3):78–84.
+40.
+Paris AS, Garcia JM, Gómez-Candela C, Burgos R, Martín Á, Matía P, et al.
+Malnutrition prevalence in hospitalized elderly diabetic patients. Nutr Hosp
+2013;28(3):592–9.
+41.
+Doostan F, Safizadeh H, Kazemzadeh H, Asadi MR, Delbari A, Borhaninejad
+VR. NutritionalStatus and Its Associated Factors in Elderly With Diabetes.
+Iranian Journal of Ageing. 2016;11(3):384 – 91(Persian).
+42.
+Reza Shahabi R, Mozaffari Jovein A, Mostofi Asl N. Nutritional Status of the
+Elderly Living in Nursing Homes in Sabzevar, Iran. Journal of Clinical and
+Basic Research (JCBR). 2019;3(1):18–22.
+43.
+Rosenbloom C, Whittington F. The effects of bereavement eating behaviors
+and nutrient intakes in elderly widowed persons. J Gerontol. 1993;48(4):
+S223-S9.
+44.
+AhmadzadehTori N, Shojaeizadeh D. A Survey on Nutritional Status in
+Elderly with Diabetes. Health Education and Health Promotion. 2017;5(4):5–
+14.
+45.
+Guigoz Y, Vellas BJ. Malnutrition in the elderly: the Mini Nutritional
+Assessment (MNA). Ther Umsch. 1997;54:345–50.
+46.
+Walker D, Beuchene R. The relationship of loneliness, social isolation,
+physical health to dietary edequacy of independently living elderly. J Am
+Diet Assoc. 1991;91:300–4.
+47.
+Ramic E, Pranjic N, Batic-Mujanovic O, Karic E, Alibasic E, Alic A. The effect of
+loneliness on malnutrition in elderly population. Med Arh 2011;65(2):92–5.
+48.
+Shikany JM, Barrett-Connor E, Ensrud KE, Cawthon PM, Lewis CE, Dam TT,
+et al. Macronutrients, diet quality, and frailty in older men. J Gerontol A Biol
+Sci Med Sci. 2014;69(6):695–701.
+49.
+han R, Leung J, Woo J. Dietary patterns and risk of frailty in Chinese
+community-dwelling older people in Hong Kong: a prospective cohort
+study. Nutrients. 2015;7(8):7070–84.
+50.
+Lorenzo-López L, Maseda A, de Labra C, Regueiro-Folgueira L, RodríguezVillamil JL, Millán-Calenti JC. Nutritional determinants of frailty in older
+adults: A systematic review. BMC Geriatrics. 2017;17:108.
+51.
+Omran ML, Morley JE. Assessment of protein energy malnutrition in older
+persons, Part II: Laboratory evaluation. Nutrition. 2000;16:131–40.
+52.
+Zhou J, Wang M, Wang H, al. e. Comparison of two nutrition assessment
+tools in surgical elderly inpatients in Northern China. Nutr J 2015;14:68.
+53.
+Miao JP, Quan XQ, Zhang CT, al. e. Comparison of two malnutrition risk
+screening tools with nutritional biochemical parameters, BMI and length of
+stay in Chinese geriatric inpatients: a multicenter, crosssectional study. BMJ
+Open. 2019;9:e022993.
+54.
+Gariballa S. Nutrition and older people: special considerations relating to
+nutrition and ageing. Clin Med. 2004;4:411–4.
+55.
+Lei Z, Qingyi D, Feng G, al. e. Clinical study of mini-nutritional assessment
+for older Chinese inpatients. J Nutr Health Aging. 2009;13:871-5.
+56.
+Muhlethaler R, Stuck AE, Minder CE, Frey BM. The prognostic significance of
+protein-energy malnutrition in geriatric patients. Age and Ageing. 1995;24:
+193–7.
+Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in
+published maps and institutional affiliations.
+Hoseinzadeh-Chahkandak et al. BMC Geriatrics (2021) 21:612 
+Page 8 of 8

@@ -1,0 +1,71 @@
+{
+  "article_id": "ART-067",
+  "doi": "10.1007/s40200-026-01962-z",
+  "safe_id": "10.1007_s40200-026-01962-z",
+  "title": "Relationship of vitamin D deficiency with prediabetes and diabetes in older adults",
+  "year": 2026,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "EuropePMC",
+  "source_url": "https://doi.org/10.1007/s40200-026-01962-z",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01962-z.txt",
+  "word_count": 268,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "Introduction Since, as the global population ages and also, non-communicable diseases including type 2 diabetes is one of the most common challenges for public healthcare system worldwide present study aimed to the relationship of vitamin D deficiency with prediabetes and diabetes in older adults. Methods In this cross-sectional study 1324 older aged 60 years and older participated. A questionnaire containing demographic information, physical activity and smoking habits was completed by trained interviewers for all participants. Then, weight, height and waist circumference, Body Mass Index (BMI) also, systolic and diastolic blood pressures (mmHg) of all subjects were measured and calculated. Fasting blood sugar (FBS) after overnight fasting and serum 25OHD levels were measured. Analyses were conducted using Stata 17 software. Results The mean age of participants was 69.76 ± 7.56 years, and 52.0% were female. The mean serum 25(OH) D level was 31.14 ± 15.99 ng/mL, and 25.45% of participants were classified as vitamin D deficient. Diabetes and prediabetes were present in 29.08% and 22.96% of participants, respectively. In the fully adjusted ordinal logistic regression model, higher serum vitamin D levels were significantly associated with lower odds of having a worse diabetes status (adjusted OR = 0.90; 95% CI: 0.84-0.97; p = 0.006). Conclusion In conclusion, 25OHD deficiency was related with diabetes mellitus status in older adults after full control of multiple potential confounders. These findings support policy and awareness program related the importance of improving vitamin D for prevention of prediabetes and diabetes mellitus in older adult population. Clinical trial number Not applicable. Graphical abstract"
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13216449&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    },
+    {
+      "kind": "xml",
+      "source": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13216449/fullTextXml",
+      "result": "HTTP_404"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13216449&blobtype=pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01962-z.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "pmc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.1007/s40200-026-01962-z",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:59:19.308389+00:00"
+}

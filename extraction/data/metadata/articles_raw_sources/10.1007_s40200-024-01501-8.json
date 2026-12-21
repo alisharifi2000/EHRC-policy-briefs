@@ -1,0 +1,385 @@
+{
+  "doi": "10.1007/s40200-024-01501-8",
+  "fetched_at": "2026-12-19T10:48:09.198256+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4403584858",
+    "openalex_url": "https://openalex.org/W4403584858",
+    "title": "Dynapenia-abdominal obesity and mortality risk, is independent effect obscured by age and frailty?:Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Marjan Rahimi Farahani",
+      "Farshad Sharifi",
+      "Moloud Payab",
+      "Zhaleh Shadman",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Mahbube Ebrahimpur",
+      "Maryam Taheri",
+      "Pouya Ebrahimi",
+      "Bagher A. Larijani"
+    ],
+    "year": 2024,
+    "publication_date": "2024-10-21",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "23",
+    "issue": "2",
+    "pages": "2343-2353",
+    "cited_by_count": 6,
+    "fwci": 1.0513,
+    "referenced_works_count": 56,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/pdf/40200_2024_Article_1501.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/pdf/40200_2024_Article_1501.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/",
+    "license": null,
+    "pmid": "39610561",
+    "pmcid": "11599648",
+    "institutions": [
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Non-Communicable Diseases Research Center",
+      "Tehran University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Birjand University of Medical Sciences",
+      "Hamedan University of Medical Sciences",
+      "Tehran Heart Center",
+      "Cardiovascular Diseases Research Institute",
+      "Endocrinology and Metabolism Clinical Sciences Institute"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.9789999723434448,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Frailty in Older Adults",
+        "score": 0.01720000058412552,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Body Composition Measurement Techniques",
+        "score": 0.0010000000474974513,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "dynapenia",
+      "abdominal obesity",
+      "all-cause mortality",
+      "older adults",
+      "grip strength",
+      "waist circumference",
+      "frailty",
+      "multimorbidity",
+      "synergistic risk factors",
+      "community-dwelling older adults",
+      "verbal autopsy",
+      "sex differences in mortality",
+      "age as confounder",
+      "competing events"
+    ],
+    "concepts": [
+      {
+        "name": "Abdominal obesity",
+        "score": 0.885,
+        "level": 4
+      },
+      {
+        "name": "Waist",
+        "score": 0.812,
+        "level": 3
+      },
+      {
+        "name": "Medicine",
+        "score": 0.801,
+        "level": 0
+      },
+      {
+        "name": "Obesity",
+        "score": 0.68,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.642,
+        "level": 2
+      },
+      {
+        "name": "Univariate analysis",
+        "score": 0.58,
+        "level": 3
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.462,
+        "level": 2
+      },
+      {
+        "name": "Sarcopenia",
+        "score": 0.441,
+        "level": 2
+      },
+      {
+        "name": "Risk factor",
+        "score": 0.439,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.372,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-024-01501-8",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/pdf/40200_2024_Article_1501.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39610561",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 5
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "39610561",
+    "pmcid": "PMC11599648",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39610561/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/",
+    "title": "Dynapenia-abdominal obesity and mortality risk, is independent effect obscured by age and frailty?:Birjand Longitudinal Aging Study (BLAS).",
+    "authors": [
+      "Marjan Rahimi Farahani",
+      "Farshad Sharifi",
+      "Moloud Payab",
+      "Zhaleh Shadman",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Mahbube Ebrahimpur",
+      "Maryam Taheri",
+      "Pouya Ebrahimi",
+      "Bagher Larijani"
+    ],
+    "abstract": "BACKGROUND: Abdominal obesity and low muscle strength, known separately as risk factors for mortality, might have a synergistic effect when they co-occur. Dynapenic abdominal obesity (DAO) is a condition defined by the presence of both. However, DAO's independent and combined impact on mortality remains under investigation.\nOBJECTIVE: The objective of the present study was to evaluate the association of dynapenia, abdominal obesity, and dynapenic abdominal obesity with all-cause mortality among community-dwelling older adults.\nMETHODS: This is a longitudinal study with a 5-year follow-up conducted involving 1,354 community-dwelling older adults (≥ 65 years) of the Birjand Longitudinal Aging Study (BLAS). Abdominal obesity and dynapenia were respectively defined based on waist circumference (&gt; 102 cm for men and &gt; 88 cm for women) and grip strength (&lt; 26 kg for men and &lt; 16 kg for women). The sample was divided into four groups: non-dynapenic/non-abdominal obesity (ND/NAO), dynapenic/non-abdominal obesity (D/NAO), non-dynapenic/abdominal obesity (ND/AO), and dynapenic/abdominal obesity (D/AO). The outcome was all-cause mortality registered through four methods: 1- telephone interview with the family of the participants during September 2018 and February 2024, 2- hospital information systems, 3- death registry of the deputy of the Health of Birjand University of Medical Sciences 4- in a subject who died at home or out of hospital death registry was verified by a verbal autopsy performed by a clinician. Univariate and multiple Logistic regression models were used to estimate the risk of all-cause mortality as a function of dynapenia and abdominal obesity in competing events controlled by age, sex, multi-morbidity, and frailty.\nRESULTS: The mean age of the study participants was 69.77 ± 7.55 years, and about 703 (51.71%) were female. There was a statistical difference between the alive and the deceased groups in terms of sex, age, multimorbidity, and frailty. Mortality was statistically higher among dynapenic participants ( P &lt; 0.001). Unadjusted logistic regression analysis explored the relationship between D/NAO and mortality (OR = 2.18; CI 95% 1.25-3.78). In the adjusted models, no significant relationships were observed. Age and frailty had significant associations with mortality.\nCONCLUSION: While our study found an association between dynapenia without abdominal obesity and increased mortality risk, factors like age and frailty might play a stronger role. These require further investigation to understand the independent effect of dynapenia on mortality fully.\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-024-01501-8.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2024,
+    "volume": "23",
+    "issue": "2",
+    "pages": "2343-2353",
+    "mesh_terms": [],
+    "keywords": [
+      "Abdominal obesity",
+      "Aged",
+      "Dynapenia",
+      "Frailty",
+      "Mortality"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "39610561",
+    "source": "MED",
+    "pmid": "39610561",
+    "pmcid": "PMC11599648",
+    "title": "Dynapenia-abdominal obesity and mortality risk, is independent effect obscured by age and frailty?:Birjand Longitudinal Aging Study (BLAS).",
+    "abstract": "Background Abdominal obesity and low muscle strength, known separately as risk factors for mortality, might have a synergistic effect when they co-occur. Dynapenic abdominal obesity (DAO) is a condition defined by the presence of both. However, DAO's independent and combined impact on mortality remains under investigation. Objective The objective of the present study was to evaluate the association of dynapenia, abdominal obesity, and dynapenic abdominal obesity with all-cause mortality among community-dwelling older adults. Methods This is a longitudinal study with a 5-year follow-up conducted involving 1,354 community-dwelling older adults (≥ 65 years) of the Birjand Longitudinal Aging Study (BLAS). Abdominal obesity and dynapenia were respectively defined based on waist circumference (> 102 cm for men and > 88 cm for women) and grip strength ( Results The mean age of the study participants was 69.77 ± 7.55 years, and about 703 (51.71%) were female. There was a statistical difference between the alive and the deceased groups in terms of sex, age, multimorbidity, and frailty. Mortality was statistically higher among dynapenic participants ( P Conclusion While our study found an association between dynapenia without abdominal obesity and increased mortality risk, factors like age and frailty might play a stronger role. These require further investigation to understand the independent effect of dynapenia on mortality fully. Graphical abstract Supplementary information The online version contains supplementary material available at 10.1007/s40200-024-01501-8.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2024,
+    "cited_by_count": 5,
+    "is_oa": false,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Mortality",
+      "Aged",
+      "Frailty",
+      "abdominal obesity",
+      "Dynapenia"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11599648/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11599648&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-024-01501-8",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC11599648",
+        "availability": "Free",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC11599648?pdf=render",
+        "availability": "Free",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://doi.org/10.1007/s40200-024-01501-8",
+        "availability": "Free",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/39610561"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Dynapenia-abdominal obesity and mortality risk, is independent effect obscured by age and frailty?:Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Marjan Rahimi Farahani",
+      "Farshad Sharifi",
+      "Moloud Payab",
+      "Zhaleh Shadman",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Mahbube Ebrahimpur",
+      "Maryam Taheri",
+      "Pouya Ebrahimi",
+      "Bagher Larijani"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2024,
+    "volume": "23",
+    "issue": "2",
+    "pages": "2343-2353",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 5,
+    "reference_count": 53,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-024-01501-8.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-024-01501-8/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-024-01501-8.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40200-024-01501-8"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/pdf/40200_2024_Article_1501.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/pdf/40200_2024_Article_1501.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "58eb6fc801ad11db7b93f43cf124b19d81cad6cd",
+    "url": "https://www.semanticscholar.org/paper/58eb6fc801ad11db7b93f43cf124b19d81cad6cd",
+    "title": "Dynapenia-abdominal obesity and mortality risk, is independent effect obscured by age and frailty?:Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "abstract": "",
+    "citation_count": 5,
+    "influential_citation_count": 1,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/pdf/40200_2024_Article_1501.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "A longitudinal study with a 5-year follow-up conducted involving 1,354 community-dwelling older adults of the Birjand Longitudinal Aging Study found an association between dynapenia without abdominal obesity and increased mortality risk.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "39610561",
+    "pmcid": "11599648"
+  }
+}

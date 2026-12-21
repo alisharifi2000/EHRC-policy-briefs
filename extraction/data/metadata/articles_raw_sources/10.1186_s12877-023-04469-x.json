@@ -1,0 +1,425 @@
+{
+  "doi": "10.1186/s12877-023-04469-x",
+  "fetched_at": "2026-12-19T10:52:34.864369+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4388824184",
+    "openalex_url": "https://openalex.org/W4388824184",
+    "title": "Low physical activity and depression are the prominent predictive factors for falling in older adults: the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Sara Mortazavi",
+      "Ahmad Delbari",
+      "Mohsen Vahedi",
+      "Reza Fadayevatan",
+      "Mitra Moodi",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Ameneh Sobhani",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2023,
+    "publication_date": "2023-11-20",
+    "type": "article",
+    "journal": "BMC Geriatrics",
+    "issn": "1471-2318",
+    "publisher": "BioMed Central",
+    "volume": "23",
+    "issue": "1",
+    "pages": "758-758",
+    "cited_by_count": 9,
+    "fwci": 2.0156,
+    "referenced_works_count": 71,
+    "language": "en",
+    "abstract": "BACKGROUND: Falling in the older adults has many irreparable consequences, including hospitalization to long-term care centers and loss of independence, depression and social isolation, financial burden, and death. The present study was conducted to estimate the incidence of falls and their associated factors among community-dwelling older adults. METHODS: This program is a population-based prospective cohort study (≥ 60 years) in Birjand City from 2019 to 2020. A total of 1418 participants were included in the study, and 1344 participants were analyzed according to the inclusion criteria. Thirty-nine risk factors were evaluated. Basic information included demographic information, lifestyle factors, general health and medical history, and mental and functional health. RESULT: The incidence of falls among community-dwelling older adults in the previous approximately 24 months in the present study was 9.26% in women and 2.65% in men. In the multiple Cox proportional regression model based on fall risk factors, there was a strong significant relationship between male sex (HR = 0.37, CI = 0.21 to 0.64), being physically active (HR = 0.59, CI = 0.36 to 0.96), moderate-to-severe depression (HR = 2.97, CI = 1.47 to 6.01), severe depression (HR = 3.26, CI = 1.24 to 8.54), and high risk of falls according to the TUG test (HR = 1.73, CI = 1.10 to 2.72). CONCLUSIONS: Inactivity and depression were recognized as important factors in falls in older adults. It is recommended for older adults to have an active lifestyle to prevent falls and to prioritize the diagnosis and treatment of depression in older adults. Women as a group at higher risk should be considered in prevention programs. In addition, the use of the TUG test to identify high-risk older adults should be considered.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04469-x",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04469-x",
+    "best_oa_landing_url": "https://doi.org/10.1186/s12877-023-04469-x",
+    "license": "cc-by",
+    "pmid": "37986050",
+    "pmcid": "10662773",
+    "institutions": [
+      "University of Social Welfare and Rehabilitation Sciences",
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Non-Communicable Diseases Research Center",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Balance, Gait, and Falls Prevention",
+        "score": 0.9994999766349792,
+        "field": "Health Professions",
+        "subfield": "Physical Therapy, Sports Therapy and Rehabilitation",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Frailty in Older Adults",
+        "score": 9.999999747378752e-05,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Physical Activity and Health",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "falls in older adults",
+      "physical inactivity",
+      "depression",
+      "fall risk factors",
+      "community-dwelling older adults",
+      "Timed Up and Go test",
+      "fall prevention"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.851,
+        "level": 0
+      },
+      {
+        "name": "Depression (economics)",
+        "score": 0.682,
+        "level": 2
+      },
+      {
+        "name": "Fear of falling",
+        "score": 0.679,
+        "level": 4
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.505,
+        "level": 1
+      },
+      {
+        "name": "Incidence (geometry)",
+        "score": 0.493,
+        "level": 2
+      },
+      {
+        "name": "Prospective cohort study",
+        "score": 0.477,
+        "level": 2
+      },
+      {
+        "name": "Cohort study",
+        "score": 0.473,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.466,
+        "level": 2
+      },
+      {
+        "name": "Cohort",
+        "score": 0.432,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.432,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04469-x",
+        "landing_page_url": "https://doi.org/10.1186/s12877-023-04469-x",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "BMC Geriatrics",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.researchsquare.com/article/rs-3282511/latest.pdf",
+        "landing_page_url": "http://dx.doi.org/10.21203/rs.3.rs-3282511/v1",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "source_name": "Research Square",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10662773/pdf/12877_2023_Article_4469.pdf",
+        "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10662773",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/37986050",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/4f9b563791f443e5a38521d56a6a1d92",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 4
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 3
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "37986050",
+    "pmcid": "PMC10662773",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37986050/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10662773/",
+    "title": "Low physical activity and depression are the prominent predictive factors for falling in older adults: the Birjand Longitudinal Aging Study (BLAS).",
+    "authors": [
+      "Sara Mortazavi",
+      "Ahmad Delbari",
+      "Mohsen Vahedi",
+      "Reza Fadayevatan",
+      "Mitra Moodi",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Ameneh Sobhani",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "abstract": "BACKGROUND: Falling in the older adults has many irreparable consequences, including hospitalization to long-term care centers and loss of independence, depression and social isolation, financial burden, and death. The present study was conducted to estimate the incidence of falls and their associated factors among community-dwelling older adults.\nMETHODS: This program is a population-based prospective cohort study (≥ 60 years) in Birjand City from 2019 to 2020. A total of 1418 participants were included in the study, and 1344 participants were analyzed according to the inclusion criteria. Thirty-nine risk factors were evaluated. Basic information included demographic information, lifestyle factors, general health and medical history, and mental and functional health.\nRESULT: The incidence of falls among community-dwelling older adults in the previous approximately 24 months in the present study was 9.26% in women and 2.65% in men. In the multiple Cox proportional regression model based on fall risk factors, there was a strong significant relationship between male sex (HR = 0.37, CI = 0.21 to 0.64), being physically active (HR = 0.59, CI = 0.36 to 0.96), moderate-to-severe depression (HR = 2.97, CI = 1.47 to 6.01), severe depression (HR = 3.26, CI = 1.24 to 8.54), and high risk of falls according to the TUG test (HR = 1.73, CI = 1.10 to 2.72).\nCONCLUSIONS: Inactivity and depression were recognized as important factors in falls in older adults. It is recommended for older adults to have an active lifestyle to prevent falls and to prioritize the diagnosis and treatment of depression in older adults. Women as a group at higher risk should be considered in prevention programs. In addition, the use of the TUG test to identify high-risk older adults should be considered.",
+    "journal": "BMC geriatrics",
+    "year": 2023,
+    "volume": "23",
+    "issue": "1",
+    "pages": "758",
+    "mesh_terms": [
+      "Humans",
+      "Male",
+      "Female",
+      "Aged",
+      "Prospective Studies",
+      "Depression",
+      "Exercise",
+      "Aging",
+      "Risk Factors",
+      "Independent Living"
+    ],
+    "keywords": [
+      "Aging",
+      "Depression",
+      "Fall risk factors",
+      "Incidence",
+      "Older adults",
+      "Physical activity"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "37986050",
+    "source": "MED",
+    "pmid": "37986050",
+    "pmcid": "PMC10662773",
+    "title": "Low physical activity and depression are the prominent predictive factors for falling in older adults: the Birjand Longitudinal Aging Study (BLAS).",
+    "abstract": "Background Falling in the older adults has many irreparable consequences, including hospitalization to long-term care centers and loss of independence, depression and social isolation, financial burden, and death. The present study was conducted to estimate the incidence of falls and their associated factors among community-dwelling older adults. Methods This program is a population-based prospective cohort study (≥ 60 years) in Birjand City from 2019 to 2020. A total of 1418 participants were included in the study, and 1344 participants were analyzed according to the inclusion criteria. Thirty-nine risk factors were evaluated. Basic information included demographic information, lifestyle factors, general health and medical history, and mental and functional health. Result The incidence of falls among community-dwelling older adults in the previous approximately 24 months in the present study was 9.26% in women and 2.65% in men. In the multiple Cox proportional regression model based on fall risk factors, there was a strong significant relationship between male sex (HR = 0.37, CI = 0.21 to 0.64), being physically active (HR = 0.59, CI = 0.36 to 0.96), moderate-to-severe depression (HR = 2.97, CI = 1.47 to 6.01), severe depression (HR = 3.26, CI = 1.24 to 8.54), and high risk of falls according to the TUG test (HR = 1.73, CI = 1.10 to 2.72). Conclusions Inactivity and depression were recognized as important factors in falls in older adults. It is recommended for older adults to have an active lifestyle to prevent falls and to prioritize the diagnosis and treatment of depression in older adults. Women as a group at higher risk should be considered in prevention programs. In addition, the use of the TUG test to identify high-risk older adults should be considered.",
+    "journal": "BMC geriatrics",
+    "year": 2023,
+    "cited_by_count": 6,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Aging",
+      "Depression",
+      "incidence",
+      "Physical Activity",
+      "Older Adults",
+      "Fall Risk Factors"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10662773/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC10662773&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1186/s12877-023-04469-x",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC10662773",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC10662773?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/37986050"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Low physical activity and depression are the prominent predictive factors for falling in older adults: the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Sara Mortazavi",
+      "Ahmad Delbari",
+      "Mohsen Vahedi",
+      "Reza Fadayevatan",
+      "Mitra Moodi",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Ameneh Sobhani",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "BMC Geriatrics",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2023,
+    "volume": "23",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "Abstract Background Falling in the older adults has many irreparable consequences, including hospitalization to long-term care centers and loss of independence, depression and social isolation, financial burden, and death. The present study was conducted to estimate the incidence of falls and their associated factors among community-dwelling older adults. Methods This program is a population-based prospective cohort study (≥ 60 years) in Birjand City from 2019 to 2020. A total of 1418 participants were included in the study, and 1344 participants were analyzed according to the inclusion criteria. Thirty-nine risk factors were evaluated. Basic information included demographic information, lifestyle factors, general health and medical history, and mental and functional health. Result The incidence of falls among community-dwelling older adults in the previous approximately 24 months in the present study was 9.26% in women and 2.65% in men. In the multiple Cox proportional regression model based on fall risk factors, there was a strong significant relationship between male sex (HR = 0.37, CI = 0.21 to 0.64), being physically active (HR = 0.59, CI = 0.36 to 0.96), moderate-to-severe depression (HR = 2.97, CI = 1.47 to 6.01), severe depression (HR = 3.26, CI = 1.24 to 8.54), and high risk of falls according to the TUG test (HR = 1.73, CI = 1.10 to 2.72). Conclusions Inactivity and depression were recognized as important factors in falls in older adults. It is recommended for older adults to have an active lifestyle to prevent falls and to prioritize the diagnosis and treatment of depression in older adults. Women as a group at higher risk should be considered in prevention programs. In addition, the use of the TUG test to identify high-risk older adults should be considered.",
+    "cited_by_count": 7,
+    "reference_count": 71,
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s12877-023-04469-x.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1186/s12877-023-04469-x/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s12877-023-04469-x.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1186/s12877-023-04469-x"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04469-x",
+    "best_oa_landing_url": "https://doi.org/10.1186/s12877-023-04469-x",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04469-x",
+        "url_for_landing_page": "https://doi.org/10.1186/s12877-023-04469-x",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://www.researchsquare.com/article/rs-3282511/latest.pdf",
+        "url_for_landing_page": "http://dx.doi.org/10.21203/rs.3.rs-3282511/v1",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10662773/pdf/12877_2023_Article_4469.pdf",
+        "url_for_landing_page": "https://www.ncbi.nlm.nih.gov/pmc/articles/10662773",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "d4458a6a6596b4076b1033d77a610966817cd09e",
+    "url": "https://www.semanticscholar.org/paper/d4458a6a6596b4076b1033d77a610966817cd09e",
+    "title": "Low physical activity and depression are the prominent predictive factors for falling in older adults: the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2023,
+    "abstract": "Background Falling in the older adults has many irreparable consequences, including hospitalization to long-term care centers and loss of independence, depression and social isolation, financial burden, and death. The present study was conducted to estimate the incidence of falls and their associated factors among community-dwelling older adults. Methods This program is a population-based prospective cohort study (≥ 60 years) in Birjand City from 2019 to 2020. A total of 1418 participants were included in the study, and 1344 participants were analyzed according to the inclusion criteria. Thirty-nine risk factors were evaluated. Basic information included demographic information, lifestyle factors, general health and medical history, and mental and functional health. Result The incidence of falls among community-dwelling older adults in the previous approximately 24 months in the present study was 9.26% in women and 2.65% in men. In the multiple Cox proportional regression model based on fall risk factors, there was a strong significant relationship between male sex (HR = 0.37, CI = 0.21 to 0.64), being physically active (HR = 0.59, CI = 0.36 to 0.96), moderate-to-severe depression (HR = 2.97, CI = 1.47 to 6.01), severe depression (HR = 3.26, CI = 1.24 to 8.54), and high risk of falls according to the TUG test (HR = 1.73, CI = 1.10 to 2.72). Conclusions Inactivity and depression were recognized as important factors in falls in older adults. It is recommended for older adults to have an active lifestyle to prevent falls and to prioritize the diagnosis and treatment of depression in older adults. Women as a group at higher risk should be considered in prevention programs. In addition, the use of the TUG test to identify high-risk older adults should be considered.",
+    "citation_count": 7,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04469-x",
+    "oa_pdf_status": "GOLD",
+    "tldr": "Inactivity and depression were recognized as important factors in falls in older adults and it is recommended for older adults to have an active lifestyle to prevent falls and to prioritize the diagnosis and treatment of depression in older adults.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "37986050",
+    "pmcid": "10662773"
+  }
+}

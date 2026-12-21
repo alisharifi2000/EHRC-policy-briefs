@@ -1,0 +1,240 @@
+{
+  "doi": "10.1007/s12144-024-05740-z",
+  "fetched_at": "2026-12-19T10:50:25.468471+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4391897785",
+    "openalex_url": "https://openalex.org/W4391897785",
+    "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+    "authors": [
+      "Fatemeh Salmani",
+      "Mozhgan Moshtagh",
+      "Sara Hamdamian",
+      "Mitra Moodi",
+      "Farshad Sharifi"
+    ],
+    "year": 2024,
+    "publication_date": "2024-02-17",
+    "type": "article",
+    "journal": "Current Psychology",
+    "issn": "1046-1310",
+    "publisher": "Springer Science+Business Media",
+    "volume": "43",
+    "issue": "21",
+    "pages": "19091-19099",
+    "cited_by_count": 3,
+    "fwci": 0.4678,
+    "referenced_works_count": 40,
+    "language": "en",
+    "abstract": "",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.7167999744415283,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Aging, Health, and Disability",
+        "score": 0.18700000643730164,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Health disparities and outcomes",
+        "score": 0.04619999974966049,
+        "field": "Social Sciences",
+        "subfield": "Health",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "loneliness",
+      "depression",
+      "cognitive function",
+      "cognitive impairment",
+      "older adults",
+      "gender differences",
+      "physical activity",
+      "social participation (health and rehabilitation)",
+      "Iranian older adults"
+    ],
+    "concepts": [
+      {
+        "name": "Loneliness",
+        "score": 0.938,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.797,
+        "level": 0
+      },
+      {
+        "name": "Cognition",
+        "score": 0.685,
+        "level": 2
+      },
+      {
+        "name": "Depression (economics)",
+        "score": 0.678,
+        "level": 2
+      },
+      {
+        "name": "Mood",
+        "score": 0.625,
+        "level": 2
+      },
+      {
+        "name": "Affect (linguistics)",
+        "score": 0.545,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.528,
+        "level": 2
+      },
+      {
+        "name": "Clinical psychology",
+        "score": 0.487,
+        "level": 1
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.415,
+        "level": 1
+      },
+      {
+        "name": "Psychiatry",
+        "score": 0.263,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s12144-024-05740-z",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Current Psychology",
+        "host_type": "journal"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2025,
+        "cited_by_count": 3
+      }
+    ]
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+    "authors": [
+      "Fatemeh Salmani",
+      "Mozhgan Moshtagh",
+      "Sara Hamdamian",
+      "Mitra Moodi",
+      "Farshad Sharifi"
+    ],
+    "journal": "Current Psychology",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2024,
+    "volume": "43",
+    "issue": "21",
+    "pages": "19091-19099",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 2,
+    "reference_count": 44,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s12144-024-05740-z.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s12144-024-05740-z/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s12144-024-05740-z.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s12144-024-05740-z"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "4d90dbb2c7e179867c2f2c2b186a161ca0eecd37",
+    "url": "https://www.semanticscholar.org/paper/4d90dbb2c7e179867c2f2c2b186a161ca0eecd37",
+    "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+    "year": 2024,
+    "abstract": "",
+    "citation_count": 2,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": "CLOSED",
+    "tldr": null,
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

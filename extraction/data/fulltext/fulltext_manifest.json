@@ -1,0 +1,3219 @@
+[
+  {
+    "article_id": "ART-001",
+    "doi": "10.1007/s40200-023-01373-4",
+    "safe_id": "10.1007_s40200-023-01373-4",
+    "title": "The association between frailty and body composition among the elderly: Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2023,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1007/s40200-023-01373-4",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-023-01373-4.txt",
+    "word_count": 264,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11196472&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11196472/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11196472&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196472/pdf/40200_2023_Article_1373.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC11196472?pdf=render",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-023-01373-4.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196472/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC11196472",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://doi.org/10.1007/s40200-023-01373-4",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11196472",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:37.969137+00:00"
+  },
+  {
+    "article_id": "ART-002",
+    "doi": "10.1016/j.maturitas.2023.107905",
+    "safe_id": "10.1016_j.maturitas.2023.107905",
+    "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "journal": "Maturitas",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1016_j.maturitas.2023.107905.txt",
+    "word_count": 233,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://api.elsevier.com/content/article/PII:S037851222300511X?httpAccept=text/xml",
+        "result": "INVALID_OR_NON_FULLTEXT_XML"
+      },
+      {
+        "kind": "html",
+        "source": "unpaywall",
+        "url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:24.877268+00:00"
+  },
+  {
+    "article_id": "ART-003",
+    "doi": "10.1007/s40200-025-01784-5",
+    "safe_id": "10.1007_s40200-025-01784-5",
+    "title": "Association between vitamin D deficiency and general and abdominal obesity in older adults: insights from baseline data of the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1007/s40200-025-01784-5",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-025-01784-5.txt",
+    "word_count": 314,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12623526&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12623526/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12623526&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623526/pdf/40200_2025_Article_1784.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC12623526?pdf=render",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01784-5.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623526/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC12623526",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://doi.org/10.1007/s40200-025-01784-5",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/12623526",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:37.607008+00:00"
+  },
+  {
+    "article_id": "ART-004",
+    "doi": "10.1007/s40200-024-01501-8",
+    "safe_id": "10.1007_s40200-024-01501-8",
+    "title": "Dynapenia-abdominal obesity and mortality risk, is independent effect obscured by age and frailty?:Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11599648&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1007_s40200-024-01501-8.xml",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-024-01501-8.txt",
+    "word_count": 415,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11599648&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:20.949118+00:00"
+  },
+  {
+    "article_id": "ART-005",
+    "doi": "10.1007/s40200-025-01852-w",
+    "safe_id": "10.1007_s40200-025-01852-w",
+    "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+    "year": 2026,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1007/s40200-025-01852-w",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-025-01852-w.txt",
+    "word_count": 325,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12876493&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12876493/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12876493&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01852-w.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1007/s40200-025-01852-w",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:34.129427+00:00"
+  },
+  {
+    "article_id": "ART-006",
+    "doi": "10.1007/s40200-026-01927-2",
+    "safe_id": "10.1007_s40200-026-01927-2",
+    "title": "Serum high-density lipoprotein cholesterol uptake capacity and cardiovascular risk in subjects from the Birjand longitudinal aging study",
+    "year": 2026,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12957666&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1007_s40200-026-01927-2.xml",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01927-2.txt",
+    "word_count": 353,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12957666&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:26.241368+00:00"
+  },
+  {
+    "article_id": "ART-007",
+    "doi": "10.1186/s41110-025-00408-5",
+    "safe_id": "10.1186_s41110-025-00408-5",
+    "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+    "year": 2025,
+    "journal": "Nutrire",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "METADATA_ONLY",
+    "is_fulltext": false,
+    "source_used": "",
+    "source_url": "https://doi.org/10.1186/s41110-025-00408-5",
+    "binary_file": "",
+    "text_file": "",
+    "word_count": 0,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "publisher_oa",
+        "url": "https://link.springer.com/content/pdf/10.1186/s41110-025-00408-5.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1186/s41110-025-00408-5",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:32.519925+00:00"
+  },
+  {
+    "article_id": "ART-008",
+    "doi": "10.3233/mnm-230087",
+    "safe_id": "10.3233_mnm-230087",
+    "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "journal": "Mediterranean Journal of Nutrition and Metabolism",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "OpenAlex",
+    "source_url": "https://doi.org/10.3233/mnm-230087",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.3233_mnm-230087.txt",
+    "word_count": 212,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.3233/mnm-230087",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:33.628533+00:00"
+  },
+  {
+    "article_id": "ART-009",
+    "doi": "10.1007/s40200-021-00950-9",
+    "safe_id": "10.1007_s40200-021-00950-9",
+    "title": "Statin treatment and serum low-density lipoprotein (LDL) level in the Birjand elderly dwellers: Birjand Longitudinal Aging Study (BLAS) Wave3",
+    "year": 2022,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9167347&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1007_s40200-021-00950-9.xml",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-021-00950-9.txt",
+    "word_count": 378,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9167347&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:34.778565+00:00"
+  },
+  {
+    "article_id": "ART-010",
+    "doi": "10.2174/1567205019666220913114154",
+    "safe_id": "10.2174_1567205019666220913114154",
+    "title": "Trace Element Concentration and Cognitive Dysfunction in Elderly Residents in Birjand",
+    "year": 2022,
+    "journal": "Current Alzheimer Research",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.2174/1567205019666220913114154",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.2174_1567205019666220913114154.txt",
+    "word_count": 215,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://www.eurekaselect.com/article/download?doi=10.2174/1567205019666220913114154",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.2174/1567205019666220913114154",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:36.961056+00:00"
+  },
+  {
+    "article_id": "ART-011",
+    "doi": "10.1002/edm2.70196",
+    "safe_id": "10.1002_edm2.70196",
+    "title": "Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study",
+    "year": 2026,
+    "journal": "Endocrinology Diabetes & Metabolism",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13065220&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1002_edm2.70196.xml",
+    "text_file": "data\\fulltext\\text\\10.1002_edm2.70196.txt",
+    "word_count": 6240,
+    "page_count": null,
+    "tables_count": 5,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "methods",
+      "other",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13065220&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:36.244897+00:00"
+  },
+  {
+    "article_id": "ART-012",
+    "doi": "10.1155/prm/7121728",
+    "safe_id": "10.1155_prm_7121728",
+    "title": "Functional Impact of Pain and Its Association With Sarcopenia in the Elderly: The Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2026,
+    "journal": "Pain Research and Management",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13329826&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1155_prm_7121728.xml",
+    "text_file": "data\\fulltext\\text\\10.1155_prm_7121728.txt",
+    "word_count": 5798,
+    "page_count": null,
+    "tables_count": 5,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "funding",
+      "introduction",
+      "limitations",
+      "methods",
+      "other",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13329826&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:38.492023+00:00"
+  },
+  {
+    "article_id": "ART-013",
+    "doi": "10.1016/j.gerinurse.2025.03.052",
+    "safe_id": "10.1016_j.gerinurse.2025.03.052",
+    "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study",
+    "year": 2025,
+    "journal": "Geriatric Nursing",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "SemanticScholar",
+    "source_url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1016_j.gerinurse.2025.03.052.txt",
+    "word_count": 157,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://api.elsevier.com/content/article/PII:S0197457225001399?httpAccept=text/xml",
+        "result": "INVALID_OR_NON_FULLTEXT_XML"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:39.720368+00:00"
+  },
+  {
+    "article_id": "ART-014",
+    "doi": "10.1007/s40200-024-01404-8",
+    "safe_id": "10.1007_s40200-024-01404-8",
+    "title": "The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study",
+    "year": 2024,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.researchsquare.com/article/rs-3197321/latest.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40200-024-01404-8.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-024-01404-8.txt",
+    "word_count": 8889,
+    "page_count": 12,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11196492/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11196492&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196492/pdf/40200_2024_Article_1404.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "semanticscholar",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11196492",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.researchsquare.com/article/rs-3197321/latest.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:17.831345+00:00"
+  },
+  {
+    "article_id": "ART-015",
+    "doi": "10.1007/s40200-025-01616-6",
+    "safe_id": "10.1007_s40200-025-01616-6",
+    "title": "Abdominal obesity as a risk factor for sarcopenia among the community-dwelling older adults: data from baseline phase of Birjand longitudinal aging study",
+    "year": 2025,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1007/s40200-025-01616-6",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-025-01616-6.txt",
+    "word_count": 234,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11972270&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11972270/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11972270&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/pdf/40200_2025_Article_1616.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC11972270?pdf=render",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01616-6.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC11972270",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://doi.org/10.1007/s40200-025-01616-6",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:52.924288+00:00"
+  },
+  {
+    "article_id": "ART-016",
+    "doi": "10.1093/ageing/afag226",
+    "safe_id": "10.1093_ageing_afag226",
+    "title": "Ultra-processed foods and advanced stages of sarcopenia: multinomial evidence from the Birjand longitudinal ageing study",
+    "year": 2026,
+    "journal": "Age and Ageing",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "Crossref",
+    "source_url": "https://doi.org/10.1093/ageing/afag226",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1093_ageing_afag226.txt",
+    "word_count": 262,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://academic.oup.com/ageing/article-pdf/55/8/afag226/70461337/afag226.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1093/ageing/afag226",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:41.475494+00:00"
+  },
+  {
+    "article_id": "ART-017",
+    "doi": "10.1007/s40200-021-00918-9",
+    "safe_id": "10.1007_s40200-021-00918-9",
+    "title": "Prevalence and factors connected with chronic diseases in the elderly residents of Birjand: a community – based study in Birjand, South Khorasan Province, Iran",
+    "year": 2021,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1007/s40200-021-00918-9",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-021-00918-9.txt",
+    "word_count": 288,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8630296&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8630296/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8630296&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/pdf/40200_2021_Article_918.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC8630296?pdf=render",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-021-00918-9.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC8630296",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://doi.org/10.1007/s40200-021-00918-9",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:53.302643+00:00"
+  },
+  {
+    "article_id": "ART-018",
+    "doi": "10.3233/mnm-230096",
+    "safe_id": "10.3233_mnm-230096",
+    "title": "Association between whole egg consumption and cognitive function in older adults: Birjand longitudinal aging study",
+    "year": 2024,
+    "journal": "Mediterranean Journal of Nutrition and Metabolism",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "OpenAlex",
+    "source_url": "https://doi.org/10.3233/mnm-230096",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.3233_mnm-230096.txt",
+    "word_count": 273,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://journals.sagepub.com/doi/pdf/10.3233/MNM-230096",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://journals.sagepub.com/doi/full-xml/10.3233/MNM-230096",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.3233/mnm-230096",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:44.190604+00:00"
+  },
+  {
+    "article_id": "ART-019",
+    "doi": "10.2174/1573399818666220606143934",
+    "safe_id": "10.2174_1573399818666220606143934",
+    "title": "Prevalence of Metabolic Syndrome and Its Associated Potential Factors among the Elderly in the East of Iran",
+    "year": 2022,
+    "journal": "Current Diabetes Reviews",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.2174/1573399818666220606143934",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.2174_1573399818666220606143934.txt",
+    "word_count": 301,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://www.eurekaselect.com/article/download?doi=10.2174/1573399818666220606143934",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.2174/1573399818666220606143934",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:43.866179+00:00"
+  },
+  {
+    "article_id": "ART-020",
+    "doi": "10.1186/s41110-026-00550-8",
+    "safe_id": "10.1186_s41110-026-00550-8",
+    "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+    "year": 2026,
+    "journal": "Nutrire",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "METADATA_ONLY",
+    "is_fulltext": false,
+    "source_used": "",
+    "source_url": "https://doi.org/10.1186/s41110-026-00550-8",
+    "binary_file": "",
+    "text_file": "",
+    "word_count": 0,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "publisher_oa",
+        "url": "https://link.springer.com/content/pdf/10.1186/s41110-026-00550-8.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1186/s41110-026-00550-8",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:49.558251+00:00"
+  },
+  {
+    "article_id": "ART-021",
+    "doi": "10.1007/s40200-026-01947-y",
+    "safe_id": "10.1007_s40200-026-01947-y",
+    "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+    "year": 2026,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1007/s40200-026-01947-y",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01947-y.txt",
+    "word_count": 352,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13282431&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13282431/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13282431&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01947-y.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1007/s40200-026-01947-y",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:54.611941+00:00"
+  },
+  {
+    "article_id": "ART-022",
+    "doi": "10.1007/s40200-026-01970-z",
+    "safe_id": "10.1007_s40200-026-01970-z",
+    "title": "Does chronic kidney disease associated with fall risk in community-dwelling older adults? Data from baseline phase of Birjand longitudinal aging study",
+    "year": 2026,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.researchsquare.com/article/rs-8810669/latest.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40200-026-01970-z.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01970-z.txt",
+    "word_count": 6340,
+    "page_count": 17,
+    "tables_count": 0,
+    "sections_found": [
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13247004/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13247004&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/pdf/40200_2026_Article_1970.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.researchsquare.com/article/rs-8810669/latest.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:15.684478+00:00"
+  },
+  {
+    "article_id": "ART-023",
+    "doi": "10.1111/psyg.12809",
+    "safe_id": "10.1111_psyg.12809",
+    "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+    "year": 2022,
+    "journal": "Psychogeriatrics",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "Crossref",
+    "source_url": "https://doi.org/10.1111/psyg.12809",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1111_psyg.12809.txt",
+    "word_count": 213,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/psyg.12809",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/psyg.12809",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1111/psyg.12809",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:52.917386+00:00"
+  },
+  {
+    "article_id": "ART-024",
+    "doi": "10.1016/j.vacun.2024.08.002",
+    "safe_id": "10.1016_j.vacun.2024.08.002",
+    "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+    "year": 2024,
+    "journal": "Vacunas (English Edition)",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "METADATA_ONLY",
+    "is_fulltext": false,
+    "source_used": "",
+    "source_url": "https://doi.org/10.1016/j.vacun.2024.08.002",
+    "binary_file": "",
+    "text_file": "",
+    "word_count": 0,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://api.elsevier.com/content/article/PII:S1576988724000803?httpAccept=text/xml",
+        "result": "INVALID_OR_NON_FULLTEXT_XML"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1016/j.vacun.2024.08.002",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:55.367879+00:00"
+  },
+  {
+    "article_id": "ART-025",
+    "doi": "10.1002/cre2.70170",
+    "safe_id": "10.1002_cre2.70170",
+    "title": "Oral Health Status of the Elderly Population in Iran",
+    "year": 2025,
+    "journal": "Clinical and Experimental Dental Research",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12229249&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1002_cre2.70170.xml",
+    "text_file": "data\\fulltext\\text\\10.1002_cre2.70170.txt",
+    "word_count": 5231,
+    "page_count": null,
+    "tables_count": 3,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "methods",
+      "other",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12229249&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:54.788984+00:00"
+  },
+  {
+    "article_id": "ART-026",
+    "doi": "10.1007/s40200-024-01434-2",
+    "safe_id": "10.1007_s40200-024-01434-2",
+    "title": "The association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus among the elderly population",
+    "year": 2024,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11196431&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1007_s40200-024-01434-2.xml",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-024-01434-2.txt",
+    "word_count": 369,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11196431&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:55.080548+00:00"
+  },
+  {
+    "article_id": "ART-027",
+    "doi": "10.1155/2023/4683542",
+    "safe_id": "10.1155_2023_4683542",
+    "title": "Inflammatory and Oxidative Stress Biomarkers in the Elderly, the Birjand Longitudinal Aging Study",
+    "year": 2023,
+    "journal": "BioMed Research International",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9974246&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1155_2023_4683542.xml",
+    "text_file": "data\\fulltext\\text\\10.1155_2023_4683542.txt",
+    "word_count": 2807,
+    "page_count": null,
+    "tables_count": 5,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "methods",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9974246&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:55.744518+00:00"
+  },
+  {
+    "article_id": "ART-028",
+    "doi": "10.1007/s40200-022-00998-1",
+    "safe_id": "10.1007_s40200-022-00998-1",
+    "title": "Prevalence of vitamin D deficiency and its association with metabolic syndrome among the elderly population of Birjand, Iran",
+    "year": 2022,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1007/s40200-022-00998-1",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-022-00998-1.txt",
+    "word_count": 229,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9167312&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9167312/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC9167312&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/pdf/40200_2022_Article_998.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC9167312?pdf=render",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-022-00998-1.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC9167312",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://doi.org/10.1007/s40200-022-00998-1",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:07.808622+00:00"
+  },
+  {
+    "article_id": "ART-029",
+    "doi": "10.1007/s12144-024-05740-z",
+    "safe_id": "10.1007_s12144-024-05740-z",
+    "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+    "year": 2024,
+    "journal": "Current Psychology",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "METADATA_ONLY",
+    "is_fulltext": false,
+    "source_used": "",
+    "source_url": "https://doi.org/10.1007/s12144-024-05740-z",
+    "binary_file": "",
+    "text_file": "",
+    "word_count": 0,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s12144-024-05740-z.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1007/s12144-024-05740-z",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:00.474622+00:00"
+  },
+  {
+    "article_id": "ART-030",
+    "doi": "10.1007/s12126-025-09619-7",
+    "safe_id": "10.1007_s12126-025-09619-7",
+    "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+    "year": 2025,
+    "journal": "Ageing International",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "METADATA_ONLY",
+    "is_fulltext": false,
+    "source_used": "",
+    "source_url": "https://doi.org/10.1007/s12126-025-09619-7",
+    "binary_file": "",
+    "text_file": "",
+    "word_count": 0,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s12126-025-09619-7.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1007/s12126-025-09619-7",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:00.849791+00:00"
+  },
+  {
+    "article_id": "ART-031",
+    "doi": "10.1016/j.clnesp.2024.07.049",
+    "safe_id": "10.1016_j.clnesp.2024.07.049",
+    "title": "Cognition and depression among the elderly might be associated with egg consumption",
+    "year": 2024,
+    "journal": "Clinical Nutrition ESPEN",
+    "is_oa": false,
+    "oa_status": "closed",
+    "extraction_status": "METADATA_ONLY",
+    "is_fulltext": false,
+    "source_used": "",
+    "source_url": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+    "binary_file": "",
+    "text_file": "",
+    "word_count": 0,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://api.elsevier.com/content/article/PII:S2405457724002559?httpAccept=text/xml",
+        "result": "INVALID_OR_NON_FULLTEXT_XML"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:57.981776+00:00"
+  },
+  {
+    "article_id": "ART-032",
+    "doi": "10.1007/s40200-026-01955-y",
+    "safe_id": "10.1007_s40200-026-01955-y",
+    "title": "Blood pressure in relation to traditional and emerging anthropometric indices: a cross-sectional study of older adults",
+    "year": 2026,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.researchsquare.com/article/rs-2824131/latest.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40200-026-01955-y.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01955-y.txt",
+    "word_count": 9785,
+    "page_count": 21,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13222151/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13222151&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/pdf/40200_2026_Article_1955.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.researchsquare.com/article/rs-2824131/latest.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:38.387835+00:00"
+  },
+  {
+    "article_id": "ART-033",
+    "doi": "10.1134/s2079057022040038",
+    "safe_id": "10.1134_s2079057022040038",
+    "title": "Effect of Physical Activity on Sleep Outcomes among Iranian Older Adults: A Cross-Sectional Study",
+    "year": 2022,
+    "journal": "Advances in Gerontology",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1134_s2079057022040038.pdf",
+    "text_file": "data\\fulltext\\text\\10.1134_s2079057022040038.txt",
+    "word_count": 6685,
+    "page_count": 15,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "ethics",
+      "funding",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:35.445535+00:00"
+  },
+  {
+    "article_id": "ART-034",
+    "doi": "10.1002/hsr2.70766",
+    "safe_id": "10.1002_hsr2.70766",
+    "title": "Analyzing the Association of Social Capital and Sleep Quality of the Elderly Community",
+    "year": 2025,
+    "journal": "Health Science Reports",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12086793&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1002_hsr2.70766.xml",
+    "text_file": "data\\fulltext\\text\\10.1002_hsr2.70766.txt",
+    "word_count": 5202,
+    "page_count": null,
+    "tables_count": 5,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "funding",
+      "introduction",
+      "methods",
+      "other",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12086793&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:58:59.305063+00:00"
+  },
+  {
+    "article_id": "ART-035",
+    "doi": "10.1136/bmjopen-2024-096145",
+    "safe_id": "10.1136_bmjopen-2024-096145",
+    "title": "Association between individual social capital and depressed mood in older adults in Iran: results from baseline data of Birjand Longitudinal Aging Study",
+    "year": 2025,
+    "journal": "BMJ Open",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12336472&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.1136_bmjopen-2024-096145.xml",
+    "text_file": "data\\fulltext\\text\\10.1136_bmjopen-2024-096145.txt",
+    "word_count": 5861,
+    "page_count": null,
+    "tables_count": 3,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "methods",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12336472&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:00.810832+00:00"
+  },
+  {
+    "article_id": "ART-036",
+    "doi": "10.1016/j.aggp.2024.100005",
+    "safe_id": "10.1016_j.aggp.2024.100005",
+    "title": "Association of hemoglobin and vitamin D status with depression and cognitive function in Iranian older adults",
+    "year": 2024,
+    "journal": "Archives of Gerontology and Geriatrics Plus",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "OpenAlex",
+    "source_url": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1016_j.aggp.2024.100005.txt",
+    "word_count": 225,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "semanticscholar",
+        "url": "https://doi.org/10.1016/j.aggp.2024.100005",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://api.elsevier.com/content/article/PII:S295030782400002X?httpAccept=text/xml",
+        "result": "INVALID_OR_NON_FULLTEXT_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:02.750091+00:00"
+  },
+  {
+    "article_id": "ART-037",
+    "doi": "10.1186/s43042-022-00366-x",
+    "safe_id": "10.1186_s43042-022-00366-x",
+    "title": "Association of the ANGPTL3 gene polymorphisms and haplotypes with cardiovascular diseases in Birjand longitudinal aging study (BLAS)",
+    "year": 2022,
+    "journal": "Egyptian Journal of Medical Human Genetics",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://jmhg.springeropen.com/counter/pdf/10.1186/s43042-022-00366-x",
+    "binary_file": "data\\fulltext\\pdfs\\10.1186_s43042-022-00366-x.pdf",
+    "text_file": "data\\fulltext\\text\\10.1186_s43042-022-00366-x.txt",
+    "word_count": 6379,
+    "page_count": 9,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://jmhg.springeropen.com/counter/pdf/10.1186/s43042-022-00366-x",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:45.652889+00:00"
+  },
+  {
+    "article_id": "ART-038",
+    "doi": "10.1007/s40520-026-03419-y",
+    "safe_id": "10.1007_s40520-026-03419-y",
+    "title": "Associations between pain and cognitive impairment in older adults: findings from the birjand longitudinal aging study",
+    "year": 2026,
+    "journal": "Aging Clinical and Experimental Research",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.researchsquare.com/article/rs-8852522/latest.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40520-026-03419-y.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40520-026-03419-y.txt",
+    "word_count": 7002,
+    "page_count": 19,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13391442/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13391442&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "semanticscholar",
+        "url": "https://doi.org/10.1007/s40520-026-03419-y",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.researchsquare.com/article/rs-8852522/latest.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:46.472312+00:00"
+  },
+  {
+    "article_id": "ART-039",
+    "doi": "10.1186/s12877-023-04040-8",
+    "safe_id": "10.1186_s12877-023-04040-8",
+    "title": "Clinical utility of lipid ratios as potential predictors of metabolic syndrome among the elderly population: Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2023,
+    "journal": "BMC Geriatrics",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04040-8",
+    "binary_file": "data\\fulltext\\pdfs\\10.1186_s12877-023-04040-8.pdf",
+    "text_file": "data\\fulltext\\text\\10.1186_s12877-023-04040-8.txt",
+    "word_count": 7558,
+    "page_count": 8,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10316584/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC10316584&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04040-8",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:52.494796+00:00"
+  },
+  {
+    "article_id": "ART-040",
+    "doi": "10.34785/bums024.2022.026",
+    "safe_id": "10.34785_bums024.2022.026",
+    "title": "Comparison of common cardiac factors among addicted and non-addicted older adults in Birjand",
+    "year": 2022,
+    "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "OpenAlex",
+    "source_url": "https://doi.org/10.34785/bums024.2022.026",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.34785_bums024.2022.026.txt",
+    "word_count": 260,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "html",
+        "source": "openalex",
+        "url": "https://doi.org/10.34785/bums024.2022.026",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:02.246364+00:00"
+  },
+  {
+    "article_id": "ART-041",
+    "doi": "10.1186/s12877-024-04944-z",
+    "safe_id": "10.1186_s12877-024-04944-z",
+    "title": "The association of depressive symptoms with handgrip strength and gait speed in community-dwelling older adults: data from the baseline phase of Birjand Longitudinal Aging Study",
+    "year": 2024,
+    "journal": "BMC Geriatrics",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "publisher_oa",
+    "source_url": "https://link.springer.com/content/pdf/10.1186/s12877-024-04944-z.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1186_s12877-024-04944-z.pdf",
+    "text_file": "data\\fulltext\\text\\10.1186_s12877-024-04944-z.txt",
+    "word_count": 8334,
+    "page_count": 10,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11069203/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11069203&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "semanticscholar",
+        "url": "https://doi.org/10.1186/s12877-024-04944-z",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11069203/pdf/12877_2024_Article_4944.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC11069203?pdf=render",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "publisher_oa",
+        "url": "https://link.springer.com/content/pdf/10.1186/s12877-024-04944-z.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:58.113749+00:00"
+  },
+  {
+    "article_id": "ART-042",
+    "doi": "10.3389/fnut.2026.1808784",
+    "safe_id": "10.3389_fnut.2026.1808784",
+    "title": "Dietary intake adequacy among Iranian older adults: evidence from national household survey data and two population-based cohorts",
+    "year": 2026,
+    "journal": "Frontiers in Nutrition",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.3389_fnut.2026.1808784.pdf",
+    "text_file": "data\\fulltext\\text\\10.3389_fnut.2026.1808784.txt",
+    "word_count": 12539,
+    "page_count": 14,
+    "tables_count": 0,
+    "sections_found": [
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13349781/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13349781&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:55.246684+00:00"
+  },
+  {
+    "article_id": "ART-043",
+    "doi": "10.21203/rs.3.rs-5741483/v1",
+    "safe_id": "10.21203_rs.3.rs-5741483_v1",
+    "title": "Does chronic kidney disease associated with fall risk in community-dwelling older adults? Data from baseline phase of Birjand longitudinal aging study",
+    "year": 2026,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "researchsquare",
+    "source_url": "https://www.researchsquare.com/article/rs-5741483/v1.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.21203_rs.3.rs-5741483_v1.pdf",
+    "text_file": "data\\fulltext\\text\\10.21203_rs.3.rs-5741483_v1.txt",
+    "word_count": 6210,
+    "page_count": 18,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13247004/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13247004&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/pdf/40200_2026_Article_1970.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "researchsquare",
+        "url": "https://www.researchsquare.com/article/rs-5741483/v1.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:55:55.508853+00:00"
+  },
+  {
+    "article_id": "ART-044",
+    "doi": "10.1007/s40520-025-03092-7",
+    "safe_id": "10.1007_s40520-025-03092-7",
+    "title": "Association between Dynapenic abdominal obesity and fall risk among older adults: a longitudinal study in Birjand",
+    "year": 2025,
+    "journal": "Aging Clinical and Experimental Research",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40520-025-03092-7.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40520-025-03092-7.txt",
+    "word_count": 7682,
+    "page_count": 10,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12206166/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12206166&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:00.209736+00:00"
+  },
+  {
+    "article_id": "ART-045",
+    "doi": "10.22037/aab.v14i1.39857",
+    "safe_id": "10.22037_aab.v14i1.39857",
+    "title": "Evaluation of Lipid Profile, Apo B/ Apo A Ratio and Lpa and its Relationship with Cognitive Disorders in the Older Adults: Birjand Longitudinal Aging Study",
+    "year": 2023,
+    "journal": "Archives of Advances in Biosciences",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "openalex",
+    "source_url": "https://journals.sbmu.ac.ir/aab/article/download/39857/32633",
+    "binary_file": "data\\fulltext\\pdfs\\10.22037_aab.v14i1.39857.pdf",
+    "text_file": "data\\fulltext\\text\\10.22037_aab.v14i1.39857.txt",
+    "word_count": 5371,
+    "page_count": 8,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "openalex",
+        "url": "https://journals.sbmu.ac.ir/aab/article/download/39857/32633",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:10.009314+00:00"
+  },
+  {
+    "article_id": "ART-046",
+    "doi": "10.1002/hsr2.71058",
+    "safe_id": "10.1002_hsr2.71058",
+    "title": "Exploring the Relationship Among Malnutrition, Intake of Various Food Groups, and Sarcopenia in Elderly Population: A Cross‐Sectional Analysis",
+    "year": 2025,
+    "journal": "Health Science Reports",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.researchsquare.com/article/rs-4320851/latest.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1002_hsr2.71058.pdf",
+    "text_file": "data\\fulltext\\text\\10.1002_hsr2.71058.txt",
+    "word_count": 7207,
+    "page_count": 23,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12311315/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12311315&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.71058",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.researchsquare.com/article/rs-4320851/latest.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:02.897186+00:00"
+  },
+  {
+    "article_id": "ART-047",
+    "doi": "10.1007/s40520-025-03162-w",
+    "safe_id": "10.1007_s40520-025-03162-w",
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "journal": "Aging Clinical and Experimental Research",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40520-025-03162-w.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40520-025-03162-w.txt",
+    "word_count": 8726,
+    "page_count": 11,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12370822/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12370822&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:06.031590+00:00"
+  },
+  {
+    "article_id": "ART-048",
+    "doi": "10.21203/rs.3.rs-7605105/v1",
+    "safe_id": "10.21203_rs.3.rs-7605105_v1",
+    "title": "Gender differences in incidence of mild neurocognitive disorder and predictor factors: Initial insights from the Birjand longitudinal aging study (BLAS)",
+    "year": 2025,
+    "journal": "Research Square",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.researchsquare.com/article/rs-7605105/latest.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.21203_rs.3.rs-7605105_v1.pdf",
+    "text_file": "data\\fulltext\\text\\10.21203_rs.3.rs-7605105_v1.txt",
+    "word_count": 8721,
+    "page_count": 24,
+    "tables_count": 0,
+    "sections_found": [
+      "conclusion",
+      "discussion",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.researchsquare.com/article/rs-7605105/latest.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:05.236212+00:00"
+  },
+  {
+    "article_id": "ART-049",
+    "doi": "10.1007/s40520-026-03403-6",
+    "safe_id": "10.1007_s40520-026-03403-6",
+    "title": "Association between gut microbiota and sarcopenia in older adults: a cross-sectional analysis from the second wave of the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2026,
+    "journal": "Aging Clinical and Experimental Research",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40520-026-03403-6.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40520-026-03403-6.txt",
+    "word_count": 9440,
+    "page_count": 13,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13279599/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13279599&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:12.298068+00:00"
+  },
+  {
+    "article_id": "ART-050",
+    "doi": "10.1186/s12877-023-04469-x",
+    "safe_id": "10.1186_s12877-023-04469-x",
+    "title": "Low physical activity and depression are the prominent predictive factors for falling in older adults: the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2023,
+    "journal": "BMC Geriatrics",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04469-x",
+    "binary_file": "data\\fulltext\\pdfs\\10.1186_s12877-023-04469-x.pdf",
+    "text_file": "data\\fulltext\\text\\10.1186_s12877-023-04469-x.txt",
+    "word_count": 11388,
+    "page_count": 14,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10662773/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC10662773&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04469-x",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:14.854051+00:00"
+  },
+  {
+    "article_id": "ART-051",
+    "doi": "10.1186/s12877-022-03135-y",
+    "safe_id": "10.1186_s12877-022-03135-y",
+    "title": "Low physical activity is the strongest factor associated with frailty phenotype and frailty index: data from baseline phase of Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2022,
+    "journal": "BMC Geriatrics",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-022-03135-y",
+    "binary_file": "data\\fulltext\\pdfs\\10.1186_s12877-022-03135-y.pdf",
+    "text_file": "data\\fulltext\\text\\10.1186_s12877-022-03135-y.txt",
+    "word_count": 9588,
+    "page_count": 13,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9188172/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC9188172&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-022-03135-y",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:15.953444+00:00"
+  },
+  {
+    "article_id": "ART-052",
+    "doi": "10.1186/s12877-021-02518-x",
+    "safe_id": "10.1186_s12877-021-02518-x",
+    "title": "Nutrition assessment and geriatric associated conditions among free living elderly people in Birjand, East of Iran: a cross-sectional study",
+    "year": 2021,
+    "journal": "BMC Geriatrics",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+    "binary_file": "data\\fulltext\\pdfs\\10.1186_s12877-021-02518-x.pdf",
+    "text_file": "data\\fulltext\\text\\10.1186_s12877-021-02518-x.txt",
+    "word_count": 6075,
+    "page_count": 8,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8557026/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8557026&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:19.442223+00:00"
+  },
+  {
+    "article_id": "ART-053",
+    "doi": "10.21203/rs.3.rs-2824131/v1",
+    "safe_id": "10.21203_rs.3.rs-2824131_v1",
+    "title": "Blood pressure in relation to traditional and emerging anthropometric indices: a cross-sectional study of older adults",
+    "year": 2026,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "researchsquare",
+    "source_url": "https://www.researchsquare.com/article/rs-2824131/v1.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.21203_rs.3.rs-2824131_v1.pdf",
+    "text_file": "data\\fulltext\\text\\10.21203_rs.3.rs-2824131_v1.txt",
+    "word_count": 9785,
+    "page_count": 21,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13222151/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13222151&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/pdf/40200_2026_Article_1955.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "researchsquare",
+        "url": "https://www.researchsquare.com/article/rs-2824131/v1.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:19.829895+00:00"
+  },
+  {
+    "article_id": "ART-054",
+    "doi": "10.47176/mjiri.35.86",
+    "safe_id": "10.47176_mjiri.35.86",
+    "title": "Prevalence of anemia and associated factors among the elderly population in South Khorasan, Birjand, 2019",
+    "year": 2021,
+    "journal": "Medical Journal of the Islamic Republic of Iran",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://mjiri.iums.ac.ir/files/site1/user_files_e9487e/z_tahergorabi-A-10-6107-1-5c3a903.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.47176_mjiri.35.86.pdf",
+    "text_file": "data\\fulltext\\text\\10.47176_mjiri.35.86.txt",
+    "word_count": 8746,
+    "page_count": 7,
+    "tables_count": 0,
+    "sections_found": [
+      "conclusion",
+      "ethics",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8285552/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8285552&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://mjiri.iums.ac.ir/files/site1/user_files_e9487e/z_tahergorabi-A-10-6107-1-5c3a903.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:54.680350+00:00"
+  },
+  {
+    "article_id": "ART-055",
+    "doi": "10.1007/s40520-025-03072-x",
+    "safe_id": "10.1007_s40520-025-03072-x",
+    "title": "Sarcopenia association with physical and psychological indices in community-dwelling aged population, Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "journal": "Aging Clinical and Experimental Research",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40520-025-03072-x.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40520-025-03072-x.txt",
+    "word_count": 7841,
+    "page_count": 10,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12206203/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12206203&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:23.476640+00:00"
+  },
+  {
+    "article_id": "ART-056",
+    "doi": "10.1016/j.nutos.2024.10.004",
+    "safe_id": "10.1016_j.nutos.2024.10.004",
+    "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "journal": "Clinical Nutrition Open Science",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "OpenAlex",
+    "source_url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1016_j.nutos.2024.10.004.txt",
+    "word_count": 222,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://api.elsevier.com/content/article/PII:S2667268524000998?httpAccept=text/xml",
+        "result": "INVALID_OR_NON_FULLTEXT_XML"
+      },
+      {
+        "kind": "html",
+        "source": "unpaywall",
+        "url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:04.655668+00:00"
+  },
+  {
+    "article_id": "ART-057",
+    "doi": "10.1016/j.tjnut.2023.06.033",
+    "safe_id": "10.1016_j.tjnut.2023.06.033",
+    "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study",
+    "year": 2023,
+    "journal": "Journal of Nutrition",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1016_j.tjnut.2023.06.033.txt",
+    "word_count": 292,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "semanticscholar",
+        "url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "xml",
+        "source": "crossref",
+        "url": "https://api.elsevier.com/content/article/PII:S0022316623724395?httpAccept=text/xml",
+        "result": "INVALID_OR_NON_FULLTEXT_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:04.655966+00:00"
+  },
+  {
+    "article_id": "ART-058",
+    "doi": "10.1038/s41598-025-24018-3",
+    "safe_id": "10.1038_s41598-025-24018-3",
+    "title": "The association of the SIRT6 rs117385980 variant with frailty and longevity: an exploratory study",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.nature.com/articles/s41598-025-24018-3.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1038_s41598-025-24018-3.pdf",
+    "text_file": "data\\fulltext\\text\\10.1038_s41598-025-24018-3.txt",
+    "word_count": 6459,
+    "page_count": 10,
+    "tables_count": 0,
+    "sections_found": [
+      "conclusion",
+      "discussion",
+      "ethics",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12624115/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12624115&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.nature.com/articles/s41598-025-24018-3.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:33.601864+00:00"
+  },
+  {
+    "article_id": "ART-059",
+    "doi": "10.21203/rs.3.rs-3197321/v1",
+    "safe_id": "10.21203_rs.3.rs-3197321_v1",
+    "title": "The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study",
+    "year": 2024,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "researchsquare",
+    "source_url": "https://www.researchsquare.com/article/rs-3197321/v1.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.21203_rs.3.rs-3197321_v1.pdf",
+    "text_file": "data\\fulltext\\text\\10.21203_rs.3.rs-3197321_v1.txt",
+    "word_count": 8889,
+    "page_count": 12,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "ethics",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11196492/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11196492&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196492/pdf/40200_2024_Article_1404.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "researchsquare",
+        "url": "https://www.researchsquare.com/article/rs-3197321/v1.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:32.076981+00:00"
+  },
+  {
+    "article_id": "ART-060",
+    "doi": "10.21203/rs.3.rs-963683/v1",
+    "safe_id": "10.21203_rs.3.rs-963683_v1",
+    "title": "Effect of Physical Activity on Sleep Outcomes among Iranian Older Adults: A Cross-Sectional Study",
+    "year": 2022,
+    "journal": "Advances in Gerontology",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.21203_rs.3.rs-963683_v1.pdf",
+    "text_file": "data\\fulltext\\text\\10.21203_rs.3.rs-963683_v1.txt",
+    "word_count": 6685,
+    "page_count": 15,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "ethics",
+      "funding",
+      "introduction",
+      "limitations",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:56:27.924268+00:00"
+  },
+  {
+    "article_id": "ART-061",
+    "doi": "10.1038/s41598-024-81551-3",
+    "safe_id": "10.1038_s41598-024-81551-3",
+    "title": "The role of nitric oxide, insulin resistance, and vitamin D in cognitive function of older adults",
+    "year": 2024,
+    "journal": "Scientific Reports",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "publisher_oa",
+    "source_url": "https://www.nature.com/articles/s41598-024-81551-3.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1038_s41598-024-81551-3.pdf",
+    "text_file": "data\\fulltext\\text\\10.1038_s41598-024-81551-3.txt",
+    "word_count": 6418,
+    "page_count": 8,
+    "tables_count": 0,
+    "sections_found": [
+      "conclusion",
+      "discussion",
+      "ethics",
+      "funding",
+      "methods",
+      "preamble",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11612286/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11612286&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "semanticscholar",
+        "url": "https://doi.org/10.1038/s41598-024-81551-3",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11612286/pdf/41598_2024_Article_81551.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC11612286?pdf=render",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "publisher_oa",
+        "url": "https://www.nature.com/articles/s41598-024-81551-3.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:57:03.178605+00:00"
+  },
+  {
+    "article_id": "ART-062",
+    "doi": "10.1007/s40520-026-03548-4",
+    "safe_id": "10.1007_s40520-026-03548-4",
+    "title": "Unprocessed vs. ultra-processed food intake and major neurocognitive disorder (MNCD) among older adults: insights from the second phase of the Birjand longitudinal aging study",
+    "year": 2026,
+    "journal": "Aging Clinical and Experimental Research",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "OpenAlex",
+    "source_url": "https://doi.org/10.1007/s40520-026-03548-4",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40520-026-03548-4.txt",
+    "word_count": 254,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "pdf",
+        "source": "semanticscholar",
+        "url": "https://doi.org/10.1007/s40520-026-03548-4",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:03.568577+00:00"
+  },
+  {
+    "article_id": "ART-063",
+    "doi": "10.34785/bums024.2022.009",
+    "safe_id": "10.34785_bums024.2022.009",
+    "title": "Assessment of tetanus immunity in elderly people over 60 years old in Birjand, Iran, 2018-2019",
+    "year": 2022,
+    "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "OpenAlex",
+    "source_url": "https://doi.org/10.34785/bums024.2022.009",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.34785_bums024.2022.009.txt",
+    "word_count": 233,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "html",
+        "source": "openalex",
+        "url": "https://doi.org/10.34785/bums024.2022.009",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:05.148309+00:00"
+  },
+  {
+    "article_id": "ART-064",
+    "doi": "10.1007/s40200-025-01584-x",
+    "safe_id": "10.1007_s40200-025-01584-x",
+    "title": "Assessment of gut microbiota in the elderly with sarcopenic obesity: a case-control study",
+    "year": 2025,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "PubMed",
+    "source_url": "https://doi.org/10.1007/s40200-025-01584-x",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-025-01584-x.txt",
+    "word_count": 274,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11909374&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11909374/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11909374&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11909374/pdf/40200_2025_Article_1584.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC11909374?pdf=render",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01584-x.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11909374/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://europepmc.org/articles/PMC11909374",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "europepmc",
+        "url": "https://doi.org/10.1007/s40200-025-01584-x",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:16.688971+00:00"
+  },
+  {
+    "article_id": "ART-065",
+    "doi": "10.4103/ijpvm.ijpvm_366_21",
+    "safe_id": "10.4103_ijpvm.ijpvm_366_21",
+    "title": "The Prevalence and Determinants of Vitamin D Status among Older Adults: Data from a Longitudinal Aging Study",
+    "year": 2023,
+    "journal": "International Journal of Preventive Medicine",
+    "is_oa": true,
+    "oa_status": "gold",
+    "extraction_status": "FULLTEXT_XML",
+    "is_fulltext": true,
+    "source_used": "ncbi_pmc_efetch",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10080568&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+    "binary_file": "data\\fulltext\\xml\\10.4103_ijpvm.ijpvm_366_21.xml",
+    "text_file": "data\\fulltext\\text\\10.4103_ijpvm.ijpvm_366_21.txt",
+    "word_count": 4113,
+    "page_count": null,
+    "tables_count": 3,
+    "sections_found": [
+      "abstract",
+      "discussion",
+      "introduction",
+      "methods",
+      "results"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10080568&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:06.616747+00:00"
+  },
+  {
+    "article_id": "ART-066",
+    "doi": "10.1007/s40520-024-02904-6",
+    "safe_id": "10.1007_s40520-024-02904-6",
+    "title": "The evaluation of depression prevalence and its association with obesity phenotypes in a community-dwelling aged population",
+    "year": 2024,
+    "journal": "Aging Clinical and Experimental Research",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "extraction_status": "FULLTEXT_PDF",
+    "is_fulltext": true,
+    "source_used": "unpaywall",
+    "source_url": "https://link.springer.com/content/pdf/10.1007/s40520-024-02904-6.pdf",
+    "binary_file": "data\\fulltext\\pdfs\\10.1007_s40520-024-02904-6.pdf",
+    "text_file": "data\\fulltext\\text\\10.1007_s40520-024-02904-6.txt",
+    "word_count": 12301,
+    "page_count": 18,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "methods",
+      "preamble"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11663182/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11663182&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-024-02904-6.pdf",
+        "result": "OK_PDF"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:57:02.855152+00:00"
+  },
+  {
+    "article_id": "ART-067",
+    "doi": "10.1007/s40200-026-01962-z",
+    "safe_id": "10.1007_s40200-026-01962-z",
+    "title": "Relationship of vitamin D deficiency with prediabetes and diabetes in older adults",
+    "year": 2026,
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "EuropePMC",
+    "source_url": "https://doi.org/10.1007/s40200-026-01962-z",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01962-z.txt",
+    "word_count": 268,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "xml",
+        "source": "ncbi_pmc_efetch",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13216449&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+        "result": "OK_XML"
+      },
+      {
+        "kind": "xml",
+        "source": "europepmc",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13216449/fullTextXml",
+        "result": "HTTP_404"
+      },
+      {
+        "kind": "pdf",
+        "source": "europepmc",
+        "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13216449&blobtype=pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "unpaywall",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "pdf",
+        "source": "crossref",
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01962-z.pdf",
+        "result": "HTML_NOT_PDF"
+      },
+      {
+        "kind": "html",
+        "source": "pmc",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/",
+        "result": "HTTP_403"
+      },
+      {
+        "kind": "html",
+        "source": "doi_landing",
+        "url": "https://doi.org/10.1007/s40200-026-01962-z",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:19.308389+00:00"
+  },
+  {
+    "article_id": "ART-068",
+    "doi": "10.34785/bums024.2022.020",
+    "safe_id": "10.34785_bums024.2022.020",
+    "title": "The association between chronic diseases and physical activity in the elderly in Birjand, Iran",
+    "year": 2022,
+    "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "is_oa": true,
+    "oa_status": "green",
+    "extraction_status": "ABSTRACT_ONLY",
+    "is_fulltext": false,
+    "source_used": "OpenAlex",
+    "source_url": "https://doi.org/10.34785/bums024.2022.020",
+    "binary_file": "",
+    "text_file": "data\\fulltext\\text\\10.34785_bums024.2022.020.txt",
+    "word_count": 289,
+    "page_count": null,
+    "tables_count": 0,
+    "sections_found": [
+      "abstract"
+    ],
+    "attempts": [
+      {
+        "kind": "html",
+        "source": "openalex",
+        "url": "https://doi.org/10.34785/bums024.2022.020",
+        "result": "HTTP_403"
+      }
+    ],
+    "extracted_at": "2026-12-19T10:59:08.204024+00:00"
+  }
+]

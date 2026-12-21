@@ -1,0 +1,587 @@
+The role of nitric oxide, insulin 
+resistance, and vitamin D in 
+cognitive function of older adults
+Samaneh Nakhaee1,6, Rasul Azadi2,6, Hamid Salehinia3, Mitra Moodi2, Asghar Zarban4, 
+Farshad Sharifi5, Masoumeh Khorashadizadeh2 & Khadijeh Farrokhfall1
+Aging is accompanied by possible cognitive impairment, as well as a reduction in nitric oxide (NO) 
+bioavailability, insulin resistance, and vitamin D deficiency. Among these Nitric oxide exhibits a dual 
+role in brain biology, where both low and high levels can have detrimental effects on memory and 
+neurotoxicity. In this study we aimed to investigate the role of nitric oxide, insulin resistance, and 
+vitamin D in cognitive function of elderly individuals. This case-control study involved participants 
+aged ≥ 60 years who were under observation in the Birjand Longitudinal Aging Study. A total of 40 
+participants were selected as controls, while 64 participants with cognitive impairment were identified 
+as cases. The cases were further subdivided according to their Mini-Mental State Examination (MMSE) 
+scores into two groups: mild and moderate cognitive impairment. Cognitive function in both cases and 
+controls was assessed using the MMSE. The levels of total NOx, vitamin D, insulin, and blood glucose 
+were measured using ELISA and spectrophotometric immunoassays. Insulin resistance indices, such 
+as homeostasis model assessment of insulin resistance (HOMA-IR) and quantitative insulin sensitivity 
+check index (QUICKI) were calculated. Serum NOx levels were significantly lower in participants with 
+cognitive impairment compared to the control group (p < 0.01). However, the mean (SD) levels of 
+serum vitamin D, insulin, and glucose, as well as the insulin resistance markers, showed no significant 
+differences between the groups. A positive correlation was observed between serum NOx levels and 
+MMSE scores. NO may be an essential factor for normal brain function, as serum NOx levels were 
+significantly higher in controls compared to those with cognitive impairment, and there was a positive 
+correlation with MMSE scores. Other metabolic and nutritional markers, including vitamin D and 
+insulin resistance, did not demonstrate a significant effect.
+Keywords  Nitric oxide, MMSE, Cognition impairment, Insulin resistance
+Aging is a continuous, detrimental, and inherent process for all living creatures1. By the year 2030, one out of 
+every six people worldwide will be 60 years or older, resulting in an increase in this age group’s population from 
+1 billion in 2020 to 1.4 billion2. At least 20% of adults aged 60 and older have mental or neurological disorders 
+(excluding headache disorders)2. Dementia and depression rank among the most prevalent neurological and 
+mental disorders, affecting nearly 5 to 7% of the world’s older population3. The cognitive decline associated with 
+aging appears to be a continuous process, with some individuals experiencing accelerations. Each person differs 
+in the pace, shape, and rate of abrupt cognitive declines4.
+Aging is closely associated with a decline in insulin action5,6. Age-related insulin resistance (IR) is 
+characterized by decreased sensitivity of tissues especially muscle, adipose tissue, the brain, and other organs 
+to insulin. IR can lead to cerebral hypoperfusion and the accumulation of amyloid beta-protein (Aβ). In this 
+situation, the clearance of Aβ is reduced, increasing the risk of cognitive impairment6. Decreased activity of 
+the phosphatidylinositol 3-kinase (PI3-K)/Akt pathway, along with heightened expression of mitogen-activated 
+protein kinase pathways, which are characteristic of IR, disrupts the equilibrium between these signaling 
+pathways. This disruption leads to endothelial dysfunction, decreased nitric oxide (NO) production within 
+endothelial cells, and initiates an inflammatory cascade, oxidative stress, and advancing cognitive impairment5,6.
+1Medical Toxicology and Drug Abuse Research Center (MTDRC), Birjand University of Medical Sciences, Birjand, 
+Iran. 2Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran. 3Social Determinants 
+of Health Research Center, Birjand University of Medical Sciences, Birjand, Iran. 4Cardiovascular Diseases Research 
+Center, Birjand University of Medical Sciences, Birjand, Iran. 5Elderly Health Research Center, Endocrinology and 
+Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran. 6Samaneh Nakhaee 
+and Rasul Azadi contributed equally to this article. email: kfarrokhfall@yahoo.com
+OPEN
+Scientific Reports | (2024) 14:30020 
+1
+| https://doi.org/10.1038/s41598-024-81551-3
+www.nature.com/scientificreports
+
+It has been suggested that oxidative stress and vascular dysfunction play a role in the pathogenesis of both 
+Alzheimer’s disease (AD) and vascular dementia7. NO is a free radical synthesized by a family of nitric oxide 
+synthases (NOS), which includes constitutive neuronal NOS (nNOS), inducible NOS (iNOS), and endothelial 
+NOS (eNOS)7. Physiologically, NO is a fundamental gas molecule crucial for the vasodilation of cerebral and 
+peripheral vessels and plays a significant role in cognitive function as an intercellular messenger8,9. Pathologically, 
+however, NO is considered a strong oxidant and an active free radical that can react with superoxide anions 
+(O₂⁻) to form peroxynitrite (ONOO⁻). As an oxidizing agent, peroxynitrite creates an environment that damages 
+susceptible macromolecules, such as proteins through degeneration and deactivation, lipid peroxidation, and 
+DNA damage, ultimately resulting in cell damage and mediating neurodegeneration in neurological disorders.
+At high levels, nitric oxide (NO) produced in microglia is neurotoxic and may play a role in neurodegeneration. 
+It is cytotoxic to cancer cells and invading microorganisms, as well as damaging to the tissues that generate 
+it10. NO facilitates neural damage through oxidative stress, energy depletion, inhibition of DNA synthesis, 
+DNA damage, and the induction of programmed cell death11. Studies on NO levels and cognition have yielded 
+contradictory results. It has been shown that increasing levels of NO are associated with cognitive impairments 
+in Alzheimer’s disease (AD) patients, and even in animal studies, NO has been linked to aging, memory loss, 
+and dementia8,9. However, one study concluded that cognitive impairment does not correlate with the levels of 
+cerebrospinal fluid (CSF) or serum NO10. Previous research has reported changes in CSF12 and plasma nitrate 
+levels in AD patients13,14, but the hypothesis of a relationship between NO and cognitive function has not yet 
+been fully understood.
+Another factor with neuroprotective effects that promotes brain health is vitamin D (Vit D) (active 
+form: 25(OH)D)15,16, and the elderly may experience vitamin D deficiency17. Vit D indicates its function by 
+upregulating the gene expression of various proteins required for synapse growth and neurogenesis, especially 
+in the hippocampal region17, as well as the gene expression of neurotransmitters such as acetylcholine18. 
+Furthermore, vitamin D reduces hallmark age-related pathologies in the brain18. Additionally, sufficient serum 
+levels of Vit D have been associated with total hippocampal volume19.
+Pathological mechanisms of central nervous system dysfunction in most neurological disorders remain 
+obscure. The relationship between serum nitric oxide levels and cognitive function has been explored in previous 
+studies, primarily focusing on patients with AD and dementia7,10,11,14. However, there is a notable gap in the 
+literature regarding the assessment of cognitive impairment specifically in elderly people without these diagnoses. 
+In this study, we focus on cognitive impairment in older adults, which encompasses a range of conditions that 
+is not limited to AD and dementia. Specifically, this study is directed at the assessment of cognitive impairment 
+in older adults with different degrees of cognitive impairment as classified by the MMSE scores. Our study tries 
+to fill this gap by investigating the associations between serum NOx levels, insulin resistance parameters, and 
+vitamin D levels in older adults with varying degrees of cognitive impairment compared to a healthy old group. 
+The study of these combined factors is an attempt at making an additional contribution to the understanding 
+of how such elements act upon the cognitive health of the aging population. Considering the prevalence of 
+insulin resistance in aging and its cognitive significance, along with the role of the nitric oxide pathway in the 
+development of Alzheimer’s disease, this study aims to investigate insulin resistance, serum levels of nitric oxide, 
+and vitamin D in healthy and cognitively impaired elderly individuals.
+Materials and methods
+The current case-control study was conducted within the Birjand Longitudinal Aging Study (BLAS) among 
+elderly subjects aged 60 years or above, both in urban and rural settings of the city of Birjand, South Khorasan 
+Province, Iran. In this case-control study participants with cognitive impairment (case group) were compared 
+with those without cognitive impairment (control group) to assess the association between serum nitric oxide 
+levels, insulin resistance, vitamin D levels, and cognitive function. Informed consent was obtained from all 
+participants and/or their legal guardians. Based on the study by Bosco et al.20, which considered the means 
+of two groups as 4.2 and 2.5, respectively, and the standard deviations as 1.5 and 1, with 90% power and 95% 
+confidence limits, the sample size in each group consisted of 21 individuals. Taking into account a 10% attrition 
+rate, the adjusted sample size was 23 individuals per group. To enhance the power and generalizability of the 
+results, the sample size was doubled in both groups.
+Inclusion criteria included individuals over 60 years of age. Exclusion criteria included individuals who 
+were bedridden, with severe cognitive impairment, or those diagnosed with Alzheimer’s disease; inability to 
+communicate, and less than six months of predictive life expectancy. Healthy controls were selected by excluding 
+significant co-morbid conditions such as ischemic heart disease (IHD), hypertension (HTN), cerebrovascular 
+accident (CVA), malignancy, endocrine disorders, and taking drugs affecting cognitive functions21. Persons with 
+a body mass index (BMI) of 40 or above were excluded to make the groups comparable. Both groups underwent 
+cognitive assessments, ensuring the control group did not exhibit cognitive impairments. Importantly, all 
+participants in the control group had MMSE scores of 22–30, indicating normal cognitive function. Detailed 
+inclusion and exclusion criteria are presented in Table 1. The cases and controls were matched based on age, sex, 
+BMI, and blood pressure.
+Demographic data, including age and sex, along with cognitive evaluations, were collected using a 
+questionnaire. Anthropometric measurements, including height and weight, were obtained, and BMI was 
+calculated. Cognitive assessment data were gathered using the MMSE questionnaire, which has been validated 
+for reliability and validity in the Iranian population22,23. Based on the MMSE, the maximum score is 30. In this 
+study, participants with a score below 22 were included in the cognitive impairment (CI) group22. The CI group 
+was further divided into two subgroups based on the MMSE score of the population: mild CI and moderate 
+CI. The mild and moderate CI subgroups had MMSE scores of 19–22 and 9–18, respectively. After 12 h of 
+fasting, 10 cc of blood was drawn between 8 and 10 AM. The blood serum was then separated and transferred 
+Scientific Reports | (2024) 14:30020 
+2
+| https://doi.org/10.1038/s41598-024-81551-3
+www.nature.com/scientificreports/
+
+to a -80 °C freezer. Plasma glucose, insulin, and total NOx levels were measured using laboratory tests. Insulin 
+levels were assessed with an ELISA kit (Monobind Inc., Cat# 5825 − 300, USA) and detected by an automated 
+machine (EUROIMMUN analyzer I-ZP, Germany). Glucose levels were determined using the glucose oxidase 
+method with a fully automated Prestige 24i analyzer (Tokyo, Japan). The NOx level was estimated using the 
+Griess reaction, which measures nitric oxide metabolites in the form of nitrite and nitrate (NOx) and is reported 
+in µmol per liter of serum. Initially, samples were deproteinized with 90% ethanol by adding an equal volume of 
+ethanol to the sample, then mixed vigorously and centrifuged at 10,000 G for 10 min at 4 °C. The clear supernatant 
+was used to estimate nitric oxide metabolites. To measure total nitrite and nitrate (NOx), 100 µl of supernatant 
+was combined with 100 µl of saturated vanadium chloride (III) solution (0.8% W/V) in a microplate to convert 
+nitrate to nitrite. Following this, 50 µl of 0.2% sulfanilamide and 50 µl of 0.1% N-(1-naphthyl)-ethylenediamine 
+dihydrochloride (NEDD) were added, and the mixture was incubated for 30 min at 37 °C. After the reaction 
+was complete and color formation occurred, the color absorbance was read by an ELISA reader at 540 nm24. 
+The concentration of samples was calculated using a calibration curve created with various concentrations of 
+potassium nitrate. HOMA-IR (homeostasis model assessment of insulin resistance) and QUICKI (quantitative 
+insulin sensitivity check index) were calculated based on fasting serum glucose and insulin levels. HOMA-IR 
+serves as an index for insulin resistance, assessing the roles of insulin resistance and beta-cell dysfunction in 
+hyperglycemia. The accuracy and precision of HOMA-IR are comparable to hyperglycemic/euglycemic clamps 
+and intravenous glucose tolerance tests. The cut-off point is 1.77, with lower results considered normal in the 
+Iranian population25. The insulin resistance index was measured as follows:
+ 
+HOMA −IR =
+(Fasting Glucose ( mmol
+l
+)
+× Fasting Insulin ( µ U
+ml
+)
+)
+22.5
+QUICKI is an index used to measure insulin sensitivity accurately and simply in clinical investigations. The 
+highest normal values for Iranian men and women are cut-off points of 0.343 and 0.331, respectively26. The 
+insulin sensitivity index was measured as follows:
+ 
+QUICKI =
+1
+Log Fasting insulin ( µ U
+ml
+)
++ Log fasting glucose ( mg
+dl
+)
+Statistical analysis
+Data were analyzed using SPSS version 19, employing mean, standard deviation, and frequency distribution 
+tables for data description. The normality of the data was assessed using the Kolmogorov-Smirnov test. A 
+one-way ANOVA test was used to compare means between groups, while non-normally distributed data were 
+compared using the Kruskal-Wallis test. Dunn’s multiple comparisons test was applied for pairwise comparisons 
+of groups. The correlation between variables was assessed using the Spearman correlation test. A p-value of less 
+than 0.05 (two-tailed) was considered statistically significant, and results were presented as mean ± standard 
+deviation.
+Results
+The descriptive characteristics of the analyzed groups are summarized in Table 2. Among all participants included 
+in the study, there were 53 men and 51 women. The demographic, clinical, and anthropometric characteristics of 
+the participants were not significantly different between the case and control groups (Table 2). The mean MMSE 
+score was significantly higher in the control group compared to the CI groups (p < 0.001). Additionally, the mild 
+CI group had a higher MMSE score than the moderate CI group (p < 0.001).
+The serum NOx level was significantly lower in the moderate CI group compared to the control group 
+(p = 0.002) and was also significantly lower than in the mild CI group (p = 0.01). Serum insulin and vitamin 
+D levels did not show significant differences between the groups. Furthermore, the HOMA-IR and QUICKI 
+indices did not exhibit any significant differences between the cases and control groups (Table 3).
+Inclusion criteria
+Control
+Cognitive impairment
+Aged ≥ 60 years old
+Aged ≥ 60 years old
+Residence in Birjand County
+Residence in Birjand County
+Willing to comply with the study protocol
+Willing to comply with the study protocol
+MMSE score ≥ 22
+9 < MMSE score < 22
+Any history of IHD, HTN, CVA, cancer, diabetes, and other endocrinopathy
+Any history of IHD, HTN, CVA, cancer, diabetes, and other endocrinopathy
+No taking any specific drugs
+No taking any specific drugs
+Absence of very severe cognitive impairment or Alzheimer’s disease
+Absence of very severe cognitive impairment or Alzheimer’s disease
+BMI < 40
+BMI < 40
+Table 1.  The inclusion criteria considered for the case and control groups. MMSE Mini-Mental State 
+Examination, BMI Body Mass Index, IHD Ischaemic Heart Disease, HTN hypertension, CVA cerebral vascular 
+accident.
+ 
+Scientific Reports | (2024) 14:30020 
+3
+| https://doi.org/10.1038/s41598-024-81551-3
+www.nature.com/scientificreports/
+
+Spearman’s correlation was used to determine the relationships between variables in the studied population 
+(Table 4). There was a strong positive correlation between the MMSE score and serum NOx level (r = 0.329, 
+p = 0.0008, n = 100), indicating that higher cognitive function is associated with more NOx levels in serum. The 
+BMI was positively correlated with the HOMA-IR index (r = 0.38, p < 0.0001, n = 102), while it exhibited an 
+inverse correlation with the QUICKI index, both of which were statistically significant (r = -0.367, p < 0.0001, 
+n = 102).
+Discussion
+In this study, we investigated plasma levels of nitric oxide and insulin resistance in individuals with impaired 
+cognition and in control groups. Our results showed that individuals with moderate cognitive impairment had 
+lower serum NOx levels compared to those with mild cognitive impairment (MCI) and healthy individuals, 
+whereas the HOMA-IR and QUICKI indices did not differ significantly between the studied groups. Our findings 
+are consistent with the studies by Corzo et al.7 and Selly et al.14, which noted decreased serum levels of nitric oxide 
+in various forms of dementia. Supporting these results, L-arginine, the precursor of NO27 and NO donors28 have 
+been confirmed to have therapeutic effects in patients with age-related degenerative diseases such as Alzheimer’s 
+disease (AD). NO can mediate neuroprotection by eradicating free radicals, such as superoxide, and elevating the 
+MMSE
+NOx
+HOMA-IR
+QUICKI
+Vit D
+BMI
+MMSE
+1
+0.329*
+0.105
+− 0.099
+− 0.011
+0.056
+NOx
+1
+0.119
+− 0.108
+0.067
+0.086
+HOMA-IR
+1
+− 0.995*
+0.022
+0.38*
+QUICKI
+1
+− 0.029
+− 0.367*
+Vit D
+1
+− 0.030
+BMI
+1
+Table 4.  Correlation between variables in all participants. The data were not normally distributed and the 
+correlations were calculated using Spearman’s correlation test. *P < 0.001.
+ 
+Variables
+Control group
+Mild CI (high median cut)
+Moderate CI (low median cut)
+P-value
+Serum NOx level (µmol/L)
+144.6 ± 63.86
+134.4 ± 51.55
+94.62 ± 49.83*†
+0.001
+Serum Vit D (ɳg/mL)
+30.54 ± 13.23
+29.05 ± 12.25
+33.32 ± 19.70
+0.55
+Serum insulin level (µIU/mL)
+4.41 ± 2.44
+4.44 ± 3.81
+4.55 ± 4.25
+0.52
+HOMA-IR index
+1.06 ± 0.61
+1.12 ± 1.06
+1.04 ± 1.06
+0.38
+QUICKI index
+0.4 ± 0.05
+0.41 ± 0.07
+0.41 ± 0.06
+0.43
+Table 3.  The comparison of NOx, vit D levels, and carbohydrate metabolic parameters in the serum of 
+studied groups. Results are expressed as mean ± SD. Vit D levels were compared using one-way ANOVA. The 
+remaining data were not normally distributed and were analyzed using the Kruskal-Wallis and Dunn’s multiple 
+comparisons tests. CI cognitive impairment, QUICKI quantitative insulin sensitivity check index, HOMA-IR 
+homeostasis model assessment of insulin resistance. *Vs Control group. †Vs Mild CI.
+ 
+Variables
+Control group (n = 40)
+Mild CI (n = 32) (high median cut)
+Moderate CI (n = 32) (low median cut)
+P-value
+Sex (male)
+23 (57.5%)
+14 (43.75%)
+14 (43.75%)
+0.32
+Age (years)
+68.18 ± 6.52
+71.44 ± 7.26
+69.19 ± 6.82
+0.107
+Weight (kg)
+60.18 ± 11.34
+55.72 ± 11.66
+61.00 ± 13.02
+0.16
+Height (m)
+159.6 ± 10.32
+155.3 ± 9.66
+156.2 ± 8.07
+0.12
+BMI
+23.67 ± 3.91
+23.11 ± 4.62
+24.96 ± 4.49
+0.22
+Systolic BP (mmHg)
+123.0 ± 12.41
+119.7 ± 14.44
+115.5 ± 16.4
+0.36
+Diastolic BP (mmHg)
+74.79 ± 9.29
+76.14 ± 9.16
+79.3 ± 10.36
+0.13
+MMSE Score
+27.03 ± 2.19
+20.22 ± 1.03*
+15.34 ± 2.26*†
+< 0.001
+Table 2.  Descriptive characteristics of the studied groups. Results are expressed as mean ± SD. Data on 
+age, BMI, and MMSE score were not normally distributed and were analyzed using Kruskal-Wallis test and 
+Dunn’s multiple comparisons test. The Chi-square test was employed for sex comparisons between groups. 
+The means of the remaining variables were compared using one-way ANOVA. CI cognitive impairment, BP 
+blood pressure, BMI Body mass index, MMSE Mini-Mental State Examination. *Vs control group. †Vs mild 
+cognition impairment.
+ 
+Scientific Reports | (2024) 14:30020 
+4
+| https://doi.org/10.1038/s41598-024-81551-3
+www.nature.com/scientificreports/
+
+levels of cytoprotective proteins. Long-term potentiation (LTP), the fundamental physiological mechanism of 
+learning and memory formation29,30, is modulated by NO in glutamatergic neurons31. Furthermore, NO induces 
+dendritic spine growth in both post-synaptic and pre-synaptic endings, which, in turn, improves memory 
+capacity and storage32. NO is the primary molecule linking brain blood flow to neuronal activity, a physiological 
+mechanism known as neurovascular coupling33. Reduced NO availability has a neurodegenerative effect due to 
+neurovascular endothelial dysfunction, disruption of brain blood flow, and resultant cognitive impairment34,35. 
+Venturelli et al. concluded that the progressive depletion of NO bioavailability and reduction in central blood 
+circulation are directly associated with AD pathogenesis, primarily involving peripheral circulation35. The 
+results of a clinical trial conducted by Wightman et al. showed that consuming a nitrate-rich diet resulted in 
+significant improvements in cognitive activity due to increased brain circulation36, especially in the regional 
+brain circulation of the white matter in the frontal and prefrontal lobes, as well as the anterior cingulate cortex37.
+Studies on NO levels and aging have yielded conflicting results. One study concluded that nNOS activity 
+increases as a compensatory response to decreased NMDA receptor activity during the aging process38. 
+However, additional studies have confirmed that L-arginine-NO signaling declines with age. A longitudinal 
+study demonstrated that NO concentration dynamics decreased in the hippocampus, accompanied by cognitive 
+impairment in a model of physiological aging in rats39. Furthermore, nNOS activity40, nNOS gene expression, 
+and glutamate receptor levels decreased with aging. NO bioactivity was dysregulated in brain aging, leading to 
+the production of more reactive oxidants, such as ONOO−, which destroy signaling pathways and induce cell 
+damage41. Changes in NO bioactivity are also evident in cognitive disorders, where aging is a significant risk 
+factor42. Results from a proteomic study confirmed by immunohistochemistry and Western blot analysis showed 
+a correlation between amyloid-beta deposition and the nitration of multiple proteins in the hippocampus of AD 
+patients43. In contrast, another study concluded that cognitive impairment is not reflected in CSF or serum NO 
+levels10. Neuronal hyperactivity is more pronounced in subjects with cognitive impairment44,45. Longitudinal study 
+results indicated that hyperexcitability is followed by a more rapid decline in hippocampal activation, ultimately 
+leading to significant loss of hippocampal activation and memory formation46. Neuronal hyperexcitability 
+can be defined as an increased neuronal activation in response to stimuli, such as memory-encoding tasks47. 
+Among the multiple factors contributing to neural hyperexcitability, impaired Ca²⁺ homeostasis and excessive 
+glutamate release are the main underlying mechanisms modulated by NO. As mentioned, dyshomeostasis of 
+NO is associated with cognitive impairment, with both excessive NO generation and reduced NO bioavailability 
+implicated.
+Although HOMA-IR and QUICKI indices were not substantially different between the two groups, results 
+were higher in the case group. In a case-control study by Bosco et al. aimed at investigating the association 
+between dementia and insulin resistance (IR) in patients with Parkinson’s disease (PD), it was shown that 
+IR acts as an independent risk factor for impaired cognition in PD patients20. In patients with cerebral small 
+vessel disease (CSVD), IR worsens vascular cognitive impairment (VCI), as demonstrated by Guo et al.6. In 
+the pathology of AD, failure of insulin and IGF signaling pathways leads to aberrant tau phosphorylation, 
+accumulation of neurofibrillary tangles, senile plaque formation (such as amyloid-beta precursor protein [AβPP] 
+and Aβ peptides), mitochondrial dysfunction, and endoplasmic reticulum (ER) stress, which propagate cell 
+death cascades and disrupt cholinergic homeostasis, ultimately impairing memory formation and cognition48. 
+Our present study included healthy older subjects, whereas a recent cohort study indicated that insulin resistance 
+predicts cognitive impairment primarily in prediabetic49 and, diabetic subjects50.
+Experimental and cellular studies have attributed beneficial effects of vitamin D on memory formation and 
+cognitive function, as well as its neuroprotective effects, including the clearance of amyloid plaques51–53. However, 
+longitudinal clinical studies with large sample sizes over 12–20 years have shown a wide range of results, from 
+no significant association between cognitive decline and serum vitamin D levels54,55 to poor performance based 
+on MMSE scores in vitamin D deficiency56. It appears that cognitive impairment may lead to lower health and 
+increased risk factors for vitamin D deficiency, rather than vitamin D deficiency causing cognitive impairment57.
+Residual confounding is unavoidable in this study due to variables that were not measured or inadequately 
+measured, such as dietary nitrate-nitrite and micronutrient supplementation intake among participants, 
+genetic data, etc. Consequently, our study design cannot eliminate all potential confounding factors, and some 
+variables may still have an impact. Additionally, the mechanism by which decreased NOx levels contribute 
+to the development of dementia remains unknown and requires further investigation. We acknowledge that 
+the relatively limited number of participants in our study could be a limitation to the generalization of our 
+results. Although we identified possible associations between nitric oxide levels and cognitive impairment, 
+the constrained number of subjects limits any firm conclusions. Larger and more diverse studies are therefore 
+needed to confirm our findings and further explore the complex interactions between various metabolic and 
+nutritional markers in relation to cognitive health. Another limitation of our study is the inability to measure 
+serum cortisol levels, which could have provided additional insight into the relationship between stress, nitric 
+oxide activity, and cognitive function. Future studies should consider cortisol assessment for a comprehensive 
+comparison of results related to cognitive functioning.
+Conclusion
+Based on the results of the present study serum NOx levels were significantly lower in elderly participants with 
+cognitive impairment compared to the control group and serum NOx level had a positive correlation with the 
+MMSE score. Although our study elicited that serum NOx level showed a positive correlation with MMSE scores, 
+this does not necessarily imply a cause-and-effect relationship, but rather a possible association. Moreover, the 
+other metabolic and nutritional markers did not have the same association, such as vitamin D and insulin 
+resistance. These findings point out the potential of serum NOx as a biomarker for cognitive health in older 
+adults. Though the other metabolic parameters did not show significant differences, which undoubtedly will 
+Scientific Reports | (2024) 14:30020 
+5
+| https://doi.org/10.1038/s41598-024-81551-3
+www.nature.com/scientificreports/
+
+have to be investigated further, our results suggest that targeting nitric oxide pathways may offer new avenues 
+for clinical intervention in cognitive impairment. Further studies should be done to clarify the responsible 
+mechanisms and evaluate the therapeutic potential of NOx supplementation in improving cognitive outcomes 
+in older individuals.
+Data availability
+The authors declare that the raw data used for statistical analysis are available on the Birjand Longitudinal Aging 
+Cohort Study (BLAS). The analyzed data are available within the paper in the form of tables. The remaining data­
+sets used and/or analyzed during the current study are available from the corresponding author upon reasonable 
+request with permission of the Birjand Longitudinal Aging Cohort Study (BLAS) administrator.
+Received: 14 October 2023; Accepted: 27 November 2024
+References
+ 1. Viña, J., Borrás, C. & Miquel, J. Theories of ageing. IUBMB life. 59 (4-5), 249–254 (2007).
+ 2. WHO & Ageing and health. (2022). https://www.​who.int/news​-room/fact-s​heets/detai​l/ageing-and-health
+ 3. WHO. Mental health of older adults. (2017). https:​//w​ww.​who​.int​/new​s-ro​om/fac​t-shee​ts/det​ail/me​nt​al-he​alth-of-older-adults
+ 4. Tucker-Drob, E. M. Cognitive aging and dementia: a life span perspective. Annual Rev. Dev. Psychol. 1, 177 (2019).
+ 5. Krentz, A., Viljoen, A. & Sinclair, A. Insulin resistance: a risk marker for disease and disability in the older person. Diabet. Med. 30 
+(5), 535–548 (2013).
+ 6. Guo, X. et al. Increased insulin resistance is associated with vascular cognitive impairment in Chinese patients with cerebral small 
+vessel disease. Psychogeriatrics 21 (3), 342–349 (2021).
+ 7. Corzo, L. et al. Decreased levels of serum nitric oxide in different forms of dementia. Neurosci. Lett. 420 (3), 263–267 (2007).
+ 8. Zhu, H. Y., Hong, F. F. & Yang, S. L. The roles of nitric oxide synthase/nitric oxide pathway in the pathology of vascular dementia 
+and related therapeutic approaches. Int. J. Mol. Sci. 22 (9), 4540 (2021).
+ 9. Tang, X. et al. Nitric oxide might be an inducing factor in cognitive impairment in Alzheimer’s disease via downregulating the 
+monocarboxylate transporter 1. Nitric Oxide. 91, 35–41 (2019).
+ 10. Sachdeva, R. et al. Correlation between cognitive functions and nitric oxide levels in patients with dementia. Clin. EEG Neurosci. 
+42 (3), 190–194 (2011).
+ 11. Harmon, D. et al. Plasma concentrations of nitric oxide products and cognitive dysfunction following coronary artery bypass 
+surgery. Eur. J. Anaesthesiol. 22 (4), 269–276 (2005).
+ 12. Kuiper, M. A. et al. Decreased cerebrospinal fluid nitrate levels in Parkinson’s disease, Alzheimer’s disease and multiple system 
+atrophy patients. J. Neurol. Sci. 121 (1), 46–49 (1994).
+ 13. Dildar, K. et al. Serum nitrosative stress levels are increased in Alzheimer disease but not in vascular dementia. Alzheimer Disease 
+Assoc. Disorders. 24 (2), 194–197 (2010).
+ 14. Selley, M. Increased concentrations of homocysteine and asymmetric dimethylarginine and decreased concentrations of nitric 
+oxide in the plasma of patients with Alzheimer’s disease. Neurobiol. Aging. 24 (7), 903–907 (2003).
+ 15. Talebi, A. et al. Cerebrovascular disease: how serum phosphorus, vitamin D, and uric acid levels contribute to the ischemic stroke. 
+BMC Neurol. 20, 1–5 (2020).
+ 16. Meehan, M. & Penckofer, S. The role of vitamin D in the aging adult. J. Aging Gerontol. 2 (2), 60 (2014).
+ 17. Annweiler, C. et al. Vitamin D and white matter abnormalities in older adults: a cross-sectional neuroimaging study. Eur. J. Neurol. 
+21 (12), 1436–e95 (2014).
+ 18. Moretti, R., Morelli, M. E. & Caruso, P. Vitamin D in neurological diseases: a rationale for a pathogenic impact. Int. J. Mol. Sci., 
+19(8). (2018).
+ 19. Al-Amin, M. et al. Vitamin D deficiency is associated with reduced hippocampal volume and disrupted structural connectivity in 
+patients with mild cognitive impairment. Hum. Brain Mapp. 40 (2), 394–406 (2019).
+ 20. Bosco, D. et al. Dementia is associated with insulin resistance in patients with Parkinson’s disease. J. Neurol. Sci. 315 (1–2), 39–43 
+(2012).
+ 21. Moodi, M. et al. Birjand longitudinal aging study (BLAS): the objectives, study protocol and design (wave I: baseline data 
+gathering). J. Diabetes Metab. Disord. 19 (1), 551–559 (2020).
+ 22. Ansari, N. N. et al. Validation of a Mini-mental State Examination (MMSE) for the persian population: a pilot study. Appl. 
+Neuropsychol. 17 (3), 190–195 (2010).
+ 23. MacKenzie, D. M. et al. Brief cognitive screening of the elderly: a comparison of the Mini-mental State Examination (MMSE), 
+abbreviated Mental Test (AMT) and Mental Status Questionnaire (MSQ). Psychol. Med. 26 (2), 427–430 (2009).
+ 24. Nakhaee, S. et al. The effects of quercetin on seizure, inflammation parameters and oxidative stress in acute on chronic tramadol 
+intoxication. BMC Pharmacol. Toxicol. 22 (1), 59 (2021).
+ 25. Esteghamati, A. et al. Optimal cut-off of homeostasis model assessment of insulin resistance (HOMA-IR) for the diagnosis of 
+metabolic syndrome: third national surveillance of risk factors of non-communicable diseases in Iran (SuRFNCD-2007). Nutr. 
+Metab. (Lond). 7, 26 (2010).
+ 26. Motamed, N. et al. Optimal cutoff points for HOMA-IR and QUICKI in the diagnosis of metabolic syndrome and non-alcoholic 
+fatty liver disease: a population based study. J. Diabetes Complicat. 30 (2), 269–274 (2016).
+ 27. Yi, J. et al. L-arginine and Alzheimer’s disease. Int. J. Clin. Exp. Pathol. 2 (3), 211–238 (2009).
+ 28. Thatcher, G. R., Bennett, B. M. & Reynolds, J. N. Nitric oxide mimetic molecules as therapeutic agents in Alzheimer’s disease. Curr. 
+Alzheimer Res. 2 (2), 171–182 (2005).
+ 29. Miyamoto, E. Molecular mechanism of neuronal plasticity: induction and maintenance of long-term potentiation in the 
+hippocampus. J. Pharmacol. Sci. 100 (5), 433–442 (2006).
+ 30. Anand, K. S. & Dhikav, V. Hippocampus in health and disease: an overview. Ann. Indian Acad. Neurol. 15 (4), 239–246 (2012).
+ 31. Calabrese, V. et al. Nitric oxide and cellular stress response in brain aging and neurodegenerative disorders: the role of vitagenes. 
+Vivo 18 (3), 245–267 (2004).
+ 32. Ill-Raga, G. et al. Physiological Control of Nitric Oxide in neuronal BACE1 translation by Heme-regulated eIF2α kinase HRI 
+induces synaptogenesis. Antioxid. Redox Signal. 22 (15), 1295–1307 (2015).
+ 33. Lourenço, C. F. & Laranjinha, J. Nitric oxide pathways in neurovascular coupling under normal and stress conditions in the brain: 
+strategies to rescue aberrant coupling and improve cerebral blood Flow. Front. Physiol. 12, 729201 (2021).
+ 34. Stephan, B. C. M. et al. Cardiovascular Disease, the nitric oxide pathway and risk of cognitive impairment and dementia. Curr. 
+Cardiol. Rep. 19 (9), 87 (2017).
+ 35. Venturelli, M. et al. Impact of nitric oxide bioavailability on the progressive cerebral and peripheral circulatory impairments 
+during aging and Alzheimer’s Disease. Front. Physiol. 9, 169 (2018).
+Scientific Reports | (2024) 14:30020 
+6
+| https://doi.org/10.1038/s41598-024-81551-3
+www.nature.com/scientificreports/
+
+ 36. Wightman, E. L. et al. Dietary nitrate modulates cerebral blood flow parameters and cognitive performance in humans: a doubleblind, placebo-controlled, crossover investigation. Physiol. Behav. 149, 149–158 (2015).
+ 37. Presley, T. D. et al. Acute effect of a high nitrate diet on brain perfusion in older adults. Nitric Oxide. 24 (1), 34–42 (2011).
+ 38. Newcomer, J. W., Farber, N. B. & Olney, J. W. NMDA receptor function, memory, and brain aging. Dialogues Clin. Neurosci. 2 (3), 
+219–232 (2000).
+ 39. Ledo, A. et al. Age-associated changes of nitric oxide concentration dynamics in the central nervous system of Fisher 344 rats. Cell. 
+Mol. Neurobiol. 35, 33–44 (2015).
+ 40. Lores-Arnaiz, S. & Bustamante, J. Age-related alterations in mitochondrial physiological parameters and nitric oxide production 
+in synaptic and non-synaptic brain cortex mitochondria. Neuroscience 188, 117–124 (2011).
+ 41. Ledo, A. et al. The bioactivity of neuronal-derived nitric oxide in aging and neurodegeneration: switching signaling to degeneration. 
+Free Radic. Biol. Med. 162, 500–513 (2021).
+ 42. Venkateshappa, C. et al. Elevated oxidative stress and decreased antioxidant function in the human hippocampus and frontal 
+cortex with increasing age: implications for neurodegeneration in Alzheimer’s disease. Neurochem. Res. 37, 1601–1614 (2012).
+ 43. Sultana, R. et al. Identification of nitrated proteins in Alzheimer’s disease brain using a redox proteomics approach. Neurobiol. Dis. 
+22 (1), 76–87 (2006).
+ 44. Brown, G. C. Nitric oxide and neuronal death. Nitric Oxide. 23 (3), 153–165 (2010).
+ 45. Iova, O. M. et al. Nitric Oxide/Nitric oxide synthase system in the pathogenesis of neurodegenerative Disorders-An overview. 
+Antioxid. (Basel), 12(3). (2023).
+ 46. O’Brien, J. L. et al. Longitudinal fMRI in elderly reveals loss of hippocampal activation with clinical decline. Neurology 74 (24), 
+1969–1976 (2010).
+ 47. Targa Dias Anastacio, H., Matosin, N. & Ooi, L. Neuronal hyperexcitability in Alzheimer’s disease: what are the drivers behind this 
+aberrant phenotype? Transl Psychiatry. 12 (1), 257 (2022).
+ 48. Suzanne, M. Metabolic derangements mediate cognitive impairment and Alzheimer’s disease: role of peripheral insulin resistance 
+diseases. Panminerva Med. 54 (3), 171 (2012).
+ 49. Willmann, C. et al. Insulin sensitivity predicts cognitive decline in individuals with prediabetes. BMJ Open. Diabetes Res. Care, 
+8(2). (2020).
+ 50. Sarah, B. et al. Insulin Resistance’s Impact on Cognition in Middle Aged Adults from the PREVENT cohort: Interactive Effects 
+with Depression. medRxiv, : p. 2023.01.31.23285252. (2023).
+ 51. Patel, P. & Shah, J. Vitamin D3 supplementation ameliorates cognitive impairment and alters neurodegenerative and inflammatory 
+markers in scopolamine induced rat model. Metab. Brain Dis. 37 (8), 2653–2667 (2022).
+ 52. Latimer, C. S. et al. Vitamin D prevents cognitive decline and enhances hippocampal synaptic function in aging rats. Proc. Natl. 
+Acad. Sci. 111 (41), E4359–E4366 (2014).
+ 53. Morello, M. et al. Vitamin D improves neurogenesis and cognition in a mouse model of Alzheimer’s disease. Mol. Neurobiol. 55, 
+6463–6479 (2018).
+ 54. Schneider, A. L. C. et al. Serum Vitamin D Concentrations and cognitive change over 20 years: the atherosclerosis risk in 
+communities Neurocognitive Study. Neuroepidemiology 51 (3–4), 131–137 (2018).
+ 55. Olsson, E. et al. Vitamin D is not associated with incident dementia or cognitive impairment: an 18-y follow-up study in 
+community-living old men. Am. J. Clin. Nutr. 105 (4), 936–943 (2017).
+ 56. Laughlin, G. A. et al. Vitamin D insufficiency and cognitive function trajectories in older adults: the Rancho Bernardo Study. J. 
+Alzheimers Dis. 58 (3), 871–883 (2017).
+ 57. Feart, C. et al. Associations of lower vitamin D concentrations with cognitive decline and long-term risk of dementia and 
+Alzheimer’s disease in older adults. Alzheimers Dement. 13 (11), 1207–1216 (2017).
+Author contributions
+The conception, design, and preparation of the manuscript were contributed by RA, KF, and SN. SN, KF, RA, 
+MM, AZ, FS, MKh, and HS conducted the experiments, acquired and analyzed the data, and interpreted the 
+results. All authors played a significant role in drafting and revising the manuscript for important intellectual 
+content and approved the final version.
+Funding
+This paper was fully supported by BUMS.
+Declarations
+Competing interests
+The authors declare no competing interests.
+Ethics approval
+All procedures were conducted in accordance with standard ethical guidelines. Informed consent was obtained 
+from all subjects and/or their legal guardians. The ethics committee at Birjand University of Medical Sciences 
+approved the study (No: IR.BUMS.REC.1401.072).
+Additional information
+Correspondence and requests for materials should be addressed to K.F.
+Reprints and permissions information is available at www.nature.com/reprints.
+Publisher’s note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and 
+institutional affiliations.
+Scientific Reports | (2024) 14:30020 
+7
+| https://doi.org/10.1038/s41598-024-81551-3
+www.nature.com/scientificreports/
+
+Open Access  This article is licensed under a Creative Commons Attribution 4.0 International License, which 
+permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give 
+appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and 
+indicate if changes were made. The images or other third party material in this article are included in the article’s 
+Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included 
+in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or 
+exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy 
+of this licence, visit http://creativecommons.org/licenses/by/4.0/.
+© The Author(s) 2024 
+Scientific Reports | (2024) 14:30020 
+8
+| https://doi.org/10.1038/s41598-024-81551-3
+www.nature.com/scientificreports/

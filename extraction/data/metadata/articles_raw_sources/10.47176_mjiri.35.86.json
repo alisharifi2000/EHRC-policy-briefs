@@ -1,0 +1,354 @@
+{
+  "doi": "10.47176/mjiri.35.86",
+  "fetched_at": "2026-12-19T10:52:36.920880+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W3163848855",
+    "openalex_url": "https://openalex.org/W3163848855",
+    "title": "Prevalence of anemia and associated factors among the elderly population in South Khorasan, Birjand, 2019",
+    "authors": [
+      "Hakimeh Afaghi",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Gholamreza Anani Sarab",
+      "Toba Kazemi",
+      "Ebrahim Miri‐Moghaddam",
+      "Zoya Tahergorabi"
+    ],
+    "year": 2021,
+    "publication_date": "2021-04-30",
+    "type": "article",
+    "journal": "Medical Journal of the Islamic Republic of Iran",
+    "issn": "1016-1430",
+    "publisher": "Iran University of Medical Sciences",
+    "volume": "35",
+    "issue": null,
+    "pages": "86-86",
+    "cited_by_count": 9,
+    "fwci": 0.7029,
+    "referenced_works_count": 25,
+    "language": "en",
+    "abstract": "Background: Anemia is a multifactorial and common public health problem in geriatric age groups, especially in developing countries. Therefore, this study was designed to study the prevalence of anemia and associated factors among the elderly population in Birjand, Iran, in 2019. Methods: This was a cross-sectional approach to the baseline data of the Birjand longitudinal aging study (BLAS) in which 1396 people aged ≥ 60 years were screened for the presence of anemia based on the World Health Organization (WHO) criteria. For each participant, a standard questionnaire was administered. Furthermore, the height, weight, and body mass index (BMI) were calculated. Blood samples were obtained from each participant for hematological examination. Hemoglobin, hematocrit, and other indices of cell blood count were measured using an automatic cell counter. The prevalence rates were estimated using survey analysis with the weight of Birjand county older population. Univariate and multivariable logistic regression analyses were applied to detect the associated factor with anemia. Results: The mean age of the participants was 69.73±7.66 years. The crude prevalence of anemia was 11.10%, and the age-standardized prevalence based on the standard WHO population 2000-2025 was equal to 16.78% (12.81%-21.66%) (15.95% [10.41%-23.69%] in women and 17.32% (12.65%-23.25%) in men. Mild and normocytic anemia were the predominant types. The mean hemoglobin, hematocrit, mean cell volume (MCV), mean corpuscular hemoglobin (MCH), and mean corpuscular hemoglobin concentration (MCHC) were lower in women than in men and the mean platelet count in women was higher (p<0.001). In the final multivariate logistic regression model, only age groups, BMI, fish consumption, and chronic kidney disease (CKD) were related to anemia. Conclusion: In conclusion, our findings showed the association of anemia with some risk factors and diseases. Anemia in geriatric age groups is often underdiagnosed; hence, identification of subgroups at risk for anemia and its associated risk factors in geriatric groups has a paramount importance in preventing adverse outcomes.",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://mjiri.iums.ac.ir/files/site1/user_files_e9487e/z_tahergorabi-A-10-6107-1-5c3a903.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://mjiri.iums.ac.ir/files/site1/user_files_e9487e/z_tahergorabi-A-10-6107-1-5c3a903.pdf",
+    "best_oa_landing_url": "https://doi.org/10.47176/mjiri.35.86",
+    "license": "cc-by-nc",
+    "pmid": "34291010",
+    "pmcid": "8285552",
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Iron Metabolism and Disorders",
+        "score": 0.9437999725341797,
+        "field": "Medicine",
+        "subfield": "Hematology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.02329999953508377,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Hematological disorders and diagnostics",
+        "score": 0.0038999998942017555,
+        "field": "Medicine",
+        "subfield": "Hematology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "anemia",
+      "older adults",
+      "prevalence",
+      "risk factors",
+      "hemoglobin",
+      "hematocrit",
+      "body mass index",
+      "fish consumption",
+      "chronic kidney disease",
+      "sex differences",
+      "Birjand",
+      "South Khorasan",
+      "elderly health",
+      "platelet count",
+      "MCV",
+      "mean corpuscular hemoglobin concentration",
+      "MCH"
+    ],
+    "concepts": [
+      {
+        "name": "Anemia",
+        "score": 0.729,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.584,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.536,
+        "level": 0
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.487,
+        "level": 1
+      },
+      {
+        "name": "Demography",
+        "score": 0.324,
+        "level": 1
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.135,
+        "level": 1
+      },
+      {
+        "name": "Sociology",
+        "score": 0.0,
+        "level": 0
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://mjiri.iums.ac.ir/files/site1/user_files_e9487e/z_tahergorabi-A-10-6107-1-5c3a903.pdf",
+        "landing_page_url": "https://doi.org/10.47176/mjiri.35.86",
+        "license": "cc-by-nc",
+        "version": "publishedVersion",
+        "source_name": "Medical Journal of the Islamic Republic of Iran",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8285552/",
+        "license": "cc-by-nc-sa",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/34291010",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 4
+      },
+      {
+        "year": 2023,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "34291010",
+    "pmcid": "PMC8285552",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34291010/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8285552/",
+    "title": "Prevalence of anemia and associated factors among the elderly population in South Khorasan, Birjand, 2019.",
+    "authors": [
+      "Hakimeh Afaghi",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Gholamreza AnaniSarab",
+      "Tooba Kazemi",
+      "Ebrahim Miri-Moghaddam",
+      "Zoya Tahergorabi"
+    ],
+    "abstract": "Background: Anemia is a multifactorial and common public health problem in geriatric age groups, especially in developing countries. Therefore, this study was designed to study the prevalence of anemia and associated factors among the elderly population in Birjand, Iran, in 2019. Methods: This was a cross-sectional approach to the baseline data of the Birjand longitudinal aging study (BLAS) in which 1396 people aged ≥ 60 years were screened for the presence of anemia based on the World Health Organization (WHO) criteria. For each participant, a standard questionnaire was administered. Furthermore, the height, weight, and body mass index (BMI) were calculated. Blood samples were obtained from each participant for hematological examination. Hemoglobin, hematocrit, and other indices of cell blood count were measured using an automatic cell counter. The prevalence rates were estimated using survey analysis with the weight of Birjand county older population. Univariate and multivariable logistic regression analyses were applied to detect the associated factor with anemia. Results: The mean age of the participants was 69.73±7.66 years. The crude prevalence of anemia was 11.10%, and the age-standardized prevalence based on the standard WHO population 2000-2025 was equal to 16.78% (12.81%-21.66%) (15.95% [10.41%-23.69%] in women and 17.32% (12.65%-23.25%) in men. Mild and normocytic anemia were the predominant types. The mean hemoglobin, hematocrit, mean cell volume (MCV), mean corpuscular hemoglobin (MCH), and mean corpuscular hemoglobin concentration (MCHC) were lower in women than in men and the mean platelet count in women was higher (p&lt;0.001). In the final multivariate logistic regression model, only age groups, BMI, fish consumption, and chronic kidney disease (CKD) were related to anemia. Conclusion: In conclusion, our findings showed the association of anemia with some risk factors and diseases. Anemia in geriatric age groups is often underdiagnosed; hence, identification of subgroups at risk for anemia and its associated risk factors in geriatric groups has a paramount importance in preventing adverse outcomes.",
+    "journal": "Medical journal of the Islamic Republic of Iran",
+    "year": 2021,
+    "volume": "35",
+    "issue": null,
+    "pages": "86",
+    "mesh_terms": [],
+    "keywords": [
+      "Anemia",
+      "Population",
+      "Prevalence",
+      "South Khorasan",
+      "The Elderly"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "34291010",
+    "source": "MED",
+    "pmid": "34291010",
+    "pmcid": "PMC8285552",
+    "title": "Prevalence of anemia and associated factors among the elderly population in South Khorasan, Birjand, 2019.",
+    "abstract": "Background: Anemia is a multifactorial and common public health problem in geriatric age groups, especially in developing countries. Therefore, this study was designed to study the prevalence of anemia and associated factors among the elderly population in Birjand, Iran, in 2019. Methods: This was a cross-sectional approach to the baseline data of the Birjand longitudinal aging study (BLAS) in which 1396 people aged ≥ 60 years were screened for the presence of anemia based on the World Health Organization (WHO) criteria. For each participant, a standard questionnaire was administered. Furthermore, the height, weight, and body mass index (BMI) were calculated. Blood samples were obtained from each participant for hematological examination. Hemoglobin, hematocrit, and other indices of cell blood count were measured using an automatic cell counter. The prevalence rates were estimated using survey analysis with the weight of Birjand county older population. Univariate and multivariable logistic regression analyses were applied to detect the associated factor with anemia. Results: The mean age of the participants was 69.73±7.66 years. The crude prevalence of anemia was 11.10%, and the age-standardized prevalence based on the standard WHO population 2000-2025 was equal to 16.78% (12.81%-21.66%) (15.95% [10.41%-23.69%] in women and 17.32% (12.65%-23.25%) in men. Mild and normocytic anemia were the predominant types. The mean hemoglobin, hematocrit, mean cell volume (MCV), mean corpuscular hemoglobin (MCH), and mean corpuscular hemoglobin concentration (MCHC) were lower in women than in men and the mean platelet count in women was higher (p Conclusion: In conclusion, our findings showed the association of anemia with some risk factors and diseases. Anemia in geriatric age groups is often underdiagnosed; hence, identification of subgroups at risk for anemia and its associated risk factors in geriatric groups has a paramount importance in preventing adverse outcomes.",
+    "journal": "Medical journal of the Islamic Republic of Iran",
+    "year": 2021,
+    "cited_by_count": 0,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by-nc-sa",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Population",
+      "Anemia",
+      "Prevalence",
+      "The elderly",
+      "South Khorasan"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8285552/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8285552&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.47176/mjiri.35.86",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC8285552",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC8285552?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/34291010"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Prevalence of anemia and associated factors among the elderly population in South Khorasan, Birjand, 2019",
+    "authors": [
+      "Hakimeh Afaghi",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Gholamreza AnaniSarab",
+      "Tooba Kazemi",
+      "Ebrahim Miri-Moghaddam",
+      "Zoya Tahergorabi"
+    ],
+    "journal": "Medical Journal of The Islamic Republic of Iran",
+    "publisher": "Academic World Research",
+    "year": 2021,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 1,
+    "reference_count": 0,
+    "licenses": [],
+    "links": [
+      {
+        "url": "http://mjiri.iums.ac.ir/article-1-6851-en.pdf",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.47176/mjiri.35.86"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": "https://mjiri.iums.ac.ir/files/site1/user_files_e9487e/z_tahergorabi-A-10-6107-1-5c3a903.pdf",
+    "best_oa_landing_url": "https://doi.org/10.47176/mjiri.35.86",
+    "license": "cc-by-nc",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://mjiri.iums.ac.ir/files/site1/user_files_e9487e/z_tahergorabi-A-10-6107-1-5c3a903.pdf",
+        "url_for_landing_page": "https://doi.org/10.47176/mjiri.35.86",
+        "host_type": "publisher",
+        "license": "cc-by-nc",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8285552/",
+        "host_type": "repository",
+        "license": "cc-by-nc-sa",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "c5cb7c3ffd7f11305613910391466a880a7c231b",
+    "url": "https://www.semanticscholar.org/paper/c5cb7c3ffd7f11305613910391466a880a7c231b",
+    "title": "Prevalence of anemia and associated factors among the elderly population in South Khorasan, Birjand, 2019",
+    "year": 2021,
+    "abstract": "Background: Anemia is a multifactorial and common public health problem in geriatric age groups, especially in developing countries. Therefore, this study was designed to study the prevalence of anemia and associated factors among the elderly population in Birjand, Iran, in 2019. Methods: This was a cross-sectional approach to the baseline data of the Birjand longitudinal aging study (BLAS) in which 1396 people aged ≥ 60 years were screened for the presence of anemia based on the World Health Organization (WHO) criteria. For each participant, a standard questionnaire was administered. Furthermore, the height, weight, and body mass index (BMI) were calculated. Blood samples were obtained from each participant for hematological examination. Hemoglobin, hematocrit, and other indices of cell blood count were measured using an automatic cell counter. The prevalence rates were estimated using survey analysis with the weight of Birjand county older population. Univariate and multivariable logistic regression analyses were applied to detect the associated factor with anemia. Results: The mean age of the participants was 69.73±7.66 years. The crude prevalence of anemia was 11.10%, and the age-standardized prevalence based on the standard WHO population 2000-2025 was equal to 16.78% (12.81%–21.66%) (15.95% [10.41%–23.69%] in women and 17.32% (12.65%–23.25%) in men. Mild and normocytic anemia were the predominant types. The mean hemoglobin, hematocrit, mean cell volume (MCV), mean corpuscular hemoglobin (MCH), and mean corpuscular hemoglobin concentration (MCHC) were lower in women than in men and the mean platelet count in women was higher (p<0.001). In the final multivariate logistic regression model, only age groups, BMI, fish consumption, and chronic kidney disease (CKD) were related to anemia. Conclusion: In conclusion, our findings showed the association of anemia with some risk factors and diseases. Anemia in geriatric age groups is often underdiagnosed; hence, identification of subgroups at risk for anemia and its associated risk factors in geriatric groups has a paramount importance in preventing adverse outcomes.",
+    "citation_count": 5,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://mjiri.iums.ac.ir/files/site1/user_files_e9487e/z_tahergorabi-A-10-6107-1-5c3a903.pdf",
+    "oa_pdf_status": "GOLD",
+    "tldr": "The findings showed the association of anemia with some risk factors and diseases; hence, identification of subgroups at risk for anemia and its associated risk factors in geriatric groups has a paramount importance in preventing adverse outcomes.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle",
+      "Review"
+    ],
+    "pmid": "34291010",
+    "pmcid": "8285552"
+  }
+}

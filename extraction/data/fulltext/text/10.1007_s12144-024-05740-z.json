@@ -1,0 +1,37 @@
+{
+  "article_id": "ART-029",
+  "doi": "10.1007/s12144-024-05740-z",
+  "safe_id": "10.1007_s12144-024-05740-z",
+  "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+  "year": 2024,
+  "journal": "Current Psychology",
+  "is_oa": false,
+  "oa_status": "closed",
+  "extraction_status": "METADATA_ONLY",
+  "is_fulltext": false,
+  "source_used": "",
+  "source_url": "https://doi.org/10.1007/s12144-024-05740-z",
+  "binary_file": "",
+  "text_file": "",
+  "word_count": 0,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [],
+  "sections": {},
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s12144-024-05740-z.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.1007/s12144-024-05740-z",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:59:00.474622+00:00"
+}

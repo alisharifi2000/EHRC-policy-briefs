@@ -1,0 +1,1513 @@
+Page 1/24
+Gender differences in incidence of mild
+neurocognitive disorder and predictor factors: Initial
+insights from the Birjand longitudinal aging study
+(BLAS) 
+Huriye Khodabakhshi 
+University of Social Welfare and Rehabilitation Sciences
+Vahid Rashedi 
+University of Social Welfare and Rehabilitation Sciences
+Farshad Sharifi 
+Tehran University of Medical Sciences
+Mahshid Foroughan 
+University of Social Welfare and Rehabilitation Sciences
+Mitra Moodi 
+Birjand University of Medical Sciences
+Research Article
+Keywords: Incidence, Mild neurocognitive disorder, Risk factors, Aged, Gender differences
+Posted Date: October 3rd, 2025
+DOI: https://doi.org/10.21203/rs.3.rs-7605105/v1
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.  
+Read Full License
+Additional Declarations: No competing interests reported.
+
+Page 2/24
+Abstract
+Background
+Mild neurocognitive disorder (MNCD) is a common condition in older adults that often precedes
+dementia. Identifying its risk factors is essential for developing effective, targeted prevention strategies.
+This study aimed to determine the incidence of MNCD and its gender-specific risk factors in a population
+of older adults in Iran.
+Methods
+This research was part of the Birjand Longitudinal Aging Study (BLAS). We followed a cohort of 1,029
+adults (mean age 68.4 years; 47.8% female) from 2018 to 2023. MNCD was diagnosed according to
+established DSM-V criteria and confirmed by a neurologist. Statistical analyses were performed to
+calculate incidence rates and identify significant risk factors.
+Results
+The overall incidence rate of MNCD was 54.40 per 1,000 person-years. The incidence was significantly
+higher in women (75.08) than in men (41.92). Significant risk factors for the entire group were older age,
+low education (≤ 5 years), and having three or more children. Daytime napping had a protective effect.
+Crucially, analysis revealed distinct gender-specific risks: for women, poor health-related quality of life
+was a major risk factor, while for men, the primary risks were benzodiazepine use and a history of stroke.
+Conclusion
+There is a high incidence of MNCD among older adults in Iran, with a significant disparity between
+women and men. The risk profiles are distinctly different for each gender, underscoring the necessity for
+sex-tailored prevention and intervention programs that address these unique risk factors.
+Highlights
+This study found a high rate of mild cognitive decline in older adults, with women at nearly twice the risk
+of men.
+Key risks for everyone included older age, very little formal education (5 years or less), and having three
+or more children.
+A simple habit, taking daytime naps, was associated with a lower risk for all participants.
+The most critical finding was a clear difference in risks based on sex:
+
+Page 3/24
+For women, the dominant risk was a poor health-related quality of life.
+For men, the primary risks were using sleep/anxiety medications (benzodiazepines) and a history of
+stroke.
+This research shows that strategies to prevent cognitive decline should be tailored differently for men
+and women, focusing on their specific risk factors.
+Introduction
+Mild neurocognitive disorder (MNCD) describes as a decline in cognitive function that does not
+substantially interfere with daily activities or independence. This cognitive decline is not attributable to
+delirium or other mental disorders and represents a new framework for understanding mild cognitive
+impairment(MCI)(1). This condition is significant because 10–15% of individuals with MNCD progress to
+dementia annually(2). Consequently, preventing MNCD is considered a crucial strategy for delaying the
+onset of major neurocognitive disorders (3).
+A 2022 meta-analysis among community-dwelling adults aged 50 + found an overall prevalence of
+15.56%, with higher rates in older individuals and those with lower education levels(4). Post-2019 studies
+suggest a rise in prevalence (32.1%), potentially linked to COVID-19-related cognitive impacts(5). The
+incidence of MNCD varies among the populations. In a recent systematic study and meta-analysis, the
+incidence of MCI was reported to be between 22.5 and 60.1 per 1,000 person-years, with a notable
+increase as age advanced. Several factors contribute to this variability of the incidence of MCI, including
+the specific cognitive tests used, diagnostic criteria applied, and regional risk factors (6). Longitudinal
+study report 20–30% of caregivers experience caregiver burden(7). Progression from MNCD to dementia
+substantially increases healthcare costs. Early MNCD detection and delaying progression could mitigate
+these costs(8). It emphasizes that cost-effective preventive interventions can reduce the long-term strain
+on healthcare systems by a factor of 3 to 10 times the initial investment(9).
+Risk factors for MNCD include both non-modifiable and modifiable elements. Age is the strongest
+predictor, with prevalence doubling every 5 years after age 65. Lower educational attainment and female
+sex are linked to higher risk of MNCD(10). The review identified that diabetes, the presence of two or
+more chronic conditions, anxiety, apathy, depressive symptoms, and physical frailty were associated with
+an increased likelihood of developing MNCD in older adults. However, hypertension, agitation, and
+irritability did not demonstrate significant links to MCI risk in this population(11). In Iran, the National
+Elderly Health Study reveals significant health challenges among older adults. Moreover, older Iranian
+women experience more adverse conditions regarding their lower education and poor health status (12).
+According to a 2024 study conducted in Iran, the prevalence of MNCD in the Iranian population was
+15.8%. The identified risk factors included advanced age, female gender, history of stroke, and
+depression(13). However, no study to date has documented the incidence and risk factors of MNCD
+within the Iranian population. This study, with its comprehensive examination of diverse risk factors,
+provides a valuable foundation for uncovering influences that might otherwise seem inconsequential..
+
+Page 4/24
+Identifying the risk factors of MNCD in Iran offers a crucial opportunity to reduce the incidence of this
+disorder and improve the overall well-being of older adults Within the framework of the Birjand
+Longitudinal Aging Study (BLAS), this research aims to explore the incidence of MNCD and its
+associated risk factors, providing valuable insights that can shape future interventions and policies for
+the aging population.
+Methods
+We used the data from a prospective cohort study. The baseline data was collected in 2018, in the
+second wave the participants were recruited the participants again in 2023. The random sample
+comprised 1,348 older adult residents of Birjand City were enrolled in the baseline wave. This city is
+capital of south Khorasan Province and located in the east of Iran. Data collection was conducted by
+trained professionals using an electronic real-time software (RABIT).
+Inclusion/exclusion criteria
+For baseline wave inclusion criteria were individuals aged 60 years and older, residing in Birjand, and
+willing to participate in the study. The exclusion criteria for the first wave included physical incapacity
+that prevented the individual from referring to the site of data collection. The inclusion criterion for the
+second wave of the study was the availability of information regarding cognitive status assessment in
+the first wave. The exclusion criteria included the presence of major and mild neurocognitive disorders at
+baseline that were determined by neuropsychological assessments and the DSM-V diagnostic criteria for
+both disorders. For gathering data in the second wave, we contacted with the participants in first wave,
+and a time was set for referring to hospital, where gathered the data. To measure the incidence,
+cognitively normal individuals were considered as the at-risk population.
+Cognitive assessment
+The primary outcome of this study was the incidence of MNCD. In Wave two of the BLAS, All the
+participants underwent evaluation by a neurologist. The chosen diagnostic criteria were DSM-V, which
+emphasizes cognitive status and activities in daily living. The assessments were conducted by a team of
+trained experts and a neurologist colleague. Initially, the experts gathered comprehensive information
+regarding the individual's health and medical history, which was then evaluated by the neurologist for a
+final assessment. The diagnosis was based on the results of neuropsychological battery assessment in
+the baseline and in the second wave through interview with the participants and informant caregivers,
+and also results of brain MRI if indicated according the neurologist’s opinion. Delirium was ruled out and
+subjects with major neurocognitive disorders were not considered. A history of mental disorders
+(including depression, bipolar disorder, schizophrenia, anxiety disorders, and obsessive-compulsive
+disorder) were rule out. Various cognitive dimensions were assessed using neurocognitive tests,
+including language, memory and learning, social cognition, complex attention, executive function, and
+
+Page 5/24
+perceptual motor function. The language assessment included tasks such as object naming, sentence
+repetition, following three verbal instructions, reading and following a sentence, writing a sentence, and
+The Category Fluency Test(CFT), which assesses the ability to name animals within a one-minute time
+frame, was administered. Memory was evaluated through three-object registration and recall, recall of a
+five-part address, date of birth, and age. Social cognition was assessed by recognizing two individuals (a
+doctor and a nurse), identifying the name of the Iranian leader, and the name of the location where the
+assessment was conducted. Attention was measured through questions regarding awareness of time
+and space and counting backward from 20. Executive functioning was assessed using three-step
+instructions, reciting the months of the year in reverse order, and copying a picture. Perceptual motor
+function was assessed by drawing two intertwined polygons. Z-scores were calculated for each
+cognitive dimension. In addition, the Instrumental Activities of Daily Living (IADL) assessment was
+utilized to further evaluate cognitive status. For females, the dimensions of housekeeping, food
+preparation, and medication management were taken into account. For males, the focus was on
+financial management, shopping, and medication management. The final diagnosis of MNCD was
+determined by decrement of > 1 SD < 2 SD from mean of population in one domains or more of cognitive
+function and had not significant decrease in above domains of IADL(14). Each exposure was assessed
+by a trained expert. The variables were categorized as nominal(yes/no). The methods used to measure
+each risk factor are detailed in Table 1. Details of the first wave sampling have been previously
+published(15).
+Statistical analysis
+Data analysis was conducted using Stata 12. Incidence rates reported per 1,000 person-years. The agestandardized proportion were calculated using WHO population 2000–2025 and applying the survey
+analyses. Univariate and multiple multinomial logistic regression analyses were employed to identify
+significant risk factors using a backward approach for selection variables. The first univariate analysis
+was conducted, after which variables with a p-value less than 0.20 were included in the multiple model.
+In the multiple analysis, variables with P > 0.20 were removed from the model. Subgroup analysis was
+conducted based on sex, with age groups considered as a confounding variable.
+Ethics Approval and Consent to Participate. 
+The research was conducted in full accordance with the ethical principles outlined in the Declaration of
+Helsinki. Written informed consent was obtained from all participants prior to their enrollment in the
+study. All data were collected in this study were kept confidential, with access limited to the participants
+themselves. In both waves of the study, free and informed consent was obtained from all participants,
+and any sections of the assessment could be omitted at their discretion if they chose not to complete
+them. In wave two, those had cognitively problem, (AMTS ≤ 7) the informed consent was obtained also
+from the closed relations or formal guardian. This study forms a component of the first author's doctoral
+dissertation and received ethical approval from the Ethics Committee of the University of Social Welfare
+and Rehabilitation Sciences (Approval Code: IR.USWR.REC.1402.029). 
+
+Page 6/24
+Clinical trial number: not applicable.
+Results
+The sample in the baseline wave of the study consisted of 1,348 individuals. In the second wave, 69
+participants had passed away and loss. The number of individuals lost to follow-up was 156. A total of
+1,029 participants with healthy cognition remained in the study between the first and second waves. A
+total of 105 and 188 older adults were excluded from the study due to MNCD and major neurocognitive
+disorders during the baseline assessment. In the second wave, 162 new cases of MNCD was diagnosed.
+The steps from sampling to diagnosis are outlined in the flow diagram.
+Incidence rates of MNCD
+The mean age of participants  with normal cognition in the baseline wave was 68.43 years (95% CI:
+68.01 - 68.84), with 492 participants (47.81%) identifying as female. The mean follow-up duration was
+3.76 ± 0.16.. Descriptive data can be found in Table 2. The overall incidence rate of MNCD was 54.40 per
+1,000 person-years (95% CI: 46.34 - 63.45). The incidence rates for females and males were 75.08 (95%
+CI: 60.67 - 91.88) and 41.92 (95% CI: 32.56 - 53.15) per 1,000 person-years, respectively. The percentage
+of individuals with MNCD in the age group 60-69 years was 0.18 (SD: 0.15 to 0.22). In the age group 7079 years, was 0.24 (SD: 0.18 to 0.31), and in the age group +80 years, it was also 0.24 (SD: 0.11 to 0.44).
+Gender differences in risk factors of MNCD
+Risk factors were incorporated into the regression analysis using both univariate and multiple models.
+The results of the univariate model are presented in Table 3, while those of the multiple model for the
+total participants can be found in Table 4, along with the subgroup analysis based on sex in Table 5. The
+study results indicated that in the multiple analysis for the total participants, the variables of age, low
+education, number of offspring (≥ 3), and sleep nap were statistically significant (p < 0.05). For female
+participants, the significant variables included age, low education, number of offspring (≥ 3), and poor
+quality of life (p < 0.05). In males, the variables that showed statistically significant positive associations
+included age, low education, history of stroke, and benzodiazepine use (p < 0.05).
+Discussion
+This study aimed to investigate the incidence and risk factors of MNCD in the Birjand Longitudinal Aging
+Study. The observed incidence rate, while still is within the range that reported in global literature, was
+notably high, particularly considering the participant's mean age and lower education of older adults in
+Iran and in this study (6). This incidence rate exceeded that observed in older Korean adults, suggesting
+a potentially higher prevalence in this Iranian population(17). Our study found a higher incidence of
+MNCD in females compared to males. This pattern was also observed in older adults in the United
+States (18). However, among older adults in Asia, the incidence of MCI was higher in males(19).
+Differences in incidence rates may be due to varying follow-up periods: 18 months in the Asian study, 10
+
+Page 7/24
+years in the U.S. study, and 5 years in our study. It is possible that the shorter follow-up period in the
+study of older adults in Asia influenced the results. Research has shown that females with MNCD
+progress more quickly to major neurocognitive disorder (20). Although, we adjusted the results for
+education levels, it is possible some residual confounding may confound the relationship between
+female sex and incidence of MNCD. Additionally, older women may less engage in demand higher
+cognitive function demand than male. Furthermore, it reported that the health status generally is poorer
+in older female than older male(12).
+In all the participants, age, low education level, and having three or more offspring were identified as
+significant risk factors for MNCD, whereas napping was recognized as a protective factor. A systematic
+review and meta-analysis of cohort studies on community-dwelling older adults indicated that diabetes,
+the presence of two or more comorbidities, anxiety, apathy, depressive symptoms, and physical frailty
+are risk factors for incident MCI, where as hypertension, agitation, and irritability may not be considered
+risk factors (21). In an umbrella review and meta-analysis, the potentially modifiable risk factors for MCI
+identified included depression, late-life hypertension, hearing loss, sleep disturbances, and traumatic
+brain injury (TBI) (22). In our study, hypertension(23, 24), Diabetes(24, 25) Depression(17) did not
+demonstrate statistically significant associations as risk factors for the outcome under investigation, a
+finding consistent with previous research in this field..
+Age is a non-modifiable risk factor, and various studies have corroborated its association with the
+incidence of MNCD (18, 24-26). As the incidence of MNCD escalates with advancing age, it is crucial to
+give serious attention to preventive factors as individuals grow older, such as cognitive training.
+The strangest predictor of MNCD in our study was education levels. The prevalence of low education
+was notably high among our study participants, particularly among females. Other studies also confirm
+the association between education and the incidence of MNCD(17, 23, 24, 27, 28), except for the Einstein
+Aging Study (EAS), which did not find such a significant association (25). Formal and informal learning
+foster networks and promote neuroplasticity (29, 30). Additionally, raising awareness of the effects of
+learning on the brain's structure and function can serve as an effective motivation for individuals to
+engage in the learning processes(23). Education contributes to cognitive reserve and plays a critical role
+in the development of executive function; impairments in this cognitive domain are associated with an
+increased incidence of MNCD (31). Continued education over aging period may help prevent MNCD (32),
+suggesting that stakeholders could consider this strategy for individuals who lacked educational
+opportunities during childhood. 
+In our study, a significant association was observed between the number of children and the incidence of
+MNCD within the overall population. A cross-sectional study of older adult Chinese women found that
+those with more than three children exhibited poorer cognitive status (33). Conversely, in rural South
+Africa, having more children was associated with better cognitive function (34).  While having more
+children reduces social isolation, it may harm cognitive health. This is due to childcare stress, less time
+for recreation and work, and financial burdens that can lead to poverty (35).  Elevated levels of estrogen,
+
+Page 8/24
+progesterone, cortisol, thyroxine, prolactin, leptin, and increased BMI during the third trimester, are
+associated with substantial declines in cognitive performance compared to non-pregnant
+individuals(36).
+Napping served as a protective factor against the incidence of MNCD in our study. A longitudinal study
+of American men found that those who napped for 120 minutes or more were more likely to develop
+cognitive impairment compared to those who napped for less than half an hour. However, the study did
+not specifically examine MCI (37). A cross-sectional study of Chinese older adults found that napping for
+less than 30 minutes reduced the risk of MCI compared to longer naps. This suggests nap duration may
+influence cognitive health (38). Daytime napping is associated with higher brain and hippocampal
+volume, especially for people with sleep disorders(39). However other studies also suggest that
+prolonged napping could be a prodromal sign for cognitive impairment(40). The duration of daily naps
+appears to be an important factor in deciding this factor. We did not investigate the length of daily naps
+and instead concluded that naps serve as a protective factor. So, more research on this issue is
+recommended.
+A lower health-related quality of life score was significantly associated with an increased incidence of
+MNCD in females. A sustained reduction in quality of life may have psychological, physiological,
+behavioral, and social effects on the individual (41), which may subsequently influence the incidence of
+MCI. Research involving older Chinese adults has indicated that self-rated health is a risk factor for the
+incidence of MCI (24). Additionally, health-related quality of life declines more rapidly in individuals who
+are amyloid-positive compared to those who are amyloid-negative (42). On other hand, cognitive
+impairment could lead to a decline in quality of life among older adults (43). Consequently, reduced
+quality of life may serve as a prodromal sign of MNCD may before impairment showed in cognitive test
+QOL may reduce. It appears that policymakers can mitigate the incidence of MNCD by implementing
+programs that enhance women's health and quality of life, particularly in developing countries where
+women have fewer opportunities to engage in cognitive activities. Future studies should focus on
+designing interventions that positively impact women's quality of life.
+Stroke is a recognized risk factor for MNCD in males. Research conducted in China and the United
+States also supports this finding (24, 25). Stroke negatively impacts cognitive functions, potentially
+impairing memory, executive function, attention, awareness, and language (44). The effects of stroke on
+the brain include neurodegeneration, white matter damage, neuroinflammation, and disruption of
+neurotransmitters. Furthermore, these changes can significantly affect daily function independency, and
+overall well-being (45).
+Benzodiazepine consumption has been identified as a risk factor for incidence of MNCD in males. A
+study conducted on older adults in the United States indicates that benzodiazepine use is associated
+with an increased risk of developing MNCD (46).    Chronic benzodiazepine use may reduce cognitive
+reserve, impairing the ability to cope with early brain damage. It may also harm brain volume and
+functions like memory and processing speed (47, 48). 
+
+Page 9/24
+Healthcare providers must be aware of the distinct health needs of males and females when delivering
+services(49). Given the observed differences in the incidence of MNCD and its associated risk factors in
+our study, it is essential to collect and analyze health data with a gender-sensitive approach.
+Incorporating gender differences into health data analysis can lead to more targeted and effective
+interventions(50).
+Strengths and limitations 
+One of the key strengths of this study is its longitudinal design, which allowed for a robust examination
+of causality over time, offering insights into the dynamic relationship between risk factors and the
+incidence of MNCD. Additionally, the comprehensive assessment of participants enabled the evaluation
+of a wide range of potential risk factors, allowing us to identify and emphasize those most strongly
+associated with MNCD as supported by prior research. This thorough approach strengthens the
+reliability and relevance of our findings, providing a solid foundation for preventive strategies and policy
+recommendations.
+However, the study is not without its limitations. Notably, we lacked detailed information regarding
+certain variables, such as the duration and frequency of daytime naps and the dosage and length of
+benzodiazepine use. These factors may have nuanced effects on cognitive health that could not be fully
+captured in our analysis. Addressing these gaps would offer a more precise understanding of their roles
+as risk or protective factors. Moreover, it seems that MNCD is not a unique entity and maybe the risk
+factors of different types of MNCD varied. We could not recognize the subtypes of MNCD and for this
+reason we could not detect the risk factors of subtype of MNCD. The follow-up period was extended for
+approximately five years. During this time, we experienced a loss of a number of participants from the
+follow-up, and some individuals passed away, which may have influenced the incidence rate. We don’t
+analysis about cognitive status when they passed a way. 
+Future studies should incorporate more detailed and granular data on these aspects to enhance the
+depth and breadth of analysis. By refining data collection in these areas, subsequent research can build
+on our findings, providing even more comprehensive insights into the prevention and management of
+MNCD in older populations.
+Conclusion
+The incidence of MNCD among older adults in Iran is alarmingly high, highlighting the urgent need for
+proactive measures to address this growing public health concern. One of the most significant factors
+contributing to this high prevalence is the low level of education within this demographic, particularly
+among older women. This underscores the importance of prioritizing policies and programs aimed at
+reducing illiteracy, not only among the current aging population but also in younger cohorts to mitigate
+future risk. Education is a powerful tool that can enhance cognitive resilience, delay the onset of
+cognitive decline, and empower individuals to make informed health and lifestyle choices. Due to the
+
+Page 10/24
+limited opportunities for formal education among older adults, strategies to enhance cognitive function
+and increase cognitive reserve have been implemented.
+Moreover, the distinct differences in risk factors between men and women necessitate a gendersensitive approach to prevention and intervention. Tailored strategies should address the unique
+vulnerabilities and health profiles of each gender, such as focusing on improving health-related quality of
+life for women and managing medication use and stroke prevention for men. At the same time, previous
+general policies that benefit all older adults such as promoting healthy aging, increasing access to
+healthcare, and encouraging cognitive and physical activity should be implemented with equal emphasis.
+Policymakers and healthcare providers can reduce MNCD incidence and improve quality of life by
+combining gender-specific interventions with broader preventive measures. This will support healthy
+aging in Iran’s older population. This multifaceted approach will ensure that no group is left behind while
+addressing the unique challenges MNCD poses.
+Declarations
+Funding.The researchers did not receive any funding :
+Acknowledgment: This study is an excerpt from the PhD dissertation of Huriye Khodabakhshi, registered
+under ethics code IR.USWR.REC.1402.029 at the University of Social Welfare and Rehabilitation
+Sciences.
+Ethics Approval and Consent to Participate. 
+The research was conducted in full accordance with the ethical principles outlined in the Declaration of
+Helsinki. Written informed consent was obtained from all participants prior to their enrollment in the
+study. All data were collected in this study were kept confidential, with access limited to the participants
+themselves. In both waves of the study, free and informed consent was obtained from all participants,
+and any sections of the assessment could be omitted at their discretion if they chose not to complete
+them. In wave two, those had cognitively problem, (AMTS ≤ 7) the informed consent was obtained also
+from the closed relations or formal guardian. This study forms a component of the first author's doctoral
+dissertation and received ethical approval from the Ethics Committee of the University of Social Welfare
+and Rehabilitation Sciences (Approval Code: IR.USWR.REC.1402.029). 
+Conflict of interest: The authors have no conflicts of interest.
+Consent to publish: Not applicable.
+Authors' Contributions
+Huriye Khodabakhshi (Ph.D. Student in Gerontology): Conceptualization (Title Selection),
+Investigation (Implementation), Formal Analysis (Interpretation of Results).
+
+Page 11/24
+Vahid Rashidi: Conceptualization (Title Selection), Supervision.
+Farshad Sharifi: Conceptualization (Title Selection), Supervision, Methodology (Data Collection
+Design), Formal Analysis (Data Analysis).
+Mahshid Foroughan: Supervision (Advisory Role), Conceptualization (Study Design), Formal Analysis
+(Interpretation of Results).
+Mitra Moodi: Conceptualization (Study Design), Formal Analysis (Interpretation of Results).
+References
+1. Sachdev PS, Blacker D, Blazer DG, Ganguli M, Jeste DV, Paulsen JS, et al. Classifying neurocognitive
+disorders: the DSM-5 approach. Nat Reviews Neurol. 2014;10(11):634–42.
+2. Reimers K. Chapter Three - Evaluation of cognitive impairment. In: Reimers K, editor. The Clinician's
+Guide to Geriatric Forensic. Evaluations: Academic; 2019. pp. 65–113.
+3. Jongsiriyanyong S, Limpawattana P. Mild Cognitive Impairment in Clinical Practice. Rev Article.
+2018;33(8):500–7.
+4. Bai W, Chen P, Cai H, Zhang Q, Su Z, Cheung T et al. Worldwide prevalence of mild cognitive
+impairment among community dwellers aged 50 years and older: a meta-analysis and systematic
+review of epidemiology studies. Age Ageing. 2022;51(8).
+5. Song W-x, Wu W-w, Zhao Y-y, Xu H-l, Chen G-c, Jin S-y et al. Evidence from a meta-analysis and
+systematic review reveals the global prevalence of mild cognitive impairment. Front Aging Neurosci.
+2023;15.
+6. Gillis C, Mirzaei F, Potashman M, Ikram MA, Maserejian N. The incidence of mild cognitive
+impairment: A systematic review and data synthesis. Volume 11. Amsterdam, Netherlands:
+Alzheimer's & dementia; 2019. pp. 248–56.
+7. Connors MH, Seeher K, Teixeira-Pinto A, Woodward M, Ames D, Brodaty H. Mild Cognitive
+Impairment and Caregiver Burden: A 3-Year-Longitudinal Study. Am J geriatric psychiatry: official J
+Am Association Geriatric Psychiatry. 2019;27(11):1206–15.
+8. Frech FH, Li G, Juday T, Ding Y, Mattke S, Khachaturian A, et al. Economic Impact of Progression
+from Mild Cognitive Impairment to Alzheimer Disease in the United States. J Prev Alzheimer's
+Disease. 2024;11(4):983–91.
+9. Organization WH. Global action plan on the public health response to dementia 2017–2025. Global
+action plan on the public health response to dementia 2017–20252017.
+10. Liu LY, Lu Y, Shen L, Li CB, Yu JT, Yuan CR, et al. Prevalence, risk and protective factors for mild
+cognitive impairment in a population-based study of Singaporean elderly. J Psychiatr Res.
+2021;145:111–7.
+11. He CYY, Zhou Z, Kan MMP, Chan DHY, Wong ACT, Mok KHY, et al. Modifiable risk factors for mild
+cognitive impairment among cognitively normal community-dwelling older adults: A systematic
+review and meta-analysis. Ageing Res Rev. 2024;99:102350.
+
+Page 12/24
+12. Tanjani PT, Motlagh ME, Nazar MM, Najafi F. The health status of the elderly population of Iran in
+2012. Arch Gerontol Geriatr. 2015;60(2):281–7.
+13. Delbari A, Tabatabaei FS, Ghasemi H. Prevalence and associated factors of mild cognitive
+impairment among middle-aged and older adults: Results of the first phase of Ardakan Cohort Study
+on Aging. 2024;7(1):e1827.
+14. Association AP. Diagnostic and statistical manual of mental disorders: DSM-5™. 5th ed. Arlington,
+VA, US: American Psychiatric Publishing, Inc.; 2013. pp. 947–xliv.
+15. Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri MR, et al. Birjand longitudinal aging
+study (BLAS): the objectives, study protocol and design (wave I: baseline data gathering). J Diabetes
+Metabolic Disorders. 2020;19(1):551–9.
+16. Sobhani A, Sharifi F, Fadayevatan R, Kamrani AAA, Moodi M, Khorashadizadeh M, et al. Low physical
+activity is the strongest factor associated with frailty phenotype and frailty index: data from baseline
+phase of Birjand Longitudinal Aging Study (BLAS). BMC Geriatr. 2022;22(1):498.
+17. Bae JB, Kim YJ, Han JW, Kim TH, Park JH, Lee SB, et al. Incidence of and Risk Factors for
+Alzheimer's Disease and Mild Cognitive Impairment in Korean Elderly. Dement Geriatr Cogn Disord.
+2014;39(1–2):105–15.
+18. Zhang H, Zhang Q, Monfared AAT. Incidence of Alzheimer’s disease (AD) dementia and mild
+cognitive impairment (MCI) in the United States Medicare population. Alzheimer's Dement.
+2023;19(S22):e077092.
+19. Hussin NM, Shahar S, Yahya HM, Din NC, Singh DKA, Omar MA. Incidence and predictors of mild
+cognitive impairment (MCI) within a multi-ethnic Asian populace: a community-based longitudinal
+study. BMC Public Health. 2019;19(1):1159.
+20. Lin KA, Choudhury KR, Rathakrishnan BG, Marks DM, Petrella JR, Doraiswamy PM. Marked gender
+differences in progression of mild cognitive impairment over 8 years. Volume 1. Alzheimer's &
+dementia; 2015. pp. 103–10. (New York, N Y). 2.
+21. He CYY, Zhou Z, Kan MMP, Chan DHY, Wong ACT, Mok KHY, et al. Modifiable risk factors for mild
+cognitive impairment among cognitively normal community-dwelling older adults: A systematic
+review and meta-analysis. Ageing Res Rev. 2024;99:102350.
+22. Jones A, Ali MU, Kenny M, Mayhew A, Mokashi V, He H, et al. Potentially Modifiable Risk Factors for
+Dementia and Mild Cognitive Impairment: An Umbrella Review and Meta-Analysis. Dement Geriatr
+Cogn Disord. 2024;53(2):91–106.
+23. Bhattacharjee D, Chaudhary V, Khate K, Devi NK, Babu N, Saraswathy KN. Incidence and risk factors
+of cognitive impairment: A 6-year follow-up study from North India. Clin Epidemiol Global Health.
+2023;24:101422.
+24. Huang Y, Huang Z, Yang Q, Jin H, Xu T, Fu Y, et al. Predicting mild cognitive impairment among
+Chinese older adults: a longitudinal study based on long short-term memory networks and machine
+learning. Front Aging Neurosci. 2023;15:1283243.
+
+Page 13/24
+25. Derby CA, Katz MJ, Rozner S, Lipton RB, Hall CB. A Birth Cohort Analysis of Amnestic Mild Cognitive
+Impairment Incidence in the Einstein Aging Study (EAS) Cohort. J Alzheimer's disease: JAD.
+2019;70(s1):S271–81.
+26. Angevaare MJ, Vonk JMJ, Bertola L, Zahodne L, Watson CW-M, Boehme A, et al. Predictors of
+Incident Mild Cognitive Impairment and Its Course in a Diverse Community-Based Population.
+Neurology. 2022;98(1):e15–26.
+27. Angevaare MJ, Vonk JMJ. Predictors of Incident Mild Cognitive Impairment and Its Course in a
+Diverse. Community-Based Popul. 2022;98(1):e15–26.
+28. Casanova R, Gaussoin SA, Hayden KM, Shadyab AH, Canell B, Chen J-C, et al. Investigating
+predictors of incident cognitive impairment in women. Alzheimer's Dement. 2021;17(S10):e053207.
+29. Bryck RL, Fisher PA. Training the brain: practical applications of neural plasticity from the
+intersection of cognitive neuroscience, developmental psychology, and prevention science. Am
+Psychol. 2012;67(2):87–100.
+30. Davidson RJ, McEwen BS. Social influences on neuroplasticity: stress and interventions to promote
+well-being. Nat Neurosci. 2012;15(5):689–95.
+31. Godinho F, Maruta C. Effect of education on cognitive performance in patients with mild cognitive
+impairment. 2022;29(6):1440–9.
+32. Matyas N, Auer S, Gisinger C, Kil M, Keser Aschenberger F, Klerings I, et al. Continuing education for
+the prevention of mild cognitive impairment and Alzheimer's-type dementia: a systematic review
+protocol. Syst reviews. 2017;6(1):157.
+33. Du Y, Luo Y, Zheng X, Liu J. Number of children and cognitive function among Chinese menopausal
+women: The mediating role of depressive symptoms and social participation. J Affect Disord.
+2023;340:758–65.
+34. Phillips ML, Kobayashi LC, Chakraborty R, Wagner R, Mahlalela N, Harezlak J et al. Number of
+children and mid- to later-life cognitive function and cognitive impairment in rural South Africa:
+Evidence from Health and Aging in Africa: A Longitudinal Study of an INDEPTH Community in South
+Africa (HAALSI). medRxiv. 2023:2023.09.25.23296101.
+35. Bonsang E, Skirbekk V. Does Childbearing Affect Cognitive Health in Later Life? Evidence From an
+Instrumental Variable Approach. 2022;59(3):975–94.
+36. Ivanisevic M, Gasparovic VE, Herman M, Delmis J. Cognitive Function during and after Pregnancy
+and One-Year Postpartum in Type 1 Diabetes: A Longitudinal Study. Nutrients [Internet]. 2024;
+16(16).
+37. Leng Y, Redline S, Stone KL, Ancoli-Israel S, Yaffe K. Objective napping, cognitive decline, and risk of
+cognitive impairment in older men. Alzheimer's Dement J Alzheimer's Assoc. 2019;15(8):1039–47.
+38. Song Y, Liu H, Gu K, Liu Y. Association between nighttime sleep duration, nap time, and mild
+cognitive impairment in Chinese older adults: a cross-sectional study. BMC Public Health.
+2024;24(1):2381.
+
+Page 14/24
+39. Paz V, Dashti HS, Garfield V. Is there an association between daytime napping, cognitive function,
+and brain volume? A Mendelian randomization study in the UK Biobank. Sleep Health: J Natl Sleep
+Foundation. 2023;9(5):786–93.
+40. Alqurashi YD, AlHarkan K, Aldhawyan A, Bahamdan A, Alabdulkader A, Alotaibi R et al. Association
+Between Nap Duration and Cognitive Functions Among Saudi Older Adults. Front NeuroSci. 2022;16.
+41. Hussenoeder FS, Conrad I, Roehr S, Fuchs A, Pentzek M, Bickel H, et al. Mild cognitive impairment
+and quality of life in the oldest old: a closer look. Qual life research: Int J Qual life aspects Treat care
+rehabilitation. 2020;29(6):1675–83.
+42. Aye S, Bouteloup V, Tate A, Wimo A, Handels R, Jean D, et al. Health-related quality of life in
+subjective cognitive decline and mild cognitive impairment: a longitudinal cohort analysis.
+Alzheimers Res Ther. 2023;15(1):200.
+43. Saraçlı Ö, Akca AS, Atasoy N, Önder Ö, Şenormancı Ö, Kaygisız İ, et al. The Relationship between
+Quality of Life and Cognitive Functions, Anxiety and Depression among Hospitalized Elderly
+Patients. Clin Psychopharmacol neuroscience: official Sci J Korean Coll Neuropsychopharmacol.
+2015;13(2):194–200.
+44. Al-Qazzaz NK, Ali SH, Ahmad SA, Islam S, Mohamad K. Cognitive impairment and memory
+dysfunction after a stroke diagnosis: a post-stroke memory assessment. Neuropsychiatr Dis Treat.
+2014;10:1677–91.
+45. Elendu C, Amaechi DC, Elendu TC, Ibhiedu JO, Egbunu EO, Ndam AR et al. Stroke and cognitive
+impairment: understanding the connection and managing symptoms. Annals of medicine and
+surgery (2012). 2023;85(12):6057-66.
+46. Teverovsky EG, Gildengers A, Ran X, Jacobsen E, Chang C-CH, Ganguli M. Benzodiazepine use and
+risk of incident MCI and dementia in a community sample. Int Psychogeriatr. 2023;36(2):142–8.
+47. Liu L, Jia L, Jian P, Zhou Y, Zhou J, Wu F et al. The Effects of Benzodiazepine Use and Abuse on
+Cognition in the Elders: A Systematic Review and Meta-Analysis of Comparative Studies. Front
+Psychiatry. 2020;11.
+48. Picton JD, Marino AB, Nealy KL. Benzodiazepine use and cognitive decline in the elderly. Am J
+Health-System Pharm. 2018;75(1):e6–12.
+49. Celik H, Lagro-Janssen TA, Widdershoven GG, Abma TA. Bringing gender sensitivity into healthcare
+practice: a systematic review. Patient Educ Couns. 2011;84(2):143–9.
+50. Kearns S, Hardie P, O’Shea D, Neff K. Instruments used to assess gender-affirming healthcare
+access: A scoping review. PLoS ONE. 2024;19(6):e0298821.
+Tables
+
+Page 15/24
+Table 1
+Assessment method of predictors for incidence mild cognitive impairment in the Birjand longitudinal
+aging study (BLAS)
+Category
+Variable
+Assessment
+Cardiovascular
+diabetes
+FBS ≥ 126 or Hb A1C ≥ 6.5 or consumption of
+antidiabetic medications
+Hypertension
+Blood pressure ≥ 140/90 in two time separate
+measurement or consumption of antihypertensive
+medications
+Cardiovascular
+disease
+Self-reported clinician diagnosis of Myocardial
+infarction, heart surgery, and score of ROSE
+questionnaire to detect ischemic heart pain (angina
+pectoris and myocardial infarction)
+obesity
+BMI ≥ 30
+Waist-to-hip ratio
+Male ≥ 0. 90 and female ≥ 0.85
+Stroke
+Self-reported clinician diagnosis of stroke
+Diseases
+Multimorbidity
+Number of diseases ≥ 2
+Osteoporosis
+Self-reported of clinician diagnosis of osteoporosis
+Osteoarthritis
+Self-reported of clinician diagnosis osteoarthritis
+Headache
+Self-reported of clinician diagnosis migraine, Cluster
+headache
+COPD
+Self-reported of clinician diagnosis COPD
+Chronic kidney
+disease
+Glomerular filtration rate (GFR) < 60 mml/m2
+Thyroid disease
+Self-reported of clinician diagnosis thyroid disease
+Frailty
+Frailty
+Frailty Index (FI) was used. FI ranged from zero to one.
+FI was categorized as robust (0 to < 0.20), pre-frail (0.20
+to 0.25), and frail(> 0.25)(16)
+Low energy
+Sense of low-energy
+Life style
+Smoke
+Current smoker – Self-report
+Physical inactivity
+Physical activity less than self-report of not doing either
+75 min/wk of vigorous activity or
+150 min/wk of moderate activity or 150 min/wk of
+moderate/
+vigorous activity
+Sleep nap
+It was evaluated using the question, "Do you regularly
+sleep in the afternoon?" (5 days or more per week.
+
+Page 16/24
+Category
+Variable
+Assessment
+Nutritional
+Malnutrition or at risk
+of malnutrition
+Mini Nutritional assessment (MNA) score. Normal
+nutritional status 24–30, at risk of malnutrition: 17-23.5,
+Malnourished: Less than 17
+Medication
+Polypharmacy
+Number of consumed medications ≥ 5
+Benzodiazepines
+consumption (at
+least one time per
+day
+Documented consumption of alprazolam/ clonazepam/
+diazepam, oxazepam, flurazepam, lorazepam/
+chlordiazepoxide
+Laboratory
+index
+High LDL
+LDL ≥ 130
+Anemia
+Hemoglobin < 12 g/dl for female and < 13 g/dl for male
+Neutrophil to
+lymphocyte ratio
+Neutrophil to lymphocyte ratio ≥ 2.68
+Psychological
+factor
+Sleep quality
+Self-reported Sleep quality was evaluated using the
+question, "How has the quality of your nightly sleep
+been over the past month?" using a 4-point Likert scale.
+Depressed mood
+PHQ-9 Score ≥ 10
+Restlessness
+Self-report
+Poor quality of life
+Mean of mental component score (MCS) and physical
+component score (PCS) derived from SF-12 < 50
+Muscular
+Gait speed
+Maximum gait speed over 6 meters during three times
+measurement < 0.8 m/s
+Mobility problem
+Self-report
+Grip strength
+Grip strength assessment was by Electronic Hand
+Dynamometer SIHAN Seoul, Korea. The measurements
+were recorded three times from each hand while the
+subject was seated, with the upper limb flexed at the
+elbow. This procedure was conducted based on the
+assessment of fried frailty. <27 kg for male and < 16 kg
+for female
+ 
+Independent ADL
+Barthel’s index was utilized for the assessment of
+activities of daily living. The maximum score was 20 for
+totally independent subjects and zero for those who are
+dependent on all items
+Socioeconomic
+factors
+Social isolation
+The social capital measurement questionnaire was
+employed to assess the frequency of visits with family
+members, relatives, friends, neighbors, and colleagues,
+utilizing a 5-point Likert scale ranging from "every day"
+to "never."
+Low wealth index
+The lowest quartile of the wealth index. The wealth
+index included inquiries regarding the possession of a
+refrigerator/freezer, vacuum cleaner, microwave,
+automatic washing machine, dishwasher, water purifier,
+
+Page 17/24
+Category
+Variable
+Assessment
+LED/LCD television, smartphone, personal vehicle, and
+home ownership status.
+Sensory
+impairment
+Visual impairment
+Self-reported clinician diagnosis of visual impairment
+Hearing loss
+Self-reported clinician diagnosis of hearing loss
+others
+Offspring number
+Offspring number ≥ 3
+Education
+Formal education year < 5 /≥ 5 years
+Marital status
+Married/ unmarried
+pregnancy number
+pregnancy number (Live birth, stillbirth and abortion) ≥ 5
+
+Page 18/24
+Table 2
+Prevalence risk factors at baseline wave Birjand longitudinal aging study(BLAS)
+Risk factor
+female(492)
+male (537)
+Total (1029)
+low education N (%)
+332 (0.67)
+236 (0.43)
+568 (0.55)
+Current smoking N (%)
+16 (0.03)
+79 (0.14)
+95 (0.09)
+physical inactivity N (%)
+231 (0.46)
+185 (0.34)
+416 (0.40)
+Hearing loss N (%)
+37 (0.07)
+62 (0.11)
+99 (0.09)
+low gait speed N (%)
+159 (0.32)
+54 (0.10)
+213 (0.20)
+bad sleep quality N (%)
+149 (0.30)
+89 (0.16)
+238 (0.23)
+Depressed mood N (%)
+92 (0.18)
+44 (0.08)
+136 (0.13)
+Offspring number ≥ 3 N (%)
+337 (0.68)
+394 (0.73)
+731 (0.71)
+Mobility problem N (%)
+100 (0.20)
+54 (0.10)
+154 (0.14)
+Low wealth index N (%)
+86 (0.17)
+64 (0.11)
+150 (0.14)
+Headache N (%)
+52 (0.10)
+21 (0.03)
+73 (0.07)
+at risk or malnutrition N (%)
+141 (0.28)
+95 (0.17)
+236 (0.22)
+Hypertension N (%)
+276 (0.56)
+298 (0.55)
+574 (0.55)
+Stroke N (%)
+9 (0.01)
+23 (0.04)
+32 (0.03)
+Diabetes N (%)
+157 (0.31)
+122 (0.22)
+279 (0.27)
+Obesity N (%)
+170 (0.34)
+63 (0.11)
+233 (0.22)
+Waist-to-hip ratio N (%)
+455 (0.92)
+458 (0.85)
+913 (0.88)
+High LDL N (%)
+220 (0.44)
+205 (0.38)
+425 (0.41)
+Anemia N (%)
+41 (0.08)
+63 (0.11)
+104 (0.10)
+Benzodiazepines N (%)
+35(0.07)
+36 (0.06)
+71 (0.06)
+Restlessness N (%)
+75 (0.15)
+35 (0.06)
+110 (0.10)
+Low handgrip N (%)
+187 (0.38)
+180 (0.33)
+367 (0.35)
+Thyroid disease N (%)
+6 (0.01)
+3 (0.00)
+9 (0.008)
+Social isolation N (%)
+251 (0.51)
+288 (0.53)
+539 (0.52)
+Visual impairment N (%)
+138 (0.28)
+136 (0.25)
+274 (0.26)
+Osteoporosis N (%)
+96 (0.19)
+16 (0.02)
+112 (0.10)
+Osteoarthritis N (%)
+163 (0.33)
+42 (0.07)
+205 (0.19)
+
+Page 19/24
+Risk factor
+female(492)
+male (537)
+Total (1029)
+Chronic kidney diseases N (%)
+293 (0.59)
+207 (0.38)
+500 (0.48)
+Multimorbidity N (%)
+248 (0.50)
+179 (0.33)
+427 (0.41)
+Cardiovascular disease N (%)
+31 (0.06)
+59 (0.10)
+90 (0.08)
+COPD N (%)
+14 (0.02)
+23 (0.04)
+37 (0.03)
+Low energy N (%)
+336 (0.68)
+225 (0.41)
+561 (0.54)
+Polypharmacy N (%)
+87 (0.17)
+69 (0.12)
+156 (0.15)
+Married N (%)
+373 (0.75)
+515 (0.95)
+888 (0.86)
+Neutrophil to lymphocyte ratio ≥ 2.68 N (%)
+32 (0.06)
+46 (0.08)
+78 (0.07)
+Independent ADL N (%)
+323(0.65)
+428 (0.79)
+751 (0.72)
+Frailty N (%)
+69 (0.14)
+43 (0.08)
+112 (0.10)
+Poor QOL N (%)
+225 (0.45)
+153 (0.28)
+378 (0.36)
+Sleep nap (yes) N (%)
+214 (0.43)
+338 (0.62)
+552 (0.53)
+Pregnancy number ≥ 5 N (%)
+0.51
+ 
+0.51
+
+Page 20/24
+Table 3
+Univariate analysis MNCD incidence risk factors in Birjand longitudinal aging study (BLAS)
+ 
+Female
+Male
+Total
+Risk factor
+RRR
+CI
+95%
+P
+RRR
+CI
+95%
+P
+RRR
+CI
+95%
+P
+Age
+1.09
+1.04–
+1.14
+0.000
+1.06
+1.02–
+1.10
+0.002
+1.05
+1.02–
+1.08
+0.000
+low education
+6.51
+3.37–
+12.57
+0.000
+3.67
+2.11–
+6.38
+0.000
+5.13
+3.41–
+7.74
+0.000
+Current smoking
+2
+0.52–
+7.63
+0.308
+1.45
+0.72–
+2.93
+0.294
+1.17
+0.64–
+2.13
+0.594
+physical inactivity
+1.18
+0.73–
+1.92
+0.481
+0.96
+0.54–
+1.69
+0.901
+1.17
+0.82–
+1.68
+0.367
+Hearing loss
+1.69
+0.66–
+4.28
+0.266
+1.30
+0.57–
+2.98
+0.524
+1.32
+0.72–
+2.42
+0.360
+low gait speed
+1.29
+0.76–
+2.19
+0.335
+2.71
+1.20–
+6.11
+0.015
+1.94
+1.26–
+2.99
+0.003
+bad sleep quality
+0.94
+0.54–
+1.61
+0.831
+1.38
+0.70–
+2.71
+0.351
+1.22
+0.80–
+1.85
+0.350
+Depressed mood
+1.80
+0.96–
+3.37
+0.064
+1.80
+0.73–
+4.46
+0.199
+2.05
+1.233..40
+0.005
+Offspring number ≥ 
+3
+4.18
+1.24–
+14.12
+0.021
+4.10
+0.96–
+17.46
+0.056
+4.09
+1.62–
+10.35
+0.003
+Mobility problem
+1.57
+0.83–
+2.93
+0.158
+0.84
+0.28–
+2.53
+0.767
+1.52
+0.90–
+2.57
+0.111
+Low wealth index
+1.16
+0.58–
+2.31
+0.654
+1.71
+0.69–
+4.21
+0.239
+1.49
+0.87–
+2.56
+0.145
+Headache
+1.32
+0.61–
+2.86
+0.479
+0.43
+0.05–
+3.46
+0.435
+1.32
+0.66–
+2.64
+0.419
+at risk or
+malnutrition
+1.73
+1.01–
+2.98
+0.045
+1.48
+0.75–
+2.93
+0.254
+1.76
+1.16–
+2.68
+0.007
+Hypertension
+0.97
+0.60–
+1.57
+0.917
+1.19
+0.69–
+2.03
+0.523
+1.05
+0.74–
+1.50
+0.757
+Stroke
+4.55
+(0- .)
+0.988
+5.31
+1.65–
+17.01
+0.005
+1.76
+0.65–
+4.78
+0.263
+Diabetes
+0.94
+0.56–
+1.58
+0.827
+0.91
+0.48–
+1.73
+0.784
+1.01
+0.68–
+1.50
+0.948
+Obesity
+0.93
+0.56–
+1.54
+0.795
+0.75
+0.30–
+1.86
+0.544
+1.13
+0.74–
+1.71
+0.561
+
+Page 21/24
+ 
+Female
+Male
+Total
+Waist-to-hip ratio
+1.18
+0.48–
+2.89
+0.716
+1.34
+0.60–
+2.98
+0.462
+1.41
+0.78–
+2.54
+0.247
+high LDL
+1.27
+0.79–
+2.06
+0.312
+1.57
+0.92–
+2.66
+0.093
+1.44
+1.01–
+2.05
+0.040
+Anemia
+1.70
+0.73–
+3.95
+0.210
+0.98
+0.39–
+2.46
+0.972
+1.26
+0.69–
+2.29
+0.447
+Benzodiazepines
+0.68
+0.26–
+1.74
+0.423
+3.04
+1.38–
+6.70
+0.006
+1.49
+0.82–
+2.70
+0.187
+Restlessness
+1.11
+0.55–
+2.25
+0.761
+0.56
+0.12–
+2.51
+0.455
+1.14
+0.62–
+2.11
+0.660
+low hand grip
+1.26
+0.76–
+2.07
+0.361
+1.18
+0.66–
+2.11
+0.558
+1.29
+0.89–
+1.87
+0.171
+Thyroid disease
+0.81
+0.08–
+7.93
+0.860
+-
+-
+0.988
+0.69
+0.08–
+5.97
+0.739
+Social isolation
+1.03
+0.63–
+1.66
+0.903
+0.86
+0.51–
+1.46
+0.598
+0.92
+0.64–
+1.30
+0.645
+Visual impairment
+0.84
+0.48–
+1.46
+0.545
+1.11
+0.61–
+2.01
+0.729
+0.96
+0.64–
+1.44
+0.873
+Osteoporosis
+1.03
+0.56–
+1.90
+0.917
+0.69
+0.08–
+5.77
+0.740
+1.36
+0.77–
+2.38
+0.278
+Osteoarthritis
+0.74
+0.44–
+1.24
+0.255
+0.94
+0.34–
+2.55
+0.908
+1.05
+0.68–
+1.62
+0.815
+Chronic kidney
+diseases
+1.66
+1.002.74
+0.046
+1.18
+0.69–
+2.03
+0.537
+1.63
+1.14–
+2.32
+0.006
+Multimorbidity
+0.79
+0.49–
+1.27
+0.340
+1.13
+0.65–
+1.96
+0.659
+1.03
+0.72–
+1.47
+0.844
+Cardiovascular
+disease
+1.24
+0.48–
+3.18
+0.650
+1.10
+0.48–
+2.50
+0.806
+1.04
+0.57–
+1.91
+0.882
+COPD
+1.05
+0.26–
+4.15
+0.941
+0.69
+0.15–
+3.12
+0.635
+0.82
+0.30–
+2.21
+0.698
+Low energy
+1.55
+0.91–
+2.62
+0.10
+0.93
+0.54–
+1.61
+0.821
+1.44
+1.01–
+2.06
+0.040
+polypharmacy
+0.97
+0.51–
+1.84
+0.943
+1.07
+0.47–
+2.42
+0.864
+1.09
+0.66–
+1.80
+0.712
+Married
+0.46
+0.26–
+0.80
+0.006
+1.43
+0.17–
+11.82
+0.740
+0.39
+0.24–
+0.64
+0.000
+
+Page 22/24
+ 
+Female
+Male
+Total
+Neutrophil to
+lymphocyte ratio ≥ 
+2.68
+0.29
+0.061.29
+0.105
+0.68
+0.23–
+2.02
+0.493
+0.45
+0.18–
+1.08
+0.075
+Independent ADL
+0.77
+0.46–
+1.29
+0.337
+0.61
+0.33–
+1.14
+0.123
+0.64
+0.43–
+0.95
+0.027
+frail
+1.45
+0.68–
+3.10
+0.325
+1.69
+0.59–
+4.83
+0.325
+1.71
+0.93–
+3.14
+0.080
+Bad QOL
+2.17
+1.33–
+3.53
+0.002
+0.96
+0.52–
+1.78
+0.908
+1.74
+1.21–
+2.50
+0.003
+Sleep nap(yes)
+0.73
+0.45–
+1.19
+0.221
+0.60
+0.35–
+1.02
+0.061
+0.60
+0.42–
+0.85
+0.005
+Pregnancy number 
+≥ 5
+2.28
+1.39–
+3.72
+0.001
+ 
+ 
+ 
+ 
+ 
+ 
+Table 4
+Multiple analysis MNCD incidence risk factors in Birjand
+longitudinal aging study(BLAS) in total participation
+Risk factor
+RR
+CI
+P
+Age
+1.05
+1.02–1.08
+0.001
+Low education
+4.38
+2.86–6.69
+0.000
+Depressed mood
+1.45
+0.81–2.58
+0.205
+Offspring number ≥ 3
+3.81
+1.44–10.10
+0.007
+malnutrition
+1.37
+0.86–2.19
+0.175
+High LDL
+1.28
+0.87–1.87
+0.199
+Chronic kidney diseases
+1.39
+0.95–2.04
+0.089
+Bad QOL
+1.46
+0.97–2.20
+0.067
+Sleep nap
+0.67
+0.45–0.98
+0.044
+
+Page 23/24
+Table 5
+multiple analysis MNCD incidence risk factors in Birjand
+longitudinal aging study(BLAS) subgroup analysis
+Risk factor
+RR
+CI 95%
+P value
+Female
+ 
+ 
+ 
+Age
+1.06
+1.00- 1.12
+0.024
+Low education
+6.09
+3.10- 11.96
+0.000
+Offspring number ≥ 3
+3.67
+1.00-13.41
+0.049
+Chronic kidney diseases
+1.45
+0.83–2.51
+0.184
+Poor QOL
+2.11
+1.24–3.58
+0.006
+Male
+ 
+ 
+ 
+Age
+1.05
+1.01–1.09
+0.014
+Low education
+3.34
+1.86–6.01
+0.000
+Offspring number ≥ 3
+3.71
+0.83–16.63
+0.086
+Stroke
+5.27
+1.45–19.14
+0.011
+High LDL
+1.48
+0.83–2.64
+0.176
+Benzodiazepines
+3.41
+1.43–8.16
+0.006
+Sleep nap(yes)
+0.59
+0.32–1.06
+0.079
+Figures
+
+Page 24/24
+Figure 1
+Flow diagram of incidence MNCD in Birjand Longitudinal Aging Study (BLAS)

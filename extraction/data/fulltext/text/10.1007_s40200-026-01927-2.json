@@ -1,0 +1,35 @@
+{
+  "article_id": "ART-006",
+  "doi": "10.1007/s40200-026-01927-2",
+  "safe_id": "10.1007_s40200-026-01927-2",
+  "title": "Serum high-density lipoprotein cholesterol uptake capacity and cardiovascular risk in subjects from the Birjand longitudinal aging study",
+  "year": 2026,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "FULLTEXT_XML",
+  "is_fulltext": true,
+  "source_used": "ncbi_pmc_efetch",
+  "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12957666&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+  "binary_file": "data\\fulltext\\xml\\10.1007_s40200-026-01927-2.xml",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01927-2.txt",
+  "word_count": 353,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "Background-AimThe ability of high-density lipoprotein (HDL) to remove cholesterol (known as cholesterol efflux efficiency) is crucial in the reverse cholesterol transport pathway and depends on the HDL cholesterol uptake capacity (CUC). CUC represents a novel, faster and simpler assessing HDL functionality that has been suggested as a potential predictor of cardiovascular disease (CVD) risk. Our goal was to explore the correlation between serum CUC and CVD in participants from the Birjand longitudinal aging study (BLAS).Patients-MethodsThis cohort study involved 128 CVD patients (mean age 68.3 ± 6.8 years, 43.0% females) and 214 non-CVD individuals (mean age 69.5 ± 6.8 years, 52.3% females) from the BLAS. A refined CUC methodology was employed to assess serum HDL CUC. The connections between CUC and CVD, coronary artery disease (CAD), acute myocardial infarction (AMI), and stroke risk was explored.ResultsSerum HDL CUC was non-significantly higher in the non-CVD group compared with CVD patients (1.19 ± 0.58 vs. 1.08 ± 0.42; p = 0.2), non-significantly lower in the non-AMI vs. AMI group (1.11 ± 0.45 vs. 1.16 ± 0.55; p = 0.6) and non-significantly higher in the non-CAD vs. CAD group (1.18 ± 0.58 vs. 1.09 ± 0.42; p = 0.3). Conversely, HDL CUC showed a significant decrease in the stroke vs. non-stroke group (0.09 ± 0.30 vs. 1.17 ± 0.54; p = 0.05; odds ratio 0.31, 95% confidence interval 0.11–0.90; p = 0.03). We determined 1.6 a.u as the optimum cut-off value for CUC using a decision tree (DT). The DT produced five layers of different risk factors contributing to CVD risk, with “history of HTN” being the strongest predictor of CVD risk, followed by CUC, total cholesterol, LDL-C levels, and blood pressure.ConclusionsIn this investigation, serum HDL CUC was significantly decreased in stroke patients in comparison to the non-stroke group in a sample from the BLAS. Further studies are necessary to assess the relationships between CUC and CVD risk in several clinical settings."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12957666&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:26.241368+00:00"
+}

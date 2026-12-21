@@ -1,0 +1,37 @@
+{
+  "article_id": "ART-007",
+  "doi": "10.1186/s41110-025-00408-5",
+  "safe_id": "10.1186_s41110-025-00408-5",
+  "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+  "year": 2025,
+  "journal": "Nutrire",
+  "is_oa": false,
+  "oa_status": "closed",
+  "extraction_status": "METADATA_ONLY",
+  "is_fulltext": false,
+  "source_used": "",
+  "source_url": "https://doi.org/10.1186/s41110-025-00408-5",
+  "binary_file": "",
+  "text_file": "",
+  "word_count": 0,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [],
+  "sections": {},
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "pdf",
+      "source": "publisher_oa",
+      "url": "https://link.springer.com/content/pdf/10.1186/s41110-025-00408-5.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.1186/s41110-025-00408-5",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:32.519925+00:00"
+}

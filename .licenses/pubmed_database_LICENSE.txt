@@ -1,0 +1,6 @@
+PubMed / NCBI Terms & Disclaimer Notification
+Timestamp: 2026-12-19T14:16:00+03:30
+Please review NCBI PubMed policies and disclaimers at:
+- https://pubmed.ncbi.nlm.nih.gov/disclaimer/
+- https://www.ncbi.nlm.nih.gov/home/about/policies/
+Always check the individual license of every paper retrieved before redistribution or reuse.

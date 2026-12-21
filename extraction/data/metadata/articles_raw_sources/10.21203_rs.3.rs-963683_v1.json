@@ -1,0 +1,296 @@
+{
+  "doi": "10.21203/rs.3.rs-963683/v1",
+  "fetched_at": "2026-12-19T10:53:17.386181+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4312190915",
+    "openalex_url": "https://openalex.org/W4312190915",
+    "title": "Effect of Physical Activity on Sleep Outcomes among Iranian Older Adults: A Cross-Sectional Study",
+    "authors": [
+      "Samaneh Aliabadi",
+      "Fatemeh Zarghami",
+      "Akram Farhadi",
+      "Farshad Sharifi",
+      "Mitra Moodi"
+    ],
+    "year": 2022,
+    "publication_date": "2022-12-01",
+    "type": "article",
+    "journal": "Advances in Gerontology",
+    "issn": "2079-0570",
+    "publisher": "Pleiades Publishing",
+    "volume": "12",
+    "issue": "4",
+    "pages": "447-455",
+    "cited_by_count": 3,
+    "fwci": 0.1459,
+    "referenced_works_count": 41,
+    "language": "en",
+    "abstract": "Sleep disorders have a significant impact on physical and mental health. This study was aimed to determine the effect of physical activity (PA) on sleep outcomes in older adults living in Birjand, Iran. This descriptive-analytical study was performed on 1740 individuals, ≥60 years in urban and rural regions of Birjand. The Longitudinal Ageing Study Amsterdam Physical Activity Questionnaire (LAPAQ), a sociodemographic and a sleep status questionnaire were used to collect data. Analyses of variance (ANOVA), univariate, multiple linear and logistic regressions were used to analyze the data. The average age of the participants was 69.73 ± 7.56 years. About 54.08% of participants had low physical activity. People with moderate to high physical activity had higher sleep quality, sleep satisfaction and sleep efficiency compared to inactive people (p < 0.05). Physical activity was also significantly inversely related to sleep duration. According to univariate linear regression model, both low and moderate to high physical activity were good predictors of sleep quality and sleep efficiency. Moderate to high physical activity predicted high sleep satisfaction and sleep duration in the participants (p < 0.05). The study findings showed that physical activity, particularly at moderate to high levels, resulted in higher quality, satisfaction and efficiency of sleep in older adults. The most influential factor on the relationship between physical activity and sleep was depressed mood.",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+    "best_oa_landing_url": "https://doi.org/10.21203/rs.3.rs-963683/v1",
+    "license": "cc-by",
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Tabriz University of Medical Sciences",
+      "Iran's National Elites Foundation",
+      "Bushehr University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Sleep and related disorders",
+        "score": 0.9984999895095825,
+        "field": "Psychology",
+        "subfield": "Experimental and Cognitive Psychology",
+        "domain": "Social Sciences"
+      },
+      {
+        "name": "Physical Activity and Health",
+        "score": 0.0010000000474974513,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Circadian rhythm and melatonin",
+        "score": 9.999999747378752e-05,
+        "field": "Neuroscience",
+        "subfield": "Endocrine and Autonomic Systems",
+        "domain": "Life Sciences"
+      }
+    ],
+    "keywords": [
+      "physical activity",
+      "sleep quality",
+      "older adults",
+      "sleep efficiency",
+      "sleep duration",
+      "sleep satisfaction",
+      "sleep disorders",
+      "depressive mood",
+      "sedentary behavior",
+      "urban-rural differences"
+    ],
+    "concepts": [
+      {
+        "name": "Cross-sectional study",
+        "score": 0.777,
+        "level": 2
+      },
+      {
+        "name": "Sleep (system call)",
+        "score": 0.591,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.528,
+        "level": 1
+      },
+      {
+        "name": "Medicine",
+        "score": 0.524,
+        "level": 0
+      },
+      {
+        "name": "Physical activity",
+        "score": 0.495,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.402,
+        "level": 0
+      },
+      {
+        "name": "Physical therapy",
+        "score": 0.245,
+        "level": 1
+      },
+      {
+        "name": "Pathology",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Computer science",
+        "score": 0.0,
+        "level": 0
+      },
+      {
+        "name": "Operating system",
+        "score": 0.0,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1134/s2079057022040038",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Advances in Gerontology",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+        "landing_page_url": "https://doi.org/10.21203/rs.3.rs-963683/v1",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "source_name": "Research Square",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "PPR406850",
+    "source": "PPR",
+    "pmid": null,
+    "pmcid": null,
+    "title": "The Relationship Between Physical Activity and Sleep Status Among Iranian Older Adults: A Cross-Sectional Study",
+    "abstract": "Background: Sleep disorders have a significant impact on physical and mental health among aged population. This study was aimed to determine the relationship between different levels of physical activity (PA) and domains of sleep status in aged population in Birjand, Iran. Methods: : This descriptive-analytical study was performed on 1740 individuals ≥60 years in urban and rural regions of Birjand. Longitudinal Ageing Study Amsterdam Physical Activity Questionnaire (LAPAQ), a sociodemographic and a sleep status questionnaire were used to collect data. Analyses of variance (ANOVA), univariate, multiple linear and logistic regressions were used to analyze the data. Results: The mean age of the participants was 69.73±7.56 years. About 54.08% of participants had low PA. People with moderate to high PA had higher sleep quality, sleep satisfaction and sleep efficiency compared to inactive people (p Conclusions: : Physical activity, particularly at moderate to high levels, results in higher quality, satisfaction and efficiency of sleep in the elderly. The most influential factor on the relationship between PA and sleep is depressed mood. Therefore, in using the PA to improve sleep status of the elderly it is recommended to also focus on reducing the depression.",
+    "journal": null,
+    "year": 2021,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "Preprint"
+    ],
+    "keywords": [],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Unpaywall"
+      },
+      {
+        "url": "https://doi.org/10.21203/rs.3.rs-963683/v1",
+        "availability": "Free",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/PPR/PPR406850"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "The Relationship Between Physical Activity and Sleep Status Among Iranian Older Adults: A Cross-Sectional Study",
+    "authors": [
+      "Samaneh Aliabadi",
+      "Fatemeh Zarghami",
+      "Akram Farhadi",
+      "Farshad Sharifi",
+      "Mitra Moodi"
+    ],
+    "journal": null,
+    "publisher": "Research Square Platform LLC",
+    "year": 2021,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "type": "posted-content",
+    "abstract": "Abstract Background: Sleep disorders have a significant impact on physical and mental health among aged population. This study was aimed to determine the relationship between different levels of physical activity (PA) and domains of sleep status in aged population in Birjand, Iran. Methods: This descriptive-analytical study was performed on 1740 individuals ≥60 years in urban and rural regions of Birjand. Longitudinal Ageing Study Amsterdam Physical Activity Questionnaire (LAPAQ), a sociodemographic and a sleep status questionnaire were used to collect data. Analyses of variance (ANOVA), univariate, multiple linear and logistic regressions were used to analyze the data. Results : The mean age of the participants was 69.73±7.56 years. About 54.08% of participants had low PA. People with moderate to high PA had higher sleep quality, sleep satisfaction and sleep efficiency compared to inactive people (p&lt;0.05); but PA was significantly inversely related to sleep duration. According to univariate linear regression model, both low and moderate to high PA were good predictors of sleep quality, sleep efficiency. Moderate to high PA predicted high sleep satisfaction and sleep duration in the participants (p&lt;0.05). Conclusions: Physical activity, particularly at moderate to high levels, results in higher quality, satisfaction and efficiency of sleep in the elderly. The most influential factor on the relationship between PA and sleep is depressed mood. Therefore, in using the PA to improve sleep status of the elderly it is recommended to also focus on reducing the depression.",
+    "cited_by_count": 0,
+    "reference_count": 0,
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "links": [
+      {
+        "url": "https://www.researchsquare.com/article/rs-963683/v1",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://www.researchsquare.com/article/rs-963683/v1.html",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.21203/rs.3.rs-963683/v1"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+    "best_oa_landing_url": "https://doi.org/10.21203/rs.3.rs-963683/v1",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+        "url_for_landing_page": "https://doi.org/10.21203/rs.3.rs-963683/v1",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "a00b1926f677559cdd4337af396ceb7bb026f637",
+    "url": "https://www.semanticscholar.org/paper/a00b1926f677559cdd4337af396ceb7bb026f637",
+    "title": "The Relationship Between Physical Activity and Sleep Status Among Iranian Older Adults: A Cross-Sectional Study",
+    "year": 2021,
+    "abstract": "\n Background: Sleep disorders have a significant impact on physical and mental health among aged population. This study was aimed to determine the relationship between different levels of physical activity (PA) and domains of sleep status in aged population in Birjand, Iran.Methods: This descriptive-analytical study was performed on 1740 individuals ≥60 years in urban and rural regions of Birjand. Longitudinal Ageing Study Amsterdam Physical Activity Questionnaire (LAPAQ), a sociodemographic and a sleep status questionnaire were used to collect data. Analyses of variance (ANOVA), univariate, multiple linear and logistic regressions were used to analyze the data. Results: The mean age of the participants was 69.73±7.56 years. About 54.08% of participants had low PA. People with moderate to high PA had higher sleep quality, sleep satisfaction and sleep efficiency compared to inactive people (p<0.05); but PA was significantly inversely related to sleep duration. According to univariate linear regression model, both low and moderate to high PA were good predictors of sleep quality, sleep efficiency. Moderate to high PA predicted high sleep satisfaction and sleep duration in the participants (p<0.05). Conclusions: Physical activity, particularly at moderate to high levels, results in higher quality, satisfaction and efficiency of sleep in the elderly. The most influential factor on the relationship between PA and sleep is depressed mood. Therefore, in using the PA to improve sleep status of the elderly it is recommended to also focus on reducing the depression.",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://www.researchsquare.com/article/rs-963683/latest.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "Physical activity, particularly at moderate to high levels, results in higher quality, satisfaction and efficiency of sleep in the elderly, particularly in aged population of Birjand.",
+    "fields_of_study": [],
+    "publication_types": [
+      "Study"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

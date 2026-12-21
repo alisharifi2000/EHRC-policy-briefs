@@ -1,0 +1,382 @@
+{
+  "doi": "10.1007/s40200-025-01616-6",
+  "fetched_at": "2026-12-19T10:49:25.176008+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4409191013",
+    "openalex_url": "https://openalex.org/W4409191013",
+    "title": "Abdominal obesity as a risk factor for sarcopenia among the community-dwelling older adults: data from baseline phase of Birjand longitudinal aging study",
+    "authors": [
+      "Niusha Amirani",
+      "Kian Goudarzi",
+      "Zohreh Sajadi Hezaveh",
+      "Mitra Moodi",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Huriye Khodabakhshi",
+      "Shohreh Naderimagham",
+      "Akam Ramezani",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2025,
+    "publication_date": "2025-04-05",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "24",
+    "issue": "1",
+    "pages": "95-95",
+    "cited_by_count": 8,
+    "fwci": 2.865,
+    "referenced_works_count": 40,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/pdf/40200_2025_Article_1616.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/pdf/40200_2025_Article_1616.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/",
+    "license": null,
+    "pmid": "40196180",
+    "pmcid": "11972270",
+    "institutions": [
+      "Alborz University of Medical Sciences",
+      "Shahid Beheshti University of Medical Sciences",
+      "The University of Sydney",
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR",
+      "AU"
+    ],
+    "topics": [
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.9994999766349792,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Body Composition Measurement Techniques",
+        "score": 0.00039999998989515007,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Frailty in Older Adults",
+        "score": 9.999999747378752e-05,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "sarcopenia",
+      "abdominal obesity",
+      "older adults",
+      "anthropometric indices",
+      "body adiposity index",
+      "waist-to-height ratio",
+      "body shape index",
+      "grip strength",
+      "appendicular skeletal muscle mass",
+      "walking speed",
+      "community-dwelling older adults",
+      "risk factors"
+    ],
+    "concepts": [
+      {
+        "name": "Sarcopenia",
+        "score": 0.877,
+        "level": 2
+      },
+      {
+        "name": "Baseline (sea)",
+        "score": 0.628,
+        "level": 2
+      },
+      {
+        "name": "Abdominal obesity",
+        "score": 0.596,
+        "level": 4
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.595,
+        "level": 1
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.586,
+        "level": 2
+      },
+      {
+        "name": "Obesity",
+        "score": 0.581,
+        "level": 2
+      },
+      {
+        "name": "Risk factor",
+        "score": 0.575,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.532,
+        "level": 0
+      },
+      {
+        "name": "Abdominal fat",
+        "score": 0.46,
+        "level": 3
+      },
+      {
+        "name": "Psychology",
+        "score": 0.351,
+        "level": 0
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-025-01616-6",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/pdf/40200_2025_Article_1616.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40196180",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 5
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 3
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "40196180",
+    "pmcid": "PMC11972270",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40196180/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/",
+    "title": "Abdominal obesity as a risk factor for sarcopenia among the community-dwelling older adults: data from baseline phase of Birjand longitudinal aging study.",
+    "authors": [
+      "Niusha Amirani",
+      "Kian Goudarzi",
+      "Zohreh Sajadi Hezaveh",
+      "Mitra Moodi",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Huriye Khodabakhshi",
+      "Shohreh Naderimagham",
+      "Akam Ramezani",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "abstract": "OBJECTIVES: Sarcopenia could be linked to abdominal obesity through various mechanisms. The aim of the current study was to evaluate the association between sarcopenia and abdominal obesity among community-dwelling aged population.\nMETHODS: Data were collected from 1356 eligible older adults (≥ 60 years) who participated in the baseline phase of Birjand Longitudinal Aging Study (BLAS) in 2019. Body mass index (BMI), waist circumference (WC), hip circumference (HC), waist-to-height ratio (WHtR), waist-to-hip ratio (WHR), a body shape index (ABSI), body roundness index (BRI), and body adiposity index (BAI) were measured. Sarcopenia was assessed based on hand grip strength, appendicular skeletal muscle mass (ASMM) and gait speed.\nRESULTS: In the studied population, 834 individuals were sarcopenic. The best predictors of sarcopenia and low gait speed were BAI and WHtR (AUC = 0.61 to 0.65). All abdominal obesity indices were risk factors for sarcopenia, except for WHR. ABSI was significantly and directly associated with sarcopenia, only in the crude model (OR (95%CI): 1.14 (1.02; 1.28), P = 0.02). WHR, WHtR, BMI, and WC increased and ABSI decreased the odds of low handgrip strength.\nCONCLUSIONS: Most abdominal obesity indices were identified as risk factors for sarcopenia except for WHR. Anthropometric indices can be considered for evaluating the risk of sarcopenia in the elderly.\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-025-01616-6.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2025,
+    "volume": "24",
+    "issue": "1",
+    "pages": "95",
+    "mesh_terms": [],
+    "keywords": [
+      "Anthropometrics",
+      "Gait speed",
+      "Hand grip",
+      "Sarcopenia"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "40196180",
+    "source": "MED",
+    "pmid": "40196180",
+    "pmcid": "PMC11972270",
+    "title": "Abdominal obesity as a risk factor for sarcopenia among the community-dwelling older adults: data from baseline phase of Birjand longitudinal aging study.",
+    "abstract": "Objectives Sarcopenia could be linked to abdominal obesity through various mechanisms. The aim of the current study was to evaluate the association between sarcopenia and abdominal obesity among community-dwelling aged population. Methods Data were collected from 1356 eligible older adults (≥ 60 years) who participated in the baseline phase of Birjand Longitudinal Aging Study (BLAS) in 2019. Body mass index (BMI), waist circumference (WC), hip circumference (HC), waist-to-height ratio (WHtR), waist-to-hip ratio (WHR), a body shape index (ABSI), body roundness index (BRI), and body adiposity index (BAI) were measured. Sarcopenia was assessed based on hand grip strength, appendicular skeletal muscle mass (ASMM) and gait speed. Results In the studied population, 834 individuals were sarcopenic. The best predictors of sarcopenia and low gait speed were BAI and WHtR (AUC = 0.61 to 0.65). All abdominal obesity indices were risk factors for sarcopenia, except for WHR. ABSI was significantly and directly associated with sarcopenia, only in the crude model (OR (95%CI): 1.14 (1.02; 1.28), P = 0.02). WHR, WHtR, BMI, and WC increased and ABSI decreased the odds of low handgrip strength. Conclusions Most abdominal obesity indices were identified as risk factors for sarcopenia except for WHR. Anthropometric indices can be considered for evaluating the risk of sarcopenia in the elderly. Supplementary information The online version contains supplementary material available at 10.1007/s40200-025-01616-6.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2025,
+    "cited_by_count": 4,
+    "is_oa": false,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Sarcopenia",
+      "Gait Speed",
+      "Anthropometrics",
+      "Hand Grip"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11972270/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11972270&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-025-01616-6",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC11972270",
+        "availability": "Free",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC11972270?pdf=render",
+        "availability": "Free",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://doi.org/10.1007/s40200-025-01616-6",
+        "availability": "Free",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/40196180"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Abdominal obesity as a risk factor for sarcopenia among the community-dwelling older adults: data from baseline phase of Birjand longitudinal aging study",
+    "authors": [
+      "Niusha Amirani",
+      "Kian Goudarzi",
+      "Zohreh Sajadi Hezaveh",
+      "Mitra Moodi",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Huriye Khodabakhshi",
+      "Shohreh Naderimagham",
+      "Akam Ramezani",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2025,
+    "volume": "24",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 7,
+    "reference_count": 40,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01616-6.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-025-01616-6/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01616-6.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40200-025-01616-6"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/pdf/40200_2025_Article_1616.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/pdf/40200_2025_Article_1616.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "12dcbc473cf304132425fde7813628c9e0090427",
+    "url": "https://www.semanticscholar.org/paper/12dcbc473cf304132425fde7813628c9e0090427",
+    "title": "Abdominal obesity as a risk factor for sarcopenia among the community-dwelling older adults: data from baseline phase of Birjand longitudinal aging study",
+    "year": 2025,
+    "abstract": "",
+    "citation_count": 7,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/pdf/40200_2025_Article_1616.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "The best predictors of sarcopenia and low gait speed were BAI and WHtR and ABSI, and WHR, WHtR, BMI, and WC increased and ABSI decreased the odds of low handgrip strength.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "40196180",
+    "pmcid": "11972270"
+  }
+}

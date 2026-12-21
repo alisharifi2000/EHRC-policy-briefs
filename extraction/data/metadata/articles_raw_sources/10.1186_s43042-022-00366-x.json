@@ -1,0 +1,266 @@
+{
+  "doi": "10.1186/s43042-022-00366-x",
+  "fetched_at": "2026-12-19T10:51:19.295226+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4311474974",
+    "openalex_url": "https://openalex.org/W4311474974",
+    "title": "Association of the ANGPTL3 gene polymorphisms and haplotypes with cardiovascular diseases in Birjand longitudinal aging study (BLAS)",
+    "authors": [
+      "Forough Poursalehi",
+      "Malihe Aghasizadeh",
+      "Somaye Ghorbanzadeh",
+      "Farzaneh heydari",
+      "Toba Kazemi",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Hossen Fakrzadeh",
+      "Ebrahim Miri‐Moghaddam"
+    ],
+    "year": 2022,
+    "publication_date": "2022-12-14",
+    "type": "article",
+    "journal": "Egyptian Journal of Medical Human Genetics",
+    "issn": "1110-8630",
+    "publisher": "Springer Science+Business Media",
+    "volume": "23",
+    "issue": "1",
+    "pages": "161",
+    "cited_by_count": 1,
+    "fwci": 0.1086,
+    "referenced_works_count": 20,
+    "language": "en",
+    "abstract": "Subject Cardiovascular disease is now well established as an interaction between genetic and environmental components. Newly identified single nucleotide polymorphisms of angiopoietin-like 3 (ANGPTL3) influence lipid concentrations and risk of coronary artery disease. The current study aimed to determine the association between ANGPTL3 gene variants with incident CVDs in elderly population of the Birjand longitudinal aging study (BLAS). Method Totally, 360 individuals were recruited in baseline of BLAS including 128 patients with CVD and 153 control subjects. DNA extraction of samples and genotyping were performed by Tetra-ARMS PCR (amplification refractory mutation system polymerase chain reaction). The association between three polymorphisms of ANGPTL3 gene (rs1748195, rs11207997, and rs10789117 variants) with CVD and its risk factors were evaluated using multivariate analysis. Results Univariate and multiple analyses showed that individuals carrying the GG genotype of rs1748195 and those carrying the TT genotype of rs11207997 directly increased the risk of CVD. CC genotype of rs1748195 and rs11207997 polymorphisms had a significant negative relationship with the disease. In addition, the findings of this study indicate a significant difference in LDL, HDL, cholesterol levels between different genotypes of the rs1748195 and rs10789117 in the healthy group. Individuals with haplotypes CAC, CCC and CCT showed a significant positive relationship with CVD, CVA, AMI and CHD. As well as haplotype was associated with a 1.7-fold increase in risk of CVA, AMI, and CHD. Conclusion We found that polymorphism of ANGPTL3 gene might support to identify individuals with a cardiometabolic and genetic disorders susceptibility. Three haplotypes CAC, CCC and CCT associated with CVD, CVA, AMI and CHD were reported.",
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://jmhg.springeropen.com/counter/pdf/10.1186/s43042-022-00366-x",
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": "https://jmhg.springeropen.com/counter/pdf/10.1186/s43042-022-00366-x",
+    "best_oa_landing_url": "https://doi.org/10.1186/s43042-022-00366-x",
+    "license": "cc-by",
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Mashhad University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Genetic Associations and Epidemiology",
+        "score": 0.5414999723434448,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Genetics",
+        "domain": "Life Sciences"
+      },
+      {
+        "name": "Lipoproteins and Cardiovascular Health",
+        "score": 0.24899999797344208,
+        "field": "Medicine",
+        "subfield": "Cardiology and Cardiovascular Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Lipid metabolism and disorders",
+        "score": 0.13369999825954437,
+        "field": "Medicine",
+        "subfield": "Cardiology and Cardiovascular Medicine",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "ANGPTL3",
+      "single nucleotide polymorphisms",
+      "haplotypes",
+      "cardiovascular disease",
+      "coronary artery disease",
+      "stroke",
+      "myocardial infarction",
+      "serum lipids",
+      "genetic susceptibility",
+      "older adults"
+    ],
+    "concepts": [
+      {
+        "name": "Haplotype",
+        "score": 0.747,
+        "level": 4
+      },
+      {
+        "name": "Genotyping",
+        "score": 0.675,
+        "level": 4
+      },
+      {
+        "name": "Genotype",
+        "score": 0.639,
+        "level": 3
+      },
+      {
+        "name": "Single-nucleotide polymorphism",
+        "score": 0.528,
+        "level": 4
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.519,
+        "level": 1
+      },
+      {
+        "name": "Genetics",
+        "score": 0.491,
+        "level": 1
+      },
+      {
+        "name": "Disease",
+        "score": 0.436,
+        "level": 2
+      },
+      {
+        "name": "Biology",
+        "score": 0.409,
+        "level": 0
+      },
+      {
+        "name": "Medicine",
+        "score": 0.408,
+        "level": 0
+      },
+      {
+        "name": "Gene",
+        "score": 0.267,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://jmhg.springeropen.com/counter/pdf/10.1186/s43042-022-00366-x",
+        "landing_page_url": "https://doi.org/10.1186/s43042-022-00366-x",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "Egyptian Journal of Medical Human Genetics",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/7318004f3e8e48ad8f9d4d84ee700a88",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2023,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Association of the ANGPTL3 gene polymorphisms and haplotypes with cardiovascular diseases in Birjand longitudinal aging study (BLAS)",
+    "authors": [
+      "Forough Poursalehi",
+      "Malihe Aghasizadeh",
+      "Somaye Ghorbanzadeh",
+      "Farzaneh heydari",
+      "Tooba Kazemi",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Hossen Fakrzadeh",
+      "Ebrahim Miri-Moghaddam"
+    ],
+    "journal": "Egyptian Journal of Medical Human Genetics",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2022,
+    "volume": "23",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "Abstract Subject Cardiovascular disease is now well established as an interaction between genetic and environmental components. Newly identified single nucleotide polymorphisms of angiopoietin-like 3 (ANGPTL3) influence lipid concentrations and risk of coronary artery disease. The current study aimed to determine the association between ANGPTL3 gene variants with incident CVDs in elderly population of the Birjand longitudinal aging study (BLAS). Method Totally, 360 individuals were recruited in baseline of BLAS including 128 patients with CVD and 153 control subjects. DNA extraction of samples and genotyping were performed by Tetra-ARMS PCR (amplification refractory mutation system polymerase chain reaction). The association between three polymorphisms of ANGPTL3 gene (rs1748195, rs11207997, and rs10789117 variants) with CVD and its risk factors were evaluated using multivariate analysis. Results Univariate and multiple analyses showed that individuals carrying the GG genotype of rs1748195 and those carrying the TT genotype of rs11207997 directly increased the risk of CVD. CC genotype of rs1748195 and rs11207997 polymorphisms had a significant negative relationship with the disease. In addition, the findings of this study indicate a significant difference in LDL, HDL, cholesterol levels between different genotypes of the rs1748195 and rs10789117 in the healthy group. Individuals with haplotypes CAC, CCC and CCT showed a significant positive relationship with CVD, CVA, AMI and CHD. As well as haplotype was associated with a 1.7-fold increase in risk of CVA, AMI, and CHD. Conclusion We found that polymorphism of ANGPTL3 gene might support to identify individuals with a cardiometabolic and genetic disorders susceptibility. Three haplotypes CAC, CCC and CCT associated with CVD, CVA, AMI and CHD were reported.",
+    "cited_by_count": 1,
+    "reference_count": 21,
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s43042-022-00366-x.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1186/s43042-022-00366-x/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s43042-022-00366-x.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1186/s43042-022-00366-x"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": "https://jmhg.springeropen.com/counter/pdf/10.1186/s43042-022-00366-x",
+    "best_oa_landing_url": "https://doi.org/10.1186/s43042-022-00366-x",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://jmhg.springeropen.com/counter/pdf/10.1186/s43042-022-00366-x",
+        "url_for_landing_page": "https://doi.org/10.1186/s43042-022-00366-x",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "28c3020bb0a72330cf46faa7bef311636a79d84e",
+    "url": "https://www.semanticscholar.org/paper/28c3020bb0a72330cf46faa7bef311636a79d84e",
+    "title": "Association of the ANGPTL3 gene polymorphisms and haplotypes with cardiovascular diseases in Birjand longitudinal aging study (BLAS)",
+    "year": 2022,
+    "abstract": "\n \n Cardiovascular disease is now well established as an interaction between genetic and environmental components. Newly identified single nucleotide polymorphisms of angiopoietin-like 3 (ANGPTL3) influence lipid concentrations and risk of coronary artery disease. The current study aimed to determine the association between ANGPTL3 gene variants with incident CVDs in elderly population of the Birjand longitudinal aging study (BLAS).\n \n \n Totally, 360 individuals were recruited in baseline of BLAS including 128 patients with CVD and 153 control subjects. DNA extraction of samples and genotyping were performed by Tetra-ARMS PCR (amplification refractory mutation system polymerase chain reaction). The association between three polymorphisms of ANGPTL3 gene (rs1748195, rs11207997, and rs10789117 variants) with CVD and its risk factors were evaluated using multivariate analysis.\n \n \n Univariate and multiple analyses showed that individuals carrying the GG genotype of rs1748195 and those carrying the TT genotype of rs11207997 directly increased the risk of CVD. CC genotype of rs1748195 and rs11207997 polymorphisms had a significant negative relationship with the disease. In addition, the findings of this study indicate a significant difference in LDL, HDL, cholesterol levels between different genotypes of the rs1748195 and rs10789117 in the healthy group. Individuals with haplotypes CAC, CCC and CCT showed a significant positive relationship with CVD, CVA, AMI and CHD. As well as haplotype was associated with a 1.7-fold increase in risk of CVA, AMI, and CHD.\n \n \n We found that polymorphism of ANGPTL3 gene might support to identify individuals with a cardiometabolic and genetic disorders susceptibility. Three haplotypes CAC, CCC and CCT associated with CVD, CVA, AMI and CHD were reported.\n",
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://jmhg.springeropen.com/counter/pdf/10.1186/s43042-022-00366-x",
+    "oa_pdf_status": "GOLD",
+    "tldr": "It is found that polymorphism of ANGPTL3 gene might support to identify individuals with a cardiometabolic and genetic disorders susceptibility, and indicate a significant difference in LDL, HDL, cholesterol levels between different genotypes of the rs1748195 and rs10789117 in the healthy group.",
+    "fields_of_study": [],
+    "publication_types": [],
+    "pmid": null,
+    "pmcid": null
+  }
+}

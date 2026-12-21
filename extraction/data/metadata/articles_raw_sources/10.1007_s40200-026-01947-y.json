@@ -1,0 +1,382 @@
+{
+  "doi": "10.1007/s40200-026-01947-y",
+  "fetched_at": "2026-12-19T10:49:35.938995+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7165177056",
+    "openalex_url": "https://openalex.org/W7165177056",
+    "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+    "authors": [
+      "Masoumeh Sarvari",
+      "Yasaman Sharifi",
+      "Farshad Sharifi",
+      "Arya Khezrpour",
+      "Sepide Javankiani",
+      "Amir Nasrollahizadeh",
+      "Hoda Tavakoli",
+      "Aryan Ayati",
+      "Mitra Moodi",
+      "Zhaleh Shadman",
+      "Amirhossein Tayebi",
+      "Sahar Keyvanloo Shahrestanaki",
+      "Pouya Ebrahimi",
+      "Farzad Pourghazi",
+      "Mohammad Abdollahi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur"
+    ],
+    "year": 2026,
+    "publication_date": "2026-06-19",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "25",
+    "issue": "2",
+    "pages": "166-166",
+    "cited_by_count": 1,
+    "fwci": 2.3137,
+    "referenced_works_count": 58,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+    "license": null,
+    "pmid": "42327988",
+    "pmcid": "13282431",
+    "institutions": [
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Tehran University of Medical Sciences",
+      "Iran University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran Heart Center",
+      "Shariati Hospital",
+      "Non-Communicable Diseases Research Center",
+      "Birjand University of Medical Sciences",
+      "Alborz University of Medical Sciences",
+      "Digestive Disease Research Institute"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Sleep and related disorders",
+        "score": 0.9955999851226807,
+        "field": "Psychology",
+        "subfield": "Experimental and Cognitive Psychology",
+        "domain": "Social Sciences"
+      },
+      {
+        "name": "Obstructive Sleep Apnea Research",
+        "score": 0.0019000000320374966,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Circadian rhythm and melatonin",
+        "score": 0.0012000000569969416,
+        "field": "Neuroscience",
+        "subfield": "Endocrine and Autonomic Systems",
+        "domain": "Life Sciences"
+      }
+    ],
+    "keywords": [
+      "sleep hygiene",
+      "metabolic syndrome",
+      "older adults",
+      "sex differences",
+      "sleep quality",
+      "sleep disorders",
+      "sleep duration",
+      "sleep efficiency",
+      "sleep latency",
+      "sleep satisfaction",
+      "Pittsburgh Sleep Quality Index"
+    ],
+    "concepts": [
+      {
+        "name": "Metabolic syndrome",
+        "score": 0.861,
+        "level": 3
+      },
+      {
+        "name": "Pittsburgh Sleep Quality Index",
+        "score": 0.687,
+        "level": 4
+      },
+      {
+        "name": "Medicine",
+        "score": 0.665,
+        "level": 0
+      },
+      {
+        "name": "Sleep (system call)",
+        "score": 0.653,
+        "level": 2
+      },
+      {
+        "name": "Sleep hygiene",
+        "score": 0.553,
+        "level": 4
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.536,
+        "level": 2
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.506,
+        "level": 2
+      },
+      {
+        "name": "Odds ratio",
+        "score": 0.502,
+        "level": 2
+      },
+      {
+        "name": "Association (psychology)",
+        "score": 0.455,
+        "level": 2
+      },
+      {
+        "name": "Univariate analysis",
+        "score": 0.421,
+        "level": 3
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-026-01947-y",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42327988",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "42327988",
+    "pmcid": "PMC13282431",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42327988/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+    "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study.",
+    "authors": [
+      "Masoumeh Sarvari",
+      "Yasaman Sharifi",
+      "Farshad Sharifi",
+      "Arya Khezrpour",
+      "Sepide Javankiani",
+      "Amir Nasrollahizadeh",
+      "Hoda Tavakoli",
+      "Aryan Ayati",
+      "Mitra Moodi",
+      "Zhaleh Shadman",
+      "Amirhossein Tayebi",
+      "Sahar Keyvanloo Shahrestanaki",
+      "Pouya Ebrahimi",
+      "Farzad Pourghazi",
+      "Mohammad Abdollahi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur"
+    ],
+    "abstract": "BACKGROUND: Sleep disorders and metabolic abnormalities are significant health concerns among older adults, and there is growing recognition of their potential relationship, co-occurrence, and underlying mechanisms. This study investigates the association between sleep disorders and metabolic syndrome (MetS) in a large sample of older adults.\nMATERIALS AND METHODS: A total of 1347 participants were included in this analysis from a larger sample of 1420 individuals aged 60 years and older, randomly selected through cluster sampling in Birjand, Iran. The Pittsburgh Sleep Quality Index (PSQI) was utilized to assess sleep duration, pattern, and quality using seven selected questions. The diagnosis of MetS was established based on the Adult Treatment Panel III (ATP III) criteria. Univariate and multiple logistic regression models examined the association between sleep and metabolic variables.\nRESULTS: The analysis shows that among females, very good sleep quality is significantly associated with reduced odds of metabolic syndrome (OR = 0.23, 95% CI: 0.06-0.91, p = 0.036), while other categories of sleep quality, sleep duration, satisfaction, efficiency, and latency do not show significant associations. However, non-significant trends suggest that very good sleep satisfaction (OR = 0.33, 95% CI: 0.08-1.28, p = 0.111) and very good sleep efficiency (OR = 0.62, 95% CI: 0.35-1.08, p = 0.097) may have protective effects against metabolic syndrome in females. In males, none of the sleep components, including quality, duration, satisfaction, efficiency, or latency, demonstrate significant associations with metabolic syndrome. These findings suggest a stronger relationship between sleep quality and metabolic syndrome in females than in males, highlighting the importance of considering sex-specific factors in future research (Figure 1).\nCONCLUSION: Our findings suggest a strong association between poor sleep quality and MetS in older adults, particularly among women. These results underscore the importance of addressing sleep disorders as a potential strategy for preventing and managing MetS in this population.\nGRAPHICAL ABSTRACT: The graphical abstract summarizes the findings of the study, which underscore the different trends among female and male patients.\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-026-01947-y.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2026,
+    "volume": "25",
+    "issue": "2",
+    "pages": "166",
+    "mesh_terms": [],
+    "keywords": [
+      "Aged",
+      "Blood pressure",
+      "Body mass index",
+      "Metabolic syndrome",
+      "Sleep"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "42327988",
+    "source": "MED",
+    "pmid": "42327988",
+    "pmcid": null,
+    "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study.",
+    "abstract": "Background Sleep disorders and metabolic abnormalities are significant health concerns among older adults, and there is growing recognition of their potential relationship, co-occurrence, and underlying mechanisms. This study investigates the association between sleep disorders and metabolic syndrome (MetS) in a large sample of older adults. Materials and methods A total of 1347 participants were included in this analysis from a larger sample of 1420 individuals aged 60 years and older, randomly selected through cluster sampling in Birjand, Iran. The Pittsburgh Sleep Quality Index (PSQI) was utilized to assess sleep duration, pattern, and quality using seven selected questions. The diagnosis of MetS was established based on the Adult Treatment Panel III (ATP III) criteria. Univariate and multiple logistic regression models examined the association between sleep and metabolic variables. Results The analysis shows that among females, very good sleep quality is significantly associated with reduced odds of metabolic syndrome (OR = 0.23, 95% CI: 0.06-0.91, p = 0.036), while other categories of sleep quality, sleep duration, satisfaction, efficiency, and latency do not show significant associations. However, non-significant trends suggest that very good sleep satisfaction (OR = 0.33, 95% CI: 0.08-1.28, p = 0.111) and very good sleep efficiency (OR = 0.62, 95% CI: 0.35-1.08, p = 0.097) may have protective effects against metabolic syndrome in females. In males, none of the sleep components, including quality, duration, satisfaction, efficiency, or latency, demonstrate significant associations with metabolic syndrome. These findings suggest a stronger relationship between sleep quality and metabolic syndrome in females than in males, highlighting the importance of considering sex-specific factors in future research (Figure 1). Conclusion Our findings suggest a strong association between poor sleep quality and MetS in older adults, particularly among women. These results underscore the importance of addressing sleep disorders as a potential strategy for preventing and managing MetS in this population. Graphical abstract The graphical abstract summarizes the findings of the study, which underscore the different trends among female and male patients. Supplementary information The online version contains supplementary material available at 10.1007/s40200-026-01947-y.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2026,
+    "cited_by_count": 1,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "Journal Article"
+    ],
+    "keywords": [
+      "Blood pressure",
+      "Sleep",
+      "Aged",
+      "metabolic syndrome",
+      "body mass index"
+    ],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-026-01947-y",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/42327988"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+    "authors": [
+      "Masoumeh Sarvari",
+      "Yasaman Sharifi",
+      "Farshad Sharifi",
+      "Arya Khezrpour",
+      "Sepide Javankiani",
+      "Amir Nasrollahizadeh",
+      "Hoda Tavakoli",
+      "Aryan Ayati",
+      "Mitra Moodi",
+      "Zhaleh Shadman",
+      "Amirhossein Tayebi",
+      "Sahar Keyvanloo Shahrestanaki",
+      "Pouya Ebrahimi",
+      "Farzad Pourghazi",
+      "Mohammad Abdollahi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2026,
+    "volume": "25",
+    "issue": "2",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 1,
+    "reference_count": 58,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01947-y.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-026-01947-y",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01947-y.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40200-026-01947-y"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "ef68b4fdc04769a18af43e9c4e133849a9b137a9",
+    "url": "https://www.semanticscholar.org/paper/ef68b4fdc04769a18af43e9c4e133849a9b137a9",
+    "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+    "year": 2026,
+    "abstract": "",
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "A strong association between poor sleep quality and MetS in older adults, particularly among women is suggested, and the importance of addressing sleep disorders as a potential strategy for preventing and managing MetS in this population is underscored.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "42327988",
+    "pmcid": "13282431"
+  }
+}

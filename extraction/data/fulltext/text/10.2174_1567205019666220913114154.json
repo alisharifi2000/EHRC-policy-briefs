@@ -1,0 +1,41 @@
+{
+  "article_id": "ART-010",
+  "doi": "10.2174/1567205019666220913114154",
+  "safe_id": "10.2174_1567205019666220913114154",
+  "title": "Trace Element Concentration and Cognitive Dysfunction in Elderly Residents in Birjand",
+  "year": 2022,
+  "journal": "Current Alzheimer Research",
+  "is_oa": false,
+  "oa_status": "closed",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.2174/1567205019666220913114154",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.2174_1567205019666220913114154.txt",
+  "word_count": 215,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "BACKGROUND: Trace elements were suggested to have a main role in modulating cognitive function. However, there are several controversial findings regarding the association between serum trace element concentration and cognitive function in patients with cognitive disorders.\nMETHODS: Thus, this study aimed to evaluate the changes in serum trace element concentrations in elderly with cognitive dysfunction versus the participants with normal cognitive function. This crosssectional study included 191 older adults over 60 years from Birjand County, Iran. Participants were assessed for cognitive performance and serum trace elements concentration, including aluminum (AL), cobalt (Co), cadmium (Cd), Chrome (Cr), copper (Cu), Iron (Fe), magnesium (Mg), manganese (Mn), selenium (Se) and zinc (Zn). Our findings showed no significant difference in the serum concentration of AL, Co, Cr, Zn, Fe, Mg, Mn, and Se of elderly with cognitive dysfunction versus the subjects with normal cognitive function.\nRESULTS: However, the concentration of Cu significantly increased in the serum of the elderly with cognitive dysfunction versus participants with normal function. In conclusion, our study indicated an increase in the serum concentration of Cu in the elderly with cognitive dysfunction in the sample of the Birjand Longitudinal Aging Study.\nCONCLUSION: However, due to the main limitations of our study, including low sample size and crosssection design, these findings should be interpreted with caution."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://www.eurekaselect.com/article/download?doi=10.2174/1567205019666220913114154",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.2174/1567205019666220913114154",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:36.961056+00:00"
+}

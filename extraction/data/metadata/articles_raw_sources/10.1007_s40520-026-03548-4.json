@@ -1,0 +1,246 @@
+{
+  "doi": "10.1007/s40520-026-03548-4",
+  "fetched_at": "2026-12-19T10:53:31.550210+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7223402828",
+    "openalex_url": "https://openalex.org/W7223402828",
+    "title": "Unprocessed vs. ultra-processed food intake and major neurocognitive disorder (MNCD) among older adults: insights from the second phase of the Birjand longitudinal aging study",
+    "authors": [
+      "Armita Pak",
+      "Akam Ramezani",
+      "Mitra Moodi",
+      "Huriye Khodabakhshi",
+      "Hadi Monji",
+      "Hossein Fakhrzadeh",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2026,
+    "publication_date": "2026-10-23",
+    "type": "article",
+    "journal": "Aging Clinical and Experimental Research",
+    "issn": "1594-0667",
+    "publisher": "Springer Science+Business Media",
+    "volume": null,
+    "issue": null,
+    "pages": "",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 0,
+    "language": "en",
+    "abstract": "Ultra-processed foods (UPFs) are industrially formulated products containing various additives, and their potential relationship with cognitive health has raised increasing concern, particularly among older adults. This study examined the association between dietary processing levels and major neurocognitive disorder (MNCD) among older adults. This cross-sectional study utilized data from the second phase of the Birjand Longitudinal Aging Study (BLAS), conducted between November 2021 and May 2022. Dietary intake was assessed using a validated semi-quantitative Food Frequency Questionnaire (FFQ) and categorized according to the NOVA classification. Cognitive status was assessed by a neurologist using DSM-5 criteria, neuropsychological tests, interviews, and magnetic resonance imaging (MRI) when indicated. Logistic regression analyses were performed. A total of 1,017 older adults were included, with a mean age of 72.4 years, and 50.2% were female; 13.8% had MNCD. Participants with MNCD were more often female, had lower educational attainment, and consumed fewer unprocessed foods. Higher intake of unprocessed foods was consistently associated with lower odds of MNCD across the sequential models, including the principal analytical model (OR: 0.55; 95% CI: 0.32–0.92). No statistically conclusive evidence of an association was observed between processed or ultra-processed food intake and MNCD. Higher unprocessed food intake was associated with lower odds of MNCD in older adults, although associations with ultra-processed foods remained inconclusive. Given that the NOVA classification does not fully capture dietary quality, longitudinal research is essential to establish the causal relationships between food processing, nutrient composition, and cognitive health.",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1007/s40520-026-03548-4",
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-026-03548-4",
+    "license": "cc-by-nc-nd",
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Birjand University of Medical Sciences",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Consumer Attitudes and Food Labeling",
+        "score": 0.7211999893188477,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.16859999299049377,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.10189999639987946,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "ultra-processed foods",
+      "unprocessed foods",
+      "major neurocognitive disorder",
+      "older adults",
+      "NOVA classification",
+      "cognitive health",
+      "food additives",
+      "diet quality"
+    ],
+    "concepts": [
+      {
+        "name": "Neurocognitive",
+        "score": 0.692,
+        "level": 3
+      },
+      {
+        "name": "Food intake",
+        "score": 0.682,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.612,
+        "level": 0
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.539,
+        "level": 2
+      },
+      {
+        "name": "Feeding behavior",
+        "score": 0.422,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.411,
+        "level": 1
+      },
+      {
+        "name": "Psychology",
+        "score": 0.347,
+        "level": 0
+      },
+      {
+        "name": "Healthy aging",
+        "score": 0.335,
+        "level": 2
+      },
+      {
+        "name": "Phase (matter)",
+        "score": 0.323,
+        "level": 2
+      },
+      {
+        "name": "Ageing",
+        "score": 0.304,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40520-026-03548-4",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "Aging Clinical and Experimental Research",
+        "host_type": "journal"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Unprocessed vs. ultra-processed food intake and major neurocognitive disorder (MNCD) among older adults: insights from the second phase of the Birjand longitudinal aging study",
+    "authors": [
+      "Armita Pak",
+      "Akam Ramezani",
+      "Mitra Moodi",
+      "Huriye Khodabakhshi",
+      "Hadi Monji",
+      "Hossein Fakhrzadeh",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Aging Clinical and Experimental Research",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2026,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 0,
+    "reference_count": 0,
+    "licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s40520-026-03548-4",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Tehran University of Medical Sciences and Health Services",
+        "award": ""
+      }
+    ],
+    "url": "https://doi.org/10.1007/s40520-026-03548-4"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-026-03548-4",
+    "license": "cc-by-nc-nd",
+    "oa_locations": [
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://doi.org/10.1007/s40520-026-03548-4",
+        "host_type": "publisher",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "e83cbf01c1d4c3eaade7e2c04c5e22a2c27bb3bb",
+    "url": "https://www.semanticscholar.org/paper/e83cbf01c1d4c3eaade7e2c04c5e22a2c27bb3bb",
+    "title": "Unprocessed vs. ultra-processed food intake and major neurocognitive disorder (MNCD) among older adults: insights from the second phase of the Birjand longitudinal aging study",
+    "year": 2026,
+    "abstract": "",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://doi.org/10.1007/s40520-026-03548-4",
+    "oa_pdf_status": "HYBRID",
+    "tldr": null,
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

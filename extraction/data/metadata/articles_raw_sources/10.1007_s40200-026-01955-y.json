@@ -1,0 +1,370 @@
+{
+  "doi": "10.1007/s40200-026-01955-y",
+  "fetched_at": "2026-12-19T10:50:36.717333+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7162871711",
+    "openalex_url": "https://openalex.org/W7162871711",
+    "title": "Blood pressure in relation to traditional and emerging anthropometric indices: a cross-sectional study of older adults",
+    "authors": [
+      "Azin Pakmehr",
+      "Zohreh Sajadi Hezaveh",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Fateme Ettehad Marvasti",
+      "MinaSadat Taghavi",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2026,
+    "publication_date": "2026-05-30",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "25",
+    "issue": "1",
+    "pages": "151-151",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 53,
+    "language": "en",
+    "abstract": "Background: This study aimed to investigate whether or not anthropometric indices are associated with hypertension in a sample of Iranian older adults. Methods: This cross-sectional study used the data from the first wave of Birjand Longitudinal Aging Study (BLAS) (n=1364). Body mass index (BMI) and waist circumference (WC) were assessed as the old anthropometric indices, and body roundness index (BRI) and a body shape index (ABSI) were assessed as new body composition indices. Both systolic and diastolic blood pressure (SBP & DBP) were measured and used to assess hypertension (HTN). Analyses were conducted using binary logistic regression and receiver-operating characteristic curves (AUC) analysis. Results: Prevalence of obesity was the highest based on BMI (59%). The best predictor of HTN were WC and BMI (AUC= 0.6 and 0.62). Before and after adjusting for confounders, high BMI and high WC had the strongest direct association with the presence of HTN, high SBP and high DBP in total population and in men and women separately. In women, BRI was significantly associated with DBP (OR: 1.60, 95%CI: 1.01; 2.52, P= 0.04. ABSI was not associated with blood pressure (P> 0.05). Conclusions: The result of this study showed that old obesity indices are better predictors of HTN and BMI and WC are more strongly associated with HTN than the new indices. BRI is only associated with DBP in women.",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/pdf/40200_2026_Article_1955.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/pdf/40200_2026_Article_1955.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/",
+    "license": null,
+    "pmid": "42226941",
+    "pmcid": "13222151",
+    "institutions": [
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Tehran University of Medical Sciences",
+      "The University of Sydney",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Birjand University of Medical Sciences",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR",
+      "AU"
+    ],
+    "topics": [
+      {
+        "name": "Blood Pressure and Hypertension Studies",
+        "score": 0.798799991607666,
+        "field": "Medicine",
+        "subfield": "Cardiology and Cardiovascular Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Body Composition Measurement Techniques",
+        "score": 0.09570000320672989,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Diabetes, Cardiovascular Risks, and Lipoproteins",
+        "score": 0.06469999998807907,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "hypertension",
+      "blood pressure",
+      "anthropometric indices",
+      "body mass index",
+      "waist circumference",
+      "body roundness index",
+      "body shape index",
+      "obesity",
+      "older adults",
+      "systolic blood pressure",
+      "diastolic blood pressure",
+      "sex differences"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.758,
+        "level": 0
+      },
+      {
+        "name": "Blood pressure",
+        "score": 0.638,
+        "level": 2
+      },
+      {
+        "name": "Anthropometry",
+        "score": 0.528,
+        "level": 2
+      },
+      {
+        "name": "Relation (database)",
+        "score": 0.385,
+        "level": 2
+      },
+      {
+        "name": "Physical therapy",
+        "score": 0.31,
+        "level": 1
+      },
+      {
+        "name": "Sphygmomanometer",
+        "score": 0.309,
+        "level": 3
+      },
+      {
+        "name": "Population",
+        "score": 0.295,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.294,
+        "level": 1
+      },
+      {
+        "name": "Obesity",
+        "score": 0.281,
+        "level": 2
+      },
+      {
+        "name": "Healthy ageing",
+        "score": 0.254,
+        "level": 3
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-026-01955-y",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.researchsquare.com/article/rs-2824131/latest.pdf",
+        "landing_page_url": "http://dx.doi.org/10.21203/rs.3.rs-2824131/v1",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "source_name": "Research Square",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/pdf/40200_2026_Article_1955.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42226941",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "42226941",
+    "pmcid": "PMC13222151",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42226941/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/",
+    "title": "Blood pressure in relation to traditional and emerging anthropometric indices: a cross-sectional study of older adults.",
+    "authors": [
+      "Azin Pakmehr",
+      "Zohreh Sajadi Hezaveh",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Fateme Ettehad Marvasti",
+      "MinaSadat Taghavi",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "abstract": "PURPOSE: Due to the increasing trend of hypertension (HTN) prevalence and consequences, investigations in related risk factors including age and obesity has always been of great interest. This study aimed to investigate the association between certain anthropometric indices with HTN in a sample of Iranian older adults.\nMETHODS: This cross-sectional study used the data from the first wave of Birjand Longitudinal Aging Study (BLAS) ( n = 1364). Body mass index (BMI) and waist circumference (WC) were assessed as old anthropometric indices, and body roundness index (BRI) and a body shape index (ABSI) were assessed as new body composition indices. Analyses were conducted using binary logistic regression and receiver-operating characteristic curves analysis (ROC curve).\nRESULTS: Among 1,364 participants, 657 (48.2%) were men, with a mean age of 69.77 ± 7.66 years. ROC curve demonstrated poor discriminatory ability for all anthropometric indices, with AUC values ranging from 0.48 to 0.65 across outcomes and sex-stratified analyses. In adjusted regression models, BMI and WC were statistically associated with HTN and elevated blood pressure measures; however, effect sizes were small (ORs ≈ 1.04-1.11 per unit increase). In contrast, ABSI and BRI showed no consistent associations with HTN outcomes. Regression models demonstrated very low explanatory power (pseudo-R² ≤ 0.01), indicating that anthropometric indices explained only a minimal proportion of HTN variability.\nCONCLUSION: In this cohort of older adults, neither traditional nor emerging anthropometric indices demonstrated meaningful discriminatory or predictive ability for HTN. Although BMI and WC showed statistically significant associations with blood pressure outcomes, the observed effect sizes and explanatory power were small. These findings suggest that anthropometric measures alone have limited utility for HTN risk stratification in older populations, and that newer indices such as ABSI and BRI do not provide meaningful improvement over conventional measures.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2026,
+    "volume": "25",
+    "issue": "1",
+    "pages": "151",
+    "mesh_terms": [],
+    "keywords": [
+      "Abdominal obesity",
+      "Body mass index",
+      "Elderly",
+      "High Blood Pressure",
+      "Obesity"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "42226941",
+    "source": "MED",
+    "pmid": "42226941",
+    "pmcid": null,
+    "title": "Blood pressure in relation to traditional and emerging anthropometric indices: a cross-sectional study of older adults.",
+    "abstract": "Purpose Due to the increasing trend of hypertension (HTN) prevalence and consequences, investigations in related risk factors including age and obesity has always been of great interest. This study aimed to investigate the association between certain anthropometric indices with HTN in a sample of Iranian older adults. Methods This cross-sectional study used the data from the first wave of Birjand Longitudinal Aging Study (BLAS) ( n = 1364). Body mass index (BMI) and waist circumference (WC) were assessed as old anthropometric indices, and body roundness index (BRI) and a body shape index (ABSI) were assessed as new body composition indices. Analyses were conducted using binary logistic regression and receiver-operating characteristic curves analysis (ROC curve). Results Among 1,364 participants, 657 (48.2%) were men, with a mean age of 69.77 ± 7.66 years. ROC curve demonstrated poor discriminatory ability for all anthropometric indices, with AUC values ranging from 0.48 to 0.65 across outcomes and sex-stratified analyses. In adjusted regression models, BMI and WC were statistically associated with HTN and elevated blood pressure measures; however, effect sizes were small (ORs ≈ 1.04-1.11 per unit increase). In contrast, ABSI and BRI showed no consistent associations with HTN outcomes. Regression models demonstrated very low explanatory power (pseudo-R² ≤ 0.01), indicating that anthropometric indices explained only a minimal proportion of HTN variability. Conclusion In this cohort of older adults, neither traditional nor emerging anthropometric indices demonstrated meaningful discriminatory or predictive ability for HTN. Although BMI and WC showed statistically significant associations with blood pressure outcomes, the observed effect sizes and explanatory power were small. These findings suggest that anthropometric measures alone have limited utility for HTN risk stratification in older populations, and that newer indices such as ABSI and BRI do not provide meaningful improvement over conventional measures.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "Journal Article"
+    ],
+    "keywords": [
+      "Obesity",
+      "Elderly",
+      "High blood pressure",
+      "body mass index",
+      "abdominal obesity"
+    ],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-026-01955-y",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/42226941"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Blood pressure in relation to traditional and emerging anthropometric indices: a cross-sectional study of older adults",
+    "authors": [
+      "Azin Pakmehr",
+      "Zohreh Sajadi Hezaveh",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Fateme Ettehad Marvasti",
+      "MinaSadat Taghavi",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2026,
+    "volume": "25",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 0,
+    "reference_count": 43,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01955-y.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-026-01955-y",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01955-y.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences",
+        "award": "1401-3-221-62924"
+      }
+    ],
+    "url": "https://doi.org/10.1007/s40200-026-01955-y"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/pdf/40200_2026_Article_1955.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://www.researchsquare.com/article/rs-2824131/latest.pdf",
+        "url_for_landing_page": "http://dx.doi.org/10.21203/rs.3.rs-2824131/v1",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/pdf/40200_2026_Article_1955.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "5e70bec2d1b7851e3ce0f93b89b892b526854065",
+    "url": "https://www.semanticscholar.org/paper/5e70bec2d1b7851e3ce0f93b89b892b526854065",
+    "title": "Blood pressure in relation to traditional and emerging anthropometric indices: a cross-sectional study of older adults",
+    "year": 2026,
+    "abstract": "",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222151/pdf/40200_2026_Article_1955.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "It is suggested that anthropometric measures alone have limited utility for HTN risk stratification in older populations, and that newer indices such as ABSI and BRI do not provide meaningful improvement over conventional measures.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "42226941",
+    "pmcid": "13222151"
+  }
+}

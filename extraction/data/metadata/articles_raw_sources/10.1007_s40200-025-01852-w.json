@@ -1,0 +1,355 @@
+{
+  "doi": "10.1007/s40200-025-01852-w",
+  "fetched_at": "2026-12-19T10:48:17.705054+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7127882181",
+    "openalex_url": "https://openalex.org/W7127882181",
+    "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+    "authors": [
+      "Haniyeh Golafrouz",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Keyvan Karimi",
+      "Masoumeh Khorashadizadeh",
+      "Huriye Khodabakhshi",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2026,
+    "publication_date": "2026-02-05",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "25",
+    "issue": "1",
+    "pages": "48-48",
+    "cited_by_count": 1,
+    "fwci": 1.9057,
+    "referenced_works_count": 97,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+    "license": null,
+    "pmid": "41657367",
+    "pmcid": "12876493",
+    "institutions": [
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Tehran University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Birjand University of Medical Sciences",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.9771000146865845,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.00839999970048666,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health Studies",
+        "score": 0.00430000014603138,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "depression",
+      "malnutrition",
+      "nutritional status",
+      "dietary intake",
+      "older adults",
+      "community-dwelling older adults",
+      "food group intake",
+      "animal protein",
+      "dairy consumption",
+      "fruits and vegetables",
+      "cereals",
+      "beans",
+      "Mini Nutritional Assessment",
+      "PHQ-9",
+      "aging in place",
+      "food insecurity",
+      "social isolation",
+      "loneliness",
+      "physical activity"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.74,
+        "level": 0
+      },
+      {
+        "name": "Malnutrition",
+        "score": 0.624,
+        "level": 2
+      },
+      {
+        "name": "Depression (economics)",
+        "score": 0.621,
+        "level": 2
+      },
+      {
+        "name": "Association (psychology)",
+        "score": 0.565,
+        "level": 2
+      },
+      {
+        "name": "Baseline (sea)",
+        "score": 0.495,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.486,
+        "level": 2
+      },
+      {
+        "name": "Food intake",
+        "score": 0.434,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.429,
+        "level": 1
+      },
+      {
+        "name": "Longitudinal data",
+        "score": 0.405,
+        "level": 2
+      },
+      {
+        "name": "Depressive symptoms",
+        "score": 0.381,
+        "level": 3
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-025-01852-w",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41657367",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "41657367",
+    "pmcid": "PMC12876493",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41657367/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+    "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS).",
+    "authors": [
+      "Haniyeh Golafrouz",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Keyvan Karimi",
+      "Masoumeh Khorashadizadeh",
+      "Huriye Khodabakhshi",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "abstract": "BACKGROUND: Malnutrition is a concern among older adults, leading to physical health issues and psychological challenges, including depression. Moreover, poor nutritional habits can adversely impact mood, while depression can, in turn, deteriorate nutritional status. This study examined food group intake and malnutrition of older adults in Birjand, Iran, to determine their association with depression.\nMETHODS: In this cross-sectional study, 1,344 adults aged 60 years and older from the Birjand Longitudinal Aging Study (BLAS) were included. Participants were categorized based on nutritional status into two distinct groups: a well-nourished group and a combined group comprising individuals who were malnourished or at risk of malnutrition. Depression and nutritional status were assessed using the Patient Health Questionnaire-9 (PHQ-9) and the Mini Nutritional Assessment (MNA), respectively. The intake of major food groups was also evaluated.\nRESULTS: Out of 1,344 participants, 268 (20%) were diagnosed with depression. The sample included 648 men and 696 women, with a mean age of 69.7 years. Logistic regression showed that malnourished participants had higher odds of depression than well-nourished individuals (fully adjusted OR = 2.47, 95% CI: 1.95-3.14). In binary analyses, depression was significantly associated with lower intake of animal protein and milk products ( p &lt; 0.01). Ordinal logistic regression indicated that higher intake of animal protein, milk/dairy, and fruits and vegetables, and cereals was related to lower odds of more severe depression (animal protein: OR = 0.59, 95% CI: 0.44-0.78; milk/dairy: OR = 0.54, 95% CI: 0.41-0.69; fruits and vegetables: OR = 0.61, 95% CI: 0.46-0.81; and cereals: OR = 0.72, 95% CI:0.56-0.94), whereas beans were not significantly associated.\nCONCLUSIONS: Malnutrition was significantly associated with depression in community-dwelling older individuals. Higher intake of fruits, vegetables, cereals, dairy, and animal protein was associated with improved depressive symptoms; however, no such association was observed for beans intake.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2026,
+    "volume": "25",
+    "issue": "1",
+    "pages": "48",
+    "mesh_terms": [],
+    "keywords": [
+      "Depression",
+      "Malnutrition",
+      "Mini nutritional assessment",
+      "Older adults",
+      "Patient health questionnaire-9"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "41657367",
+    "source": "MED",
+    "pmid": "41657367",
+    "pmcid": null,
+    "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS).",
+    "abstract": "Background Malnutrition is a concern among older adults, leading to physical health issues and psychological challenges, including depression. Moreover, poor nutritional habits can adversely impact mood, while depression can, in turn, deteriorate nutritional status. This study examined food group intake and malnutrition of older adults in Birjand, Iran, to determine their association with depression. Methods In this cross-sectional study, 1,344 adults aged 60 years and older from the Birjand Longitudinal Aging Study (BLAS) were included. Participants were categorized based on nutritional status into two distinct groups: a well-nourished group and a combined group comprising individuals who were malnourished or at risk of malnutrition. Depression and nutritional status were assessed using the Patient Health Questionnaire-9 (PHQ-9) and the Mini Nutritional Assessment (MNA), respectively. The intake of major food groups was also evaluated. Results Out of 1,344 participants, 268 (20%) were diagnosed with depression. The sample included 648 men and 696 women, with a mean age of 69.7 years. Logistic regression showed that malnourished participants had higher odds of depression than well-nourished individuals (fully adjusted OR = 2.47, 95% CI: 1.95-3.14). In binary analyses, depression was significantly associated with lower intake of animal protein and milk products ( p Conclusions Malnutrition was significantly associated with depression in community-dwelling older individuals. Higher intake of fruits, vegetables, cereals, dairy, and animal protein was associated with improved depressive symptoms; however, no such association was observed for beans intake.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "Journal Article"
+    ],
+    "keywords": [
+      "Depression",
+      "Malnutrition",
+      "Older Adults",
+      "Patient Health Questionnaire-9",
+      "Mini Nutritional Assessment"
+    ],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-025-01852-w",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/41657367"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+    "authors": [
+      "Haniyeh Golafrouz",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Keyvan Karimi",
+      "Masoumeh Khorashadizadeh",
+      "Huriye Khodabakhshi",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2026,
+    "volume": "25",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 1,
+    "reference_count": 102,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01852-w.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-025-01852-w",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01852-w.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40200-025-01852-w"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "8afa7356ff3cdbfbb5f28f576b2c206b87168e3e",
+    "url": "https://www.semanticscholar.org/paper/8afa7356ff3cdbfbb5f28f576b2c206b87168e3e",
+    "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+    "year": 2026,
+    "abstract": "",
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "Malnutrition was significantly associated with depression in community-dwelling older individuals in Birjand, Iran, and higher intake of fruits, vegetables, cereals, dairy, and animal protein was associated with improved depressive symptoms.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "41657367",
+    "pmcid": "12876493"
+  }
+}

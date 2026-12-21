@@ -1,0 +1,71 @@
+{
+  "article_id": "ART-021",
+  "doi": "10.1007/s40200-026-01947-y",
+  "safe_id": "10.1007_s40200-026-01947-y",
+  "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+  "year": 2026,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.1007/s40200-026-01947-y",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01947-y.txt",
+  "word_count": 352,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "BACKGROUND: Sleep disorders and metabolic abnormalities are significant health concerns among older adults, and there is growing recognition of their potential relationship, co-occurrence, and underlying mechanisms. This study investigates the association between sleep disorders and metabolic syndrome (MetS) in a large sample of older adults.\nMATERIALS AND METHODS: A total of 1347 participants were included in this analysis from a larger sample of 1420 individuals aged 60 years and older, randomly selected through cluster sampling in Birjand, Iran. The Pittsburgh Sleep Quality Index (PSQI) was utilized to assess sleep duration, pattern, and quality using seven selected questions. The diagnosis of MetS was established based on the Adult Treatment Panel III (ATP III) criteria. Univariate and multiple logistic regression models examined the association between sleep and metabolic variables.\nRESULTS: The analysis shows that among females, very good sleep quality is significantly associated with reduced odds of metabolic syndrome (OR = 0.23, 95% CI: 0.06-0.91, p = 0.036), while other categories of sleep quality, sleep duration, satisfaction, efficiency, and latency do not show significant associations. However, non-significant trends suggest that very good sleep satisfaction (OR = 0.33, 95% CI: 0.08-1.28, p = 0.111) and very good sleep efficiency (OR = 0.62, 95% CI: 0.35-1.08, p = 0.097) may have protective effects against metabolic syndrome in females. In males, none of the sleep components, including quality, duration, satisfaction, efficiency, or latency, demonstrate significant associations with metabolic syndrome. These findings suggest a stronger relationship between sleep quality and metabolic syndrome in females than in males, highlighting the importance of considering sex-specific factors in future research (Figure 1).\nCONCLUSION: Our findings suggest a strong association between poor sleep quality and MetS in older adults, particularly among women. These results underscore the importance of addressing sleep disorders as a potential strategy for preventing and managing MetS in this population.\nGRAPHICAL ABSTRACT: The graphical abstract summarizes the findings of the study, which underscore the different trends among female and male patients.\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-026-01947-y."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13282431&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    },
+    {
+      "kind": "xml",
+      "source": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13282431/fullTextXml",
+      "result": "HTTP_404"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13282431&blobtype=pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01947-y.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "pmc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.1007/s40200-026-01947-y",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:54.611941+00:00"
+}

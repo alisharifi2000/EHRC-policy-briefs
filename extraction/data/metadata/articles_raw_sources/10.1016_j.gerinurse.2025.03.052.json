@@ -1,0 +1,347 @@
+{
+  "doi": "10.1016/j.gerinurse.2025.03.052",
+  "fetched_at": "2026-12-19T10:48:55.605750+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4409382842",
+    "openalex_url": "https://openalex.org/W4409382842",
+    "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study",
+    "authors": [
+      "Amirabbas Nikkhah",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Seyed Masoud Arzaghi",
+      "Mehdi Varmaghani",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2025,
+    "publication_date": "2025-04-12",
+    "type": "article",
+    "journal": "Geriatric Nursing",
+    "issn": "0197-4572",
+    "publisher": "Elsevier BV",
+    "volume": "63",
+    "issue": null,
+    "pages": "280-287",
+    "cited_by_count": 5,
+    "fwci": 1.6996,
+    "referenced_works_count": 67,
+    "language": "en",
+    "abstract": "",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": "40222209",
+    "pmcid": null,
+    "institutions": [
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Tehran University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Birjand University of Medical Sciences",
+      "Mashhad University of Medical Sciences",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.9824000000953674,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Frailty in Older Adults",
+        "score": 0.011099999770522118,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.0024999999441206455,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "grip strength",
+      "walking speed",
+      "cognitive impairment",
+      "dementia",
+      "older adults",
+      "physical function",
+      "dementia risk assessment"
+    ],
+    "concepts": [
+      {
+        "name": "Gait",
+        "score": 0.678,
+        "level": 2
+      },
+      {
+        "name": "Physical medicine and rehabilitation",
+        "score": 0.648,
+        "level": 1
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.643,
+        "level": 2
+      },
+      {
+        "name": "Cognitive impairment",
+        "score": 0.603,
+        "level": 3
+      },
+      {
+        "name": "Cognition",
+        "score": 0.52,
+        "level": 2
+      },
+      {
+        "name": "Preferred walking speed",
+        "score": 0.495,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.487,
+        "level": 0
+      },
+      {
+        "name": "Cognitive aging",
+        "score": 0.452,
+        "level": 3
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.444,
+        "level": 1
+      },
+      {
+        "name": "Medicine",
+        "score": 0.384,
+        "level": 0
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Geriatric Nursing",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40222209",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 3
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 2
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "40222209",
+    "pmcid": null,
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40222209/",
+    "pmc_url": null,
+    "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study.",
+    "authors": [
+      "Amirabbas Nikkhah",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Seyed Masoud Arzaghi",
+      "Mehdi Varmaghani",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "abstract": "BACKGROUND: Cognitive impairment prevalence is rising with population aging. This study examined the relationship between handgrip strength and gait speed with cognitive impairment and performance in older adults.\nMETHODS: This cross-sectional study used baseline data from Birjand Longitudinal Aging Study (BLAS), including 1347 older adults. Cognitive function was evaluated using the six-item Cognitive Impairment Test (6-CIT). Gait speed was measured over six meters, and grip strength was assessed with hand dynamometers.\nRESULTS: After adjusting for potential confounders, the association between low handgrip strength and cognitive impairment lost its significance (relative risk ratio (RRR) = 1.07, 95% CI: 0.70, 1.63). However, low gait speed remained significantly associated with dementia (RRR = 1.92, 95% CI: 1.23, 3.01) after adjusting for age, sex, education, body mass index (BMI), hypertension, and depressive symptoms.\nCONCLUSION: Low gait speed is significantly associated with dementia, highlighting the importance of incorporating physical function measures into dementia risk assessments.",
+    "journal": "Geriatric nursing (New York, N.Y.)",
+    "year": 2025,
+    "volume": "63",
+    "issue": null,
+    "pages": "280-287",
+    "mesh_terms": [
+      "Humans",
+      "Hand Strength",
+      "Male",
+      "Female",
+      "Longitudinal Studies",
+      "Aged",
+      "Cognitive Dysfunction",
+      "Walking Speed",
+      "Cross-Sectional Studies",
+      "Iran",
+      "Aged, 80 and over",
+      "Dementia",
+      "Gait",
+      "Aging"
+    ],
+    "keywords": [
+      "Cognitive dysfunction",
+      "Dementia",
+      "Gait speed",
+      "Handgrip strength",
+      "Middle Eastern people"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "40222209",
+    "source": "MED",
+    "pmid": "40222209",
+    "pmcid": null,
+    "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study.",
+    "abstract": "Background Cognitive impairment prevalence is rising with population aging. This study examined the relationship between handgrip strength and gait speed with cognitive impairment and performance in older adults. Methods This cross-sectional study used baseline data from Birjand Longitudinal Aging Study (BLAS), including 1347 older adults. Cognitive function was evaluated using the six-item Cognitive Impairment Test (6-CIT). Gait speed was measured over six meters, and grip strength was assessed with hand dynamometers. Results After adjusting for potential confounders, the association between low handgrip strength and cognitive impairment lost its significance (relative risk ratio (RRR) = 1.07, 95% CI: 0.70, 1.63). However, low gait speed remained significantly associated with dementia (RRR = 1.92, 95% CI: 1.23, 3.01) after adjusting for age, sex, education, body mass index (BMI), hypertension, and depressive symptoms. Conclusion Low gait speed is significantly associated with dementia, highlighting the importance of incorporating physical function measures into dementia risk assessments.",
+    "journal": "Geriatric nursing (New York, N.Y.)",
+    "year": 2025,
+    "cited_by_count": 4,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "Journal Article"
+    ],
+    "keywords": [
+      "Dementia",
+      "Cognitive Dysfunction",
+      "Handgrip Strength",
+      "Gait Speed",
+      "Middle Eastern People"
+    ],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/40222209"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study",
+    "authors": [
+      "Amirabbas Nikkhah",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Seyed Masoud Arzaghi",
+      "Mehdi Varmaghani",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Geriatric Nursing",
+    "publisher": "Elsevier BV",
+    "year": 2025,
+    "volume": "63",
+    "issue": null,
+    "pages": "280-287",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 5,
+    "reference_count": 69,
+    "licenses": [
+      "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "https://www.elsevier.com/legal/tdmrep-license",
+      "https://doi.org/10.15223/policy-017",
+      "https://doi.org/10.15223/policy-037",
+      "https://doi.org/10.15223/policy-012",
+      "https://doi.org/10.15223/policy-029",
+      "https://doi.org/10.15223/policy-004"
+    ],
+    "links": [
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S0197457225001399?httpAccept=text/xml",
+        "content_type": "text/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S0197457225001399?httpAccept=text/plain",
+        "content_type": "text/plain",
+        "intended_application": "text-mining"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1016/j.gerinurse.2025.03.052"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "03ada7405c279e1d57fab90809b8a9a7c1fb8bb9",
+    "url": "https://www.semanticscholar.org/paper/03ada7405c279e1d57fab90809b8a9a7c1fb8bb9",
+    "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study.",
+    "year": 2025,
+    "abstract": "BACKGROUND\nCognitive impairment prevalence is rising with population aging. This study examined the relationship between handgrip strength and gait speed with cognitive impairment and performance in older adults.\n\n\nMETHODS\nThis cross-sectional study used baseline data from Birjand Longitudinal Aging Study (BLAS), including 1347 older adults. Cognitive function was evaluated using the six-item Cognitive Impairment Test (6-CIT). Gait speed was measured over six meters, and grip strength was assessed with hand dynamometers.\n\n\nRESULTS\nAfter adjusting for potential confounders, the association between low handgrip strength and cognitive impairment lost its significance (relative risk ratio (RRR) = 1.07, 95% CI: 0.70, 1.63). However, low gait speed remained significantly associated with dementia (RRR = 1.92, 95% CI: 1.23, 3.01) after adjusting for age, sex, education, body mass index (BMI), hypertension, and depressive symptoms.\n\n\nCONCLUSION\nLow gait speed is significantly associated with dementia, highlighting the importance of incorporating physical function measures into dementia risk assessments.",
+    "citation_count": 5,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": null,
+    "tldr": "Low gait speed is significantly associated with dementia, highlighting the importance of incorporating physical function measures into dementia risk assessments.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "40222209",
+    "pmcid": null
+  }
+}

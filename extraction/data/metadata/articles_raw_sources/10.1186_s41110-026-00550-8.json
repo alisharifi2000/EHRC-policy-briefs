@@ -1,0 +1,246 @@
+{
+  "doi": "10.1186/s41110-026-00550-8",
+  "fetched_at": "2026-12-19T10:49:51.919143+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7221533328",
+    "openalex_url": "https://openalex.org/W7221533328",
+    "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+    "authors": [
+      "Hanieh‐Sadat Ejtahed",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Farshad Sharifi"
+    ],
+    "year": 2026,
+    "publication_date": "2026-10-12",
+    "type": "article",
+    "journal": "Nutrire",
+    "issn": "1519-8928",
+    "publisher": "Springer Science+Business Media",
+    "volume": "51",
+    "issue": "2",
+    "pages": "138",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 51,
+    "language": "en",
+    "abstract": "",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center",
+      "Tehran University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Birjand University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.7285000085830688,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.1688999980688095,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Food composition and properties",
+        "score": 0.094200000166893,
+        "field": "Nursing",
+        "subfield": "Nutrition and Dietetics",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "whole grain bread",
+      "white bread",
+      "refined grains",
+      "cognitive function",
+      "older adults",
+      "cognitive impairment",
+      "dietary intake",
+      "aging",
+      "cognitive health",
+      "attention",
+      "time orientation",
+      "verbal fluency"
+    ],
+    "concepts": [
+      {
+        "name": "Cognition",
+        "score": 0.641,
+        "level": 2
+      },
+      {
+        "name": "Consumption (sociology)",
+        "score": 0.599,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.537,
+        "level": 0
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.484,
+        "level": 1
+      },
+      {
+        "name": "Developmental psychology",
+        "score": 0.349,
+        "level": 1
+      },
+      {
+        "name": "Cognitive aging",
+        "score": 0.319,
+        "level": 3
+      },
+      {
+        "name": "Portion size",
+        "score": 0.279,
+        "level": 2
+      },
+      {
+        "name": "Food consumption",
+        "score": 0.274,
+        "level": 2
+      },
+      {
+        "name": "Type (biology)",
+        "score": 0.246,
+        "level": 2
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.237,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1186/s41110-026-00550-8",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Nutrire",
+        "host_type": "journal"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+    "authors": [
+      "Hanieh-Sadat Ejtahed",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Farshad Sharifi"
+    ],
+    "journal": "Nutrire",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2026,
+    "volume": "51",
+    "issue": "2",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 0,
+    "reference_count": 54,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s41110-026-00550-8.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1186/s41110-026-00550-8",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s41110-026-00550-8.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences",
+        "award": "1401-3-221-62924"
+      }
+    ],
+    "url": "https://doi.org/10.1186/s41110-026-00550-8"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "2d8c9116e9dece35674a4fcb6c42b8aba33394d9",
+    "url": "https://www.semanticscholar.org/paper/2d8c9116e9dece35674a4fcb6c42b8aba33394d9",
+    "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+    "year": 2026,
+    "abstract": "",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": "CLOSED",
+    "tldr": "It is suggested that the type of bread consumed may be differentially associated with cognitive function in older adults, highlighting the potential importance of dietary strategies to support cognitive health in ageing populations.",
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

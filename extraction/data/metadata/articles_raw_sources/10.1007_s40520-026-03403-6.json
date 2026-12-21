@@ -1,0 +1,406 @@
+{
+  "doi": "10.1007/s40520-026-03403-6",
+  "fetched_at": "2026-12-19T10:52:12.544886+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7158912495",
+    "openalex_url": "https://openalex.org/W7158912495",
+    "title": "Association between gut microbiota and sarcopenia in older adults: a cross-sectional analysis from the second wave of the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Fatemeh Ramezani Kashal",
+      "Farshad Sharifi",
+      "Sadaf Najafi",
+      "Fateme Ettehad Marvasti",
+      "Mitra Moodi",
+      "Ebrahim Shafaei",
+      "MinaSadat Taghavi",
+      "Fatemeh Sadat Hosseini",
+      "Masoumeh Khorashadizadeh",
+      "Mohammad Hasan Namaei",
+      "Ramin Heshmat",
+      "Gita Shafiee",
+      "Hanieh‐Sadat Ejtahed"
+    ],
+    "year": 2026,
+    "publication_date": "2026-04-30",
+    "type": "article",
+    "journal": "Aging Clinical and Experimental Research",
+    "issn": "1594-0667",
+    "publisher": "Springer Science+Business Media",
+    "volume": "38",
+    "issue": "1",
+    "pages": "155",
+    "cited_by_count": 3,
+    "fwci": 5.7171,
+    "referenced_works_count": 39,
+    "language": "en",
+    "abstract": "INTRODUCTION: Investigating gut microbiota has emerged as a novel approach to exploring the gut-muscle axis and its link to age-related conditions like sarcopenia. While studies suggest gut dysbiosis may promote inflammation and muscle loss, findings vary by region and ethnicity. This study examined the association between gut microbiota and primary sarcopenia in an older adult population in Iran. METHODS: This cross-sectional study analyzed 293 community-dwelling participants (aged ≥ 60 years) from the second wave of the Birjand Longitudinal Aging Study in Iran. Fecal samples were collected, and gut microbiota composition was assessed for 12 bacterial genera using quantitative Real-time PCR with genus-specific primers. Sarcopenia was defined according to the 2019 Asian Working Group for Sarcopenia (AWGS) criteria, based on anthropometric measurements, body composition (via bioelectric impedance analysis), handgrip strength, and walking speed. Associations between the abundance of each bacterial genus and sarcopenia, as well as its individual components, were assessed. RESULTS: Out of 293 participants, 38.2% (n = 112) were diagnosed with sarcopenia. Participants with sarcopenia were older than those without sarcopenia (mean age 72.99 ± 6.13 vs. 70.20 ± 5.24 years) and had a different sex distribution (55.4% vs. 60.2% women in the sarcopenic and non-sarcopenic groups, respectively). Higher Akkermansia abundance was associated with greater odds of sarcopenia and was negatively correlated with handgrip strength, skeletal muscle index (SMI), and gait speed (p < 0.05). Akkermansia was also associated with low SMI, and low gait speed; each unit increase in Akkermansia was associated with 9% higher odds of low SMI and 8% higher odds of low gait speed. Both Akkermansia and Lactobacillus increased the odds of sarcopenia by 7% and 8%, respectively, whereas Roseburia showed an inverse association with sarcopenia and each unit increase in Roseburia decreased the odds of sarcopenia by 11.5%. Roseburia was also positively correlated with gait speed (p < 0.05). CONCLUSION: This study demonstrates that specific gut microbial profiles are significantly associated with sarcopenia. Akkermansia and Lactobacillus were associated with sarcopenia, although greater Roseburia levels were beneficial. These microbial signatures are associated with sarcopenia and warrant further longitudinal investigation.",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-026-03403-6",
+    "license": "cc-by-nc-nd",
+    "pmid": "42060019",
+    "pmcid": "13279599",
+    "institutions": [
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Tehran University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center",
+      "Birjand University of Medical Sciences",
+      "Mashhad University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.8817999958992004,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Gut microbiota and health",
+        "score": 0.11509999632835388,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "name": "Muscle Physiology and Disorders",
+        "score": 0.0003000000142492354,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      }
+    ],
+    "keywords": [
+      "sarcopenia",
+      "gut microbiota",
+      "older adults",
+      "Akkermansia",
+      "Lactobacillus",
+      "Roseburia",
+      "skeletal muscle index",
+      "walking speed",
+      "grip strength",
+      "gut-muscle axis",
+      "gut dysbiosis",
+      "community-dwelling older adults",
+      "Iranian older adults",
+      "Asian Working Group for Sarcopenia"
+    ],
+    "concepts": [
+      {
+        "name": "Sarcopenia",
+        "score": 0.965,
+        "level": 2
+      },
+      {
+        "name": "Gut flora",
+        "score": 0.742,
+        "level": 2
+      },
+      {
+        "name": "Akkermansia",
+        "score": 0.567,
+        "level": 4
+      },
+      {
+        "name": "Medicine",
+        "score": 0.562,
+        "level": 0
+      },
+      {
+        "name": "Odds ratio",
+        "score": 0.53,
+        "level": 2
+      },
+      {
+        "name": "Physiology",
+        "score": 0.464,
+        "level": 1
+      },
+      {
+        "name": "Anthropometry",
+        "score": 0.456,
+        "level": 2
+      },
+      {
+        "name": "Dysbiosis",
+        "score": 0.448,
+        "level": 3
+      },
+      {
+        "name": "Bioelectrical impedance analysis",
+        "score": 0.436,
+        "level": 3
+      },
+      {
+        "name": "Population",
+        "score": 0.424,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+        "landing_page_url": "https://doi.org/10.1007/s40520-026-03403-6",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "Aging Clinical and Experimental Research",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13279599/pdf/40520_2026_Article_3403.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13279599/",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42060019",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 3
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "42060019",
+    "pmcid": "PMC13279599",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42060019/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13279599/",
+    "title": "Association between gut microbiota and sarcopenia in older adults: a cross-sectional analysis from the second wave of the Birjand Longitudinal Aging Study (BLAS).",
+    "authors": [
+      "Fatemeh Ramezani Kashal",
+      "Farshad Sharifi",
+      "Sadaf Najafi",
+      "Fateme Ettehad Marvasti",
+      "Mitra Moodi",
+      "Ebrahim Shafaei",
+      "MinaSadat Taghavi",
+      "Fatemeh-Sadat Hosseini",
+      "Masoumeh Khorashadizadeh",
+      "Mohammad Hasan Namaei",
+      "Ramin Heshmat",
+      "Gita Shafiee",
+      "Hanieh-Sadat Ejtahed"
+    ],
+    "abstract": "INTRODUCTION: Investigating gut microbiota has emerged as a novel approach to exploring the gut-muscle axis and its link to age-related conditions like sarcopenia. While studies suggest gut dysbiosis may promote inflammation and muscle loss, findings vary by region and ethnicity. This study examined the association between gut microbiota and primary sarcopenia in an older adult population in Iran.\nMETHODS: This cross-sectional study analyzed 293 community-dwelling participants (aged ≥ 60 years) from the second wave of the Birjand Longitudinal Aging Study in Iran. Fecal samples were collected, and gut microbiota composition was assessed for 12 bacterial genera using quantitative Real-time PCR with genus-specific primers. Sarcopenia was defined according to the 2019 Asian Working Group for Sarcopenia (AWGS) criteria, based on anthropometric measurements, body composition (via bioelectric impedance analysis), handgrip strength, and walking speed. Associations between the abundance of each bacterial genus and sarcopenia, as well as its individual components, were assessed.\nRESULTS: Out of 293 participants, 38.2% (n = 112) were diagnosed with sarcopenia. Participants with sarcopenia were older than those without sarcopenia (mean age 72.99 ± 6.13 vs. 70.20 ± 5.24 years) and had a different sex distribution (55.4% vs. 60.2% women in the sarcopenic and non-sarcopenic groups, respectively). Higher Akkermansia abundance was associated with greater odds of sarcopenia and was negatively correlated with handgrip strength, skeletal muscle index (SMI), and gait speed (p &lt; 0.05). Akkermansia was also associated with low SMI, and low gait speed; each unit increase in Akkermansia was associated with 9% higher odds of low SMI and 8% higher odds of low gait speed. Both Akkermansia and Lactobacillus increased the odds of sarcopenia by 7% and 8%, respectively, whereas Roseburia showed an inverse association with sarcopenia and each unit increase in Roseburia decreased the odds of sarcopenia by 11.5%. Roseburia was also positively correlated with gait speed (p &lt; 0.05).\nCONCLUSION: This study demonstrates that specific gut microbial profiles are significantly associated with sarcopenia. Akkermansia and Lactobacillus were associated with sarcopenia, although greater Roseburia levels were beneficial. These microbial signatures are associated with sarcopenia and warrant further longitudinal investigation.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2026,
+    "volume": "38",
+    "issue": "1",
+    "pages": null,
+    "mesh_terms": [
+      "Humans",
+      "Sarcopenia",
+      "Cross-Sectional Studies",
+      "Aged",
+      "Female",
+      "Male",
+      "Longitudinal Studies",
+      "Aging",
+      "Gastrointestinal Microbiome",
+      "Middle Aged",
+      "Iran",
+      "Body Composition",
+      "Hand Strength",
+      "Feces",
+      "Aged, 80 and over"
+    ],
+    "keywords": [
+      "Aging",
+      "Gut microbiota",
+      "Muscle metabolism",
+      "Sarcopenia"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "42060019",
+    "source": "MED",
+    "pmid": "42060019",
+    "pmcid": "PMC13279599",
+    "title": "Association between gut microbiota and sarcopenia in older adults: a cross-sectional analysis from the second wave of the Birjand Longitudinal Aging Study (BLAS).",
+    "abstract": "Introduction Investigating gut microbiota has emerged as a novel approach to exploring the gut-muscle axis and its link to age-related conditions like sarcopenia. While studies suggest gut dysbiosis may promote inflammation and muscle loss, findings vary by region and ethnicity. This study examined the association between gut microbiota and primary sarcopenia in an older adult population in Iran. Methods This cross-sectional study analyzed 293 community-dwelling participants (aged ≥ 60 years) from the second wave of the Birjand Longitudinal Aging Study in Iran. Fecal samples were collected, and gut microbiota composition was assessed for 12 bacterial genera using quantitative Real-time PCR with genus-specific primers. Sarcopenia was defined according to the 2019 Asian Working Group for Sarcopenia (AWGS) criteria, based on anthropometric measurements, body composition (via bioelectric impedance analysis), handgrip strength, and walking speed. Associations between the abundance of each bacterial genus and sarcopenia, as well as its individual components, were assessed. Results Out of 293 participants, 38.2% (n = 112) were diagnosed with sarcopenia. Participants with sarcopenia were older than those without sarcopenia (mean age 72.99 ± 6.13 vs. 70.20 ± 5.24 years) and had a different sex distribution (55.4% vs. 60.2% women in the sarcopenic and non-sarcopenic groups, respectively). Higher Akkermansia abundance was associated with greater odds of sarcopenia and was negatively correlated with handgrip strength, skeletal muscle index (SMI), and gait speed (p Conclusion This study demonstrates that specific gut microbial profiles are significantly associated with sarcopenia. Akkermansia and Lactobacillus were associated with sarcopenia, although greater Roseburia levels were beneficial. These microbial signatures are associated with sarcopenia and warrant further longitudinal investigation.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2026,
+    "cited_by_count": 1,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by-nc-nd",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Aging",
+      "Gut Microbiota",
+      "Sarcopenia",
+      "Muscle Metabolism"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13279599/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13279599&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40520-026-03403-6",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC13279599",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC13279599?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/42060019"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Association between gut microbiota and sarcopenia in older adults: a cross-sectional analysis from the second wave of the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Fatemeh Ramezani Kashal",
+      "Farshad Sharifi",
+      "Sadaf Najafi",
+      "Fateme Ettehad Marvasti",
+      "Mitra Moodi",
+      "Ebrahim Shafaei",
+      "MinaSadat Taghavi",
+      "Fatemeh-Sadat Hosseini",
+      "Masoumeh Khorashadizadeh",
+      "Mohammad Hasan Namaei",
+      "Ramin Heshmat",
+      "Gita Shafiee",
+      "Hanieh-Sadat Ejtahed"
+    ],
+    "journal": "Aging Clinical and Experimental Research",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2026,
+    "volume": "38",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 3,
+    "reference_count": 39,
+    "licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s40520-026-03403-6",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences",
+        "award": ""
+      }
+    ],
+    "url": "https://doi.org/10.1007/s40520-026-03403-6"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "best_oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-026-03403-6",
+    "license": "cc-by-nc-nd",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+        "url_for_landing_page": "https://doi.org/10.1007/s40520-026-03403-6",
+        "host_type": "publisher",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13279599/pdf/40520_2026_Article_3403.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13279599/",
+        "host_type": "repository",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "8baf71d806cbf8700ff5ba2831ac401c7ee16b6f",
+    "url": "https://www.semanticscholar.org/paper/8baf71d806cbf8700ff5ba2831ac401c7ee16b6f",
+    "title": "Association between gut microbiota and sarcopenia in older adults: a cross-sectional analysis from the second wave of the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2026,
+    "abstract": "Investigating gut microbiota has emerged as a novel approach to exploring the gut-muscle axis and its link to age-related conditions like sarcopenia. While studies suggest gut dysbiosis may promote inflammation and muscle loss, findings vary by region and ethnicity. This study examined the association between gut microbiota and primary sarcopenia in an older adult population in Iran. This cross-sectional study analyzed 293 community-dwelling participants (aged ≥ 60 years) from the second wave of the Birjand Longitudinal Aging Study in Iran. Fecal samples were collected, and gut microbiota composition was assessed for 12 bacterial genera using quantitative Real-time PCR with genus-specific primers. Sarcopenia was defined according to the 2019 Asian Working Group for Sarcopenia (AWGS) criteria, based on anthropometric measurements, body composition (via bioelectric impedance analysis), handgrip strength, and walking speed. Associations between the abundance of each bacterial genus and sarcopenia, as well as its individual components, were assessed. Out of 293 participants, 38.2% (n = 112) were diagnosed with sarcopenia. Participants with sarcopenia were older than those without sarcopenia (mean age 72.99 ± 6.13 vs. 70.20 ± 5.24 years) and had a different sex distribution (55.4% vs. 60.2% women in the sarcopenic and non-sarcopenic groups, respectively). Higher Akkermansia abundance was associated with greater odds of sarcopenia and was negatively correlated with handgrip strength, skeletal muscle index (SMI), and gait speed (p < 0.05). Akkermansia was also associated with low SMI, and low gait speed; each unit increase in Akkermansia was associated with 9% higher odds of low SMI and 8% higher odds of low gait speed. Both Akkermansia and Lactobacillus increased the odds of sarcopenia by 7% and 8%, respectively, whereas Roseburia showed an inverse association with sarcopenia and each unit increase in Roseburia decreased the odds of sarcopenia by 11.5%. Roseburia was also positively correlated with gait speed (p < 0.05). This study demonstrates that specific gut microbial profiles are significantly associated with sarcopenia. Akkermansia and Lactobacillus were associated with sarcopenia, although greater Roseburia levels were beneficial. These microbial signatures are associated with sarcopenia and warrant further longitudinal investigation.",
+    "citation_count": 3,
+    "influential_citation_count": 1,
+    "is_oa": true,
+    "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+    "oa_pdf_status": "HYBRID",
+    "tldr": "It is demonstrated that specific gut microbial profiles are significantly associated with sarcopenia, although greater Roseburia levels were beneficial, and warrant further longitudinal investigation.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "42060019",
+    "pmcid": "13279599"
+  }
+}

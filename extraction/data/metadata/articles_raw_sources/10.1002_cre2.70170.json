@@ -1,0 +1,406 @@
+{
+  "doi": "10.1002/cre2.70170",
+  "fetched_at": "2026-12-19T10:50:20.353912+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4412060507",
+    "openalex_url": "https://openalex.org/W4412060507",
+    "title": "Oral Health Status of the Elderly Population in Iran",
+    "authors": [
+      "Shervan Shoaee",
+      "Mohammad‐Hossein Heydari",
+      "Kiarash Parchami",
+      "Leili Alizadeh",
+      "Soheila Darmiani",
+      "Shima Bijari",
+      "Parvin Parvaie",
+      "Farshad Sharifi",
+      "Akbar Sharifi",
+      "Mohammad Reza Khami",
+      "Shayan Sobhaninejad"
+    ],
+    "year": 2025,
+    "publication_date": "2025-07-06",
+    "type": "article",
+    "journal": "Clinical and Experimental Dental Research",
+    "issn": "2057-4347",
+    "publisher": "Wiley",
+    "volume": "11",
+    "issue": "4",
+    "pages": "e70170-e70170",
+    "cited_by_count": 4,
+    "fwci": 2.0652,
+    "referenced_works_count": 53,
+    "language": "en",
+    "abstract": "OBJECTIVES: To evaluate the oral, periodontal, and dental health of the elderly population of Iran. MATERIAL AND METHODS: This was a cross-sectional study as a part of the second wave of Birjand Longitudinal Aging Study (BLAS), which is a community-based prospective cohort study. The comprehensive geriatric oral health assessment tool was used for data collection. Data was collected through clinical examinations. RESULTS: Among the 1017 participants, the mean DMFT was 27.04. 67% (n = 681) were periodontally healthy, while mild to moderate periodontitis was diagnosed in 33% (n = 336) and severe periodontitis in 2.4% (n = 24). Xerostomia was diagnosed in 30% (305 individuals). 56.10% (n = 570) had removable dentures, among which 30.21% (n = 172) had poor retention, and 36.26% (n = 207) had poor stability. Red/white and exophytic lesions were diagnosed in 18.36% (n = 187) and 11.35% (n = 115), respectively. Tooth loss was prevalent, with 12.19% (n = 124) having mild tooth loss, 20.35% (n = 207) mild to moderate tooth loss, and 67.45% (n = 686) experiencing severe tooth loss. CONCLUSIONS: Our study revealed significant oral health challenges among the elderly population. High DMFT and the prevalence of xerostomia, periodontitis, tooth loss and poorly fitted dentures underscore the need for targeted dental care interventions. Comprehensive strategies, including raising awareness and improving access to oral healthcare, are essential to enhance the quality of life and overall health of the elderly population.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cre2.70170",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cre2.70170",
+    "best_oa_landing_url": "https://doi.org/10.1002/cre2.70170",
+    "license": "cc-by",
+    "pmid": "40618396",
+    "pmcid": "12229249",
+    "institutions": [
+      "Endocrine and Metabolism Research Center",
+      "Elderly Health Research Center",
+      "Non-Communicable Diseases Research Center",
+      "Tehran University of Medical Sciences",
+      "Shahid Beheshti University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Birjand University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Dental Health and Care Utilization",
+        "score": 0.9965999722480774,
+        "field": "Dentistry",
+        "subfield": "General Dentistry",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Oral microbiology and periodontitis research",
+        "score": 0.0024999999441206455,
+        "field": "Dentistry",
+        "subfield": "Periodontics",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "HIV/AIDS oral health manifestations",
+        "score": 9.999999747378752e-05,
+        "field": "Dentistry",
+        "subfield": "General Dentistry",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "oral health in older adults",
+      "periodontitis",
+      "xerostomia",
+      "tooth loss",
+      "removable dentures",
+      "denture retention and stability",
+      "oral leukoplakia",
+      "DMFT index"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.862,
+        "level": 0
+      },
+      {
+        "name": "Dentures",
+        "score": 0.799,
+        "level": 2
+      },
+      {
+        "name": "Periodontitis",
+        "score": 0.706,
+        "level": 2
+      },
+      {
+        "name": "Tooth loss",
+        "score": 0.698,
+        "level": 3
+      },
+      {
+        "name": "Dentistry",
+        "score": 0.584,
+        "level": 1
+      },
+      {
+        "name": "Oral health",
+        "score": 0.526,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.5,
+        "level": 2
+      },
+      {
+        "name": "Cohort",
+        "score": 0.478,
+        "level": 2
+      },
+      {
+        "name": "Quality of life (healthcare)",
+        "score": 0.462,
+        "level": 2
+      },
+      {
+        "name": "Clinical attachment loss",
+        "score": 0.452,
+        "level": 3
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cre2.70170",
+        "landing_page_url": "https://doi.org/10.1002/cre2.70170",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "Clinical and Experimental Dental Research",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229249/",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40618396",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/59f827702b844ef8ad5a6048c461f424",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 4
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "40618396",
+    "pmcid": "PMC12229249",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40618396/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229249/",
+    "title": "Oral Health Status of the Elderly Population in Iran.",
+    "authors": [
+      "Shervan Shoaee",
+      "Mohammad-Hossein Heydari",
+      "Kiarash Parchami",
+      "Leili Alizadeh",
+      "Soheila Darmiani",
+      "Shima Bijari",
+      "Parvin Parvaie",
+      "Farshad Sharifi",
+      "Ali Sharifi",
+      "Mohammad Reza Khami",
+      "Shayan Sobhaninejad"
+    ],
+    "abstract": "OBJECTIVES: To evaluate the oral, periodontal, and dental health of the elderly population of Iran.\nMATERIAL AND METHODS: This was a cross-sectional study as a part of the second wave of Birjand Longitudinal Aging Study (BLAS), which is a community-based prospective cohort study. The comprehensive geriatric oral health assessment tool was used for data collection. Data was collected through clinical examinations.\nRESULTS: Among the 1017 participants, the mean DMFT was 27.04. 67% (n = 681) were periodontally healthy, while mild to moderate periodontitis was diagnosed in 33% (n = 336) and severe periodontitis in 2.4% (n = 24). Xerostomia was diagnosed in 30% (305 individuals). 56.10% (n = 570) had removable dentures, among which 30.21% (n = 172) had poor retention, and 36.26% (n = 207) had poor stability. Red/white and exophytic lesions were diagnosed in 18.36% (n = 187) and 11.35% (n = 115), respectively. Tooth loss was prevalent, with 12.19% (n = 124) having mild tooth loss, 20.35% (n = 207) mild to moderate tooth loss, and 67.45% (n = 686) experiencing severe tooth loss.\nCONCLUSIONS: Our study revealed significant oral health challenges among the elderly population. High DMFT and the prevalence of xerostomia, periodontitis, tooth loss and poorly fitted dentures underscore the need for targeted dental care interventions. Comprehensive strategies, including raising awareness and improving access to oral healthcare, are essential to enhance the quality of life and overall health of the elderly population.",
+    "journal": "Clinical and experimental dental research",
+    "year": 2025,
+    "volume": "11",
+    "issue": "4",
+    "pages": "e70170",
+    "mesh_terms": [
+      "Humans",
+      "Oral Health",
+      "Aged",
+      "Iran",
+      "Male",
+      "Female",
+      "Cross-Sectional Studies",
+      "Aged, 80 and over",
+      "Xerostomia",
+      "Prospective Studies",
+      "Longitudinal Studies",
+      "Prevalence",
+      "Health Status",
+      "Middle Aged",
+      "Tooth Loss",
+      "Periodontitis",
+      "Geriatric Assessment"
+    ],
+    "keywords": [
+      "DMFT",
+      "Iran",
+      "edentulism",
+      "elderly",
+      "geriatrics",
+      "oral health",
+      "tooth loss"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "40618396",
+    "source": "MED",
+    "pmid": "40618396",
+    "pmcid": "PMC12229249",
+    "title": "Oral Health Status of the Elderly Population in Iran.",
+    "abstract": "Objectives To evaluate the oral, periodontal, and dental health of the elderly population of Iran. Material and methods This was a cross-sectional study as a part of the second wave of Birjand Longitudinal Aging Study (BLAS), which is a community-based prospective cohort study. The comprehensive geriatric oral health assessment tool was used for data collection. Data was collected through clinical examinations. Results Among the 1017 participants, the mean DMFT was 27.04. 67% (n = 681) were periodontally healthy, while mild to moderate periodontitis was diagnosed in 33% (n = 336) and severe periodontitis in 2.4% (n = 24). Xerostomia was diagnosed in 30% (305 individuals). 56.10% (n = 570) had removable dentures, among which 30.21% (n = 172) had poor retention, and 36.26% (n = 207) had poor stability. Red/white and exophytic lesions were diagnosed in 18.36% (n = 187) and 11.35% (n = 115), respectively. Tooth loss was prevalent, with 12.19% (n = 124) having mild tooth loss, 20.35% (n = 207) mild to moderate tooth loss, and 67.45% (n = 686) experiencing severe tooth loss. Conclusions Our study revealed significant oral health challenges among the elderly population. High DMFT and the prevalence of xerostomia, periodontitis, tooth loss and poorly fitted dentures underscore the need for targeted dental care interventions. Comprehensive strategies, including raising awareness and improving access to oral healthcare, are essential to enhance the quality of life and overall health of the elderly population.",
+    "journal": "Clinical and experimental dental research",
+    "year": 2025,
+    "cited_by_count": 1,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Iran",
+      "Elderly",
+      "Tooth loss",
+      "Geriatrics",
+      "Oral Health",
+      "Dmft",
+      "Edentulism"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12229249/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12229249&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1002/cre2.70170",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12229249",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12229249?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/40618396"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Oral Health Status of the Elderly Population in Iran",
+    "authors": [
+      "Shervan Shoaee",
+      "Mohammad‐Hossein Heydari",
+      "Kiarash Parchami",
+      "Leili Alizadeh",
+      "Soheila Darmiani",
+      "Shima Bijari",
+      "Parvin Parvaie",
+      "Farshad Sharifi",
+      "Ali Sharifi",
+      "Mohammad Reza Khami",
+      "Shayan Sobhaninejad"
+    ],
+    "journal": "Clinical and Experimental Dental Research",
+    "publisher": "Wiley",
+    "year": 2025,
+    "volume": "11",
+    "issue": "4",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "ABSTRACT Objectives To evaluate the oral, periodontal, and dental health of the elderly population of Iran. Material and Methods This was a cross‐sectional study as a part of the second wave of Birjand Longitudinal Aging Study (BLAS), which is a community‐based prospective cohort study. The comprehensive geriatric oral health assessment tool was used for data collection. Data was collected through clinical examinations. Results Among the 1017 participants, the mean DMFT was 27.04. 67% ( n = 681) were periodontally healthy, while mild to moderate periodontitis was diagnosed in 33% ( n = 336) and severe periodontitis in 2.4% ( n = 24). Xerostomia was diagnosed in 30% (305 individuals). 56.10% ( n = 570) had removable dentures, among which 30.21% ( n = 172) had poor retention, and 36.26% ( n = 207) had poor stability. Red/white and exophytic lesions were diagnosed in 18.36% ( n = 187) and 11.35% ( n = 115), respectively. Tooth loss was prevalent, with 12.19% ( n = 124) having mild tooth loss, 20.35% ( n = 207) mild to moderate tooth loss, and 67.45% ( n = 686) experiencing severe tooth loss. Conclusions Our study revealed significant oral health challenges among the elderly population. High DMFT and the prevalence of xerostomia, periodontitis, tooth loss and poorly fitted dentures underscore the need for targeted dental care interventions. Comprehensive strategies, including raising awareness and improving access to oral healthcare, are essential to enhance the quality of life and overall health of the elderly population.",
+    "cited_by_count": 4,
+    "reference_count": 56,
+    "licenses": [
+      "http://creativecommons.org/licenses/by/4.0/",
+      "http://doi.wiley.com/10.1002/tdm_license_1.1"
+    ],
+    "links": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cre2.70170",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/cre2.70170",
+        "content_type": "application/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cre2.70170",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1002/cre2.70170"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cre2.70170",
+    "best_oa_landing_url": "https://doi.org/10.1002/cre2.70170",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cre2.70170",
+        "url_for_landing_page": "https://doi.org/10.1002/cre2.70170",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229249/",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "50b14b766fb79b0b006d8b13ce91174305bdb1ac",
+    "url": "https://www.semanticscholar.org/paper/50b14b766fb79b0b006d8b13ce91174305bdb1ac",
+    "title": "Oral Health Status of the Elderly Population in Iran",
+    "year": 2025,
+    "abstract": "ABSTRACT Objectives To evaluate the oral, periodontal, and dental health of the elderly population of Iran. Material and Methods This was a cross‐sectional study as a part of the second wave of Birjand Longitudinal Aging Study (BLAS), which is a community‐based prospective cohort study. The comprehensive geriatric oral health assessment tool was used for data collection. Data was collected through clinical examinations. Results Among the 1017 participants, the mean DMFT was 27.04. 67% (n = 681) were periodontally healthy, while mild to moderate periodontitis was diagnosed in 33% (n = 336) and severe periodontitis in 2.4% (n = 24). Xerostomia was diagnosed in 30% (305 individuals). 56.10% (n = 570) had removable dentures, among which 30.21% (n = 172) had poor retention, and 36.26% (n = 207) had poor stability. Red/white and exophytic lesions were diagnosed in 18.36% (n = 187) and 11.35% (n = 115), respectively. Tooth loss was prevalent, with 12.19% (n = 124) having mild tooth loss, 20.35% (n = 207) mild to moderate tooth loss, and 67.45% (n = 686) experiencing severe tooth loss. Conclusions Our study revealed significant oral health challenges among the elderly population. High DMFT and the prevalence of xerostomia, periodontitis, tooth loss and poorly fitted dentures underscore the need for targeted dental care interventions. Comprehensive strategies, including raising awareness and improving access to oral healthcare, are essential to enhance the quality of life and overall health of the elderly population.",
+    "citation_count": 3,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cre2.70170",
+    "oa_pdf_status": "GOLD",
+    "tldr": "High DMFT and the prevalence of xerostomia, periodontitis, tooth loss and poorly fitted dentures underscore the need for targeted dental care interventions.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "40618396",
+    "pmcid": "12229249"
+  }
+}

@@ -1,0 +1,761 @@
+Page 1/18
+Does Chronic Kidney Disease Drive Fall Risk in
+Community-Dwelling Older Adults? Data from
+baseline phase of Birjand Longitudinal Aging Study
+Alireza Azarboo 
+School of Medicine, Tehran University of Medical Sciences, Tehran, Iran.
+Negar Zareshahi 
+School of Medicine, Tehran University of Medical Sciences, Tehran, Iran.
+Mitra Moodi 
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Akam Ramezani 
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences
+Institute, Tehran University of Medical Sciences, Tehran, Iran.
+Hossein Fakhrzadeh 
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran
+University of Medical Sciences, Tehran, Iran.
+Masoumeh Khorashadizadeh 
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Hanieh-Sadat Ejtahed 
+Obesity and Eating Habits Research Center, Endocrinology and Metabolism Clinical Sciences Institute,
+Tehran University of Medical Sciences, Tehran, Iran.
+Farshad Sharifi 
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran
+University of Medical Sciences, Tehran, Iran.
+Article
+Keywords: Aging, Chronic Kidney Disease, Glomerular filtration rate
+Posted Date: January 2nd, 2025
+DOI: https://doi.org/10.21203/rs.3.rs-5741483/v1
+
+Page 2/18
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.  
+Read Full License
+Additional Declarations: No competing interests reported.
+
+Page 3/18
+Abstract
+Background: Falls represent a significant public health concern, particularly among the elderly. Chronic
+kidney disease (CKD) is a multifaceted condition associated with frailty, sarcopenia, and polypharmacy,
+all of which increase the risk of falls. This study aimed to evaluate the association between CKD severity
+and the risk of falls among elderly individuals in Birjand, Iran.
+Methods: This prospective cohort study included 1,344 elderly participants from the Birjand Longitudinal
+Aging Study. CKD severity was classified based on estimated glomerular filtration rate (eGFR), and falls
+were self-reported at specified intervals. Logistic and Cox regression models were used to examine the
+association between CKD severity and fall risk.
+Results: Fallers (n=82) were older, predominantly female, and had a higher prevalence of comorbidities
+compared to non-fallers (n=1,262). Mild CKD was significantly associated with increased odds (OR:1.98,
+95% CI: 1.23–3.18, p=0.005) and hazard (HR: 2.22, 95% CI: 1.38–3.58, p=0.001) of falls in crude models.
+However, after adjusting for confounders, these associations became weaker and even non-significant
+(OR: 1.39, 95% CI: 0.83 – 2.31, p=0.209 and HR: 1.67, 95% CI: 1.01 – 2.77, p=0.047). Severe CKD was not
+consistently associated with fall risk in any models.
+Conclusion: Mild CKD is associated with an increased risk of falls in older adults; however, this
+relationship is influenced by confounders such as sex, comorbidities, and anthropometric factors. The
+findings underscore the importance of addressing fall risk through multifaceted interventions targeting
+comorbidity management in elderly CKD patients.
+Introduction
+The International Consortium for Health Outcomes Measurement (ICHOM) has adopted "falls" as a
+standard measure for determining health outcomes 1 . Roughly 33% of individuals who are 65 years or
+older experience a fall annually, with the percentage rising to about 40% for those who are 70 years old
+or above 2 . Accidental injuries rank as the fifth highest reason for death among elderly individuals, with
+falls accounting for the majority of these fatalities 3 . A systematic review highlighted that the mean cost
+of falls varies significantly across countries, ranging from $3,476 to $26,483 per fall requiring
+hospitalization 4 . Self-efficacy may diminish in the event of a fall because of psychological concerns
+associated with falling (FrPC). Earlier reports indicate that FrPC affects 21 and 85% of elderly individuals,
+serving as a standalone danger for falls 5 . The majority of falls are caused by multiple factors. Within
+this situation, frailty, polypharmacy, and chronic conditions like chronic kidney disease (CKD) have also
+been noted as contributors to the increased likelihood of falling 6 . Additionally, individuals with chronic
+kidney disease typically make up an elderly demographic.
+Nearly 20% of patients who have CKD and suffer a severe fall incident pass away within one year 7. The
+presence of polypharmacy, comorbidities, cognitive impairment, and depression increases the likelihood
+
+Page 4/18
+of falling in patients with varying stages of CKD compared to the general population. Patients with CKD
+often show low muscle mass, muscle weakness, CKD-related bone metabolism abnormalities, and
+limited mobility, leading to a higher likelihood of falls and fall-related injuries in this particular patient
+group 8. Individuals with a lower estimated glomerular filtration rate (eGFR) are more prone to falling due
+to the direct effects of CKD on metabolic imbalances like anemia, decreased alfacalcidol levels, uremia,
+and electrolyte disturbances 9. CKD and undergoing hemodialysis result in both physical and emotional
+limitations that significantly reduce the quality of life of those affected, affecting their ability to perform
+daily activities and limiting their social interactions. Additionally, these conditions are linked to various
+other health issues, particularly in older individuals 10.
+This study aims to help better understand the relationship between CKD severity and the risk of falls,
+particularly in the Iranian elderly population. While the risk factors for falls in general and in CKD patients
+have been previously identified 10–13 -such as frailty, polypharmacy, and chronic conditions-, our study
+specifically evaluates how CKD severity influences fall risk. Moreover, we acknowledge the critical role of
+confounding factors like age, gender, BMI, abdominal obesity, and comorbidities, which have been shown
+to significantly modulate fall risk. By examining these relationships, this research seeks to provide a
+better understanding of how CKD severity and demographic factors jointly contribute to the likelihood of
+falls.
+Methods
+Ethical considerations
+Birjand University of Medical Sciences' Ethics Committee (Ethical Code: IR.BUMS.Rec.1397.282) and
+Tehran University of Medical Sciences' Endocrine and Metabolism Research Institute (Ethical Code:
+IR.TUMS.EMRI.REC.1396.00158) both granted the BLAS ethical permission. Every procedure followed
+the Declaration of Helsinki's scientific guidelines. All participants gave their informed consent. One of the
+participants' immediate relatives or official representatives provided informed consent in circumstances
+where the subject had cognitive issues (abbreviated mental test score < 7). For participants who were
+illiterate, we requested their trusted individuals to read the informed consent to them and, if they
+consented, to take their fingerprints.
+Study design
+This study is a longitudinal study, collected from the Birjand Longitudinal Aging Study 14. The baseline
+phase was conducted in 2018, and the target population consisted of community-dwelling participants
+aged 60 years and older resided in Birjand, the capital of South Khorasan Province located in the east of
+Iran. The main goal of the BLAS is to assess the occurrence rate and recognize risk factors related to
+geriatric syndromes, such as falls, in the elderly population. To accomplish this, the research continues
+by interviewing participants annually via telephone, including both the individuals and their informants.
+
+Page 5/18
+These interviews are conducted to collect data about specific results like falls, hospitalizations, and
+fatalities.
+Study population and sampling
+The multi-stage cluster random sampling method was used to choose research participants. Seventy
+clusters were found based on the city's postal districts. Twenty individuals were chosen for each cluster.
+Equal numbers of men and women were selected. A sample from each cluster was chosen for each age
+group based on the number of senior people living in Birjand. Trained researchers started by going to
+homes in pre-arranged blocks and kept going until they had enough subjects for every age group. Only
+one member from each family has been taken into consideration to decrease intergroup connection.
+Participants were invited to the Birjand University of Medical Sciences study facility after giving their
+agreement, where data was gathered by 8 groups of trained researchers using structured questionnaires.
+All the collected information in the digit software is stored online on the server of the Research Center
+for Endocrinology and Metabolism in Tehran. This software prevents information from being missed.
+Ultimately, 65.5% of the elderly population residing in various selected clusters based on the study
+framework visited for data collection 14.
+Eligibility criteria
+The criteria for inclusion in our study required participants to be at least 60 years old and capable of
+engaging in the study activities. Individuals who were entirely bedridden, faced severe cognitive
+impairment, had Alzheimer's disease that affected their ability to communicate, or had a life expectancy
+of less than six months were excluded from the study.
+Sociodemographic assessment
+Sociodemographic data, including sex, birthdate, contact details, education, occupation, and assets,
+were collected through extensive questionnaires. Gender information was obtained by an interviewer,
+while birthdates were sourced from national identity cards. A close relative of the participants provided
+their address and phone number, along with living circumstances. Participants were categorized as
+normal kidney function, mild CKD, or severe CKD based on their eGFR: greater than 60 for normal,
+between 30 and 60 for mild CKD, and less than 30 for severe CKD 15. Chronic illnesses were identified
+through self-reports or clinician diagnoses, covering a range of conditions such as hypertension,
+diabetes, cardiovascular diseases, osteoporosis, osteoarthritis, and more.
+Physical health condition
+The study employed the standard method to measure timed get up and go, utilizing a chair without a
+handle. The participants were asked to stand up from the chair, walk three meters at their normal pace,
+
+Page 6/18
+and then return to the chair. The amount of time spent on these steps was recorded as timed getup and
+goes.
+Anthropometric measurements assessment
+Anthropometric measurements were conducted in accordance with the Nation’s Health and Nutritional
+Examination Survey Anthropometry Procedures Manual. Height was assessed without clothing and head
+coverings, measured to the nearest 0.1 cm, with four body points (back of the head, back of the
+shoulders, buttocks, and heels) aligned against a wall, ensuring the head was in a neutral position (using
+a SECA device from Germany). Weight was recorded in minimal clothing using a calibrated SECA digital
+scale, accurate to the nearest 0.1 kg. Based on ATP III criteria, waist circumference was measured right
+above the iliac crest process while the nonelastic tape was at horizon level.
+Follow up protocol
+Information regarding falls was recorded through self-reports from participants and close family
+members at specified intervals: Day 1, 2, 3, 4, and at the end of each month for the first four months, as
+well as yearly. A fall was defined as “an unintentional change in position resulting in coming to rest at a
+lower level or on the ground.” If a fall occurred, detailed information was gathered regarding the fall
+location, frequency, time, cause, subsequent complications (such as wounds, joint dislocations,
+fractures), hospital referrals, and mortality.
+Statistical analysis
+Initial data cleansing was performed, and the data was imported into Stata software for analysis.
+Descriptive statistics were computed, with means and standard deviations reported for quantitative data
+and frequencies for qualitative data. Parametric analyses were applied for variables with a normal
+distribution, while non-parametric analyses were utilized for variables with a non-normal distribution. Chisquare tests were used to evaluate associations between categorical variables and CKD, while twosample t-tests and one-way ANOVA were applied to compare continuous variables across CKD groups.
+Logistic regression was utilized to assess the relationship between CKD and falls, accounting for
+potential confounders, and Cox proportional hazards regression was employed to model time-to-event
+data related to falls in the context of CKD. A significance level of p < 0.05 was established.
+Results
+Baseline characteristics
+A total of 1344 participants were followed for 655.37 ± 0.66 days in this study, of which 82 were fallers
+and 1262 were non-fallers. Fallers were significantly older (71.09 ± 7.74 vs. 69.31 ± 7.31) and had a
+
+Page 7/18
+higher prevalence of female gender (79.27% vs. 50.48%). Fallers were more prone to several
+comorbidities compared to non-fallers, including diabetes (29.27% vs. 26.94%), hypertension (58.54% vs.
+56.58%), osteoarthritis (29.27% vs. 18.54%), and osteoporosis (17.50% vs. 10.77%). Additionally, fallers
+had a higher BMI (28.55 ± 7.88 vs. 26.33 ± 5.04) and waist circumference (98.40 ± 11.74 vs. 95.23 ± 
+11.76). The difference between fallers and non-fallers in BMI and Waist Circumference (WC) was
+significant (P-value < 0.001 and 0.018). Regarding renal function, a higher proportion of fallers had mild
+and severe CKD compared to non-fallers (63.41% vs. 47.86% and 2.44% vs. 1.03% respectively). When it
+came to the risk of fall, 38 patients (46.34%) of fallers and 321 patients (25.44%) of non-fallers had a
+high risk of falling, whereas 44 patients (53.66%) of fallers and 941 patients (74.56%) of non-fallers had
+low risk. Additional baseline characteristics are summarized in Table 1, 2.
+
+Page 8/18
+Table 1
+Baseline characteristics in participants of different GFR levels
+Variable
+Total (n = 
+1344)
+Severe CKD (n = 
+15)
+Mild CKD (n = 
+656)
+Normal GFR (n = 
+673)
+Male **
+642 (47.77)
+4 (26.67)
+240 (36.59)
+398 (59.14)
+Age *
+69.42 ± 7.34
+73.20 ± 7.42
+70.96 ± 7.73
+67.83 ± 6.56
+60–69 Years
+777 (57.81)
+6 (40.00)
+316 (48.17)
+455 (67.61)
+70–79 Years
+414 (30.80)
+6 (40.00)
+244 (37.20)
+164 (24.37)
+80 + Years
+153 (11.38)
+3 (20.00)
+96 (14.63)
+54 (8.02)
+BMI *
+26.47 ± 5.28
+28.94 ± 6.00
+26.59 ± 4.88
+26.29 ± 5.61
+WC*
+95.42 ± 11.77
+102.66 ± 16.22
+95.82 ± 11.31
+94.87 ± 12.04
+Education-year *
+4.42 ± 5.07
+4.13 ± 5.04
+3.71 ± 4.76
+5.12 ± 5.28
+Diabetes **
+364 (27.08)
+9 (60.00)
+211 (32.16)
+144 (21.40)
+Hypertension **
+762 (56.70)
+13 (86.67)
+407 (62.04)
+342 (50.82)
+Osteoarthritis **
+258 (19.20)
+4 (26.67)
+144 (21.95)
+110 (16.34)
+Osteoporosis **
+149 (11.17)
+2 (13.33)
+86 (13.19)
+61 (9.15)
+Syncope **
+21 (1.59)
+0 (0.00)
+7 (1.08)
+14 (2.11)
+Lives alone **
+152 (11.32)
+4 (26.67)
+87 (13.28)
+61 (9.06)
+Faller **
+82 (6.10)
+2 (13.33)
+52 (7.93)
+28 (4.16)
+Risk of Fall **
+ 
+ 
+ 
+ 
+Low Risk
+985 (73.29)
+11 (73.33)
+444 (67.68)
+530 (78.75)
+High Risk
+359 (26.71)
+4 (26.67)
+212 (32.32)
+143 (21.25)
+GFR *
+61.06 ± 14.18
+21.20 ± 7.58
+50.61 ± 6.40
+72.13 ± 9.80
+* Continuous data presented in mean (SD)
+** Categorical data presented in n (%)
+Abbreviations: BMI, Body Mass Index; CI, Confidence Interval; CKD, Chronic Kidney Disease; GFR,
+Glomerular Filtration Rate; MD, Mean Difference; SD, Standard Deviation; WC, Waist Circumference
+
+Page 9/18
+Table 2
+Baseline characteristics in faller vs. non-faller participants
+Variable
+Total (n = 1344)
+Faller (n = 82)
+Non-Faller (n = 1262)
+Male **
+642 (47.77)
+17 (20.73)
+625 (49.52)
+Age *
+69.42 (7.34)
+71.09 (7.74)
+69.31 (7.31)
+60–69 Years
+777 (57.81)
+39 (47.56)
+738 (58.48)
+70–79 Years
+414 (30.80)
+30 (36.59)
+384 (30.43)
+80 + Years
+153 (11.38)
+13 (15.85)
+140 (11.09)
+BMI *
+26.47 (5.28)
+28.55 (7.88)
+26.33 (5.04)
+WC*
+95.42 (11.77)
+98.40 (11.74)
+95.23 (11.76)
+Education-year *
+4.42 (5.08)
+3.74 (4.70)
+4.47 (5.10)
+Diabetes **
+364 (27.08)
+24 (29.27)
+340 (26.94)
+Hypertension **
+762 (56.70)
+48 (58.54)
+714 (56.58)
+Osteoarthritis **
+258 (19.20)
+24 (29.27)
+234 (18.54)
+Osteoporosis **
+149 (11.17)
+14 (17.50)
+135 (10.77)
+Syncope **
+21 (1.59)
+2 (2.47)
+19 (1.53)
+Lives alone **
+152 (11.32)
+11 (13.41)
+141 (11.18)
+Renal function **
+ 
+ 
+ 
+Normal GFR
+673 (50.07)
+28 (34.15)
+645 (51.11)
+Mild CKD
+656 (48.81)
+52 (63.41)
+604 (47.86)
+Severe CKD
+15 (1.12)
+2 (2.44)
+13 (1.03)
+Risk of Fall **
+ 
+ 
+ 
+Low Risk
+985 (73.29)
+44 (53.66)
+941 (74.56)
+High Risk
+359 (26.71)
+38 (46.34)
+321 (25.44)
+GFR *
+61.06 ± 14.19
+55.78 ± 13.24
+61.41 ± 14.18
+* Continuous data presented in mean (SD)
+** Categorical data presented in n (%)
+Abbreviations: BMI, Body Mass Index; CI, Confidence Interval; CKD, Chronic Kidney Disease; GFR,
+Glomerular Filtration Rate; MD, Mean Difference; SD, Standard Deviation; WC, Waist Circumference
+
+Page 10/18
+Association between CKD Severity and Odds of Fall
+Accidents
+Individuals with mild CKD demonstrated a significantly increased odds of fall accidents compared to
+those without CKD (OR 1.98, 95% CI 1.23–3.18, P = 0.005). While the magnitude of the association
+slightly decreased after adjusting for potential confounders (age, BMI, WC, Osteoarthritis (OA), syncope,
+Diabetes Mellitus (DM), Hypertension (HTN), and Timed Up and Go Test (TUG)), the relationship
+remained statistically significant (OR 1.71, 95% CI 1.04–2.82, P = 0.036). However, after adjusting for sex
+as well as age-sex interact in addition to the aforementioned factors, no significant association between
+mild CKD and the odds of fall accidents was observed (OR 1.39, 95% CI 0.83–2.31, P = 0.209). When
+unadjusted for covariates, our analysis suggested that there was not a statistically significant
+relationship between severe CKD and the odds of fall accidents, holding the same trend after adjusting
+for potential confounders (crude model: OR 3.54, 95% CI 0.76–16.46, P = 0.106 and most-adjusted
+model: OR 2.08, 95% CI 0.41–10.50, P = 0.376) )Table 3(.
+
+Page 11/18
+Table 3
+Associations between CKD and fall accidents
+Models
+Normal GFR (Ref)
+Mild CKD
+Severe CKD
+Crude
+OR
+1.00
+1.98
+3.54
+95% CI
+-
+1.23–3.18
+0.76–16.46
+P value
+-
+0.005
+0.106
+Model 1
+OR
+1.00
+1.84
+3.15
+95% CI
+-
+1.13–2.99
+0.67–14.79
+P value
+-
+0.013
+0.145
+Model 2
+OR
+1.00
+1.71
+2.76
+95% CI
+-
+1.04–2.82
+0.55–13.75
+P value
+-
+0.036
+0.216
+Model 3
+OR
+1.00
+1.39
+2.08
+95% CI
+-
+0.83–2.31
+0.41–10.50
+P value
+-
+0.209
+0.376
+Model 1 adjusted for age
+Model 2 adjusted for age, BMI, WC, OA, syncope, DM, and HTN
+Model 3 adjusted for age, BMI, WC, OA, syncope, DM, HTN, sex, and age-sex interact
+Abbreviations: BMI, Body Mass Index; CI, Confidence Interval; CKD, Chronic Kidney Disease; DM,
+Diabetes Mellitus; HTN, Hypertension; OA, Osteoarthritis; OR, Odds Ratio; WC, Waist Circumference
+Association between CKD Severity and Hazard of Fall
+Accidents
+Individuals with mild CKD vs. normal GFR demonstrated a heightened risk of falling (crude model: HR
+2.22, 95% CI 1.38–3.58, P = 0.001). However, when considering age and sex as confounders, the
+relationship became statistically non-significant (HR 1.60, 95% CI 0.97–2.63, P = 0.064). Introducing BMI
+and WC as additional covariates re-established the significant association between mild CKD and risk of
+fall (HR 1.66, 95% CI 1.01–2.74, P = 0.046). Finally, this association remained significant after
+incorporating age, sex, BMI, WC, OA, syncope, DM and HTN into the model (HR 1.67, 95% CI 1.01–2.77, P 
+= 0.047). At last, there was no statistically significant difference between severe CKD patients and
+control in terms of the hazard of falling (crude model = HR 3.64, 95% CI 0.86–15.36, P = 0.079 and mostadjusted model = HR 2.19, 95% CI 0.49–9.66, P = 0.302) )Table 4).
+
+Page 12/18
+Table 4
+Associations between CKD and fall accidents
+Models
+Normal GFR (Ref)
+Mild CKD
+Severe CKD
+Crude
+HR
+1.00
+2.22
+3.64
+95% CI
+-
+1.38–3.58
+0.86–15.36
+P value
+-
+0.001
+0.079
+Model 1
+HR
+1.00
+1.60
+2.21
+95% CI
+-
+0.97–2.63
+0.51–9.50
+P value
+-
+0.064
+0.287
+Model 2
+HR
+1.00
+1.66
+1.97
+95% CI
+-
+1.01–2.74
+0.45–8.62
+P value
+-
+0.046
+0.368
+Model 3
+HR
+1.00
+1.67
+2.10
+95% CI
+-
+1.01–2.77
+0.48–9.29
+P value
+-
+0.047
+0.326
+Model 1 adjusted for age and sex
+Model 2 adjusted for age, sex, BMI, and WC
+Model 3 adjusted for age, sex, BMI, WC, OA, syncope, DM, and HTN
+Abbreviations: BMI, Body Mass Index; CKD, Chronic Kidney Disease; CI, Confidence Interval; DM,
+Diabetes Mellitus; HR, Hazard Ratio; HTN, Hypertension; OA, Osteoarthritis; TUG, Timed Up and Go;
+WC, Waist Circumference
+Discussion
+The aim of this study was to evaluate the relationship between CKD severity and the likelihood of fall
+accidents among elderly participants. Participants with mild CKD demonstrated a significantly increased
+odds of falling compared to those without CKD in unadjusted and minimally adjusted models. However,
+after adjusting for confounders such as sex and age-sex interaction, this association lost its statistical
+significance. Similarly, the risk of falling was significantly higher in individuals with mild CKD compared
+to controls in certain models but became non-significant after comprehensive adjustments for
+confounders. No statistically significant relationship was observed between severe CKD and the odds or
+hazard of fall accidents across the models, suggesting that the risk may be more pronounced in early
+CKD stages.
+
+Page 13/18
+Our study builds on previous longitudinal studies by identifying an increased risk of falls in CKD patients,
+aligning with findings from Lin et al., who reported 28% higher odds of falls. However, unlike Lin et al., our
+analysis found no consistent association between severe CKD and fall risk after adjusting for
+confounders 11. The Britting et al. longitudinal study contrasts with our study by not finding CKD as a
+significant fall risk but emphasizes lower urinary tract symptoms as a predictor falls, highlighting a
+broader context of fall risk beyond renal health 16. According to other observational studies, when
+reference of eGFR was set at equal or more than 65 mL/min, falls were significantly correlated with a
+lower eGFR, with adjusted odds ratios ranging from 1.69 17 to 4.01 18. Another study reported that
+reduced kidney function was linked to an increasingly higher risk of unintentional falls, with the risk ratio
+progressively rising from 1.55 in stage 3a to 2.00 in stage 3b, 2.39 in stage 4, and reaching a peak of
+3.45 in stage 5, highlighting a clear trend of greater fall risk as kidney function declines 19. Lastly, a
+systematic review by Goto et al. revealed that regardless of CKD stage, reference category, and/or
+control for relevant confounders, the majority of studies did not identify a correlation between CKD and
+unintentional falls 13.
+CKD patients tend to fall more often compared to healthy subjects due to the multifaceted interrelation
+of the factors associated, especially in elderly patients. First, CKD is usually a product of conditions such
+as hypertension and diabetes 20, independent factors for making patients susceptible to falls by
+impairing vascular health, balance, and peripheral nerve function 21,22. Furthermore, CKD leads to muscle
+wasting and sarcopenia by itself due to chronic inflammation, uremic toxins, and malnutrition 23,
+whereby all these symptoms contribute to frailty and instability. Muscle weakness affects not only the
+steadiness of gait but also impairs coordination, making one more likely to trip and fall 24. Additionally,
+polypharmacy generally taken for CKD, such as ACE inhibitors or diuretics causing orthostatic
+hypotension, can further increase this risk 25,26. CKD patients generally have electrolyte disturbances,
+mainly low levels of calcium and vitamin D, which compromise bone health, making it susceptible to
+fractures from minor falls 27. This is compounded in elderly patients in whom there is already a decline in
+balance, vision, and proprioception due to age. CKD is commonly associated with cognitive impairment,
+which could further contribute to poor judgment and delayed reaction times, increasing the risk of falling
+28. Ultimately, while the direct pathophysiological effects of CKD are central to the heightened risk of
+falls, it is important to note that the complex interactions among various risk factors suggest that
+patients with CKD may fall more often due to their overall risk profile rather than CKD itself, indicating
+that CKD contributes both directly and indirectly to a higher incidence of falls, particularly in the elderly.
+The eye-catching fact that the inclusion of gender in the multivariate regression model rendered the
+association between CKD and falling insignificant would suggest that gender mediates or explains the
+association in critical ways. There is a presumed intrinsic variation in GFR between men and women.
+GFR is most often estimated by formulas such as the CKD-EPI or MDRD, which incorporate sex as a
+variable 29,30. Men, in general, have greater baseline muscular mass than women, thus higher base
+serum creatinine levels, and therefore different estimates of GFR than women, even when renal function
+
+Page 14/18
+is similar. In formulas like CKD-EPI, a lower serum creatinine level in women will be adjusted to reflect a
+more moderate GFR decline compared to men with the same serum creatinine. Consequently, women
+might be classified at a higher GFR level (less severe CKD stage) than men with equivalent kidney
+function. This gender-related difference of GFR estimation can result in the disparity between genders
+either in the diagnosis of CKD or staging, which might underestimate or overestimate the real disease
+burden. Moreover, hormonal differences, such as higher levels of estrogen among women, may have
+some neuroprotective or muscle-protective consequences related to a reduced risk of falls. With higher
+degrees of muscle atrophy or frailty in CKD due to lower levels of estrogen, men may exhibit a more
+dramatic physical decline, making them even more vulnerable to falls 31,32.
+Public health and policy changes that allow multifaceted approaches could reduce fall risk among
+elderly CKD patients by simultaneously addressing not only the physical fragility caused by CKD but also
+specific needs related to aging. Formal fall risk assessment should be integrated into routine CKD care in
+the elderly, using balance and gait analysis as a front in regular nephrology visits 33. Community-based
+public health campaigns should also support strength and balance exercises adapted for patients with
+CKD, including resistance training exercises or tai chi 34. Nutritional interventions should be
+recommended, emphasizing proper protein intake to counteract muscle wasting while considering CKD
+dietary restrictions 35. Medication review is important, as many elderly CKD patients are subject to
+polypharmacy. Public health initiatives should provide education and encourage home safety checks to
+reduce the potential for falls, as well as offer financial assistance toward home modification, such as
+adding grab bars, non-slip floors, or improved lighting 21,36,37.
+This study has several strengths, including its robust longitudinal cohort design with a large sample size.
+By adjusting for multiple confounders such as age, gender, BMI, and comorbidities, the findings offer a
+clearer understanding of this association. The use of validated tools for clinical and anthropometric
+assessments and a detailed follow-up protocol enhances the reliability of the results. However, certain
+limitations must be noted. The reliance on self-reported falls introduces the potential for recall bias,
+given the fact that elderly patients are prone to mental issues, especially when asked about falls multiple
+times in a short period. Moreover, the small number of participants with severe CKD reduces statistical
+power for this subgroup analysis. Additionally, unmeasured factors such as physical activity, diet, and
+medication adherence may have influenced the findings.
+Conclusion
+This study highlights a potential relationship between CKD and fall risk among the elderly in Iran,
+revealing that mild CKD is associated with a higher likelihood of falls. Severe CKD was not consistently
+linked to increased fall risk. These findings underscore the importance of integrating fall risk
+assessments into CKD management, particularly for early-stage patients. Policymakers should prioritize
+the inclusion of fall prevention strategies in national CKD guidelines and support multidisciplinary care
+
+Page 15/18
+models that address frailty, comorbidities, and mobility challenges. By implementing these strategies,
+healthcare systems can mitigate the growing burden of falls in aging CKD populations.
+Declarations
+CRediT authorship contribution statement
+Alireza Azarboo: Writing – review & editing, Writing – original draft, Methodology, Investigation. Negar
+Zareshahi: Writing – original draft, Conceptualization. Mitra Moodi: Investigation, Conceptualization,
+Data curation. Akam Ramezani: Writing – review & editing, Supervision, Project administration,
+Conceptualization. Hossein Fakhrzadeh: Investigation, Conceptualization, Data curation. Masoumeh
+Khorashadizadeh: Investigation, Conceptualization. Hanieh-Sadat Ejtahed: Writing – review & editing,
+Supervision, Project administration, Conceptualization, Farshad Sharifi: Formal analysis,
+Conceptualization, Methodology.
+Author agreement
+All the authors certify that the manuscript has not been published previously in any journal or any other
+citable form and is not being considered for publication elsewhere. We confirm that the manuscript has
+been read and approved by all named authors and that there are no other persons who satisfied the
+criteria for authorship but are not listed. We further confirm that the order of authors listed in the
+manuscript has been approved by all of us. We understand that the Corresponding Author is the sole
+contact for the Editorial process. He is responsible for communicating with the other authors about
+progress, submissions of revisions and final approval of proofs.
+Declaration of competing interest
+No potential conflict of interest was reported by the authors.
+Ethics approval and consent to participate
+This study is cross-sectional and population-based, utilizing data collected during the enrollment
+phase of the Birjand longitudinal aging study (BLAS). This study was approved by the research
+ethical committee of Endocrinology Metabolism Research Institute of Tehran University of
+Medical Sciences (code: IR.TUMS.EMRI.REC.1396.00158) and written informed consent was
+obtained from all participants prior to participation.
+Data Availability Statement
+The data that support the findings of this study are not openly available due to the reasons of sensitivity
+and are available from the corresponding author upon reasonable request.
+
+Page 16/18
+Funding
+This research received no external funding.
+References
+1. Akpan, A. et al. Standard set of health outcome measures for older persons. BMC Geriatr. 18, 36.
+10.1186/s12877-017-0701-3 (2018).
+2. Salari, N., Darvishi, N., Ahmadipanah, M., Shohaimi, S. & Mohammadi, M. Global prevalence of falls in
+the older adults: a comprehensive systematic review and meta-analysis. J. Orthop. Surg. Res. 17,
+334. 10.1186/s13018-022-03222-1 (2022).
+3. Li, Y. et al. Risk factors for falls among community-dwelling older adults: A systematic review and
+meta-analysis. Front. Med. (Lausanne). 9, 1019094. 10.3389/fmed.2022.1019094 (2022).
+4. Davis, J. C. et al. International comparison of cost of falls in older adults living in the community: a
+systematic review. Osteoporos. Int. 21, 1295–1306. 10.1007/s00198-009-1162-0 (2010).
+5. Schoene, D. et al. A systematic review on the influence of fear of falling on quality of life in older
+people: is there a role for falls? Clin. Interv Aging. 14, 701–719. 10.2147/cia.S197857 (2019).
+6. Morin, L. et al. Polypharmacy and injurious falls in older adults: a nationwide nested case-control
+study. Clin. Epidemiol. 11, 483–493. 10.2147/clep.S201614 (2019).
+7. Bowling, C. B. et al. Association of Reduced eGFR and Albuminuria with Serious Fall Injuries among
+Older Adults. Clin. J. Am. Soc. Nephrol. 11, 1236–1243. 10.2215/cjn.11111015 (2016).
+8. Kutner, N. G. & Bowling, C. B. Targeting Fall Risk in CKD. Clin. J. Am. Soc. Nephrol. 14, 965–966.
+10.2215/cjn.06040519 (2019).
+9. Goto, N. A., Hamaker, M. E., Willems, H. C., Verhaar, M. C. & Emmelot-Vonk, M. H. Accidental falling
+in community-dwelling elderly with chronic kidney disease. Int. Urol. Nephrol. 51, 119–127.
+10.1007/s11255-018-1992-9 (2019).
+10. López-Soto, P. J. et al. Renal disease and accidental falls: a review of published evidence. BMC
+Nephrol. 16, 176. 10.1186/s12882-015-0173-7 (2015).
+11. Lin, P. et al. Risk of fall in patients with chronic kidney disease: results from the China health and
+retirement longitudinal study (CHARLS). BMC Public. Health. 24, 499. 10.1186/s12889-024-17982-4
+(2024).
+12. Kistler, B. M., Khubchandani, J., Bennett, P., Wilund, K. R. & Sosnoff, J. Depressive Disorders Are
+Associated With Risk of Falls in People With Chronic Kidney Disease. J. Am. Psychiatr Nurses
+Assoc. 28, 235–240. 10.1177/1078390320970648 (2022).
+13. Goto, N. A. et al. The association between chronic kidney disease, falls, and fractures: a systematic
+review and meta-analysis. Osteoporos. Int. 31, 13–29. 10.1007/s00198-019-05190-5 (2020).
+14. Moodi, M. et al. Birjand longitudinal aging study (BLAS): the objectives, study protocol and design
+(wave I: baseline data gathering). J. Diabetes Metab. Disord. 19, 551–559. 10.1007/s40200-020-
+
+Page 17/18
+00504-5 (2020).
+15. Levey, A. S. et al. A New Equation to Estimate Glomerular Filtration Rate. Ann. Intern. Med. 150,
+604–612. 10.7326/0003-4819-150-9-200905050-00006 (2009).
+16. Britting, S. et al. Kidney function and other factors and their association with falls: The screening for
+CKD among older people across Europe (SCOPE) study. BMC Geriatr. 20, 320. 10.1186/s12877-02001698-2 (2020).
+17. Dukas, L. C., Schacht, E., Mazor, Z. & Stähelin, H. B. A new significant and independent risk factor for
+falls in elderly men and women: a low creatinine clearance of less than 65 ml/min. Osteoporos. Int.
+16, 332–338. 10.1007/s00198-004-1690-6 (2005).
+18. Dukas, L., Schacht, E. & Stähelin, H. B. In elderly men and women treated for osteoporosis a low
+creatinine clearance of < 65 ml/min is a risk factor for falls and fractures. Osteoporos. Int. 16, 1683–
+1690. 10.1007/s00198-005-1903-7 (2005).
+19. Naylor, K. L. et al. The three-year incidence of fracture in chronic kidney disease. Kidney Int. 86, 810–
+818. 10.1038/ki.2013.547 (2014).
+20. Jansen, S. et al. The Association of Cardiovascular Disorders and Falls: A Systematic Review. J. Am.
+Med. Dir. Assoc. 17, 193–199. 10.1016/j.jamda.2015.08.022 (2016).
+21. Ang, G. C., Low, S. L. & How, C. H. Approach to falls among the elderly in the community. Singapore
+Med. J. 61, 116 (2020).
+22. Bayat, Z. S. & Zorriasatain, F. Determining risk factors associated with falling among elderly at
+residential care facilities in Tehran. J. Inflamm. Dis. 11, 66–70 (2024).
+23. Duarte, M. P. et al. Prevalence of sarcopenia in patients with chronic kidney disease: a global
+systematic review and meta-analysis. J. cachexia sarcopenia muscle. 15, 501–512 (2024).
+24. Sabatino, A., Cuppari, L., Stenvinkel, P., Lindholm, B. & Avesani, C. M. Sarcopenia in chronic kidney
+disease: what have we learned so far? J. Nephrol. 34, 1347–1372 (2021).
+25. Ie, K., Chou, E., Boyce, R. D. & Albert, S. M. Fall risk-increasing drugs, polypharmacy, and falls among
+low-income community-dwelling older adults. Innov. aging. 5, igab001 (2021).
+26. Bai, X. et al. The association between diuretics and falls in older adults: A systematic review and
+meta-analysis. Geriatr. Nurs. 52, 106–114 (2023).
+27. Deabes, A. A. & Essa, A. Fluid and electrolyte imbalance in renal dysfunction. Anaesth. Intensive
+Care Med. (2024).
+28. Murtaza, A. & Dasgupta, I. Chronic kidney disease and cognitive impairment. J. Stroke Cerebrovasc.
+Dis. 30, 105529 (2021).
+29. Borrego Utiel, F. J., Ramírez Navarro, A. M., de la Esteban, R. & Bravo Soto, J. A. Comparison of
+MDRD and the old CKD-EPI equations with the new CKD-EPI equations in kidney transplant patients
+when glomerular filtration rate is measured with 51Cr-EDTA. Nefrologia (Engl Ed). 40, 53–64.
+10.1016/j.nefro.2019.07.006 (2020).
+
+Page 18/18
+30. Pottel, H., Hoste, L., Delanaye, P., Cavalier, E. & Martens, F. Demystifying ethnic/sex differences in
+kidney function: is the difference in (estimating) glomerular filtration rate or in serum creatinine
+concentration? Clin. Chim. Acta. 413, 1612–1617 (2012).
+31. Chang, V. C. & Do, M. T. Risk factors for falls among seniors: implications of gender. Am. J.
+Epidemiol. 181, 521–531 (2015).
+32. Patton, S., Vincenzo, J. & Lefler, L. Gender differences in older adults’ perceptions of falls and fall
+prevention. Health Promot. Pract. 23, 785–792 (2022).
+33. Lockhart, T. E. et al. in Wireless Health 2010 84–93 (2010).
+34. Fahlman, M. M., McNevin, N., Boardley, D., Morgan, A. & Topp, R. Effects of resistance training on
+functional ability in elderly individuals. Am. J. health promotion. 25, 237–243 (2011).
+35. Robinson, S. M. et al. Does nutrition play a role in the prevention and management of sarcopenia?
+Clin. Nutr. 37, 1121–1132 (2018).
+36. Chiu, C. J., Hu, J. C., Lo, Y. H. & Chang, E. Y. Health promotion and disease prevention interventions
+for the elderly: A scoping review from 2015–2019. Int. J. Environ. Res. Public Health. 17, 5335
+(2020).
+37. Piech, J. & Czernicki, K. Virtual reality rehabilitation and exergames—Physical and psychological
+impact on fall prevention among the elderly—A literature review. Appl. Sci. 11, 4098 (2021).

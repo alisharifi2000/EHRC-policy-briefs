@@ -1,0 +1,415 @@
+{
+  "doi": "10.1007/s40520-025-03072-x",
+  "fetched_at": "2026-12-19T10:52:45.646795+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4411744112",
+    "openalex_url": "https://openalex.org/W4411744112",
+    "title": "Sarcopenia association with physical and psychological indices in community-dwelling aged population, Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Amir Nasrollahizadeh",
+      "Sepide Javankiani",
+      "Pouya Ebrahimi",
+      "Farshad Sharifi",
+      "Parnian Soltani",
+      "Majid Amiri",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Hossein Fakhrzadeh",
+      "Pedram Ramezani",
+      "Fatemeh Naderi",
+      "Maryam Taheri",
+      "Mahbube Ebrahimpur",
+      "Moloud Payab"
+    ],
+    "year": 2025,
+    "publication_date": "2025-06-28",
+    "type": "article",
+    "journal": "Aging Clinical and Experimental Research",
+    "issn": "1594-0667",
+    "publisher": "Springer Science+Business Media",
+    "volume": "37",
+    "issue": "1",
+    "pages": "198-198",
+    "cited_by_count": 6,
+    "fwci": 2.1488,
+    "referenced_works_count": 41,
+    "language": "en",
+    "abstract": "BACKGROUND: Sarcopenia is a progressive syndrome associated with adverse outcomes in older adults. This study aimed to assess the prevalence of sarcopenia and its associated risk and protective factors among community-dwelling elderly individuals. METHODS: As a part of the Birjand Longitudinal Aging Study (BLAS), this retrospective cross-sectional study assesses patients older than 60 years old. Basic characteristics, nutritional status, comorbidities, and sociodemographic data were collected. Logistic regression analyses were performed to identify factors associated with sarcopenia severity. RESULTS: A total of 1,348 participants (mean age: 69.73 ± 7.53 years) were classified into four groups: robust (58.85%), probable sarcopenia (31.03%), sarcopenia (4.76%), and severe sarcopenia (5.36%). On univariate analysis, being overweight or obese, any formal education, regular physical activity, and hypertension were accompanied by lower odds of sarcopenia, whereas dementia and anemia increased its odds. In the fully adjusted model, age > 70 years (OR 1.39, 95% CI 1.05-1.83) and > 80 years (OR 4.93, 95% CI 3.15-7.71), malnutrition risk (OR 1.36, 95% CI 1.02-1.82), living alone (OR 1.88, 95% CI 1.12-3.22) and dementia (OR 1.03 per 6-CIT point, 95% CI 1.01-1.05) were independent risk factors, while education lower than diploma (OR 0.63, 95% CI 0.46-0.86) and diploma (OR 0.39, 95% CI 0.22-0.67), exercise more than once per week (with different ORs regarding variable physical activity frequencies) and hypertension (OR = 0.62, 95% CI: 0.47-0.81, P-value < 0.01) were related to lower odds of sarcopenia. CONCLUSIONS: Those aged > 70, at risk of malnutrition, and having dementia had higher odds of sarcopenia. In contrast, having an educational level of a diploma or lower, ≥ one session of physical activity per week, and having hypertension showed a reverse association with sarcopenia. Findings underscore the importance of targeted interventions to mitigate sarcopenia risk in aging populations.",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-025-03072-x",
+    "license": "cc-by-nc-nd",
+    "pmid": "40580237",
+    "pmcid": "12206203",
+    "institutions": [
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Non-Communicable Diseases Research Center",
+      "Tehran University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Tehran Heart Center",
+      "Cardiovascular Diseases Research Institute",
+      "Payame Noor University",
+      "Birjand University of Medical Sciences",
+      "Shaheed Rajaei Cardiovascular Medical and Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 1.0,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Frailty in Older Adults",
+        "score": 9.999999747378752e-05,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Body Composition Measurement Techniques",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "community-dwelling older adults",
+      "sarcopenia prevalence",
+      "risk factors",
+      "protective factors",
+      "malnutrition risk",
+      "dementia",
+      "physical activity",
+      "educational attainment",
+      "living alone",
+      "obesity",
+      "hypertension",
+      "anemia",
+      "severe sarcopenia",
+      "aging in place",
+      "nutritional status",
+      "sociodemographic factors",
+      "psychological factors",
+      "physical function"
+    ],
+    "concepts": [
+      {
+        "name": "Sarcopenia",
+        "score": 0.86,
+        "level": 2
+      },
+      {
+        "name": "Association (psychology)",
+        "score": 0.645,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.603,
+        "level": 1
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.487,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.467,
+        "level": 0
+      },
+      {
+        "name": "Medicine",
+        "score": 0.355,
+        "level": 0
+      },
+      {
+        "name": "Clinical psychology",
+        "score": 0.34,
+        "level": 1
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.08,
+        "level": 1
+      },
+      {
+        "name": "Psychotherapist",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Pathology",
+        "score": 0.0,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+        "landing_page_url": "https://doi.org/10.1007/s40520-025-03072-x",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "Aging Clinical and Experimental Research",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206203/pdf/40520_2025_Article_3072.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206203/",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40580237",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 5
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "40580237",
+    "pmcid": "PMC12206203",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40580237/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206203/",
+    "title": "Sarcopenia association with physical and psychological indices in community-dwelling aged population, Birjand Longitudinal Aging Study (BLAS).",
+    "authors": [
+      "Amir Nasrollahizadeh",
+      "Sepide Javankiani",
+      "Pouya Ebrahimi",
+      "Farshad Sharifi",
+      "Parnian Soltani",
+      "Majid Amiri",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Hossein Fakhrzadeh",
+      "Pedram Ramezani",
+      "Fatemeh Naderi",
+      "Maryam Taheri",
+      "Mahbube Ebrahimpur",
+      "Moloud Payab"
+    ],
+    "abstract": "BACKGROUND: Sarcopenia is a progressive syndrome associated with adverse outcomes in older adults. This study aimed to assess the prevalence of sarcopenia and its associated risk and protective factors among community-dwelling elderly individuals.\nMETHODS: As a part of the Birjand Longitudinal Aging Study (BLAS), this retrospective cross-sectional study assesses patients older than 60 years old. Basic characteristics, nutritional status, comorbidities, and sociodemographic data were collected. Logistic regression analyses were performed to identify factors associated with sarcopenia severity.\nRESULTS: A total of 1,348 participants (mean age: 69.73 ± 7.53 years) were classified into four groups: robust (58.85%), probable sarcopenia (31.03%), sarcopenia (4.76%), and severe sarcopenia (5.36%). On univariate analysis, being overweight or obese, any formal education, regular physical activity, and hypertension were accompanied by lower odds of sarcopenia, whereas dementia and anemia increased its odds. In the fully adjusted model, age &gt; 70 years (OR 1.39, 95% CI 1.05-1.83) and &gt; 80 years (OR 4.93, 95% CI 3.15-7.71), malnutrition risk (OR 1.36, 95% CI 1.02-1.82), living alone (OR 1.88, 95% CI 1.12-3.22) and dementia (OR 1.03 per 6-CIT point, 95% CI 1.01-1.05) were independent risk factors, while education lower than diploma (OR 0.63, 95% CI 0.46-0.86) and diploma (OR 0.39, 95% CI 0.22-0.67), exercise more than once per week (with different ORs regarding variable physical activity frequencies) and hypertension (OR = 0.62, 95% CI: 0.47-0.81, P-value &lt; 0.01) were related to lower odds of sarcopenia.\nCONCLUSIONS: Those aged &gt; 70, at risk of malnutrition, and having dementia had higher odds of sarcopenia. In contrast, having an educational level of a diploma or lower, ≥ one session of physical activity per week, and having hypertension showed a reverse association with sarcopenia. Findings underscore the importance of targeted interventions to mitigate sarcopenia risk in aging populations.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2025,
+    "volume": "37",
+    "issue": "1",
+    "pages": "198",
+    "mesh_terms": [
+      "Humans",
+      "Sarcopenia",
+      "Aged",
+      "Male",
+      "Female",
+      "Independent Living",
+      "Longitudinal Studies",
+      "Cross-Sectional Studies",
+      "Aged, 80 and over",
+      "Retrospective Studies",
+      "Risk Factors",
+      "Middle Aged",
+      "Prevalence",
+      "Aging",
+      "Exercise",
+      "Nutritional Status"
+    ],
+    "keywords": [
+      "Aged",
+      "Chronic diseases",
+      "Geriatrics",
+      "Sarcopenia"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "40580237",
+    "source": "MED",
+    "pmid": "40580237",
+    "pmcid": "PMC12206203",
+    "title": "Sarcopenia association with physical and psychological indices in community-dwelling aged population, Birjand Longitudinal Aging Study (BLAS).",
+    "abstract": "Background Sarcopenia is a progressive syndrome associated with adverse outcomes in older adults. This study aimed to assess the prevalence of sarcopenia and its associated risk and protective factors among community-dwelling elderly individuals. Methods As a part of the Birjand Longitudinal Aging Study (BLAS), this retrospective cross-sectional study assesses patients older than 60 years old. Basic characteristics, nutritional status, comorbidities, and sociodemographic data were collected. Logistic regression analyses were performed to identify factors associated with sarcopenia severity. Results A total of 1,348 participants (mean age: 69.73 ± 7.53 years) were classified into four groups: robust (58.85%), probable sarcopenia (31.03%), sarcopenia (4.76%), and severe sarcopenia (5.36%). On univariate analysis, being overweight or obese, any formal education, regular physical activity, and hypertension were accompanied by lower odds of sarcopenia, whereas dementia and anemia increased its odds. In the fully adjusted model, age > 70 years (OR 1.39, 95% CI 1.05-1.83) and > 80 years (OR 4.93, 95% CI 3.15-7.71), malnutrition risk (OR 1.36, 95% CI 1.02-1.82), living alone (OR 1.88, 95% CI 1.12-3.22) and dementia (OR 1.03 per 6-CIT point, 95% CI 1.01-1.05) were independent risk factors, while education lower than diploma (OR 0.63, 95% CI 0.46-0.86) and diploma (OR 0.39, 95% CI 0.22-0.67), exercise more than once per week (with different ORs regarding variable physical activity frequencies) and hypertension (OR = 0.62, 95% CI: 0.47-0.81, P-value Conclusions Those aged > 70, at risk of malnutrition, and having dementia had higher odds of sarcopenia. In contrast, having an educational level of a diploma or lower, ≥ one session of physical activity per week, and having hypertension showed a reverse association with sarcopenia. Findings underscore the importance of targeted interventions to mitigate sarcopenia risk in aging populations.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2025,
+    "cited_by_count": 4,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by-nc-nd",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Aged",
+      "chronic diseases",
+      "Geriatrics",
+      "Sarcopenia"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12206203/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12206203&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40520-025-03072-x",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12206203",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12206203?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/40580237"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Sarcopenia association with physical and psychological indices in community-dwelling aged population, Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Amir Nasrollahizadeh",
+      "Sepide Javankiani",
+      "Pouya Ebrahimi",
+      "Farshad Sharifi",
+      "Parnian Soltani",
+      "Majid Amiri",
+      "Mitra Moodi",
+      "Masoumeh Khorashadizadeh",
+      "Hossein Fakhrzadeh",
+      "Pedram Ramezani",
+      "Fatemeh Naderi",
+      "Maryam Taheri",
+      "Mahbube Ebrahimpur",
+      "Moloud Payab"
+    ],
+    "journal": "Aging Clinical and Experimental Research",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2025,
+    "volume": "37",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 5,
+    "reference_count": 42,
+    "licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40520-025-03072-x/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40520-025-03072-x"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "best_oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-025-03072-x",
+    "license": "cc-by-nc-nd",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+        "url_for_landing_page": "https://doi.org/10.1007/s40520-025-03072-x",
+        "host_type": "publisher",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206203/pdf/40520_2025_Article_3072.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206203/",
+        "host_type": "repository",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "1c923771bd061ee89dafa288b2f5ce8e36ceabeb",
+    "url": "https://www.semanticscholar.org/paper/1c923771bd061ee89dafa288b2f5ce8e36ceabeb",
+    "title": "Sarcopenia association with physical and psychological indices in community-dwelling aged population, Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "abstract": "Sarcopenia is a progressive syndrome associated with adverse outcomes in older adults. This study aimed to assess the prevalence of sarcopenia and its associated risk and protective factors among community-dwelling elderly individuals. As a part of the Birjand Longitudinal Aging Study (BLAS), this retrospective cross-sectional study assesses patients older than 60 years old. Basic characteristics, nutritional status, comorbidities, and sociodemographic data were collected. Logistic regression analyses were performed to identify factors associated with sarcopenia severity. A total of 1,348 participants (mean age: 69.73 ± 7.53 years) were classified into four groups: robust (58.85%), probable sarcopenia (31.03%), sarcopenia (4.76%), and severe sarcopenia (5.36%). On univariate analysis, being overweight or obese, any formal education, regular physical activity, and hypertension were accompanied by lower odds of sarcopenia, whereas dementia and anemia increased its odds. In the fully adjusted model, age > 70 years (OR 1.39, 95% CI 1.05–1.83) and > 80 years (OR 4.93, 95% CI 3.15–7.71), malnutrition risk (OR 1.36, 95% CI 1.02–1.82), living alone (OR 1.88, 95% CI 1.12–3.22) and dementia (OR 1.03 per 6-CIT point, 95% CI 1.01–1.05) were independent risk factors, while education lower than diploma (OR 0.63, 95% CI 0.46–0.86) and diploma (OR 0.39, 95% CI 0.22–0.67), exercise more than once per week (with different ORs regarding variable physical activity frequencies) and hypertension (OR = 0.62, 95% CI: 0.47–0.81, P-value < 0.01) were related to lower odds of sarcopenia. Those aged > 70, at risk of malnutrition, and having dementia had higher odds of sarcopenia. In contrast, having an educational level of a diploma or lower, ≥ one session of physical activity per week, and having hypertension showed a reverse association with sarcopenia. Findings underscore the importance of targeted interventions to mitigate sarcopenia risk in aging populations.",
+    "citation_count": 4,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03072-x.pdf",
+    "oa_pdf_status": "HYBRID",
+    "tldr": "Being overweight or obese, any formal education, regular physical activity, and hypertension were accompanied by lower odds of sarcopenia, whereas dementia and anemia increased its odds, whereas dementia and anemia increased its odds.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "40580237",
+    "pmcid": "12206203"
+  }
+}

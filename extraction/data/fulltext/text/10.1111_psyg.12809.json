@@ -1,0 +1,47 @@
+{
+  "article_id": "ART-023",
+  "doi": "10.1111/psyg.12809",
+  "safe_id": "10.1111_psyg.12809",
+  "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+  "year": 2022,
+  "journal": "Psychogeriatrics",
+  "is_oa": false,
+  "oa_status": "closed",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "Crossref",
+  "source_url": "https://doi.org/10.1111/psyg.12809",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1111_psyg.12809.txt",
+  "word_count": 213,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "Abstract Background The sense of loneliness is one of the common problems of older people and their quality of life, and is affected by many factors such as personal resources, gender, health condition, and age. This study investigates the determinants of the sense of loneliness between older men and women in Birjand. Methods This study was a part of the community‐based prospective cohort study of the Birjand Longitudinal Aging Study (BLAS). Individuals over 60 years of age and their families (selected by random cluster sampling) were assessed through structured interviews with questionnaires such as Patient Health Questionnaire, Short‐Form‐12, Longitudinal Aging Study Amsterdam Physical Activity Questionnaire, loneliness, and social support questions. Results The mean age of the participants in the study was 68.59 ± 6.72, and 53.2% were women. Based on the findings of pathway analysis, the most critical determinants of loneliness in older men and women were the number of children (total effect = −0.112, P = 0.006) and mood, respectively (total effect = 0.142, P &lt; 0.001). According to results, older people with fewer children feel lonelier. Conclusion Compared with men, emotional loneliness is more common in older women. Older women, who lost their husbands, suffer from loneliness, mental health disorders, and low quality of life."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/psyg.12809",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "xml",
+      "source": "crossref",
+      "url": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/psyg.12809",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.1111/psyg.12809",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:52.917386+00:00"
+}

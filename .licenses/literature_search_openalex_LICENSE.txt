@@ -1,0 +1,4 @@
+OpenAlex Terms & License Notification
+Timestamp: 2026-12-19T14:16:00+03:30
+Please review OpenAlex terms of service and documentation at https://help.openalex.org/
+Always check the individual license of every paper retrieved before redistribution or reuse.

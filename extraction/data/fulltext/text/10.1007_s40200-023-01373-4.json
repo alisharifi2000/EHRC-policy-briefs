@@ -1,0 +1,89 @@
+{
+  "article_id": "ART-001",
+  "doi": "10.1007/s40200-023-01373-4",
+  "safe_id": "10.1007_s40200-023-01373-4",
+  "title": "The association between frailty and body composition among the elderly: Birjand Longitudinal Aging Study (BLAS)",
+  "year": 2023,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.1007/s40200-023-01373-4",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-023-01373-4.txt",
+  "word_count": 264,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "BACKGROUND: This study aims to assess the possible relationship between frailty and anthropometric indices in older adults using data from the first phase of the Birjand Longitudinal Aging Study (BLAS).\nMETHODS: In this cross-sectional study, we assessed the association between frailty (Frailty index (FI) and Fried frailty phenotype) and body composition indices in 1364 participants aged ≥ 60 years (September 2018 to April 2019). Analysis was conducted using one-way ANOVA and ordinal logistic regression.\nRESULTS: Participants were categorized as frail (n = 164), non-frail (n = 415), and pre-frail (n = 785) based on FI. A significant positive association was observed between the frailty and body mass index (BMI) (OR: 1.04, 95% CI:1.01- 1.07), waist circumference (WC) (OR: 1.02, 95% CI: 1.01- 1.03), waist-to-hip ratio (WHR) (OR: 2.36, 95% CI 1.05- 5.27) and waist-to-height ratio (WHtR) (OR: 1.27, 95%CI: 1.09- 1.47). Body shape index, body roundness index, and body adiposity index showed no significant association with frailty. Moreover, a BMI greater than 29 kg/m 2 increased the odds of frailty and prefrailty by 79% (OR = 1.79, 95%CI = 1.30- 2.46, P &lt; 0.001).\nCONCLUSION: Results of this study showed that the risk of frailty increases as BMI and abdominal obesity indices increase. Therefore, BMI and abdominal obesity indices (WC, WHR, and WHtR) could serve as suitable tools for evaluating frailty in the elderly. However, additional studies are needed to evaluate the utility of the newly developed anthropometric indices in older adults."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11196472&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    },
+    {
+      "kind": "xml",
+      "source": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11196472/fullTextXml",
+      "result": "HTTP_404"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11196472&blobtype=pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196472/pdf/40200_2023_Article_1373.pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC11196472?pdf=render",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s40200-023-01373-4.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "pmc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196472/",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC11196472",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://doi.org/10.1007/s40200-023-01373-4",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "unpaywall",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11196472",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:37.969137+00:00"
+}

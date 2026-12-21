@@ -1,0 +1,1262 @@
+RESEARCH
+Aging Clinical and Experimental Research (2025) 37:254 
+https://doi.org/10.1007/s40520-025-03162-w
+ 
+ Hanieh-Sadat Ejtahed
+haniejtahed@yahoo.com
+ 
+ Mitra Moodi
+mitra_m2561@yahoo.com
+1 
+Faculty of Medicine and Health, Department of Health 
+Sciences, The University of Sydney, Sydney, NSW, Australia
+2 
+Elderly Health Research Center, Endocrinology and 
+Metabolism Population Sciences Institute, Tehran University 
+of Medical Sciences, Tehran, Iran
+3 
+Department of Gerantology, School of Rehabilitation, Tehran 
+University of Medical Sciences, Tehran, Iran
+4 
+Geriatric Health Research Center, Birjand University of 
+Medical Sciences, Birjand, Iran
+5 
+Obesity and Eating Habits Research Center, Endocrinology 
+and Metabolism Molecular-Cellular Sciences Institute, 
+Tehran University of Medical Sciences, Tehran, Iran
+6 
+Endocrinology and Metabolism Research Center, 
+Endocrinology and Metabolism Clinical Sciences Institute, 
+Tehran University of Medical Sciences, Tehran, Iran
+7 
+Non-Communicable Diseases Research Center, 
+Endocrinology and Metabolism Population Sciences Institute 
+Iran., Tehran University of Medical Sciences, Tehran, Iran
+Abstract
+This study aimed to examine the association between energy-adjusted consumption patterns of different types of bread, 
+including whole-grain and white bread, and the risk of sarcopenia in older adults. In this cross-sectional study, sarcopenia 
+was assessed using three tests: appendicular skeletal muscle mass (ASMM), handgrip strength, and gait speed, in 1,325 
+older adults from the Birjand Longitudinal Aging Study (BLAS), conducted between September 2018 and April 2019. 
+Bread consumption was evaluated through a semi-quantitative food frequency questionnaire. Consumption patterns of 
+whole-grain and white bread were identified via factor analysis, adjusted for energy intake, and categorized into quartiles. 
+In total, 28% of participants had sarcopenia. The highest quartile of the white bread pattern was associated with a 56% 
+increased risk of low ASMM (OR: 1.56; 95% CI: 1.03 to 2.37, P = 0.04) and a twofold increase in the risk of low hand­
+grip strength (OR: 2.00; 95% CI: 1.47 to 2.74, P < 0.001). In contrast, higher adherence to the whole-grain bread pattern 
+significantly reduced the risk of low handgrip strength (OR: 0.68; 95% CI: 0.48 to 0.95, P = 0.02). No significant associa­
+tion was found between either bread pattern and gait speed. Higher whole-grain bread intake was inversely associated 
+with sarcopenia (OR: 0.63; 95% CI: 0.44 to 0.90, P = 0.01), while white bread intake increased the odds (OR: 1.64; 95% 
+CI: 1.14 to 2.37, P = 0.01). Overall, greater whole-grain bread consumption was linked to better muscle strength, whereas 
+white bread intake was associated with weaker muscles, muscle loss, and sarcopenia in older adults. Given the crosssectional nature of this study, further research is needed to explore the underlying mechanisms and clarify the direction 
+of these associations.
+Implications for practice
+Bread, as a staple food, was found to influence muscle strength and the risk of sarcopenia. While bread type alone is 
+unlikely to prevent sarcopenia, the findings suggest that it may be one of several dietary factors worth considering in the 
+broader context of sarcopenia prevention. These results may support dietitians and general practitioners in encouraging 
+Received: 22 May 2025 / Revised: 14 July 2025 / Accepted: 7 August 2025
+© The Author(s) 2025
+Food as medicine: white and whole-grain bread consumption in 
+relation to sarcopenia among older adults, insights from the Birjand 
+Longitudinal Aging Study (BLAS)
+Zohreh Sajadi Hezaveh1 · Farshad Sharifi2,3 · Hossein Fakhrzadeh2 · Huriye Khodabakhshi4 · 
+Masoumeh Khorashadizadeh4 · Moloud Payab7 · Mahbube Ebrahimpur6 · Hanieh-Sadat Ejtahed5 · Mitra Moodi4
+1 3
+
+Aging Clinical and Experimental Research (2025) 37:254 
+Introduction
+Sarcopenia, characterized by the gradual loss of skeletal 
+muscle mass and strength, is a pressing public health issue, 
+particularly as the global population aged over 60 is pro­
+jected to grow from 841 million in 2013 to over 2 billion 
+by 2050 [1]. Affecting approximately 10–27% of individu­
+als in this age group [2], sarcopenia significantly impairs 
+functional ability and quality of life [3]. It is also a major 
+contributor to adverse outcomes, including falls, disability, 
+frailty, hospitalizations, and all-cause mortality [3, 4]. While 
+its etiology is complex, diet and exercise stand out as modi­
+fiable risk factors with substantial potential to influence sar­
+copenia progression [5]. By addressing these lifestyle risk 
+factors, we can develop cost-effective and timely strategies 
+to prevent and manage sarcopenia, ultimately improving 
+health outcomes for the aging population.
+Bread is a staple food that plays a central role in meals 
+throughout the day, from breakfast to dinner. Rich in car­
+bohydrates, proteins, vitamins, and minerals, it has long 
+been a key component of our diet, providing a substantial 
+portion of daily energy. Today, the bread market offers a 
+wide variety of options, ranging from whole-grain to white 
+bread, catering to diverse preferences and nutritional needs 
+[6]. Bread consumption tends to increase with age due to its 
+convenience, requiring no cooking or preparation [7].
+While most research on sarcopenia and diet emphasizes 
+protein sources, only a few studies have specifically exam­
+ined the link between bread consumption and sarcopenia. 
+In a study of older adults in Poland, individuals who con­
+sumed white bread and bakery products were nearly 13 
+times more likely to develop sarcopenia compared to those 
+who mainly consumed whole-grain bread and bakery prod­
+ucts [8]. On the other hand, a healthy dietary pattern that 
+healthier carbohydrate choices as part of a comprehensive strategy that includes adequate protein intake, physical activity, 
+and overall dietary quality.
+Graphical Abstract
+Keywords  Sarcopenia · Muscle mass · Grain · Wholemeal · Diet · Elderly
+1 3
+ 254 
+ 
+Page 2 of 11
+
+Aging Clinical and Experimental Research (2025) 37:254 
+included whole-grain bread was associated with improved 
+muscle performance in older adults in Scotland [9]. How­
+ever, some studies failed to differentiate between types of 
+bread [7]. Moreover, this relationship remains unexplored 
+in the Iranian older adult population, whose dietary habits 
+and characteristics may differ from those of other studied 
+populations.
+Bread is a major source of protein among the elderly 
+[10], but its relationship with sarcopenia may involve sev­
+eral additional mechanisms, including serum insulin levels, 
+blood sugar regulation, and inflammation. Whole-grain 
+bread, rich in complex carbohydrates and fiber, may slow 
+digestion, stabilize blood sugar levels, and support muscle 
+protein synthesis, thereby helping to prevent muscle loss. 
+In contrast, white bread is rapidly digested, causing sharp 
+spikes in blood glucose and insulin levels [11, 12]. Further­
+more, whole-grain bread has anti-inflammatory properties 
+due to its polyphenol content, which helps preserve muscle 
+mass by reducing inflammation, a key factor in sarcopenia 
+[13, 14]. Conversely, refined grains in white bread can pro­
+mote systemic inflammation, further exacerbating muscle 
+loss. Therefore, the type of bread consumed may signifi­
+cantly influence the risk of sarcopenia in older adults.
+Despite being a dietary staple worldwide, the potential 
+impact of bread consumption on muscle health and sarcope­
+nia remains underexplored. Considering the distinct nutri­
+tional profiles and physiological effects of whole-grain and 
+white bread, understanding their roles in muscle preserva­
+tion is essential. This study aimed to address this gap by 
+examining the relationship between bread consumption and 
+sarcopenia, providing valuable insights into dietary strate­
+gies for promoting healthy aging.
+Methods
+This cross-sectional study analyzes data from the first wave 
+of the ongoing BLAS cohort study, conducted between 
+October 2018 and April 2019. Using a multistage strati­
+fied cluster random sampling method, participants were 
+recruited to represent individuals aged 60 and older living 
+in urban areas of Birjand. Inclusion criteria required partici­
+pants to be 60 years or older and residing in Birjand. Exclu­
+sions were applied to individuals who were completely 
+bedridden, had severe cognitive impairments, Parkinson’s 
+or Alzheimer’s disease that hindered communication, or a 
+life expectancy of less than six months [15]. For the current 
+study, participants with missing data on gait speed, appen­
+dicular skeletal muscle mass (ASM) or handgrip strength 
+were also excluded (n = 92). Finally, 1325 participants were 
+included in the current analysis.
+This study was conducted according to the guidelines 
+laid down in the Declaration of Helsinki and all procedures 
+involving human subjects/patients were approved by the 
+research ethical committee of Endocrinology Metabolism 
+Research Institute of Tehran University of Medical Sci­
+ences (code: IR.TUMS.EMRI.REC.1396.00158). Written 
+informed consent was obtained from all subjects/patients.
+Sarcopenia
+The criteria and tests for sarcopenia were selected based on 
+the recommendations of EWGSOP2 [16].
+Gait speed was assessed as a measure of physical per­
+formance and to evaluate stature-dependent sarcopenia risk. 
+Participants’ maximum gait speed was measured over a dis­
+tance of 15 feet (4.57 m), with the results reported in meters 
+per second (m/s). The average gait speed was calculated 
+from three consecutive attempts, and the mean value was 
+used for analysis [17]. A gait speed of 0.8 m/s or lower was 
+considered the threshold for low physical performance [16].
+Handgrip strength was used as a measure of muscle 
+strength, assessed with an electronic hand dynamometer 
+(Saehan, Seoul, Korea). The dynamometer was adjusted to 
+fit each participant’s hand size. Participants performed the 
+assessment while seated, with their arms and forearms at 
+a 90-degree angle. Handgrip strength was measured three 
+times for each hand, with a two-minute rest between each 
+measurement. The highest value from both hands across the 
+six measurements was recorded [18]. For this analysis, low 
+grip strength was defined as less than 27 kg for males and 
+less than 16 kg for females [16].
+Appendicular skeletal muscle mass (ASMM) was used 
+to assess muscle quantity, measured through bioelectrical 
+impedance analysis (BIA). Low muscle mass was defined 
+as an ASMM value below 20 kg for males and below 15 kg 
+for females [16, 19].
+According to the EWGSOP2, probable sarcopenia was 
+defined by low handgrip strength. The diagnosis of sarcope­
+nia was confirmed when low handgrip strength was accom­
+panied by evidence of reduced muscle quality and quantity 
+(low ASMM). Severe sarcopenia was characterized by low 
+handgrip strength, decreased muscle mass (low ASMM), 
+and impaired physical performance (low gait speed) [16]. 
+The binary sarcopenia variable was constructed by combin­
+ing probable sarcopenia, sarcopenia and severe sarcopenia 
+cases.
+Bread intake and dietary assessment
+This study used a semi-quantitative food questionnaire to 
+assess the consumption of various food groups, including 
+meats (red meat, poultry, fish, eggs), dairy products (milk, 
+1 3
+Page 3 of 11 
+ 254 
+
+Aging Clinical and Experimental Research (2025) 37:254 
+Each participant received a factor score for both identi­
+fied patterns, reflecting their degree of adherence to each 
+bread intake pattern. These scores were then categorized 
+into quartiles and used as exposure variables in subsequent 
+regression analyses.
+Confounders and other variables
+The study employed detailed questionnaires to gather data 
+on participants’ sociodemographic characteristics, includ­
+ing age, gender, education, marital status, smoking habits, 
+chronic diseases, use of medication, nutritional status, and 
+employment status. Body mass index (BMI) was calculated 
+by dividing participants’ weight in kilograms by their height 
+in meters squared. Physical activity was assessed by The 
+Longitudinal Aging Study Amsterdam (LASA) physical 
+activity questionnaire (LAPAQ) [22]. and participants were 
+classified as inactive (0 MET-minute/ week), low (1-600 
+MET-minute/ week), or moderate (601–1500 MET-minute/ 
+week) physical activity [25]. Chronic medical conditions, 
+including diabetes and hypertension (HTN), were selfreported by the participants.
+Statistical analysis
+All values were presented as the mean and standard deviation 
+(SD) for continuous variables, frequency (%) for categorical 
+variables, and odds ratio (OR) and 95% confidence intervals 
+(95% CI) to represent associations. The frequency of cat­
+egorical variables, such as marital status and physical activ­
+ity, across bread consumption groups was assessed using 
+Chi-square test. Independent t-test was used to compare the 
+amount of bread consumption and other demographic vari­
+ables between healthy and sarcopenia groups. Normality of 
+continuous variables was assessed using the Shapiro-Wilk 
+test and visual inspection of histograms. Homogeneity of 
+variances was checked using Levene’s test. Since assump­
+tions of normality and/or equal variances were met for all 
+variables, log transformation was not applied. Binary and 
+multivariable logistic regression analyses were performed 
+to evaluate the relationship between energy-adjusted bread 
+consumption pattern and sarcopenia. The linearity of con­
+tinuous covariates with the log odds was checked, and mul­
+ticollinearity among predictors was assessed using variance 
+inflation factors. Confounders were chosen and added to 
+the adjusted models based on the literature review [23] and 
+the forward approach, including age, sex, physical activity, 
+marital status, education, diabetes mellitus, dietary protein 
+intake, and BMI.
+Data were analyzed using STATA software version 16 
+(StataCorp. 2019. Stata Statistical Software: Release 16. 
+cheese, yogurt), fruits and vegetables, legumes (lentils, peas, 
+kidney beans, etc.), and cereal and cereal products. To mini­
+mize recall bias, a validated dietary assessment was used 
+and trained interviewers collected the dietary data. Data on 
+the daily and weekly frequency of food consumption, as 
+well as portion sizes, were collected. The information was 
+analyzed using N4 software to calculate macro- and micro­
+nutrient intake, along with daily energy consumption.
+The daily consumption of various types and forms of 
+bread was recorded, including the total daily intake of white 
+breads (including industrial toast and baguette bread, plus 
+traditional taftoon bread) and whole-grain breads (tradi­
+tional bread including barbari and sangak), measured in 
+grams. To assess bread intake patterns, energy adjustment 
+was performed using the residual method. In this approach, 
+a linear regression model was constructed for each bread 
+type, with total energy intake (kcal/day) as the independent 
+variable and the absolute intake of each bread type (g/day) as 
+the dependent variable. The residuals from this model, rep­
+resenting the variation in bread intake not explained by total 
+energy intake, were then saved and used as energy-adjusted 
+values [20] (see supplementary Table 1). In this approach, 
+the energy-adjusted intake is calculated as the residual from 
+a regression model where energy intake (Kcal) is the inde­
+pendent variable and absolute dietary intake is the depen­
+dent variable. The residual represents nutrient intake that is 
+not correlated with energy intake [21].
+Factor analysis with orthogonal (Varimax) rotation was 
+conducted to identify underlying bread consumption pat­
+terns based on responses from the food frequency question­
+naire. This data reduction technique allows for grouping 
+correlated food items (here, various types of bread) into dis­
+tinct patterns that represent common consumption behaviors 
+within the population. Prior to performing factor analysis, 
+the suitability of the data was assessed using the KaiserMeyer-Olkin (KMO) measure of sampling adequacy, which 
+yielded a value of 0.50, indicating moderate adequacy for 
+factor analysis.
+Two factors were extracted based on eigenvalues greater 
+than 1.0 and examination of the scree plot. These two fac­
+tors explained a combined 100% of the total variance in 
+bread consumption, with the first factor (interpreted as the 
+white bread pattern) accounting for 63.49% of the vari­
+ance (eigenvalue = 1.27), and the second factor (wholegrain bread pattern) accounting for 36.51% of the variance 
+(eigenvalue = 0.73). Bread items with factor loadings of ≥ 
+|0.30| were considered significant contributors to each pat­
+tern. The white bread pattern primarily included refined 
+bread types such as taftoon, toast and baguette, while the 
+whole-grain bread pattern was characterized by items such 
+as sangak and barbari.
+1 3
+ 254 
+ 
+Page 4 of 11
+
+Aging Clinical and Experimental Research (2025) 37:254 
+After creating the energy-adjusted bread consumption 
+patterns, the scores of the three sarcopenia tests across the 
+quartiles of white and whole-grain bread consumption pat­
+terns were compared with the results presented in Fig. 1. A 
+sinusoidal graph was drawn for whole-grain and white bread 
+consumption patterns with ASMM and handgrip strength. 
+However, fluctuations across quartiles were less pronounced 
+for both whole-grain and white-bread consumption patterns 
+in relation to gait speed. The One-way ANOVA test revealed 
+significant differences in ASMM, gait speed, and handgrip 
+strength across the quartiles of whole-grain and white-bread 
+consumption patterns (All P-values˂ 0.05).
+The result of binary regression analysis is represented in 
+Table 2. The association between energy-adjusted wholegrain bread consumption patterns and ASMM did not 
+reach the threshold for statistical significance. In contrast, 
+the second (OR: 2.04; 95%CI: 1.36 to 3.07, P = 0.001) and 
+fourth quartile of white-bread consumption pattern (OR: 
+1.56; 95%CI: 1.03 to 2.37, P = 0.04) emerged as notable 
+risk factors for muscle mass deterioration. This association 
+remained significant after adding confounders to the model 
+(OR: 2.04; 95%CI: 1.15 to 3.60, P = 0.01 And OR: 2.23; 
+95%CI: 1.24 to 4.02, P = 0.01 for the 2nd and 4th quartiles 
+respectively), but became non-significant after adjusting for 
+marital status and education.
+Similar to ASMM, gait speed was significantly associ­
+ated only with the white bread consumption pattern. Spe­
+cifically, individuals in the second quartile of white bread 
+intake had a 1.63-fold higher risk of impaired physical 
+performance (OR: 1.63, 95% CI: 1.19 to 2.22, P = 0.002). 
+Adjusting for age and sex did not change this significant 
+association (OR: 1.45, 95% CI: 1.01 to 2.09, P = 0.04), but 
+further adjustments for additional confounders resulted in 
+the loss of significance.
+Regarding handgrip strength, the whole-grain bread 
+consumption pattern was significantly associated with a 
+preservation of muscle strength, while the white bread con­
+sumption pattern was significantly linked to an increased 
+risk of muscle strength loss. the association of the third and 
+fourth quartiles of whole-grain bread pattern were signifi­
+cantly associated with grip strength even after adjusting for 
+all confounders (OR: 0.70; 95%CI: 0.50 to 0.98, P = 0.04 
+And OR: 0.68; 95%CI: 0.48 to 0.95, P = 0.02 for the 3rd 
+and 4th quartiles respectively). The fourth quartile of the 
+white bread consumption pattern doubled the risk of muscle 
+strength loss (OR: 2.00, 95% CI: 1.47 to 2.74, P < 0.001), 
+with this association remaining significant after adjusting 
+for all confounders in the model (OR: 1.69, 95% CI: 1.20 
+to 2.38, P = 0.003 in the highest quartile of the final adjusted 
+model).
+The binary variable for sarcopenia, which was cre­
+ated based on the results of all three tests, was assessed in 
+College Station, TX: StataCorp LLC.), with a significance 
+level set at a P-value of less than 0.05.
+Results
+The general characteristics of the participants are summa­
+rized in Table 1. The distribution of males (48%) and females 
+(52%) was nearly equal among the elderly participants in 
+this study, with a mean age of 69.73 years (SD = 7.60). The 
+majority of participants were married (81.3%) and identified 
+as non-smokers (93%). However, only a small fraction had 
+pursued a university education (7.6%), and even fewer were 
+still employed and actively working (3.2%). None of the 
+elderly participants demonstrated a high level of physical 
+activity. However, the majority engaged in moderate physi­
+cal activity (n = 654, 49.4%) and were overweight (mean 
+(SD) = 26.43 (5.32)). In terms of health status, 721 (55.2%) 
+participants were affected by multiple chronic conditions, 
+and nearly one-third (35.1%) were taking more than three 
+medications daily.
+A total of 372 participants were affected by sarcopenia. 
+Participants with sarcopenia were significantly older (P˂ 
+0.001), lighter in weight (P˂ 0.001), and less educated (P˂ 
+0.001). There were also significant differences between 
+the sarcopenic and healthy groups regarding multimorbid­
+ity (P = 0.02), physical activity (0.05), and marital status 
+(P = 0.001).
+Regarding the sarcopenia test scores, as expected, lower 
+handgrip strength and ASMM were observed among the 
+sarcopenic group (P˂ 0.001). The healthy group had a mean 
+gait speed of 0.96 (0.43) m/s, while the sarcopenic group 
+had a mean of 0.93 (0.35) m/s. Although no statistically 
+significant difference was found in gait speed between the 
+two groups (P = 0.22), even a modest difference highlights 
+a notable contrast in the elderly’s ability to perform daily 
+activities [24].
+The mean daily calorie intake for this sample of Ira­
+nian older adults was 925.48 (SD = 274.28) Kcal, with the 
+sarcopenic group showing a slightly lower intake (916.31 
+(279.96) vs. 929.00 (272.96) Kcal, P = 0.45). Carbohydrate 
+intake was similar between the two groups (P = 0.26). How­
+ever, dietary protein intake was significantly lower in the 
+sarcopenic group (P = 0.04), while fat intake was notably 
+higher (P = 0.05).
+Overall, participants in this study consumed an average 
+of 52.96 gr of bread daily. The intake of white bread (13.94 
+(12.86) gr) was lower than that of whole-grain bread (39.02 
+(25.92) gr). When comparing healthy versus older adults 
+with sarcopenia, a significantly higher consumption of white 
+bread (P = 0.04) and a lower consumption of whole-grain 
+bread (P = 0.03) were observed in those with sarcopenia.
+1 3
+Page 5 of 11 
+ 254 
+
+Aging Clinical and Experimental Research (2025) 37:254 
+0.90, P = 0.01 for the third and fourth quartiles of the final 
+adjusted model respectively). In contrast, the fourth quartile 
+of white bread consumption was a significant risk factor for 
+sarcopenia in both the crude and adjusted models (OR: 1.64, 
+95% CI: 1.14 to 2.37, P = 0.01 for the final adjusted model).
+relation to bread consumption patterns. The findings indi­
+cated that, whether in the crude or adjusted models, the third 
+and fourth quartiles of whole-grain bread consumption were 
+associated with a reduced risk of sarcopenia (OR: 0.65, 95% 
+CI: 0.45 to 0.93, P = 0.02; and OR: 0.63, 95% CI: 0.44 to 
+Table 1  Participant demographic characteristics and dietary intake
+Overall
+N = 1325
+Healthy
+N = 953
+Sarcopenia
+N = 372
+P-value
+Gender
+0.86
+  Men
+636 (48.0%)
+456 (71.7%)
+180 (28.3%)
+  Women
+689 (52.0%)
+497 (72.1%)
+192 (27.9%)
+Age (years)
+69.73 (7.60)
+68.79 (7.03)
+72.11 (8.43)
+< 0.001
+Marital status
+0.001
+  Married
+1077 (81.3%)
+797 (74.0%)
+280 (26.0%)
+  Non-married
+248 (18.7%)
+156 (62.9%)
+92 (37.1%)
+Educational Level
+< 0.001
+  Illiterate
+606 (45.7%)
+391 (64.5%)
+215 (35.5%)
+  School or diploma
+618 (46.6%)
+483 (78.2%)
+135 (21.8%)
+  University
+101 (7.6%)
+79 (78.2%)
+72 (28.1%)
+Smoking
+0.65
+  Yes
+93 (7.0%)
+65 (69.9%)
+28 (30.1%)
+  No
+1232 (93.0%)
+888 (72.1%)
+344 (27.9%)
+Job Status
+0.21
+  Retired or non-employed
+548 (41.4%)
+407 (74.3%)
+141 (25.7%)
+  Housewife or freelancer
+734 (55.4%)
+518 (70.6%)
+216 (29.4%)
+  Farmer or employed
+43 (3.2%)
+28 (65.1%)
+15 (34.9%)
+Polypharmacy
+0.08
+  Less than 3 med per day
+860 (64.9%)
+605 (70.3%)
+255 (29.7%)
+  3 med per day or more
+465 (35.1%)
+348 (74.8%)
+117 (25.2%)
+Multimorbidity
+  Yes
+731 (55.2%)
+545 (74.6%)
+186 (25.4%)
+0.02
+  No
+594 (44.8%)
+408 (68.7%)
+186 (31.3%)
+Diabetes
+  Yes
+327 (24.7%)
+244 (74.6%)
+83 (25.4%)
+0.21
+  No
+998 (75.3%)
+709 (71.0%)
+289 (29.0%)
+Hypertension
+  Yes
+565 (42.6%)
+423 (74.9%)
+142 (25.1%)
+0.86
+  No
+760 (57.4%)
+530 (69.7%)
+230 (30.3%)
+Physical activity
+0.05
+  Inactive
+491 (37.1%)
+337 (68.6%)
+154 (31.4%)
+  Low
+180 (13.6%)
+140 (77.8%)
+40 (22.2%)
+  Moderate
+654 (49.4%)
+476 (72.8%)
+178 (27.2%)
+BMI
+26.43 (5.32)
+27.05 (5.34)
+24.88 (4.94)
+< 0.001
+Gait speed (m/s)
+0.96 (0.41)
+0.96 (0.43)
+0.93 (0.35)
+0.22
+Max handgrip strength (kg)
+22.54 (10.10)
+24.98 (10.14)
+16.31 (6.79)
+< 0.001
+ASMM (kg)
+21.06 (5.84)
+21.89 (5.43)
+18.94 (6.31)
+< 0.001
+Total bread intake (g/d)
+52.96 (32.47)
+53.55 (31.60)
+51.60 (34.54)
+0.33
+White bread intake (g/d)
+13.94 (12.86)
+13.52 (12.55)
+15.07 (13.58)
+0.05
+Whole-grain bread (g/d)
+39.02 (25.92)
+40.03 (25.11)
+36.53 (27.71)
+0.03
+Calorie (Kcal/d)
+925.48 (274.28)
+929.07 (272.26)
+916.31 (279.96)
+0.45
+Carbohydrate (g/d)
+105.81 (31.29)
+106.44 (30.85)
+104.27 (32.38)
+0.26
+Protein (g/d)
+39.81 (12.55)
+40.26 (12.51)
+38.65 (12.61)
+0.04
+Fat (g/d)
+49.22 (28.60)
+48.26 (28.28)
+51.70 (29.34)
+0.05
+Data represented as mean (SD) or n (%) based on independent t-test and Chi-square test respectively
+BMI: body mass index; ASMM: appendicular skeletal muscle mass
+1 3
+ 254 
+ 
+Page 6 of 11
+
+Aging Clinical and Experimental Research (2025) 37:254 
+[30]. The findings of current study align more closely with 
+the latter study. The first study did not distinguish between 
+white and whole-grain bread, combining them in the 
+analysis.
+No significant relationship was found between gait speed 
+and bread consumption patterns, except for the second 
+quartile of the white bread pattern, which became non-sig­
+nificant after adjustment for confounders. This aligns with 
+findings from a cross-sectional study that reported no sig­
+nificant association between an antioxidant dietary pattern 
+which included bread, and gait speed in adults aged ≥ 55 
+years [31]. However, other studies have identified a signifi­
+cant positive relationship between dietary fiber intake and 
+gait speed [32, 33]. This finding may be explained by the 
+fact that whole-grain bread has been assessed as a source 
+of fiber, rather than total dietary fiber intake, making the 
+results not entirely comparable to those of the mentioned 
+studies. The yeilded non-significant results of this research 
+may also be explained by the limited number of participants 
+with severe sarcopenia. According to the EWGSOP2 crite­
+ria [16], gait speed is the final test for sarcopenia assess­
+ment, and in individuals with low grip strength and ASMM, 
+a gait speed below the cut-off confirms severe sarcopenia. 
+In the current sample, only 123 participants (9.3% of the 
+population) exhibited such characteristics. This small sub­
+group size limits the ability to detect meaningful associa­
+tions. Future research should investigate this relationship 
+in larger samples of individuals with severe sarcopenia to 
+provide more robust insights.
+This study found that higher white bread intake was 
+associated with greater odds of sarcopenia, while follow­
+ing a whole-grain bread intake pattern reduced the risk by 
+approximately 63% (result for the 4th quartile). Several 
+mechanisms explain these effects, with one key factor being 
+the differing nutrient densities of the two types of bread. 
+Whole-grain bread is rich in B vitamins, magnesium, zinc, 
+etc., while white bread, made from refined grains, has lost 
+Discussion
+This study investigated the relationship between energyadjusted bread consumption patterns and sarcopenia in 
+elderly Iranian adults. Significant differences in muscle 
+strength were observed across quartiles of both whole-grain 
+and white bread consumption patterns. Notably, higher 
+whole-grain bread intake was associated with better mus­
+cle strength preservation, while white bread consumption 
+was linked not only to lower muscle strength but also to 
+increased risks of muscle mass deterioration and overall sar­
+copenia. Most of these associations remained strong even 
+after adjustments for confounders.
+Although some studies have explored the relationship 
+between diet and sarcopenia parameters like muscle mass, 
+handgrip strength, and gait speed, most focus on general 
+dietary patterns or specific nutrients, such as fiber and pro­
+tein. Comparing the results of this study to the existing lit­
+erature is challenging due to its novel approach.
+Regarding muscle mass (ASMM), evidence suggests 
+that healthy diets, such as the Mediterranean dietary pat­
+tern, which are rich in fiber, have a positive impact on mus­
+cle mass and function [25, 26]. While some studies have 
+reported no significant association between dietary patterns 
+characterized by bread and low muscle mass, these studies 
+did not differentiate between white and whole-grain bread, 
+grouping them together within the same dietary pattern [27, 
+28].
+Contradictory findings have been reported regarding 
+handgrip strength. For instance, a cross-sectional study in 
+the UK involving approximately 68,000 participants found 
+a negative association between bread consumption and grip 
+strength in men, but no association in women [29]. In con­
+trast, another study within the same population reported a 
+protective relationship between a prudent dietary pattern, 
+characterized by higher whole-grain and lower white bread 
+consumption, and grip strength in both men and women 
+Fig. 1  Mean values of sarcopenia test results across quartiles of energyadjusted whole-grain and white bread intake patterns. For the white 
+bread pattern (striped bars), higher quartiles were generally associ­
+ated with lower ASMM and handgrip strength, suggesting a potential 
+link with poorer muscle outcomes. In contrast, the whole-grain bread 
+pattern (dotted bars) showed relatively stable and higher values for 
+ASMM and handgrip strength across quartiles, indicating a potential 
+protective effect. Gait speed remained relatively unchanged across all 
+quartiles for both patterns, suggesting no clear association
+ 
+1 3
+Page 7 of 11 
+ 254 
+
+Aging Clinical and Experimental Research (2025) 37:254 
+movement [36]. Zinc is essential for the enzymes involved 
+in energy metabolism required for muscle contraction and 
+function [37]. Thus, the protective effect of whole-grain 
+bread and the increased risk associated with white bread 
+may be attributed to the presence of these essential nutrients.
+Another mechanism to discuss is the glycemic control. 
+Whole grain bread contains complex carbohydrates and 
+much of its nutrient content during processing [34]. These 
+nutrients are crucial for maintaining muscle health. For 
+example, magnesium, the second most abundant intracel­
+lular cation, is involved in over 600 enzymatic reactions, 
+including energy metabolism and protein synthesis [35]. 
+B vitamins, particularly B1, B6, and B12, support nervous 
+system health, including the nerves that control muscle 
+Table 2  Association between energy-adjusted bread consumption pattern (quartile) and sarcopenia (binary) among the elderly participants
+ASMM
+Handgrip strength
+Gait speed
+Sarcopenia
+OR (95% CI)
+Whole-grain bread pattern
+Crude
+Q1
+reference
+reference
+reference
+reference
+Q2
+0.69 (0.47; 1.02)
+0.71 (0.52; 0.96)
+0.67 (0.49; 0.91)
+0.78 (0.56; 1.09)
+Q3
+0.74 (0.50; 1.08)
+0.69 (0.51; 0.94)
+0.99 (0.73; 1.35)
+0.61 (0.44; 0.86)
+Q4
+0.71 (0.48; 1.04)
+0.66 (0.48; 0.90)
+0.68 (0.49; 0.92)
+0.62 (0.44; 0.87)
+P-trend
+0.15
+0.02
+0.11
+0.005
+Model 1
+Q1
+reference
+reference
+reference
+reference
+Q2
+0.96 (0.62; 1.49)
+0.82 (0.59; 1.13)
+0.88 (0.61; 1.26)
+0.85 (0.61; 1.19)
+Q3
+0.75 (0.48; 1.15)
+0.70 (0.51; 0.97)
+1.07 (0.74; 1.53)
+0.62 (0.44; 0.87)
+Q4
+0.84 (0.54; 1.31)
+0.70 (0.51; 0.97)
+0.79 (0.55; 1.14)
+0.64 (0.45; 0.90)
+P-trend
+0.47
+0.06
+0.49
+0.02
+Model 2
+Q1
+reference
+reference
+reference
+reference
+Q2
+1.37 (0.79; 2.39)
+0.77 (0.55; 1.07)
+0.79 (0.54; 1.15)
+0.90 (0.64; 1.28)
+Q3
+0.69 (0.40; 1.19)
+0.64 (0.46; 0.89)
+0.95 (0.66; 1.37)
+0.61 (0.43; 0.87)
+Q4
+0.60 (0.34; 1.07)
+0.64 (0.46; 0.89)
+0.71 (0.49; 1.04)
+0.61 (0.42; 0.86)
+P-trend
+0.08
+0.01
+0.20
+0.003
+Model 3
+Q1
+reference
+reference
+reference
+reference
+Q2
+1.58 (0.89; 2.80)
+0.84 (0.60; 1.18)
+0.85 (0.58; 1.24)
+0.96 (0.68; 1.37)
+Q3
+0.84 (0.48; 1.47)
+0.70 (0.50; 0.98)
+1.05 (0.72; 1.52)
+0.65 (0.45; 0.93)
+Q4
+0.65 (0.36; 1.16)
+0.68 (0.48; 0.95)
+0.75 (0.52; 1.10)
+0.63 (0.44; 0.90)
+P-trend
+˂0.001
+0.34
+˂0.001
+˂0.001
+White bread pattern
+Crude
+Q1
+reference
+reference
+reference
+reference
+Q2
+2.04 (1.36; 3.07)
+1.43 (1.04; 1.95)
+1.63 (1.19; 2.22)
+1.33 (0.94; 1.90)
+Q3
+1.33 (0.86; 2.04)
+1.23 (0.90; 1.68)
+1.15 (0.84; 1.57)
+1.14 (0.80; 1.63)
+Q4
+1.56 (1.03; 2.37)
+2.00 (1.47; 2.74)
+1.15 (0.84; 1.57)
+1.81 (1.29; 2.55)
+P-trend
+0.51
+0.002
+0.89
+0.05
+Model 1
+Q1
+reference
+reference
+reference
+reference
+Q2
+1.89 (1.19; 2.98)
+1.32 (0.95; 1.84)
+1.45 (1.01; 2.09)
+1.28 (0.90; 1.83)
+Q3
+1.37 (0.84; 2.22)
+1.24 (0.89; 1.73)
+1.19 (0.84; 1.73)
+1.13 (0.79; 1.63)
+Q4
+1.83 (1.14; 2.94)
+2.14 (1.54; 2.97)
+1.20 (0.83; 1.73)
+1.84 (1.30; 2.61)
+P-trend
+0.08
+0.001
+0.35
+0.003
+Model 2
+Q1
+reference
+reference
+reference
+reference
+Q2
+2.04 (1.15;3.60)
+1.29 (0.92; 1.80)
+1.39 (0.96; 2.01)
+1.26 (0.87; 1.81)
+Q3
+1.61 (0.87; 2.99)
+1.13 (0.80; 1.58)
+1.02 (0.70; 1.49)
+1.14 (0.79;1.66)
+Q4
+2.23 (1.24; 4.02)
+2.01 (1.44; 2.80)
+1.05 (0.73; 1.53)
+1.86 (1.30; 2.66)
+P-trend
+0.03
+0.003
+0.87
+0.02
+Model 3
+Q1
+reference
+reference
+reference
+reference
+Q2
+1.64 (0.94; 3.05)
+1.15 (0.81; 1.62)
+1.23 (0.84; 1.81)
+1.18 (0.81; 1.72)
+Q3
+1.37(0.70; 2.48)
+1.03 (0.73; 1.46)
+0.92 (0.62; 1.38)
+1.08 (0.74; 1.59)
+Q4
+1.74 (0.94; 3.17)
+1.67 (1.18; 2.36)
+0.85 (0.57; 1.26)
+1.64 (1.13; 2.37)
+P-trend
+0.06
+0.02
+0.98
+0.13
+Regression analysis; Data represented as OR (95% CI); n = 331 participants in each quartile
+Statistically significant results (p < 0.05) are shown in bold
+Model 1: adjusted for age and sex; Model 2: adjusted for age, sex, physical activity, diabetes, and BMI; Model 3: adjusted for age, sex, physical 
+activity, diabetes, BMI, education, dietary protein intake, and marital status
+1 3
+ 254 
+ 
+Page 8 of 11
+
+Aging Clinical and Experimental Research (2025) 37:254 
+patterns and sarcopenia in the elderly population. Energyadjusted bread consumption data was utilized, which not 
+only mitigated the confounding effects of total energy intake 
+but also provided a more accurate representation of dietary 
+quality. Another strength of this study is the adjustment for 
+numerous confounding variables, which enhanced the sta­
+tistical power of the findings.
+This study also has several limitations that should be 
+acknowledged. The generalizability of the current findings 
+is limited by both the cross-sectional design of the study 
+and the specific types of bread assessed, which reflect com­
+mon consumption patterns in Iran but may differ from those 
+in other populations. Additionally, the study focused on 
+well-functioning, community-dwelling older adults who 
+were capable of independently participating in the evalu­
+ations, which may have introduced selection bias. Recall 
+bias is another potential limitation, given that we relied 
+on a semi-quantitative FFQ to collect dietary information. 
+Furthermore, some participants reported consuming home­
+made bread, but since we did not have information on the 
+ingredients or baking methods for this type of bread, it was 
+excluded from the analysis. In addition, the wide confidence 
+intervals in the yielded results suggest some uncertainty, so 
+the clinical relevance should be interpreted with caution, 
+especially given the multifactorial nature of sarcopenia. 
+Lastly, economic and physical factors may have influenced 
+bread consumption patterns in the studied population. White 
+bread is often more expensive than whole grain bread, and 
+its texture can be more challenging for older adults to chew, 
+which could explain the lower reported intake of white 
+bread.
+Conclusion
+This study explored the link between energy-adjusted 
+whole-grain and white bread consumption patterns among 
+the geriatric population. It was observed that higher wholegrain bread consumption was associated with better muscle 
+strength retention, while greater white bread intake was 
+linked to decreased muscle strength, increased risk of mus­
+cle mass loss, and overall sarcopenia. We hope the insights 
+from this study will guide simple dietary recommendations 
+for bread, a staple food, to significantly enhance health out­
+comes and support healthier aging in the elderly population. 
+Future studies should explore the underlying mechanisms 
+between bread consumption and sarcopenia, assess the 
+impact of other dietary patterns, and investigate the poten­
+tial benefits of whole-grain bread and harms of white bread 
+intake in larger, more diverse populations. Long-term lon­
+gitudinal studies could also provide more insights into the 
+direction of these relationships and validate the findings 
+fiber, which result in slower digestion and smoother fluc­
+tuations in blood sugar. However, refined carbohydrate in 
+white bread causes rapid spikes and crashes in blood glu­
+cose levels. Insulin, secreted following the rise in blood glu­
+cose levels, promotes the uptake of amino acids into muscle 
+cells, facilitating protein synthesis and muscle growth. Fluc­
+tuations in blood sugar levels can lead to insulin resistance, 
+impairing muscle protein synthesis and increasing the risk 
+of muscle loss [38, 39]. Therefore, consuming whole-grain 
+bread with a low glycemic index, can help maintain stable 
+blood sugar levels, supporting muscle health.
+The fiber content of whole-grain bread reduces the risk 
+of sarcopenia through two distinct mechanisms. First, it 
+helps reduce inflammation, which is a key contributor to 
+muscle degradation in sarcopenia [40]. Dietary fiber is fer­
+mented by the gut microbiota to produce short-chain fatty 
+acids (SCFAs), which have anti-inflammatory effects by 
+inhibiting the production of pro-inflammatory cytokines 
+[41]. The second mechanism involves the modulation of 
+the gut microbiota, which plays an essential role in regu­
+lating skeletal muscle metabolism, particularly through the 
+maintenance of amino acid homeostasis. Certain beneficial 
+microbiome species, such as Lactobacilli, enhance amino 
+acid absorption [42, 43], thereby supporting muscle health. 
+In summary, the fiber in whole-grain bread not only has 
+direct anti-inflammatory effects but also fosters a healthier 
+gut microbiome, both of which contribute to the prevention 
+of sarcopenia.
+Another point to consider is that since this was a crosssectional study, causal relationships cannot be inferred. 
+Therefore, the observed association between higher white 
+bread consumption and lower muscle strength should be 
+interpreted with caution. It is possible that the direction 
+of the relationship is reversed: older adults with reduced 
+muscle strength, including weaker oral and masticatory 
+muscles, may prefer softer types of white bread (e.g., toast 
+bread) that are easier to chew and swallow, rather than the 
+harder textures of whole-grain breads. Moreover, individu­
+als with low energy or functional limitations may be more 
+likely to choose convenience bread due to its easy acces­
+sibility, whereas purchasing fresh whole-grain bread often 
+requires standing in long queues, which can be physically 
+demanding and discouraging. Reduced appetite and sen­
+sory changes such as diminished taste or smell may also 
+lead to preferences for palatable, high-glycemic foods like 
+white bread. These factors together may contribute to higher 
+consumption of white bread among older adults with com­
+promised muscle strength, suggesting that the observed 
+association may, in part, reflect a consequence rather than a 
+cause of sarcopenia.
+To our knowledge, no other studies have specifically 
+examined the relationship between bread consumption 
+1 3
+Page 9 of 11 
+ 254 
+
+Aging Clinical and Experimental Research (2025) 37:254 
+References
+1. 
+Economic UNDoI (2013) World population ageing: UN; 2014
+2. 
+Petermann-Rocha F, Balntzi V, Gray SR, Lara J, Ho FK, Pell JP et 
+al (2022) Global prevalence of sarcopenia and severe sarcopenia: 
+a systematic review and meta‐analysis. J Cachexia Sarcopenia 
+Muscle 13(1):86–99
+3. 
+Sánchez-Sánchez JL, He L, Morales JS, de Souto Barreto P, 
+Jiménez-Pavón D, Carbonell-Baeza A et al (2024) Association of 
+physical behaviours with sarcopenia in older adults: a system­
+atic review and meta-analysis of observational studies. Lancet 
+Healthy Longev 5(2):e108–e19
+4. 
+Liu B, Liu R, Jin Y, Ding Y, Luo C (2024) Association between 
+possible sarcopenia, all-cause mortality, and adverse health out­
+comes in community-dwelling older adults in China. Sci Rep 
+14(1):25913
+5. 
+Granic A, Sayer AA, Robinson SM (2019) Dietary patterns, 
+skeletal muscle health, and sarcopenia in older adults. Nutrients 
+11(4):745
+6. 
+Basaran B (2022) Comparison of heavy metal levels and health 
+risk assessment of different bread types marketed in Turkey. J 
+Food Compos Anal 108:104443
+7. 
+Muroga Y, Kaga H, Bui TH, Sugimoto M, Someya Y, Kakehi S 
+et al (2024) Dietary characteristics of urban community-dwelling 
+older adults with low muscle mass: the Bunkyo health study: a 
+cross-sectional study. BMC Geriatr 24(1):614
+8. 
+Gajda R, Jeżewska-Zychowicz M, Raczkowska E, Rak K, 
+Szymala-Pędzik M, Noculak Ł et al (2024) Association of dietary 
+patterns, suspected sarcopenia, and frailty syndrome among older 
+adults in Poland—A Cross-Sectional study. Nutrients 16(18):3090
+9. 
+Robinson SM, Westbury LD, Cooper R, Kuh D, Ward K, Syddall 
+HE et al (2018) Adult lifetime diet quality and physical perfor­
+mance in older age: findings from a British birth cohort. Journals 
+Gerontology: Ser A 73(11):1532–1537
+10. Green MA, Watson AW, Brunstrom JM, Corfe BM, Johnstone 
+AM, Williams EA et al (2020) Comparing supermarket loyalty 
+card data with traditional diet survey data for Understanding how 
+protein is purchased and consumed in older adults for the UK, 
+2014–16. Nutr J 19:1–10
+11. O’Neill ED, Wilding JP, Kahn CR, Van Remmen H, McArdle A, 
+Jackson MJ et al (2010) Absence of insulin signalling in skeletal 
+muscle is associated with reduced muscle mass and function: evi­
+dence for decreased protein synthesis and not increased degrada­
+tion. Age 32:209–222
+12. Musa-Veloso K, Poon T, Harkness LS, O’Shea M, Chu Y (2018) 
+The effects of whole-grain compared with refined wheat, rice, 
+and Rye on the postprandial blood glucose response: a systematic 
+review and meta-analysis of randomized controlled trials. Am J 
+Clin Nutr 108(4):759–774
+13. Dalle S, Rossmeislova L, Koppo K (2017) The role of inflamma­
+tion in age-related sarcopenia. Front Physiol 8:1045
+14. Khan J, Gul P, Rashid MT, Li Q, Liu K (2024) Composition of 
+whole grain dietary fiber and phenolics and their impact on mark­
+ers of inflammation. Nutrients 16(7):1047
+15. Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri 
+MR et al (2020) Birjand longitudinal aging study (BLAS): the 
+objectives, study protocol and design (wave I: baseline data gath­
+ering). J Diabetes Metabolic Disorders 19:551–559
+16. Cruz-Jentoft AJ, Bahat G, Bauer J, Boirie Y, Bruyère O, Ceder­
+holm T et al (2019) Sarcopenia: revised European consensus on 
+definition and diagnosis. Age Ageing 48(1):16–31
+17. Schaap LA, Van Schoor NM, Lips P, Visser M (2018) Associa­
+tions of sarcopenia definitions, and their components, with the 
+incidence of recurrent falling and fractures: the longitudinal aging 
+study Amsterdam. Journals Gerontology: Ser A 73(9):1199–1204
+of the current research. Future studies should also include 
+more diverse groups of older adults, such as those in nurs­
+ing homes or with cognitive impairments, and include more 
+detailed questions in the dietary questionnaire (e.g. regard­
+ing the homemade bread) to improve the accuracy of dietary 
+assessment. Additionally, since the consumption of a spe­
+cific type of bread may be associated with other dietary 
+choices and an overall healthier diet that contributes to 
+muscle health, future research could benefit from using fac­
+tor analysis to derive dietary patterns and better account for 
+these associations.
+Supplementary 
+Information  The 
+online 
+version 
+contains 
+supplementary material available at ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​0​0​7​/​s​4​0​5​2​0​-​0​
+2​5​-​0​3​1​6​2​-​w.
+Acknowledgements  We would like to express our appreciation to the 
+participants of BLAS cohort study and all healthcare workers who 
+helped with the data acquisition.
+Author contributions  Z.S.H., M.M., and H-S.E. devised the project 
+and the main conceptual ideas. H.F. and H.Kh. contributed to sampling 
+and data acquisition. M.P. and M.Kh. performed the statistical analysis 
+and M.E. was responsible for the interpretation of the data. Z.S.H. and 
+H-S.E. wrote and edited the manuscript. All authors read and approved 
+the final version of the manuscript.
+Funding  Vice chancellor for research of Endocrinology and Metabo­
+lism Research Institute of Tehran University of Medical Sciences pro­
+vided the funding for this research (grant code: 1401-3-221-62924).
+Data availability  Data will be made available to bona fide researchers 
+upon request.
+Declarations
+Declaration of generative AI and AI-assisted technologies in the writ­
+ing process  During the preparation of this work, the authors used 
+ChatGPT to assist with grammatical and stylistic edits. Following this, 
+the authors thoroughly reviewed and revised the content as needed and 
+take full responsibility for the final version of the publication.
+Competing interests  The authors declare no competing interests.
+Open Access  This article is licensed under a Creative Commons 
+Attribution-NonCommercial-NoDerivatives 4.0 International License, 
+which permits any non-commercial use, sharing, distribution and 
+reproduction in any medium or format, as long as you give appropri­
+ate credit to the original author(s) and the source, provide a link to the 
+Creative Commons licence, and indicate if you modified the licensed 
+material. You do not have permission under this licence to share 
+adapted material derived from this article or parts of it. The images or 
+other third party material in this article are included in the article’s Cre­
+ative Commons licence, unless indicated otherwise in a credit line to 
+the material. If material is not included in the article’s Creative Com­
+mons licence and your intended use is not permitted by statutory regu­
+lation or exceeds the permitted use, you will need to obtain permission 
+directly from the copyright holder. To view a copy of this licence, visit ​
+h​t​t​p​:​/​/​c​r​e​a​t​i​v​e​c​o​m​m​o​n​s​.​o​r​g​/​l​i​c​e​n​s​e​s​/​b​y​-​n​c​-​n​d​/​4​.​0​/.
+1 3
+ 254 
+ 
+Page 10 of 11
+
+Aging Clinical and Experimental Research (2025) 37:254 
+32. Wu I-C, Chang H-Y, Hsu C-C, Chiu Y-F, Yu S-H, Tsai Y-F et 
+al (2013) Association between dietary fiber intake and physical 
+performance in older adults: a nationwide study in Taiwan. PLoS 
+ONE 8(11):e80209
+33. Bagheri A, Hashemi R, Heshmat R, Motlagh AD, Esmaillzadeh A 
+(2021) Patterns of nutrient intake in relation to sarcopenia and its 
+components. Front Nutr 8:645072
+34. Slavin JL (2000) Whole grains, refined grains and fortified refined 
+grains: what’s the difference? Asia Pac J Clin Nutr 9(S1):S23–S7
+35. De Baaij JH, Hoenderop JG, Bindels RJ (2015) Magnesium in 
+man: implications for health and disease. Physiological reviews
+36. Ganapathy A, Nieves JW (2020) Nutrition and sarcopenia—what 
+do we know? Nutrients 12(6):1755
+37. Hernández-Camacho JD, Vicente-García C, Parsons DS, NavasEnamorado I (2020) Zinc at the crossroads of exercise and pro­
+teostasis. Redox Biol 35:101529
+38. Li Q, Yang H, Song S, Liu J, Wang Z, Wang J (2022) Bioactive 
+components in whole grains for the regulation of skeletal muscle 
+function. Foods 11(18):2752
+39. Fujita S, Rasmussen BB, Cadenas JG, Grady JJ, Volpi E (2006) 
+Effect of insulin on human skeletal muscle protein synthesis is 
+modulated by insulin-induced changes in muscle blood flow 
+and amino acid availability. Am J Physiol Endocrinol Metab 
+291(4):E745–E54
+40. Beyer I, Mets T, Bautmans I (2012) Chronic low-grade inflamma­
+tion and age-related sarcopenia. Curr Opin Clin Nutr Metab Care 
+15(1):12–22
+41. Xiao X, Hu X, Yao J, Cao W, Zou Z, Wang L et al (2023) The role 
+of short-chain fatty acids in inflammatory skin diseases. Front 
+Microbiol 13:1083432
+42. Jäger R, Zaragoza J, Purpura M, Iametti S, Marengo M, Tinsley 
+GM et al (2020) Probiotic administration increases amino acid 
+absorption from plant protein: a placebo-controlled, randomized, 
+double-blind, multicenter, crossover study. Probiotics Antimicrob 
+Proteins 12:1330–1339
+43. Prokopidis K, Chambers E, Ni Lochlainn M, Witard OC (2021) 
+Mechanisms linking the gut-muscle axis with muscle protein 
+metabolism and anabolic resistance: implications for older adults 
+at risk of sarcopenia. Front Physiol 12:770455
+Publisher’s note  Springer Nature remains neutral with regard to juris­
+dictional claims in published maps and institutional affiliations.
+18. Lawman HG, Troiano RP, Perna FM, Wang C-Y, Fryar CD, 
+Ogden CL (2016) Associations of relative handgrip strength and 
+cardiovascular disease biomarkers in US adults, 2011–2012. Am 
+J Prev Med 50(6):677–683
+19. Heymsfield SB, Smith R, Aulet M, Bensen B, Lichtman S, Wang 
+J et al (1990) Appendicular skeletal muscle mass: measurement 
+by dual-photon absorptiometry. Am J Clin Nutr 52(2):214–218
+20. Willett W, Stampfer MJ (1986) Total energy intake: implications 
+for epidemiologic analyses. Am J Epidemiol 124(1):17–27
+21. Willett WC, Howe GR, Kushi LH (1997) Adjustment for 
+total energy intake in epidemiologic studies. Am J Clin Nutr 
+65(4):1220S–8S
+22. Stel VS, Smit JH, Pluijm SM, Visser M, Deeg DJ, Lips P (2004) 
+Comparison of the LASA physical activity questionnaire with a 
+7-day diary and pedometer. J Clin Epidemiol 57(3):252–258
+23. Yuan S, Larsson SC (2023) Epidemiology of sarcopenia: preva­
+lence, risk factors, and consequences. Metabolism 144:155533
+24. Studenski L, Ferrucci L, Guralnik J (2011) Gait speed and sur­
+vival in older adults. JAMA 305:50–58
+25. Papadopoulou SK, Detopoulou P, Voulgaridou G, Tsoumana D, 
+Spanoudaki M, Sadikou F et al (2023) Mediterranean diet and 
+sarcopenia features in apparently healthy adults over 65 years: a 
+systematic review. Nutrients 15(5):1104
+26. Mazza E, Ferro Y, Maurotti S, Micale F, Boragina G, Russo R et 
+al (2024) Association of dietary patterns with sarcopenia in adults 
+aged 50 years and older. Eur J Nutr.:1–12
+27. Kim S-A, Ha J, Lim B, Kim J-M, Shin S (2020) The association 
+between major dietary pattern and low muscle mass in Korean 
+middle-aged and elderly populations: based on the Korea National 
+health and nutrition examination survey. Nutrients 12(11):3543
+28. Sabir Z, Dierkes J, Hjartåker A, Rosendahl-Riise H (2023) The 
+association of dietary patterns with muscle mass and strength in 
+old age: the Hordaland health study. Eur J Nutr 62(7):2739–2750
+29. Gedmantaite A, Celis-Morales CA, Ho F, Pell JP, Ratkevicius A, 
+Gray SR (2020) Associations between diet and handgrip strength: 
+a cross-sectional study from UK biobank. Mech Ageing Dev 
+189:111269
+30. Robinson SM, Jameson KA, Batelaan SF, Martin HJ, Syddall 
+HE, Dennison EM et al (2008) Diet and its relationship with grip 
+strength in community-dwelling older men and women: the Hert­
+fordshire cohort study. J Am Geriatr Soc 56(1):84–90
+31. Aminianfar A, Hashemi R, Emami F, Heshmat R, Motlagh AD, 
+Esmaillzadeh A (2024) Associations between dietary total anti­
+oxidant capacity and sarcopenia: a cross-sectional study. Nutr J 
+23(1):87
+1 3
+Page 11 of 11 
+ 254

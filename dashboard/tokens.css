@@ -1,0 +1,226 @@
+/* ==========================================================================
+   Policy Brief Dashboard — Design Tokens (single source of truth)
+   All component CSS and JS chart colors must reference these tokens.
+   ========================================================================== */
+
+/* Persian UI font: IRANSans (self-hosted from GitHub mirror; see vendor/fonts/SOURCES.md) */
+@font-face {
+  font-family: "IRANSans";
+  src: url("vendor/fonts/IRANSansWeb.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IRANSans";
+  src: url("vendor/fonts/IRANSansWeb_Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IRANSans";
+  src: url("vendor/fonts/IRANSansWeb_Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IRANSans";
+  src: url("vendor/fonts/IRANSansWeb_Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IRANSans";
+  src: url("vendor/fonts/IRANSansWeb_Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Latin UI fonts (self-hosted, Fontsource variable builds) */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("vendor/fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("vendor/fonts/fraunces-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("vendor/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #F7F3EA;
+  --bg-subtle: #EEE8DC;
+  --surface: #FFFFFF;
+  --surface-tint: #FCF9F3;
+  --surface-2: #F7F3EA;
+  --surface-dark: #14322F;
+  --white: #FFFFFF;
+  --border: #DED5C5;
+  --border-strong: #C6BAA5;
+  --border-soft: #ECE5D8;
+
+  /* Text */
+  --ink: #18262F;
+  --ink-secondary: #3E4D57;
+  --ink-muted: #52616B;
+  --ink-inverse: #FBF8F2;
+  --ink-on-dark-muted: #C9D6D1;
+
+  /* Brand & semantic accents (all pass 4.5:1 as text on --bg and --surface) */
+  --accent: #A63F2A;
+  --accent-strong: #842E1F;
+  --accent-soft: #F7E7E1;
+  --teal: #175E52;
+  --teal-strong: #10483E;
+  --teal-soft: #E4F1EC;
+  --gold: #7A5608;
+  --gold-soft: #F8EFD7;
+  --plum: #5B3F62;
+  --plum-soft: #F0E9F2;
+  --navy: #1F4668;
+  --navy-soft: #E5EEF6;
+  --grey: #5F6B76;
+  --grey-soft: #ECEAE4;
+  --teal-light: #8EE0CE;
+  --accent-light: #F8B4A3;
+  --gold-light: #F3DEC0;
+  --navy-100: #B9C9D8;
+  --firoozeh: #1F8A7A;
+  --firoozeh-light: #6FD3C7;
+  --lapis: #1F4668;
+  --saffron: #B7791F;
+  --wood: #5A3A22;
+  --ok: var(--teal);
+  --warn: var(--gold);
+  --bad: var(--accent);
+
+  /* Chart roles */
+  --c-primary: var(--navy);
+  --c-accent: var(--accent);
+  --c-ok: var(--teal);
+  --c-warn: var(--gold);
+  --c-text: var(--ink);
+  --c-grid: #E8E1D3;
+  --c-axis: #52616B;
+  --c-null: #6B7680;
+  --c-zero: #F0EBE0;
+  --series-1: #1F4668;
+  --series-2: #A63F2A;
+  --series-3: #175E52;
+  --series-4: #7A5608;
+  --series-5: #5B3F62;
+  --series-6: #3D7A80;
+  --series-7: #7B8590;
+  --series-8: #8C3B4A;
+  --heat-1: #F7F3EA;
+  --heat-2: #D9EAE4;
+  --heat-3: #9BC7BC;
+  --heat-4: #4F9386;
+  --heat-5: #175E52;
+  --heat-6: #0E3C34;
+  --risk: var(--accent);
+  --protective: var(--teal);
+  --null: var(--grey);
+
+  /* Evidence-strength scale: one meaning everywhere */
+  --tier-strong: var(--teal);
+  --tier-strong-soft: var(--teal-soft);
+  --tier-moderate: var(--navy);
+  --tier-moderate-soft: var(--navy-soft);
+  --tier-emerging: var(--gold);
+  --tier-emerging-soft: var(--gold-soft);
+  --tier-limited: var(--grey);
+  --tier-limited-soft: var(--grey-soft);
+  --tier-gap: var(--accent);
+  --tier-gap-soft: var(--accent-soft);
+
+  /* Typography */
+  --font-fa: "IRANSans", Tahoma, "Segoe UI", sans-serif;
+  --font-latin: "Plus Jakarta Sans", "IRANSans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: var(--font-latin);
+  --font-display: "Fraunces", "IRANSans", Georgia, serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+  --text-xs: 0.875rem;   /* 14px — minimum body-size text */
+  --text-sm: 0.9375rem;  /* 15px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.375rem;   /* 22px */
+  --text-2xl: 1.75rem;   /* 28px */
+  --text-3xl: 2.5rem;    /* 40px */
+  --leading-tight: 1.25;
+  --leading-normal: 1.6;
+  --leading-fa: 1.85;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 700;
+  --weight-bold: 900;
+
+  /* Spacing (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Shape & elevation */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(24, 38, 47, 0.06);
+  --shadow-md: 0 6px 20px rgba(24, 38, 47, 0.08);
+  --shadow-lg: 0 18px 48px rgba(10, 25, 25, 0.22);
+  --focus-ring: 3px solid var(--navy);
+  --focus-offset: 2px;
+  --transition-fast: 140ms ease;
+  --transition-base: 220ms ease;
+
+  /* Layout */
+  --shell-max: 1320px;
+  --shell-pad: clamp(16px, 3vw, 32px);
+  --header-sticky: 74px;
+}
+
+html[lang="fa"] {
+  --font-sans: var(--font-fa);
+  --font-display: var(--font-fa);
+  --leading-normal: var(--leading-fa);
+}
+
+html[lang="en"] {
+  --font-sans: var(--font-latin);
+  --font-display: "Fraunces", "IRANSans", Georgia, serif;
+  --leading-normal: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

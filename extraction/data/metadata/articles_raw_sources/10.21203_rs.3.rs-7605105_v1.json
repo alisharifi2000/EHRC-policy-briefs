@@ -1,0 +1,268 @@
+{
+  "doi": "10.21203/rs.3.rs-7605105/v1",
+  "fetched_at": "2026-12-19T10:52:23.429360+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4414769475",
+    "openalex_url": "https://openalex.org/W4414769475",
+    "title": "Gender differences in incidence of mild neurocognitive disorder and predictor factors: Initial insights from the Birjand longitudinal aging study (BLAS)",
+    "authors": [
+      "Huriye Khodabakhshi",
+      "Vahid Rashedi",
+      "Farshad Sharifi",
+      "Mahshid Foroughan",
+      "Mitra Moodi"
+    ],
+    "year": 2025,
+    "publication_date": "2025-10-03",
+    "type": "preprint",
+    "journal": "Research Square",
+    "issn": null,
+    "publisher": null,
+    "volume": null,
+    "issue": null,
+    "pages": "",
+    "cited_by_count": 0,
+    "fwci": null,
+    "referenced_works_count": 46,
+    "language": "en",
+    "abstract": "Background Mild neurocognitive disorder (MNCD) is a common condition in older adults that often precedes dementia. Identifying its risk factors is essential for developing effective, targeted prevention strategies. This study aimed to determine the incidence of MNCD and its gender-specific risk factors in a population of older adults in Iran. Methods This research was part of the Birjand Longitudinal Aging Study (BLAS). We followed a cohort of 1,029 adults (mean age 68.4 years; 47.8% female) from 2018 to 2023. MNCD was diagnosed according to established DSM-V criteria and confirmed by a neurologist. Statistical analyses were performed to calculate incidence rates and identify significant risk factors. Results The overall incidence rate of MNCD was 54.40 per 1,000 person-years. The incidence was significantly higher in women (75.08) than in men (41.92). Significant risk factors for the entire group were older age, low education (≤ 5 years), and having three or more children. Daytime napping had a protective effect. Crucially, analysis revealed distinct gender-specific risks: for women, poor health-related quality of life was a major risk factor, while for men, the primary risks were benzodiazepine use and a history of stroke. Conclusion There is a high incidence of MNCD among older adults in Iran, with a significant disparity between women and men. The risk profiles are distinctly different for each gender, underscoring the necessity for sex-tailored prevention and intervention programs that address these unique risk factors.",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://www.researchsquare.com/article/rs-7605105/latest.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://www.researchsquare.com/article/rs-7605105/latest.pdf",
+    "best_oa_landing_url": "https://doi.org/10.21203/rs.3.rs-7605105/v1",
+    "license": "cc-by",
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "University of Social Welfare and Rehabilitation Sciences",
+      "Tehran University of Medical Sciences",
+      "Birjand University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 1.0,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Menopause: Health Impacts and Treatments",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Cancer-related cognitive impairment studies",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Oncology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "mild neurocognitive disorder",
+      "incidence",
+      "sex differences",
+      "older adults",
+      "risk factors",
+      "health-related quality of life",
+      "benzodiazepine use",
+      "stroke history",
+      "daytime napping",
+      "educational attainment"
+    ],
+    "concepts": [
+      {
+        "name": "Incidence (geometry)",
+        "score": 0.766,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.696,
+        "level": 0
+      },
+      {
+        "name": "Neurocognitive",
+        "score": 0.621,
+        "level": 3
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.506,
+        "level": 2
+      },
+      {
+        "name": "Cohort",
+        "score": 0.477,
+        "level": 2
+      },
+      {
+        "name": "Cohort study",
+        "score": 0.473,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.455,
+        "level": 2
+      },
+      {
+        "name": "Quality of life (healthcare)",
+        "score": 0.45,
+        "level": 2
+      },
+      {
+        "name": "Demography",
+        "score": 0.405,
+        "level": 1
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.394,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.researchsquare.com/article/rs-7605105/latest.pdf",
+        "landing_page_url": "https://doi.org/10.21203/rs.3.rs-7605105/v1",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "source_name": "Research Square",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "PPR1095228",
+    "source": "PPR",
+    "pmid": null,
+    "pmcid": null,
+    "title": "Gender differences in incidence of mild neurocognitive disorder and predictor factors: Initial insights from the Birjand longitudinal aging study (BLAS) ",
+    "abstract": "Abstract Background Mild neurocognitive disorder (MNCD) is a common condition in older adults that often precedes dementia. Identifying its risk factors is essential for developing effective, targeted prevention strategies. This study aimed to determine the incidence of MNCD and its gender-specific risk factors in a population of older adults in Iran. Methods This research was part of the Birjand Longitudinal Aging Study (BLAS). We followed a cohort of 1,029 adults (mean age 68.4 years; 47.8% female) from 2018 to 2023. MNCD was diagnosed according to established DSM-V criteria and confirmed by a neurologist. Statistical analyses were performed to calculate incidence rates and identify significant risk factors. Results The overall incidence rate of MNCD was 54.40 per 1,000 person-years. The incidence was significantly higher in women (75.08) than in men (41.92). Significant risk factors for the entire group were older age, low education (≤ 5 years), and having three or more children. Daytime napping had a protective effect. Crucially, analysis revealed distinct gender-specific risks: for women, poor health-related quality of life was a major risk factor, while for men, the primary risks were benzodiazepine use and a history of stroke. Conclusion There is a high incidence of MNCD among older adults in Iran, with a significant disparity between women and men. The risk profiles are distinctly different for each gender, underscoring the necessity for sex-tailored prevention and intervention programs that address these unique risk factors.",
+    "journal": null,
+    "year": 2025,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "Preprint"
+    ],
+    "keywords": [],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.21203/rs.3.rs-7605105/v1",
+        "availability": "Free",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/PPR/PPR1095228"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Gender differences in incidence of mild neurocognitive disorder and predictor factors: Initial insights from the Birjand longitudinal aging study (BLAS)",
+    "authors": [
+      "Huriye Khodabakhshi",
+      "Vahid Rashedi",
+      "Farshad Sharifi",
+      "Mahshid Foroughan",
+      "Mitra Moodi"
+    ],
+    "journal": null,
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2025,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "type": "posted-content",
+    "abstract": "Abstract Background Mild neurocognitive disorder (MNCD) is a common condition in older adults that often precedes dementia. Identifying its risk factors is essential for developing effective, targeted prevention strategies. This study aimed to determine the incidence of MNCD and its gender-specific risk factors in a population of older adults in Iran. Methods This research was part of the Birjand Longitudinal Aging Study (BLAS). We followed a cohort of 1,029 adults (mean age 68.4 years; 47.8% female) from 2018 to 2023. MNCD was diagnosed according to established DSM-V criteria and confirmed by a neurologist. Statistical analyses were performed to calculate incidence rates and identify significant risk factors. Results The overall incidence rate of MNCD was 54.40 per 1,000 person-years. The incidence was significantly higher in women (75.08) than in men (41.92). Significant risk factors for the entire group were older age, low education (≤ 5 years), and having three or more children. Daytime napping had a protective effect. Crucially, analysis revealed distinct gender-specific risks: for women, poor health-related quality of life was a major risk factor, while for men, the primary risks were benzodiazepine use and a history of stroke. Conclusion There is a high incidence of MNCD among older adults in Iran, with a significant disparity between women and men. The risk profiles are distinctly different for each gender, underscoring the necessity for sex-tailored prevention and intervention programs that address these unique risk factors.",
+    "cited_by_count": 0,
+    "reference_count": 50,
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "links": [
+      {
+        "url": "https://www.researchsquare.com/article/rs-7605105/v1",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://www.researchsquare.com/article/rs-7605105/v1.html",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.21203/rs.3.rs-7605105/v1"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://www.researchsquare.com/article/rs-7605105/latest.pdf",
+    "best_oa_landing_url": "https://doi.org/10.21203/rs.3.rs-7605105/v1",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://www.researchsquare.com/article/rs-7605105/latest.pdf",
+        "url_for_landing_page": "https://doi.org/10.21203/rs.3.rs-7605105/v1",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "a259aa5e33081de37f41e0f70f2bad5e776bcd22",
+    "url": "https://www.semanticscholar.org/paper/a259aa5e33081de37f41e0f70f2bad5e776bcd22",
+    "title": "Gender differences in incidence of mild neurocognitive disorder and predictor factors: Initial insights from the Birjand longitudinal aging study (BLAS)",
+    "year": 2025,
+    "abstract": "Abstract",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://www.researchsquare.com/article/rs-7605105/latest.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": null,
+    "fields_of_study": [],
+    "publication_types": [
+      "Study"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "doi": "10.1007/s40520-025-03162-w",
+  "fetched_at": "2026-12-19T10:52:03.063011+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4413398889",
+    "openalex_url": "https://openalex.org/W4413398889",
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Zohreh Sajadi Hezaveh",
+      "Farshad Sharifi",
+      "Hossein Fakhrzadeh",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur",
+      "Hanieh‐Sadat Ejtahed",
+      "Mitra Moodi"
+    ],
+    "year": 2025,
+    "publication_date": "2025-08-21",
+    "type": "article",
+    "journal": "Aging Clinical and Experimental Research",
+    "issn": "1594-0667",
+    "publisher": "Springer Science+Business Media",
+    "volume": "37",
+    "issue": "1",
+    "pages": "254-254",
+    "cited_by_count": 2,
+    "fwci": 0.7163,
+    "referenced_works_count": 43,
+    "language": "en",
+    "abstract": "This study aimed to examine the association between energy-adjusted consumption patterns of different types of bread, including whole-grain and white bread, and the risk of sarcopenia in older adults. In this cross-sectional study, sarcopenia was assessed using three tests: appendicular skeletal muscle mass (ASMM), handgrip strength, and gait speed, in 1,325 older adults from the Birjand Longitudinal Aging Study (BLAS), conducted between September 2018 and April 2019. Bread consumption was evaluated through a semi-quantitative food frequency questionnaire. Consumption patterns of whole-grain and white bread were identified via factor analysis, adjusted for energy intake, and categorized into quartiles. In total, 28% of participants had sarcopenia. The highest quartile of the white bread pattern was associated with a 56% increased risk of low ASMM (OR: 1.56; 95% CI: 1.03 to 2.37, P = 0.04) and a twofold increase in the risk of low handgrip strength (OR: 2.00; 95% CI: 1.47 to 2.74, P < 0.001). In contrast, higher adherence to the whole-grain bread pattern significantly reduced the risk of low handgrip strength (OR: 0.68; 95% CI: 0.48 to 0.95, P = 0.02). No significant association was found between either bread pattern and gait speed. Higher whole-grain bread intake was inversely associated with sarcopenia (OR: 0.63; 95% CI: 0.44 to 0.90, P = 0.01), while white bread intake increased the odds (OR: 1.64; 95% CI: 1.14 to 2.37, P = 0.01). Overall, greater whole-grain bread consumption was linked to better muscle strength, whereas white bread intake was associated with weaker muscles, muscle loss, and sarcopenia in older adults. Given the cross-sectional nature of this study, further research is needed to explore the underlying mechanisms and clarify the direction of these associations.",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-025-03162-w",
+    "license": "cc-by-nc-nd",
+    "pmid": "40839130",
+    "pmcid": "12370822",
+    "institutions": [
+      "The University of Sydney",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Birjand University of Medical Sciences",
+      "Non-Communicable Diseases Research Center",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center",
+      "Endocrinology and Metabolism Molecular-Cellular Sciences Institute"
+    ],
+    "countries": [
+      "AU",
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.9818999767303467,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.016899999231100082,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Food composition and properties",
+        "score": 0.00019999999494757503,
+        "field": "Nursing",
+        "subfield": "Nutrition and Dietetics",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "sarcopenia",
+      "whole grain bread",
+      "white bread",
+      "older adults",
+      "dietary habits",
+      "appendicular skeletal muscle mass",
+      "grip strength",
+      "walking speed",
+      "muscle strength",
+      "food as medicine"
+    ],
+    "concepts": [
+      {
+        "name": "Sarcopenia",
+        "score": 0.919,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.618,
+        "level": 1
+      },
+      {
+        "name": "Whole grains",
+        "score": 0.491,
+        "level": 2
+      },
+      {
+        "name": "Consumption (sociology)",
+        "score": 0.48,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.459,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.447,
+        "level": 0
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.428,
+        "level": 1
+      },
+      {
+        "name": "Psychology",
+        "score": 0.366,
+        "level": 0
+      },
+      {
+        "name": "Food science",
+        "score": 0.255,
+        "level": 1
+      },
+      {
+        "name": "Biology",
+        "score": 0.089,
+        "level": 0
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+        "landing_page_url": "https://doi.org/10.1007/s40520-025-03162-w",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "Aging Clinical and Experimental Research",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370822/pdf/40520_2025_Article_3162.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370822/",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40839130",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "40839130",
+    "pmcid": "PMC12370822",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40839130/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370822/",
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS).",
+    "authors": [
+      "Zohreh Sajadi Hezaveh",
+      "Farshad Sharifi",
+      "Hossein Fakhrzadeh",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur",
+      "Hanieh-Sadat Ejtahed",
+      "Mitra Moodi"
+    ],
+    "abstract": "This study aimed to examine the association between energy-adjusted consumption patterns of different types of bread, including whole-grain and white bread, and the risk of sarcopenia in older adults. In this cross-sectional study, sarcopenia was assessed using three tests: appendicular skeletal muscle mass (ASMM), handgrip strength, and gait speed, in 1,325 older adults from the Birjand Longitudinal Aging Study (BLAS), conducted between September 2018 and April 2019. Bread consumption was evaluated through a semi-quantitative food frequency questionnaire. Consumption patterns of whole-grain and white bread were identified via factor analysis, adjusted for energy intake, and categorized into quartiles. In total, 28% of participants had sarcopenia. The highest quartile of the white bread pattern was associated with a 56% increased risk of low ASMM (OR: 1.56; 95% CI: 1.03 to 2.37, P = 0.04) and a twofold increase in the risk of low handgrip strength (OR: 2.00; 95% CI: 1.47 to 2.74, P &lt; 0.001). In contrast, higher adherence to the whole-grain bread pattern significantly reduced the risk of low handgrip strength (OR: 0.68; 95% CI: 0.48 to 0.95, P = 0.02). No significant association was found between either bread pattern and gait speed. Higher whole-grain bread intake was inversely associated with sarcopenia (OR: 0.63; 95% CI: 0.44 to 0.90, P = 0.01), while white bread intake increased the odds (OR: 1.64; 95% CI: 1.14 to 2.37, P = 0.01). Overall, greater whole-grain bread consumption was linked to better muscle strength, whereas white bread intake was associated with weaker muscles, muscle loss, and sarcopenia in older adults. Given the cross-sectional nature of this study, further research is needed to explore the underlying mechanisms and clarify the direction of these associations.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2025,
+    "volume": "37",
+    "issue": "1",
+    "pages": "254",
+    "mesh_terms": [
+      "Humans",
+      "Sarcopenia",
+      "Bread",
+      "Aged",
+      "Male",
+      "Female",
+      "Cross-Sectional Studies",
+      "Longitudinal Studies",
+      "Hand Strength",
+      "Whole Grains",
+      "Aged, 80 and over",
+      "Aging",
+      "Muscle, Skeletal",
+      "Walking Speed"
+    ],
+    "keywords": [],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "40839130",
+    "source": "MED",
+    "pmid": "40839130",
+    "pmcid": "PMC12370822",
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS).",
+    "abstract": "This study aimed to examine the association between energy-adjusted consumption patterns of different types of bread, including whole-grain and white bread, and the risk of sarcopenia in older adults. In this cross-sectional study, sarcopenia was assessed using three tests: appendicular skeletal muscle mass (ASMM), handgrip strength, and gait speed, in 1,325 older adults from the Birjand Longitudinal Aging Study (BLAS), conducted between September 2018 and April 2019. Bread consumption was evaluated through a semi-quantitative food frequency questionnaire. Consumption patterns of whole-grain and white bread were identified via factor analysis, adjusted for energy intake, and categorized into quartiles. In total, 28% of participants had sarcopenia. The highest quartile of the white bread pattern was associated with a 56% increased risk of low ASMM (OR: 1.56; 95% CI: 1.03 to 2.37, P = 0.04) and a twofold increase in the risk of low handgrip strength (OR: 2.00; 95% CI: 1.47 to 2.74, P < 0.001). In contrast, higher adherence to the whole-grain bread pattern significantly reduced the risk of low handgrip strength (OR: 0.68; 95% CI: 0.48 to 0.95, P = 0.02). No significant association was found between either bread pattern and gait speed. Higher whole-grain bread intake was inversely associated with sarcopenia (OR: 0.63; 95% CI: 0.44 to 0.90, P = 0.01), while white bread intake increased the odds (OR: 1.64; 95% CI: 1.14 to 2.37, P = 0.01). Overall, greater whole-grain bread consumption was linked to better muscle strength, whereas white bread intake was associated with weaker muscles, muscle loss, and sarcopenia in older adults. Given the cross-sectional nature of this study, further research is needed to explore the underlying mechanisms and clarify the direction of these associations.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2025,
+    "cited_by_count": 2,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by-nc-nd",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12370822/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12370822&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40520-025-03162-w",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12370822",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12370822?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/40839130"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Zohreh Sajadi Hezaveh",
+      "Farshad Sharifi",
+      "Hossein Fakhrzadeh",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Moloud Payab",
+      "Mahbube Ebrahimpur",
+      "Hanieh-Sadat Ejtahed",
+      "Mitra Moodi"
+    ],
+    "journal": "Aging Clinical and Experimental Research",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2025,
+    "volume": "37",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 2,
+    "reference_count": 43,
+    "licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40520-025-03162-w/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences",
+        "award": "1401-3-221-62924"
+      }
+    ],
+    "url": "https://doi.org/10.1007/s40520-025-03162-w"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "best_oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-025-03162-w",
+    "license": "cc-by-nc-nd",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+        "url_for_landing_page": "https://doi.org/10.1007/s40520-025-03162-w",
+        "host_type": "publisher",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370822/pdf/40520_2025_Article_3162.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370822/",
+        "host_type": "repository",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "bff7db88a91c8096e03608a543232f3a8fd69c9d",
+    "url": "https://www.semanticscholar.org/paper/bff7db88a91c8096e03608a543232f3a8fd69c9d",
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "abstract": "This study aimed to examine the association between energy-adjusted consumption patterns of different types of bread, including whole-grain and white bread, and the risk of sarcopenia in older adults. In this cross-sectional study, sarcopenia was assessed using three tests: appendicular skeletal muscle mass (ASMM), handgrip strength, and gait speed, in 1,325 older adults from the Birjand Longitudinal Aging Study (BLAS), conducted between September 2018 and April 2019. Bread consumption was evaluated through a semi-quantitative food frequency questionnaire. Consumption patterns of whole-grain and white bread were identified via factor analysis, adjusted for energy intake, and categorized into quartiles. In total, 28% of participants had sarcopenia. The highest quartile of the white bread pattern was associated with a 56% increased risk of low ASMM (OR: 1.56; 95% CI: 1.03 to 2.37, P = 0.04) and a twofold increase in the risk of low handgrip strength (OR: 2.00; 95% CI: 1.47 to 2.74, P < 0.001). In contrast, higher adherence to the whole-grain bread pattern significantly reduced the risk of low handgrip strength (OR: 0.68; 95% CI: 0.48 to 0.95, P = 0.02). No significant association was found between either bread pattern and gait speed. Higher whole-grain bread intake was inversely associated with sarcopenia (OR: 0.63; 95% CI: 0.44 to 0.90, P = 0.01), while white bread intake increased the odds (OR: 1.64; 95% CI: 1.14 to 2.37, P = 0.01). Overall, greater whole-grain bread consumption was linked to better muscle strength, whereas white bread intake was associated with weaker muscles, muscle loss, and sarcopenia in older adults. Given the cross-sectional nature of this study, further research is needed to explore the underlying mechanisms and clarify the direction of these associations. Bread, as a staple food, was found to influence muscle strength and the risk of sarcopenia. While bread type alone is unlikely to prevent sarcopenia, the findings suggest that it may be one of several dietary factors worth considering in the broader context of sarcopenia prevention. These results may support dietitians and general practitioners in encouraging healthier carbohydrate choices as part of a comprehensive strategy that includes adequate protein intake, physical activity, and overall dietary quality.",
+    "citation_count": 2,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+    "oa_pdf_status": "HYBRID",
+    "tldr": "Bread, as a staple food, was found to influence muscle strength and the risk of sarcopenia in older adults, whereas white bread intake was associated with weaker muscles, muscle loss, and sarcopenia in older adults.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "40839130",
+    "pmcid": "12370822"
+  }
+}

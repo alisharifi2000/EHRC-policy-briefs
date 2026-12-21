@@ -1,0 +1,824 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="cre270170" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Clin Exp Dent Res</journal-id><journal-id journal-id-type="iso-abbrev">Clin Exp Dent Res</journal-id><journal-id journal-id-type="pmc-domain-id">3368</journal-id><journal-id journal-id-type="pmc-domain">cedr</journal-id><journal-id journal-id-type="nlm-id">101692332</journal-id><journal-id journal-id-type="publisher-id">CRE2</journal-id><journal-title-group><journal-title>Clinical and Experimental Dental Research</journal-title></journal-title-group><issn pub-type="epub">2057-4347</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12229249</article-id><article-id pub-id-type="pmcid-ver">PMC12229249.1</article-id><article-id pub-id-type="pmcaid">12229249</article-id><article-id pub-id-type="pmcaiid">12229249</article-id><article-id pub-id-type="pmid">40618396</article-id><article-id pub-id-type="doi">10.1002/cre2.70170</article-id><article-id pub-id-type="publisher-id">CRE270170</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Oral Health Status of the Elderly Population in Iran</article-title></title-group><contrib-group><contrib id="cre270170-cr-0001" contrib-type="author"><name name-style="western"><surname>Shoaee</surname><given-names initials="S">Shervan</given-names></name><xref rid="cre270170-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cre270170-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="cre270170-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cre270170-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Heydari</surname><given-names initials="MH">Mohammad‐Hossein</given-names></name><xref rid="cre270170-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="cre270170-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="cre270170-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>mohmmadhossein.heydari@gmail.com</email></address></contrib><contrib id="cre270170-cr-0003" contrib-type="author"><name name-style="western"><surname>Parchami</surname><given-names initials="K">Kiarash</given-names></name><xref rid="cre270170-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cre270170-cr-0004" contrib-type="author"><name name-style="western"><surname>Alizadeh</surname><given-names initials="L">Leili</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-4892-404X</contrib-id><xref rid="cre270170-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="cre270170-cr-0005" contrib-type="author"><name name-style="western"><surname>Darmiani</surname><given-names initials="S">Soheila</given-names></name><xref rid="cre270170-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="cre270170-cr-0006" contrib-type="author"><name name-style="western"><surname>Bijari</surname><given-names initials="S">Shima</given-names></name><xref rid="cre270170-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="cre270170-cr-0007" contrib-type="author"><name name-style="western"><surname>Parvaie</surname><given-names initials="P">Parvin</given-names></name><xref rid="cre270170-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="cre270170-cr-0008" contrib-type="author"><name name-style="western"><surname>Sharifi</surname><given-names initials="F">Farshad</given-names></name><xref rid="cre270170-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cre270170-cr-0009" contrib-type="author"><name name-style="western"><surname>Sharifi</surname><given-names initials="A">Ali</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4845-5819</contrib-id><xref rid="cre270170-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cre270170-cr-0010" contrib-type="author"><name name-style="western"><surname>Khami</surname><given-names initials="MR">Mohammad Reza</given-names></name><xref rid="cre270170-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cre270170-cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Sobhaninejad</surname><given-names initials="S">Shayan</given-names></name><xref rid="cre270170-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>dr.sobhaninejad.sh@gmail.com</email></address></contrib></contrib-group><aff id="cre270170-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Research Center for Caries Prevention, Dentistry Research Institute, School of Dentistry</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="cre270170-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="cre270170-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Non‐communicable Diseases Research Center, Endocrinology and Metabolism Research Institute</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="cre270170-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Dental Research Center, Research Institute of Dental Sciences</named-content>
+<institution>Shahid Beheshti University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="cre270170-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Oral and Maxillofacial Pathology, Faculty of Dentistry</named-content>
+<institution>Birjand University of Medical Sciences</institution>
+<city>Birjand</city>
+<country country="IR">Iran</country>
+</aff><aff id="cre270170-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endodontics, Faculty of Dentistry</named-content>
+<institution>Birjand University of Medical Sciences</institution>
+<city>Birjand</city>
+<country country="IR">Iran</country>
+</aff><aff id="cre270170-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Department of Oral and Maxillofacial Disease, School of Dentistry</named-content>
+<institution>Birjand University of Medical Sciences</institution>
+<city>Birjand</city>
+<country country="IR">Iran</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Mohammad‐Hossein Heydari (<email>mohmmadhossein.heydari@gmail.com</email>)<break/>
+Shayan Sobhaninejad (<email>dr.sobhaninejad.sh@gmail.com</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>06</day><month>7</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>8</month><year>2025</year></pub-date><volume>11</volume><issue seq="20">4</issue><issue-id pub-id-type="pmc-issue-id">491655</issue-id><issue-id pub-id-type="doi">10.1002/cre2.v11.4</issue-id><elocation-id>e70170</elocation-id><history><date date-type="rev-recd"><day>04</day><month>6</month><year>2025</year></date><date date-type="received"><day>26</day><month>12</month><year>2024</year></date><date date-type="accepted"><day>23</day><month>6</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>06</day><month>07</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>06</day><month>07</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-07-07 16:25:33.610"><day>07</day><month>07</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Clinical and Experimental Dental Research</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="CRE2-11-e70170.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CRE2-11-e70170.pdf"/><abstract><title>ABSTRACT</title><sec id="cre270170-sec-0010"><title>Objectives</title><p>To evaluate the oral, periodontal, and dental health of the elderly population of Iran.</p></sec><sec id="cre270170-sec-0020"><title>Material and Methods</title><p>This was a cross‐sectional study as a part of the second wave of Birjand Longitudinal Aging Study (BLAS), which is a community‐based prospective cohort study. The comprehensive geriatric oral health assessment tool was used for data collection. Data was collected through clinical examinations.</p></sec><sec id="cre270170-sec-0030"><title>Results</title><p>Among the 1017 participants, the mean DMFT was 27.04. 67% (<italic toggle="yes">n</italic> = 681) were periodontally healthy, while mild to moderate periodontitis was diagnosed in 33% (<italic toggle="yes">n</italic> = 336) and severe periodontitis in 2.4% (<italic toggle="yes">n</italic> = 24). Xerostomia was diagnosed in 30% (305 individuals). 56.10% (<italic toggle="yes">n</italic> = 570) had removable dentures, among which 30.21% (<italic toggle="yes">n</italic> = 172) had poor retention, and 36.26% (<italic toggle="yes">n</italic> = 207) had poor stability. Red/white and exophytic lesions were diagnosed in 18.36% (<italic toggle="yes">n</italic> = 187) and 11.35% (<italic toggle="yes">n</italic> = 115), respectively. Tooth loss was prevalent, with 12.19% (<italic toggle="yes">n</italic> = 124) having mild tooth loss, 20.35% (<italic toggle="yes">n</italic> = 207) mild to moderate tooth loss, and 67.45% (<italic toggle="yes">n</italic> = 686) experiencing severe tooth loss.</p></sec><sec id="cre270170-sec-0040"><title>Conclusions</title><p>Our study revealed significant oral health challenges among the elderly population. High DMFT and the prevalence of xerostomia, periodontitis, tooth loss and poorly fitted dentures underscore the need for targeted dental care interventions. Comprehensive strategies, including raising awareness and improving access to oral healthcare, are essential to enhance the quality of life and overall health of the elderly population.</p></sec></abstract><kwd-group><kwd id="cre270170-kwd-0001">DMFT</kwd><kwd id="cre270170-kwd-0002">edentulism</kwd><kwd id="cre270170-kwd-0003">elderly</kwd><kwd id="cre270170-kwd-0004">geriatrics</kwd><kwd id="cre270170-kwd-0005">Iran</kwd><kwd id="cre270170-kwd-0006">oral health</kwd><kwd id="cre270170-kwd-0007">tooth loss</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>The authors received no specific funding for this study.</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="4"/><table-count count="3"/><page-count count="12"/><word-count count="6879"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>August 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.8 mode:remove_FC converted:06.07.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group><fn id="cre270170-note-0001"><p>Shervan Shoaee and Mohammad‐Hossein Heydari are the first authors and contributed equally to this study.</p></fn></fn-group></notes></front><body><sec id="cre270170-sec-0050"><label>1</label><title>Introduction</title><p>The demographic shift of the elderly population is a global issue with its cultural, economic, and health‐related impacts (Abud et al. <xref rid="cre270170-bib-0001" ref-type="bibr">2009</xref>). According to current trends, by 2050, the elderly population in developing countries will constitute 80% of the worldwide elderly demographic (Cheng et al. <xref rid="cre270170-bib-0013" ref-type="bibr">2020</xref>; WHO <xref rid="cre270170-bib-0053" ref-type="bibr">2012</xref>). In 2020, there were approximately 1 billion people aged 60 and over, a number that is projected to reach 2 billion by 2050 (Cheng et al. <xref rid="cre270170-bib-0013" ref-type="bibr">2020</xref>; World Health Organization <xref rid="cre270170-bib-0035" ref-type="bibr">2020</xref>). Among various age groups, the elderly are at a higher risk for chronic non‐communicable diseases such as oral‐related conditions, including periodontal diseases, tooth loss, edentulism, and dental caries (Barrio‐Cortes et al. <xref rid="cre270170-bib-0007" ref-type="bibr">2021</xref>; Gil‐Montoya et al. <xref rid="cre270170-bib-0020" ref-type="bibr">2015</xref>). From 1990 to 2015, the global prevalence and burden of untreated caries, severe periodontitis, and tooth loss significantly increased, with the elderly population being particularly affected by these changes (Kassebaum et al. <xref rid="cre270170-bib-0026" ref-type="bibr">2017</xref>). According to the World Health Organization's 2022 country profile for Iran, the estimated prevalence of severe periodontal disease among individuals aged 15 years and older is 14.3%. In another provincial study involving individuals aged 35–70 years, it was observed that periodontal health indices worsened significantly with age. Bleeding on probing, periodontal pocket depth, and clinical attachment loss were all higher in older age groups. Additionally, poor oral hygiene and lower educational levels were associated with worse periodontal health (Baniasadi et al. <xref rid="cre270170-bib-0006" ref-type="bibr">2021</xref>; Esfahanizadeh et al. <xref rid="cre270170-bib-0019" ref-type="bibr">2013</xref>).</p><p>In Iran, national oral health surveys in 1990 and 2012 reported the mean Decayed, Missing, and Filled Teeth (DMFT) index for the elderly population to be 26.1 and 25.72, respectively, highlighting the poor dental health status among the Iranian elderly (Khoshnevisan et al. <xref rid="cre270170-bib-0027" ref-type="bibr">2018</xref>; Shoaee et al. <xref rid="cre270170-bib-0045" ref-type="bibr">2024a</xref>; Shoaee et al. <xref rid="cre270170-bib-0046" ref-type="bibr">2024b</xref>). More recent estimations reported the DMFT index for the elderly Iranian population to be 26.84, with missing teeth (M) being 24.83 and comprising 92.5% of the total DMFT (Khoshnevisan et al. <xref rid="cre270170-bib-0027" ref-type="bibr">2018</xref>; Shoaee et al. <xref rid="cre270170-bib-0045" ref-type="bibr">2024a</xref>; Shoaee et al. <xref rid="cre270170-bib-0046" ref-type="bibr">2024b</xref>). Studies have shown that elderly individuals with more than 20 teeth report higher levels of oral satisfaction along with better function and mastication (Khoshnevisan et al. <xref rid="cre270170-bib-0027" ref-type="bibr">2018</xref>; Shoaee et al. <xref rid="cre270170-bib-0045" ref-type="bibr">2024a</xref>; Shoaee et al. <xref rid="cre270170-bib-0046" ref-type="bibr">2024b</xref>). Studies also indicate that demographic characteristics such as gender, age, education, and socioeconomic status can significantly impact oral health (Ekanayake and Perera <xref rid="cre270170-bib-0018" ref-type="bibr">2004</xref>; Heydecke et al. <xref rid="cre270170-bib-0024" ref-type="bibr">2004</xref>; Pallegedara and Ekanayake <xref rid="cre270170-bib-0038" ref-type="bibr">2005</xref>; Steele et al. <xref rid="cre270170-bib-0048" ref-type="bibr">2004</xref>).</p><p>The World Health Organization's Global Oral Health Program has prioritized improving oral health among the elderly since 2005. Along with this initiative, a recent 2021 commentary by WHO on global oral health promotion strategies emphasizes the importance of data‐driven and informed decision‐making and the importance of this step in achieving the goal of better global oral well‐being (Dye et al. <xref rid="cre270170-bib-0017" ref-type="bibr">2022</xref>; Guarnizo‐Herreño et al. <xref rid="cre270170-bib-0021" ref-type="bibr">2024</xref>; Petersen et al. <xref rid="cre270170-bib-0040" ref-type="bibr">2013</xref>; Petersen and Yamamoto <xref rid="cre270170-bib-0041" ref-type="bibr">2005</xref>; Watt and Aida <xref rid="cre270170-bib-0051" ref-type="bibr">2022</xref>; Watt et al. <xref rid="cre270170-bib-0052" ref-type="bibr">2020</xref>). Hence, in alignment with WHO's initiative and the current lack of comprehensive information and accurate tools to assess the oral health status of the elderly, this study aimed to evaluate the oral, periodontal, and dental health of this population in Birjand city using the Comprehensive Geriatric Oral Health Assessment Tool (CGOHAT). This novel tool was specifically designed for the evaluation of the oral health of the elderly. It comprises both clinical and self‐reported assessments.</p></sec><sec sec-type="materials-and-methods" id="cre270170-sec-0060"><label>2</label><title>Materials and Methods</title><p>This cross‐sectional study was a part of the second wave of the Birjand Longitudinal Aging Study (BLAS), which is a community‐based prospective cohort study (Heydari et al. <xref rid="cre270170-bib-0023" ref-type="bibr">2024</xref>; Moodi et al. <xref rid="cre270170-bib-0032" ref-type="bibr">2020</xref>). BLAS included 1420 elderly (age above 60) residents of Birjand county, selected through random cluster sampling among urban residents. Further information regarding the inclusion/exclusion criteria, sampling methods, and baseline data gathering procedures can be found in the BLAS's study protocol (Heydari et al. <xref rid="cre270170-bib-0023" ref-type="bibr">2024</xref>; Moodi et al. <xref rid="cre270170-bib-0032" ref-type="bibr">2020</xref>).</p><sec id="cre270170-sec-0070"><label>2.1</label><title>Study Design and Participants</title><p>As mentioned earlier, oral health assessment was part of the second wave of BLAS. We used the comprehensive geriatric oral health assessment tool (CGOHAT), which has been previously designed and validated (Shoaee et al. <xref rid="cre270170-bib-0044" ref-type="bibr">2023</xref>). Further information regarding the CGOHAT and its domains is available elsewhere (Shoaee et al. <xref rid="cre270170-bib-0044" ref-type="bibr">2023</xref>).</p><p>During the second wave, the study participants underwent various medical examinations in one of the affiliated hospitals of the Birjand Medical School. Those participants who were bedridden, had severe cognitive impairment, Alzheimer's disease, were unable to communicate, or had a life expectancy of less than 6 months were excluded from the study and were not included in the oral examination.</p></sec><sec id="cre270170-sec-0080"><label>2.2</label><title>Data Collection and Oral Examination</title><p>The oral examinations were performed by four calibrated faculty members of the Birjand Medical School. The examination team included one oral and maxillofacial pathologist, two endodontics specialists, one oral medicine specialist, and a dental assistant. During examination, the dentist performed the clinical examination and the assistant entered the data in a pre‐designed online data gathering tool on a server at the Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences, Tehran, Iran. The recorded data was checked for validation on a daily basis.</p></sec><sec id="cre270170-sec-0090"><label>2.3</label><title>Outcomes of Interest</title><p>The outcomes were defined based on the domains of the CGOHAT, covering (1) dental status and root caries; (2) periodontal status; (3) removable denture status; (4) oral mucosa and lesions; as well as (5) temporomandibular joint (TMJ) status.</p><p>Dental status and tooth loss were assessed using DMFT. Tooth loss was categorized as: (1) dentate or mild tooth loss – lost up to 10 teeth, (2) moderate tooth loss – lost 11 to 20 teeth, and (3) severe tooth loss – lost more than 20 teeth. Gingivitis was diagnosed if there was bleeding on probing in at least one tooth during the examination. The WHO periodontal probe was used for periodontal examination as specified by CGOHAT. Pocket depths from 0 to 3.5 mm were considered as periodontally healthy. Shallow pockets were defined as those between 3.5 and 5.5 mm, while pockets deeper than 5.5 mm were classified as deep pockets. Mild to moderate periodontitis was defined by the presence of at least one tooth with a shallow pocket without any deep pockets, whereas severe periodontitis was defined by the presence of at least one tooth with a deep pocket.</p><p>Participants' dentures were assessed for both hygiene and functionality. Functionality was evaluated by examining stability, retention, and denture tooth wear. Hygiene was assessed by checking for the presence of food debris, calculus, plaque, and pigmentation. The examination of the oral mucosa included assessments for xerostomia, red and white lesions, ulcers, and exophytic lesions, with a note on whether the exophytic lesion was caused by removable dentures. Xerostomia was diagnosed using two separate clinical tests: the presence of a lobulated tongue and the buccal mirror test. Mild to moderate xerostomia was defined as a positive result in only one of these tests, while severe xerostomia was defined as a positive results in both tests. TMJ signs were identified as deviation, clicking, crepitus, and a maximum mouth opening of less than 30 mm. TMJ symptoms were recorded if tenderness was observed during function.</p><p>Denture retention was tested by the clinicians when trying to dislodge the denture vertically (e.g., by pulling upward gently on the maxillary denture). Suction should be felt when trying to dislodge the denture with a tug — indicating acceptable seal. For stability, gentle side‐to‐side pressure was applied on the occlusal surfaces. A well‐stabilized denture should not rock or lift.</p></sec><sec id="cre270170-sec-0100"><label>2.4</label><title>Ethical Consideration</title><p>Informed written consent was obtained from all elderly participants in this study. Data was collected with the participants' full consent and were anonymized. Participation in the study was free of charge, and participants could withdraw from the research at any stage.</p></sec><sec id="cre270170-sec-0110"><label>2.5</label><title>Data Cleaning and Statistical Analysis</title><p>As mentioned before, data was recorded online using the DIGIT platform. In case of missing data, the examiners were contacted and if possible, the missing data was filled. If this was not possible, the record was excluded from the study. Among the 1025 participants that underwent oral examination based on the eligibility criteria (Figure <xref rid="cre270170-fig-0001" ref-type="fig">1</xref>), 1017 records were completed without missing data (missing rate less than 1%). Descriptive statistics (mean, standard deviation, <italic toggle="yes">n</italic>, and percentage) was used to report the outcomes. Chi‐square, <italic toggle="yes">t</italic>‐test, ANOVA, and MANOVA were used to compare the results among different groups. We used STATA V.17.0 (StataCorp LLC), R (R Foundation for Statistical Computing, Vienna, Austria), and RStudio (RStudio Inc., Boston, MA) for data cleaning, data analysis, and creating the figures.</p><fig position="float" fig-type="Figure" id="cre270170-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Inclusion of participants in the second wave of BLAS.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="CRE2-11-e70170-g003.jpg"/></fig></sec></sec><sec sec-type="results" id="cre270170-sec-0120"><label>3</label><title>Results</title><p>Overall, 1025 participants underwent clinical examination, among which 1017 records, comprising 510 females (50.15%) and 507 males (49.85%), were included in the final analysis. The mean age of participants was 72.42 years (Table <xref rid="cre270170-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="cre270170-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Oral disorders related outcomes.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th colspan="2" align="left" valign="bottom" rowspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Female (<italic toggle="yes">n</italic> = 510)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Male (<italic toggle="yes">n</italic> = 507)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Both (<italic toggle="yes">n</italic> = 1,017)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+<xref rid="cre270170-tbl1-note-0002" ref-type="table-fn">*</xref>
+</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">Mean</td><td align="center" valign="top" rowspan="1" colspan="1">71.65</td><td align="center" valign="top" rowspan="1" colspan="1">73.20</td><td align="center" valign="top" rowspan="1" colspan="1">72.42</td><td rowspan="2" align="center" valign="top" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">SD</td><td align="center" valign="top" rowspan="1" colspan="1">6.83</td><td align="center" valign="top" rowspan="1" colspan="1">6.16</td><td align="center" valign="top" rowspan="1" colspan="1">6.54</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">DMFT</td><td align="center" valign="top" rowspan="1" colspan="1">Mean</td><td align="center" valign="top" rowspan="1" colspan="1">27.09</td><td align="center" valign="top" rowspan="1" colspan="1">26.98</td><td align="center" valign="top" rowspan="1" colspan="1">27.04</td><td rowspan="2" align="center" valign="top" colspan="1">
+<italic toggle="yes">0.818</italic>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">SD</td><td align="center" valign="top" rowspan="1" colspan="1">7.38</td><td align="center" valign="top" rowspan="1" colspan="1">8.10</td><td align="center" valign="top" rowspan="1" colspan="1">7.75</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">D</td><td align="center" valign="top" rowspan="1" colspan="1">Mean</td><td align="center" valign="top" rowspan="1" colspan="1">2.25</td><td align="center" valign="top" rowspan="1" colspan="1">2.33</td><td align="center" valign="top" rowspan="1" colspan="1">2.29</td><td rowspan="3" align="center" valign="top" colspan="1">0.744</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">SD</td><td align="center" valign="top" rowspan="1" colspan="1">3.66</td><td align="center" valign="top" rowspan="1" colspan="1">3.81</td><td align="center" valign="top" rowspan="1" colspan="1">3.73</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">% of total DMFT</td><td align="center" valign="top" rowspan="1" colspan="1">9.59%</td><td align="center" valign="top" rowspan="1" colspan="1">10.86%</td><td align="center" valign="top" rowspan="1" colspan="1">10.22%</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">M</td><td align="center" valign="top" rowspan="1" colspan="1">Mean</td><td align="center" valign="top" rowspan="1" colspan="1">23.77</td><td align="center" valign="top" rowspan="1" colspan="1">23.87</td><td align="center" valign="top" rowspan="1" colspan="1">23.82</td><td rowspan="3" align="center" valign="top" colspan="1">0.863</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">SD</td><td align="center" valign="top" rowspan="1" colspan="1">9.63</td><td align="center" valign="top" rowspan="1" colspan="1">10.23</td><td align="center" valign="top" rowspan="1" colspan="1">9.93</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">% of total DMFT</td><td align="center" valign="top" rowspan="1" colspan="1">85.19%</td><td align="center" valign="top" rowspan="1" colspan="1">85.04%</td><td align="center" valign="top" rowspan="1" colspan="1">85.11%</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">F</td><td align="center" valign="top" rowspan="1" colspan="1">Mean</td><td align="center" valign="top" rowspan="1" colspan="1">1.07</td><td align="center" valign="top" rowspan="1" colspan="1">0.77</td><td align="center" valign="top" rowspan="1" colspan="1">0.92</td><td rowspan="3" align="center" valign="top" colspan="1">0.075</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">SD</td><td align="center" valign="top" rowspan="1" colspan="1">2.81</td><td align="center" valign="top" rowspan="1" colspan="1">2.46</td><td align="center" valign="top" rowspan="1" colspan="1">2.64</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">% of total DMFT</td><td align="center" valign="top" rowspan="1" colspan="1">5.21%</td><td align="center" valign="top" rowspan="1" colspan="1">4.09%</td><td align="center" valign="top" rowspan="1" colspan="1">4.65%</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Tooth loss</td><td align="center" valign="top" rowspan="1" colspan="1">Mild (1–10)</td><td align="center" valign="top" rowspan="1" colspan="1">56 (1.98%)</td><td align="center" valign="top" rowspan="1" colspan="1">68 (13.4%)</td><td align="center" valign="top" rowspan="1" colspan="1">124 (12.19%)</td><td rowspan="3" align="center" valign="top" colspan="1">0.232</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Moderate (11–20)</td><td align="center" valign="top" rowspan="1" colspan="1">113 (22.16%)</td><td align="center" valign="top" rowspan="1" colspan="1">94 (18.54%)</td><td align="center" valign="top" rowspan="1" colspan="1">207 (20.35%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Severe (21–32)</td><td align="center" valign="top" rowspan="1" colspan="1">341 (66.86%)</td><td align="center" valign="top" rowspan="1" colspan="1">345 (68.05%)</td><td align="center" valign="top" rowspan="1" colspan="1">686 (67.45%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Gingivitis<xref rid="cre270170-tbl1-note-0001" ref-type="table-fn">a</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">153 (58.40%)</td><td align="center" valign="top" rowspan="1" colspan="1">131 (54.81%)</td><td align="center" valign="top" rowspan="1" colspan="1">284 (56.69%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.419</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">109 (41.60%)</td><td align="center" valign="top" rowspan="1" colspan="1">108 (45.19%)</td><td align="center" valign="top" rowspan="1" colspan="1">217 (43.31%)</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Periodontitis<xref rid="cre270170-tbl1-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">184 (70.23%)</td><td align="center" valign="top" rowspan="1" colspan="1">159 (66.53%)</td><td align="center" valign="top" rowspan="1" colspan="1">343 (68.46%)</td><td rowspan="3" align="center" valign="top" colspan="1">0.122</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Mild to Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">69 (26.34%)</td><td align="center" valign="top" rowspan="1" colspan="1">77 (32.22%)</td><td align="center" valign="top" rowspan="1" colspan="1">146 (29.14%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Severe</td><td align="center" valign="top" rowspan="1" colspan="1">9 (3.44%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (1.26%)</td><td align="center" valign="top" rowspan="1" colspan="1">12 (2.40%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Dental calculus<xref rid="cre270170-tbl1-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">100 (38.17%)</td><td align="center" valign="top" rowspan="1" colspan="1">103 (43.46%)</td><td align="center" valign="top" rowspan="1" colspan="1">203 (40.68%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.229</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">162 (61.83%)</td><td align="center" valign="top" rowspan="1" colspan="1">134 (56.54%)</td><td align="center" valign="top" rowspan="1" colspan="1">296 (59.32%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Gingival recession<xref rid="cre270170-tbl1-note-0001" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">46 (17.62%)</td><td align="center" valign="top" rowspan="1" colspan="1">42 (17.72%)</td><td align="center" valign="top" rowspan="1" colspan="1">88 (17.67%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.977</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">215 (82.38%)</td><td align="center" valign="top" rowspan="1" colspan="1">195 (82.28%)</td><td align="center" valign="top" rowspan="1" colspan="1">410 (82.33%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">TMJ symptoms</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">419 (84.14%)</td><td align="center" valign="top" rowspan="1" colspan="1">419 (84.99%)</td><td align="center" valign="top" rowspan="1" colspan="1">838 (84.56%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.710</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">79 (15.86%)</td><td align="center" valign="top" rowspan="1" colspan="1">74 (15.01%)</td><td align="center" valign="top" rowspan="1" colspan="1">153 (15.44%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">TMJ signs</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">473 (94.98%)</td><td align="center" valign="top" rowspan="1" colspan="1">478 (96.96%)</td><td align="center" valign="top" rowspan="1" colspan="1">951 (95.96%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.114</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">25 (5.02%)</td><td align="center" valign="top" rowspan="1" colspan="1">15 (3.04%)</td><td align="center" valign="top" rowspan="1" colspan="1">40 (4.04%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Lobulated tongue</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">477 (96.36%)</td><td align="center" valign="top" rowspan="1" colspan="1">465 (94.70%)</td><td align="center" valign="top" rowspan="1" colspan="1">942 (95.54%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.207</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">18 (3.64%)</td><td align="center" valign="top" rowspan="1" colspan="1">26 (5.30%)</td><td align="center" valign="top" rowspan="1" colspan="1">44 (4.46%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Mirror test</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">448 (90.51%)</td><td align="center" valign="top" rowspan="1" colspan="1">455 (92.29%)</td><td align="center" valign="top" rowspan="1" colspan="1">903 (91.40%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.317</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">47 (9.49%)</td><td align="center" valign="top" rowspan="1" colspan="1">38 (7.71%)</td><td align="center" valign="top" rowspan="1" colspan="1">85 (8.60%)</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Xerostomia</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">442 (89.47%)</td><td align="center" valign="top" rowspan="1" colspan="1">442 (89.84%)</td><td align="center" valign="top" rowspan="1" colspan="1">884 (89.66%)</td><td rowspan="3" align="center" valign="top" colspan="1">0.926</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Mild to Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">39 (7.89%)</td><td align="center" valign="top" rowspan="1" colspan="1">36 (7.32%)</td><td align="center" valign="top" rowspan="1" colspan="1">75 (7.61%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Severe</td><td align="center" valign="top" rowspan="1" colspan="1">13 (2.63%)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (2.85%)</td><td align="center" valign="top" rowspan="1" colspan="1">27 (2.74%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Red/white lesions</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">414 (83.64%)</td><td align="center" valign="top" rowspan="1" colspan="1">391 (76.63%)</td><td align="center" valign="top" rowspan="1" colspan="1">805 (81.64%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.105</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">81 (16.36%)</td><td align="center" valign="top" rowspan="1" colspan="1">100 (20.37%)</td><td align="center" valign="top" rowspan="1" colspan="1">181 (18.36%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Exophytic lesions</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">444 (89.70%)</td><td align="center" valign="top" rowspan="1" colspan="1">431 (87.60%)</td><td align="center" valign="top" rowspan="1" colspan="1">875 (88.65%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.299</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">51 (10.30%)</td><td align="center" valign="top" rowspan="1" colspan="1">61 (12.40%)</td><td align="center" valign="top" rowspan="1" colspan="1">112 (11.35%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Oral ulcer</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">466 (93.95%)</td><td align="center" valign="top" rowspan="1" colspan="1">462 (93.90%)</td><td align="center" valign="top" rowspan="1" colspan="1">928 (93.93%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.974</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">30 (6.05%)</td><td align="center" valign="top" rowspan="1" colspan="1">30 (6.10%)</td><td align="center" valign="top" rowspan="1" colspan="1">60 (6.07%)</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" colspan="2" valign="bottom" rowspan="1">Denture features</th><th align="center" valign="bottom" rowspan="1" colspan="1">Female (<italic toggle="yes">n</italic> = 270)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Male (<italic toggle="yes">n</italic> = 251)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Both (<italic toggle="yes">n</italic> = 521)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">Color pigment</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">113 (41.39%)</td><td align="center" valign="top" rowspan="1" colspan="1">93 (36.90%)</td><td align="center" valign="top" rowspan="1" colspan="1">206 (39.24%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.293</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">160 (58.61%)</td><td align="center" valign="top" rowspan="1" colspan="1">159 (63.10%)</td><td align="center" valign="top" rowspan="1" colspan="1">319 (60.76%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Plaque</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">143 (52.38%)</td><td align="center" valign="top" rowspan="1" colspan="1">125 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">268 (51.24%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.586</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">130 (47.62%)</td><td align="center" valign="top" rowspan="1" colspan="1">125 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">255 (48.76%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Calculus</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">196 (71.79%)</td><td align="center" valign="top" rowspan="1" colspan="1">164 (65.34%)</td><td align="center" valign="top" rowspan="1" colspan="1">360 (68.70%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.111</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">77 (28.21%)</td><td align="center" valign="top" rowspan="1" colspan="1">87 (34.66%)</td><td align="center" valign="top" rowspan="1" colspan="1">164 (31.30%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Food retention</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">206 (75.46%)</td><td align="center" valign="top" rowspan="1" colspan="1">165 (65.74%)</td><td align="center" valign="top" rowspan="1" colspan="1">371 (70.80%)</td><td rowspan="2" align="center" valign="top" colspan="1">
+<bold>0.014</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">67 (24.54%)</td><td align="center" valign="top" rowspan="1" colspan="1">86 (34.26%)</td><td align="center" valign="top" rowspan="1" colspan="1">153 (29.20%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Retention</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">190 (69.60%)</td><td align="center" valign="top" rowspan="1" colspan="1">175 (70.00%)</td><td align="center" valign="top" rowspan="1" colspan="1">365 (69.79%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.920</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">83 (30.40%)</td><td align="center" valign="top" rowspan="1" colspan="1">75 (30%)</td><td align="center" valign="top" rowspan="1" colspan="1">158 (30.21%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Stability</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">178 (65.20%)</td><td align="center" valign="top" rowspan="1" colspan="1">156 (62.15%)</td><td align="center" valign="top" rowspan="1" colspan="1">334 (63.74%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.468</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">95 (34.80%)</td><td align="center" valign="top" rowspan="1" colspan="1">95 (37.85%)</td><td align="center" valign="top" rowspan="1" colspan="1">190 (36.26%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Tooth abrasion</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">192 (71.11%)</td><td align="center" valign="top" rowspan="1" colspan="1">179 (71.31%)</td><td align="center" valign="top" rowspan="1" colspan="1">371 (71.21%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.959</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">78 (28.89%)</td><td align="center" valign="top" rowspan="1" colspan="1">72 (28.69%)</td><td align="center" valign="top" rowspan="1" colspan="1">150 (28.79%)</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr><th rowspan="2" align="left" valign="bottom" colspan="1"/><th rowspan="2" align="center" valign="bottom" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">DMFT</th><th align="center" valign="bottom" rowspan="1" colspan="1"/><th rowspan="2" align="center" valign="bottom" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Mean</th><th align="center" valign="bottom" rowspan="1" colspan="1">SD</th><th align="center" valign="bottom" rowspan="1" colspan="1"/></tr></thead><tbody valign="top"><tr><td rowspan="6" align="left" valign="top" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">60–64</td><td align="center" valign="top" rowspan="1" colspan="1">25.53</td><td align="center" valign="top" rowspan="1" colspan="1">±8.00</td><td rowspan="6" align="center" valign="top" colspan="1"/><td rowspan="6" align="center" valign="top" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">65–69</td><td align="center" valign="top" rowspan="1" colspan="1">24.43</td><td align="center" valign="top" rowspan="1" colspan="1">±8.81</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">70–74</td><td align="center" valign="top" rowspan="1" colspan="1">27.06</td><td align="center" valign="top" rowspan="1" colspan="1">±7.84</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">75–79</td><td align="center" valign="top" rowspan="1" colspan="1">29.28</td><td align="center" valign="top" rowspan="1" colspan="1">±5.83</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">80–84</td><td align="center" valign="top" rowspan="1" colspan="1">30.51</td><td align="center" valign="top" rowspan="1" colspan="1">±4.11</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">85 or Older</td><td align="center" valign="top" rowspan="1" colspan="1">31.23</td><td align="center" valign="top" rowspan="1" colspan="1">±2.64</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr><th rowspan="2" align="left" valign="bottom" colspan="1"/><th rowspan="2" align="center" valign="bottom" colspan="1"/><th colspan="3" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">Periodontitis</th><th rowspan="2" align="center" valign="bottom" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">No, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Mild to Moderate, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Severe, <italic toggle="yes">n</italic> (%)</th></tr></thead><tbody valign="top"><tr><td rowspan="6" align="left" valign="top" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">60–64</td><td align="center" valign="top" rowspan="1" colspan="1">32 (9.33%)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (10.96%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td rowspan="6" align="center" valign="top" colspan="1">0.060</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">65–69</td><td align="center" valign="top" rowspan="1" colspan="1">134 (39.07%)</td><td align="center" valign="top" rowspan="1" colspan="1">68 (46.86%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (58.33%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">70–74</td><td align="center" valign="top" rowspan="1" colspan="1">98 (28.57%)</td><td align="center" valign="top" rowspan="1" colspan="1">31 (21.23%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (16.67%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">75–79</td><td align="center" valign="top" rowspan="1" colspan="1">52 (15.16%)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (13.70%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">80–84</td><td align="center" valign="top" rowspan="1" colspan="1">19 (5.54%)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (5.48%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (8.33%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">85 or Older</td><td align="center" valign="top" rowspan="1" colspan="1">8 (2.33%)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (2.05%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (16.67%)</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr><th rowspan="2" align="left" valign="bottom" colspan="1"/><th rowspan="2" align="center" valign="bottom" colspan="1"/><th colspan="3" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">Tooth Loss</th><th rowspan="2" align="center" valign="bottom" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Mild, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Mild, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Mild, <italic toggle="yes">n</italic> (%)</th></tr></thead><tbody valign="top"><tr><td rowspan="6" align="left" valign="top" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">60–64</td><td align="center" valign="top" rowspan="1" colspan="1">12 (15.19%)</td><td align="center" valign="top" rowspan="1" colspan="1">25 (31.65%)</td><td align="center" valign="top" rowspan="1" colspan="1">42 (53.16%)</td><td rowspan="6" align="center" valign="top" colspan="1">
+<bold>&lt; 0.01</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">65–69</td><td align="center" valign="top" rowspan="1" colspan="1">71 (21.52%)</td><td align="center" valign="top" rowspan="1" colspan="1">86 (26.06%)</td><td align="center" valign="top" rowspan="1" colspan="1">173 (52.42%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">70–74</td><td align="center" valign="top" rowspan="1" colspan="1">28 (10.04%)</td><td align="center" valign="top" rowspan="1" colspan="1">58 (20.79%)</td><td align="center" valign="top" rowspan="1" colspan="1">193 (69.18%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">75–79</td><td align="center" valign="top" rowspan="1" colspan="1">9 (5.17%)</td><td align="center" valign="top" rowspan="1" colspan="1">23 (13.22%)</td><td align="center" valign="top" rowspan="1" colspan="1">142 (81.61%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">80–84</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.33%)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (11.11%)</td><td align="center" valign="top" rowspan="1" colspan="1">77 (85.56%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">85 or Older</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.54%)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (7.69%)</td><td align="center" valign="top" rowspan="1" colspan="1">59 (90.77%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Have denture</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">93 (94.90%)</td><td align="center" valign="top" rowspan="1" colspan="1">171 (82.61%)</td><td align="center" valign="top" rowspan="1" colspan="1">171 (24.93%)</td><td rowspan="2" align="center" valign="top" colspan="1">
+<bold>&lt; 0.01</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">5 (5.10%)</td><td align="center" valign="top" rowspan="1" colspan="1">36 (17.39%)</td><td align="center" valign="top" rowspan="1" colspan="1">515 (75.07%)</td></tr></tbody></table><table-wrap-foot><fn id="cre270170-note-0006"><p>
+<italic toggle="yes">Note:</italic> Bold <italic toggle="yes">p</italic> values indicate statistical significance.</p></fn><fn id="cre270170-tbl1-note-0001"><label>
+<sup>a</sup>
+</label><p>
+<italic toggle="yes">n</italic> = 541 (those with <italic toggle="yes">M</italic> = 32, were excluded).</p></fn><fn id="cre270170-tbl1-note-0002"><label>*</label><p>
+<italic toggle="yes">p</italic> for <italic toggle="yes">t</italic>‐test and chi<sup>2</sup> test.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The mean DMFT was 27.04 (± 6.54). The mean DMFT was 27.09 (± 7.38) for females and 26.98 (± 8.10) for males(<italic toggle="yes">p</italic> = <italic toggle="yes">0.818</italic>). More than 85% of the DMFT was comprised of Missing teeth in both genders. The mean M was 23.77 (± 9.63) for females and 23.87 (± 10.23) for males, with no significant difference (<italic toggle="yes">p</italic> = <italic toggle="yes">0.863</italic>). The mean DMFT showed and increasing trend from 60 to 64 years to 85 years or older age groups, except for the 65 to 69 years old group (Table <xref rid="cre270170-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="cre270170-fig-0002" ref-type="fig">2</xref>). Mild to moderate periodontitis was less prevalent in females (26.34%) compared to males (32.22%), and severe periodontitis was more prevalent in females (3.44%) than in males (1.26%) with no significant gender differences (<italic toggle="yes">p</italic>‐value = 0.122). Figure <xref rid="cre270170-fig-0003" ref-type="fig">3</xref> shows the prevalence of periodontitis among different age groups.</p><fig position="float" fig-type="Figure" id="cre270170-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Trend of DMFT and its components among different age groups.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="CRE2-11-e70170-g002.jpg"/></fig><fig position="float" fig-type="Figure" id="cre270170-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Pyramid chart of the prevalence of periodontal conditions among different age groups.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="CRE2-11-e70170-g001.jpg"/></fig><p>Regarding tooth loss (Table <xref rid="cre270170-tbl-0002" ref-type="table">2</xref>, and Figure <xref rid="cre270170-fig-0003" ref-type="fig">3</xref>), 56 females (1.98%) and 68 males (13.4%) had mild tooth loss, 113 females (22.16%) and 94 males (18.54%) had moderate tooth loss, and 341 females (66.86%) and 345 males (68.05%) had severe tooth loss (<italic toggle="yes">p</italic> = <italic toggle="yes">0.232</italic>). Also, tooth loss showed a similar pattern as DMFT, and the prevalence of moderate and severe tooth loss increased with age (Figure <xref rid="cre270170-fig-0004" ref-type="fig">4</xref>), with 90.77% of the participants in 85‐or‐older age group having severe tooth loss (<italic toggle="yes">p</italic> &lt; <italic toggle="yes">0.001</italic>). Among those with moderate or severe tooth loss (Appendices <xref rid="cre270170-suppl-0001" ref-type="supplementary-material">1</xref> and <xref rid="cre270170-suppl-0002" ref-type="supplementary-material">2</xref>), 171 (82.61%) and 171 (24.93%) did not have removable denture, respectively (<italic toggle="yes">p</italic> &lt; <italic toggle="yes">0.001</italic>). Among those who had denture, 158 (30.21%) dentures had poor retention and 190 (36.26%) had poor stability (Tables <xref rid="cre270170-tbl-0002" ref-type="table">2</xref>, <xref rid="cre270170-tbl-0003" ref-type="table">3</xref>, Appendix <xref rid="cre270170-suppl-0003" ref-type="supplementary-material">3</xref>). Also, 15.44% reported TMJ symptoms, with 15.86% of females and 15.01% of males affected, showing no significant gender difference (<italic toggle="yes">p</italic> = <italic toggle="yes">0.710</italic>). Clinical TMJ signs were observed in 4.04% of participants, including 5.02% of females and 3.04% of males, also with no significant difference between genders (<italic toggle="yes">p</italic> = <italic toggle="yes">0.114</italic>). Further information regarding oral lesions and xerostomia is summarized in Table <xref rid="cre270170-tbl-0001" ref-type="table">1</xref> and Appendix <xref rid="cre270170-suppl-0004" ref-type="supplementary-material">4</xref>.</p><table-wrap position="float" id="cre270170-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>DMFT, periodontitis, tooth loss, and denture use among different age groups population.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th rowspan="2" colspan="2" align="left" valign="bottom"/><th colspan="4" align="center" valign="bottom" rowspan="1">DMFT</th><th rowspan="2" align="center" valign="bottom" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th colspan="2" align="left" valign="bottom" rowspan="1">Mean</th><th colspan="2" align="center" valign="bottom" rowspan="1">SD</th></tr></thead><tbody valign="top"><tr><td rowspan="6" align="left" valign="top" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">60–64</td><td colspan="2" align="center" valign="top" rowspan="1">25.53</td><td colspan="2" align="center" valign="top" rowspan="1">±8.00</td><td rowspan="6" align="center" valign="top" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">65–69</td><td colspan="2" align="center" valign="top" rowspan="1">24.43</td><td colspan="2" align="center" valign="top" rowspan="1">±8.81</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">70–74</td><td colspan="2" align="center" valign="top" rowspan="1">27.06</td><td colspan="2" align="center" valign="top" rowspan="1">±7.84</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">75–79</td><td colspan="2" align="center" valign="top" rowspan="1">29.28</td><td colspan="2" align="center" valign="top" rowspan="1">±5.83</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">80–84</td><td colspan="2" align="center" valign="top" rowspan="1">30.51</td><td colspan="2" align="center" valign="top" rowspan="1">±4.11</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">85 or Older</td><td colspan="2" align="center" valign="top" rowspan="1">31.23</td><td colspan="2" align="center" valign="top" rowspan="1">±2.64</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr><th rowspan="2" colspan="2" align="left" valign="bottom"/><th colspan="4" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">Periodontitis</th><th rowspan="2" align="center" valign="bottom" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">No, <italic toggle="yes">n</italic> (%)</th><th colspan="2" align="center" valign="bottom" rowspan="1">Mild to Moderate, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Severe, <italic toggle="yes">n</italic> (%)</th></tr></thead><tbody valign="top"><tr><td rowspan="6" align="left" valign="top" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">60–64</td><td align="center" valign="top" rowspan="1" colspan="1">32 (9.33%)</td><td colspan="2" align="center" valign="top" rowspan="1">16 (10.96%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td><td rowspan="6" align="center" valign="top" colspan="1">0.060</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">65–69</td><td align="center" valign="top" rowspan="1" colspan="1">134 (39.07%)</td><td colspan="2" align="center" valign="top" rowspan="1">68 (46.86%)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (58.33%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">70–74</td><td align="center" valign="top" rowspan="1" colspan="1">98 (28.57%)</td><td colspan="2" align="center" valign="top" rowspan="1">31 (21.23%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (16.67%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">75–79</td><td align="center" valign="top" rowspan="1" colspan="1">52 (15.16%)</td><td colspan="2" align="center" valign="top" rowspan="1">20 (13.70%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">80–84</td><td align="center" valign="top" rowspan="1" colspan="1">19 (5.54%)</td><td colspan="2" align="center" valign="top" rowspan="1">8 (5.48%)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (8.33%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">85 or Older</td><td align="center" valign="top" rowspan="1" colspan="1">8 (2.33%)</td><td colspan="2" align="center" valign="top" rowspan="1">3 (2.05%)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (16.67%)</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr><th rowspan="2" colspan="2" align="left" valign="bottom"/><th colspan="4" style="border-bottom:solid 1px #000000" align="center" valign="bottom" rowspan="1">Tooth Loss</th><th rowspan="2" align="center" valign="bottom" colspan="1"/></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Mild, <italic toggle="yes">n</italic> (%)</th><th colspan="2" align="center" valign="bottom" rowspan="1">Moderate, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Severe, <italic toggle="yes">n</italic> (%)</th></tr></thead><tbody valign="top"><tr><td rowspan="6" align="left" valign="top" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">60–64</td><td align="center" valign="top" rowspan="1" colspan="1">12 (15.19%)</td><td colspan="2" align="center" valign="top" rowspan="1">25 (31.65%)</td><td align="center" valign="top" rowspan="1" colspan="1">42 (53.16%)</td><td rowspan="5" align="center" valign="top" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">65–69</td><td align="center" valign="top" rowspan="1" colspan="1">71 (21.52%)</td><td colspan="2" align="center" valign="top" rowspan="1">86 (26.06%)</td><td align="center" valign="top" rowspan="1" colspan="1">173 (52.42%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">70–74</td><td align="center" valign="top" rowspan="1" colspan="1">28 (10.04%)</td><td colspan="2" align="center" valign="top" rowspan="1">58 (20.79%)</td><td align="center" valign="top" rowspan="1" colspan="1">193 (69.18%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">75–79</td><td align="center" valign="top" rowspan="1" colspan="1">9 (5.17%)</td><td colspan="2" align="center" valign="top" rowspan="1">23 (13.22%)</td><td align="center" valign="top" rowspan="1" colspan="1">142 (81.61%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">80–84</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.33%)</td><td colspan="2" align="center" valign="top" rowspan="1">10 (11.11%)</td><td align="center" valign="top" rowspan="1" colspan="1">77 (85.56%)</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">85 or Older</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.54%)</td><td colspan="2" align="center" valign="top" rowspan="1">5 (7.69%)</td><td align="center" valign="top" rowspan="1" colspan="1">59 (90.77%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Have denture</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">93 (94.90%)</td><td colspan="2" align="center" valign="top" rowspan="1">171 (82.61%)</td><td align="center" valign="top" rowspan="1" colspan="1">171 (24.93%)</td><td rowspan="2" align="center" valign="top" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">5 (5.10%)</td><td colspan="2" align="center" valign="top" rowspan="1">36 (17.39%)</td><td align="center" valign="top" rowspan="1" colspan="1">515 (75.07%)</td></tr></tbody></table><table-wrap-foot><fn id="cre270170-note-0007"><p>
+<italic toggle="yes">Note:</italic> Bold <italic toggle="yes">p</italic> values indicate statistical significance. </p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="Figure" id="cre270170-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Pyramid chart of the prevalence of tooth loss among different age groups.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="CRE2-11-e70170-g004.jpg"/></fig><table-wrap position="float" id="cre270170-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Denture status among the study population.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" colspan="2" valign="bottom" rowspan="1">Denture's feature<xref rid="cre270170-tbl3-note-0001" ref-type="table-fn">a</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Female (<italic toggle="yes">n</italic> = 270)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Male (<italic toggle="yes">n</italic> = 251)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Both (<italic toggle="yes">n</italic> = 521)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value<xref rid="cre270170-tbl3-note-0002" ref-type="table-fn">b</xref>
+</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">Color pigment</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">113 (41.39%)</td><td align="center" valign="top" rowspan="1" colspan="1">93 (36.90%)</td><td align="center" valign="top" rowspan="1" colspan="1">206 (39.24%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.293</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">160 (58.61%)</td><td align="center" valign="top" rowspan="1" colspan="1">159 (63.10%)</td><td align="center" valign="top" rowspan="1" colspan="1">319 (60.76%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Plaque</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">143 (52.38%)</td><td align="center" valign="top" rowspan="1" colspan="1">125 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">268 (51.24%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.586</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">130 (47.62%)</td><td align="center" valign="top" rowspan="1" colspan="1">125 (50%)</td><td align="center" valign="top" rowspan="1" colspan="1">255 (48.76%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Calculus</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">196 (71.79%)</td><td align="center" valign="top" rowspan="1" colspan="1">164 (65.34%)</td><td align="center" valign="top" rowspan="1" colspan="1">360 (68.70%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.111</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">77 (28.21%)</td><td align="center" valign="top" rowspan="1" colspan="1">87 (34.66%)</td><td align="center" valign="top" rowspan="1" colspan="1">164 (31.30%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Food retention</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">206 (75.46%)</td><td align="center" valign="top" rowspan="1" colspan="1">165 (65.74%)</td><td align="center" valign="top" rowspan="1" colspan="1">371 (70.80%)</td><td rowspan="2" align="center" valign="top" colspan="1">
+<bold>0.014</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">67 (24.54%)</td><td align="center" valign="top" rowspan="1" colspan="1">86 (34.26%)</td><td align="center" valign="top" rowspan="1" colspan="1">153 (29.20%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Retention</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">190 (69.60%)</td><td align="center" valign="top" rowspan="1" colspan="1">175 (70.00%)</td><td align="center" valign="top" rowspan="1" colspan="1">365 (69.79%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.920</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">83 (30.40%)</td><td align="center" valign="top" rowspan="1" colspan="1">75 (30%)</td><td align="center" valign="top" rowspan="1" colspan="1">158 (30.21%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Stability</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">178 (65.20%)</td><td align="center" valign="top" rowspan="1" colspan="1">156 (62.15%)</td><td align="center" valign="top" rowspan="1" colspan="1">334 (63.74%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.468</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">95 (34.80%)</td><td align="center" valign="top" rowspan="1" colspan="1">95 (37.85%)</td><td align="center" valign="top" rowspan="1" colspan="1">190 (36.26%)</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Tooth abrasion</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">192 (71.11%)</td><td align="center" valign="top" rowspan="1" colspan="1">179 (71.31%)</td><td align="center" valign="top" rowspan="1" colspan="1">371 (71.21%)</td><td rowspan="2" align="center" valign="top" colspan="1">0.959</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">78 (28.89%)</td><td align="center" valign="top" rowspan="1" colspan="1">72 (28.69%)</td><td align="center" valign="top" rowspan="1" colspan="1">150 (28.79%)</td></tr></tbody></table><table-wrap-foot><fn id="cre270170-note-0008"><p>
+<italic toggle="yes">Note:</italic> Bold <italic toggle="yes">p</italic> value indicates statistical significance. </p></fn><fn id="cre270170-tbl3-note-0001"><label>
+<sup>a</sup>
+</label><p>Those without denture were excluded.</p></fn><fn id="cre270170-tbl3-note-0002"><label>
+<sup>b</sup>
+</label><p>
+<italic toggle="yes">p</italic> for chi<sup>2</sup> test.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec sec-type="discussion" id="cre270170-sec-0130"><label>4</label><title>Discussion</title><p>Our study aimed to evaluate the oral health status of the elderly population in Birjand, Iran, using the Comprehensive Geriatric Oral Health Assessment Tool (CGOHAT). Assessing the oral health of the elderly is crucial for preventing severe oral diseases and associated systemic issues. Consequently, it is imperative for all components of the healthcare system responsible for maintaining public oral health to be cognizant of the specific needs of the elderly population. In other words, oral health of the elderly population can represent the end result of oral health policy planning in a healthcare system (Chávez et al. <xref rid="cre270170-bib-0012" ref-type="bibr">2022</xref>; Miyazaki et al. <xref rid="cre270170-bib-0030" ref-type="bibr">2017</xref>).</p><p>It is important to note that several assessment tools have been developed to evaluate the oral health status of the elderly. In this study, we utilized the CGOHAT for oral health assessment as it assists clinicians in performing a more comprehensive evaluation of their elderly patients' oral health, compared to other available tools (Shoaee et al. <xref rid="cre270170-bib-0044" ref-type="bibr">2023</xref>). To conclude the findings of our study, we can mention that the majority of our study population (54%) were edentulous and lost their dentition due to caries or periodontal disease. Even among the dentate population, the majority (80%) either suffered from severe tooth loss (lost at least 21 teeth). Among those with severe tooth loss, more than 20% did not have a denture, and among those with dentures, at least one‐third suffered from poor retention and stability. More importantly, the mean DMFT was 27, with mean D, M, and F being 2, 24, and 1. Around 10% suffered from xerostomia, and more than one‐fourth of the population had an exophytic lesion, a red/white lesion, or a ulcer in their mouth.</p><p>Our results revealed a significant disparity in the prevalence of gingivitis, mild to moderate periodontitis, and severe periodontitis. Approximately 43% of participants were found to have gingivitis, 30% had mild to moderate periodontitis, and 2.5% had severe periodontitis. The high prevalence of gingivitis and mild periodontitis highlights the persistent presence of inflammation, which likely contributed to high grades of tooth mobility, which in turn, may have necessitated tooth extractions at younger ages, as indicated by the high mean of the M component in our study population. Thus, the low prevalence of severe periodontitis among our study population cannot be attributed to good oral health or healthy periodontium, however, it actually shows how early the periodontal inflammation starts and how early it leads to extraction and loss of functional units, that by the time they are 60 years old, half of the elderly population lost at least 20 teeth and by 85 years of age, more than 80% of them (Figure <xref rid="cre270170-fig-0004" ref-type="fig">4</xref>).</p><p>Severe tooth loss remains a significant national health concern, as evidenced by our study, that over two‐thirds of participants were affected. This trend is consistent with reports from various regions. For example, studies have indicated that nearly 70% of the elderly population in Spain experience severe tooth loss, also in Saudi Arabia and Lebanon, prevalence rates among the elderly are approximately 60% and 65%, respectively (Al‐Ansari <xref rid="cre270170-bib-0002" ref-type="bibr">2014</xref>; Andari et al. <xref rid="cre270170-bib-0004" ref-type="bibr">2022</xref>; Hakeem et al. <xref rid="cre270170-bib-0022" ref-type="bibr">2024</xref>; Morales‐Suárez‐Varela et al. <xref rid="cre270170-bib-0033" ref-type="bibr">2011</xref>). These studies highlight the widespread prevalence of edentulism among older adults across both developed and developing countries.</p><p>As mentioned earlier, one‐fourth of our study population with severe tooth loss do not have dentures. Also, as it is evident in Appendices <xref rid="cre270170-suppl-0001" ref-type="supplementary-material">1</xref> and <xref rid="cre270170-suppl-0002" ref-type="supplementary-material">2</xref>, tooth loss increases as age increases, and more importantly, the use of dentures decreases. This highlights the fact that as people get older, loose more teeth, and require more immediate care to restore their masticatory function. However, it is less likely for them to receive proper treatment. Also, prior dissatisfaction due to a denture with suboptimal functionality may also be a contributing factor for not having or using dentures. Similar patterns have been seen across various studies. 25% of elderly individuals with significant tooth loss similarly do not use dentures (Heydecke et al. <xref rid="cre270170-bib-0024" ref-type="bibr">2004</xref>; Pallegedara and Ekanayake <xref rid="cre270170-bib-0038" ref-type="bibr">2005</xref>; Yen et al. <xref rid="cre270170-bib-0055" ref-type="bibr">2015</xref>). Denture use patterns show some variation but highlight common global challenges. For instance, in China, 54% of the elderly population wear dentures, and also 33% of denture users in Japan reported a negative impact on their oral health‐related quality of life (OHRQoL) (Techapiroontong et al. <xref rid="cre270170-bib-0049" ref-type="bibr">2022</xref>; Yen et al. <xref rid="cre270170-bib-0055" ref-type="bibr">2015</xref>). In a study in Iran, 40% of elderly individuals had dentures; however, many faced functional difficulties, with 30.21% experiencing retention issues and 36.26% stability issues (Jamalinasab et al. <xref rid="cre270170-bib-0025" ref-type="bibr">2024</xref>; Omidpanah et al. <xref rid="cre270170-bib-0034" ref-type="bibr">2021</xref>). Additionally, 22.8% of denture users in Iran suffer from oral lesions, often linked to poor hygiene practices or ill‐fitting dentures (Jamalinasab et al. <xref rid="cre270170-bib-0025" ref-type="bibr">2024</xref>; Omidpanah et al. <xref rid="cre270170-bib-0034" ref-type="bibr">2021</xref>). Similar trends were observed in Portugal, where 21% of elderly denture users reported comparable complications (Desai and Nair <xref rid="cre270170-bib-0016" ref-type="bibr">2023</xref>; Prakash et al. <xref rid="cre270170-bib-0043" ref-type="bibr">2022</xref>).</p><p>Based on our results, the mean DMFT index was 27.04, highlighting a significant oral disease burden in this group. Notably, the M component accounted for over 85.11% of the total DMFT index in both males and females, indicating that tooth loss is the predominant dental condition among the elderly population and the major determinant of poor oral health (Shoaee et al. <xref rid="cre270170-bib-0045" ref-type="bibr">2024a</xref>). Other national studies reported similar estimated patterns, with one meta‐analysis reporting the mean DMFT to be 25.72 for elderly individuals (Shoaee et al. <xref rid="cre270170-bib-0046" ref-type="bibr">2024a</xref>). Another study estimated the mean DMFT to be 24.9 among people who were 60 years or older (Shoaee et al. <xref rid="cre270170-bib-0045" ref-type="bibr">2024b</xref>). Similar to our study, the M component comprises more than 90% of the total DMFT index in these studies.</p><p>When comparing our results to other regional and global studies, notable variations in DMFT values become apparent. For instance, a study from Turkey reported a mean DMFT of 19.1, while another study of elderly residents in a Turkish homecare indicated a significantly higher DMFT of 29.3 (Bozdemir et al. <xref rid="cre270170-bib-0009" ref-type="bibr">2016</xref>; Ünlüer et al. <xref rid="cre270170-bib-0050" ref-type="bibr">2007</xref>). These comparisons highlight substantial regional variability and emphasize the considerable burden of oral disease among the elderly population in Middle Eastern countries. In contrast, developed regions such as Hong Kong have reported lower DMFT values, with a mean of 17.6, likely reflecting improved oral health outcomes due to greater access to dental care and preventive interventions (Chan et al. <xref rid="cre270170-bib-0010" ref-type="bibr">2021</xref>; Chu et al. <xref rid="cre270170-bib-0015" ref-type="bibr">2015</xref>; Lo and Schwarz <xref rid="cre270170-bib-0029" ref-type="bibr">1994</xref>; Yang et al. <xref rid="cre270170-bib-0054" ref-type="bibr">2021</xref>). In Saudi Arabia, DMFT values ranged between 18.6 and 24.3 (Al‐Ansari <xref rid="cre270170-bib-0002" ref-type="bibr">2014</xref>; Alshammari et al. <xref rid="cre270170-bib-0003" ref-type="bibr">2021</xref>), whereas in Lebanon, the mean DMFT was 23.1 (Andari et al. <xref rid="cre270170-bib-0004" ref-type="bibr">2022</xref>; Choufani et al. <xref rid="cre270170-bib-0014" ref-type="bibr">2020</xref>). This finding aligns with a similar study reporting a mean DMFT index of approximately 26, with missing teeth comprising more than 80% of the total score in the elderly population in Myanmar (Knodel and Teerawichitchainan <xref rid="cre270170-bib-0028" ref-type="bibr">2017</xref>; Zin et al. <xref rid="cre270170-bib-0056" ref-type="bibr">2020</xref>).</p><p>The implications of inadequate oral hygiene and tooth loss significantly impact the overall quality of life and systemic health among the elderly (Azami‐Aghdash et al. <xref rid="cre270170-bib-0005" ref-type="bibr">2021</xref>; Pakize et al. <xref rid="cre270170-bib-0036" ref-type="bibr">2020</xref>; Paredes‐Rodríguez et al. <xref rid="cre270170-bib-0039" ref-type="bibr">2016</xref>). Inadequate oral health is frequently linked to nutritional deficiencies, unsatisfactory masticatory function, diminished quality of life, and an elevated risk of systemic diseases, such as cardiovascular disease and diabetes, which are prevalent among older adults (Chan et al. <xref rid="cre270170-bib-0011" ref-type="bibr">2024</xref>; Di Spirito <xref rid="cre270170-bib-0047" ref-type="bibr">2022</xref>; Poudel et al. <xref rid="cre270170-bib-0042" ref-type="bibr">2024</xref>). Despite the considerable burden of oral diseases, barriers including insufficient awareness and restricted access to dental care persist as major challenges in addressing these concerns in Iran. Addressing these oral health concerns necessitates a multifaceted approach, which includes increasing awareness, enhancing dental care services, implementing designated policies to address such shortcomings, and incorporating oral health into the broader healthcare system for the elderly. Global comparisons further emphasize the variability in oral health outcomes among older adults (Chávez et al. <xref rid="cre270170-bib-0012" ref-type="bibr">2022</xref>), underscoring the necessity for targeted interventions and customized healthcare policies to enhance oral health and quality of life for this population.</p><p>As mentioned earlier, the WHO ignited its initiative for improving the oral health of the elderly around two decades age, however, the oral health policies in Iran and other countries, still have not developed targeted policies for this group. Our oral health policies still focus on children younger than 12 years old and pregnant women as their primary target groups. This study and similar recent literature strongly suggest that these policies should be revisited and revised accordingly (Bayat <xref rid="cre270170-bib-0008" ref-type="bibr">2018</xref>; Mohammadpour et al. <xref rid="cre270170-bib-0031" ref-type="bibr">2020</xref>; Pakshir <xref rid="cre270170-bib-0037" ref-type="bibr">2004</xref>).</p><p>Our study offers valuable insights into the oral health status of the elderly in Iran through its well designed and structured comprehensive data collection. Its strengths include addressing a critical research question about elderly oral health, utilizing a validated and comprehensive assessment tool (CGOHAT), and involving trained and calibrated examiners, which enhances the reliability of the findings. However, the study also has limitations. It focused exclusively on urban residents due to COVID‐19‐related constraints, potentially limiting the generalizability to rural populations. The exclusion of bedridden individuals and those with severe cognitive impairment may introduce selection bias. While gender differences in oral health outcomes were observed, they were not statistically significant, and the high prevalence of tooth loss highlights the need for further investigation into barriers to dental care. It should be noted, as more than two thirds of our study population had severe tooth loss and more than half of them were edentulous, our data regarding periodontitis, gingivitis, dental calculus, and F component of the DMFT index were faced with certain limitations as they could only be calculated among the dentate population. These factors may have impacted our results and should be considered when interpreting the study's findings and their implications for public health interventions.</p></sec><sec sec-type="conclusions" id="cre270170-sec-0140"><label>5</label><title>Conclusions</title><p>This study highlights the significant oral health challenges faced by the elderly population in urban areas of Iran. The findings underscore the high prevalence of dental caries, periodontitis, xerostomia, and denture‐related issues such as retention, stability, and oral lesions. These conditions not only affect the quality of life but also pose risks for systemic health problems. There is a clear necessity for oral health improvement strategies for the elderly population that include raising awareness, improving access to oral healthcare, and integrating oral health services into the broader general healthcare system for the elderly. Addressing these issues requires a multifaceted approach and further research to develop tailored healthcare policies. Such efforts are essential to improve the overall health and well‐being of the elderly population, both in Iran and globally.</p></sec><sec id="cre270170-sec-0150"><title>Author Contributions</title><p>
+<bold>Shervan Shoaee:</bold> design, conceptualization, data gathering, original draft, revision, interpreting the results, supervision. <bold>Mohammad‐Hossein Heydari:</bold> design, conceptualization, data curation and cleaning, data analysis, creating figures, interpreting the results, original draft, revision, supervision. <bold>Kiarash Parchami:</bold> interpreting the results, original draft, revision. <bold>Leili Alizadeh:</bold> data gathering, interpreting the results, revision. <bold>Soheila Darmiani:</bold> data gathering, interpreting the results, revision. <bold>Shima Bijari:</bold> data gathering, interpreting the results, revision. <bold>Parvin Parvaie:</bold> data gathering, interpreting the results, revision. <bold>Farshad Sharifi:</bold> data gathering, interpreting the results, revision, supervision. <bold>Ali Sharifi:</bold> data gathering, data cleaning, interpreting the results, revision. <bold>Mohammad Reza Khami:</bold> interpreting the results, revision, supervision. <bold>Shayan Sobhaninejad:</bold> data gathering, interpreting the results, original draft, revision, supervision.</p></sec><sec id="cre270170-sec-0160"><title>Ethics Statement</title><p>This study was approved by the ethics committee of Tehran University of Medical Sciences (IR.TUMS.DENTISTRY.REC.1398.181).</p></sec><sec id="cre270170-sec-0170"><title>Consent</title><p>Written consent was obtained from all participants before any data collection or oral examinations.</p></sec><sec sec-type="COI-statement" id="cre270170-sec-0180"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="cre270170-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix 1.</bold> Age pattern of denture use based on severity of tooth loss.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CRE2-11-e70170-s005.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="cre270170-suppl-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix 2.</bold> Pyramid chart showing the pattern of denture use among different age groups based on severity of tooth loss.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CRE2-11-e70170-s001.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="cre270170-suppl-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix 3.</bold> Prevalence of oral lesions and xerostomia among different age groups.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CRE2-11-e70170-s002.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="cre270170-suppl-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix 4.</bold> Prevalence of denture‐related problems among different age groups.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CRE2-11-e70170-s004.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="cre270170-suppl-0005" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data.</bold> Prevalence of denture‐related problems among different age groups.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CRE2-11-e70170-s003.dta" position="float" orientation="portrait"/></supplementary-material></sec></body><back><sec sec-type="data-availability" id="cre270170-sec-0200"><title>Data Availability Statement</title><p>The data that supports the findings of this study are publicly available in the supporting material of this article.</p></sec><ref-list content-type="cited-references" id="cre270170-bibl-0001"><title>References</title><ref id="cre270170-bib-0001"><mixed-citation publication-type="journal" id="cre270170-cit-0001">
+<string-name name-style="western">
+<surname>Abud</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. F. F.</given-names>
+<surname>dos Santos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. P. P.</given-names>
+<surname>Da Cunha</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Marchini</surname>
+</string-name>. <year>2009</year>. “<article-title>TMD and GOHAI Indices of Brazilian Institutionalised and Community‐Dwelling Elderly</article-title>.” <source>Gerodontology</source>
+<volume>26</volume>, no. <issue>1</issue>: <fpage>34</fpage>–<lpage>39</lpage>. <pub-id pub-id-type="doi">10.1111/j.1741-2358.2008.00250.x</pub-id>.<pub-id pub-id-type="pmid">18707627</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0002"><mixed-citation publication-type="journal" id="cre270170-cit-0002">
+<string-name name-style="western">
+<surname>Al‐Ansari</surname>, <given-names>A.</given-names>
+</string-name>
+<year>2014</year>. “<article-title>Prevalence, Severity, and Secular Trends of Dental Caries Among Various Saudi Populations: A Literature Review</article-title>.” <source>Saudi Journal of Medicine and Medical Sciences</source>
+<volume>2</volume>: <fpage>142</fpage>–<lpage>150</lpage>. <pub-id pub-id-type="doi">10.4103/1658-631X.142496</pub-id>.</mixed-citation></ref><ref id="cre270170-bib-0003"><mixed-citation publication-type="journal" id="cre270170-cit-0003">
+<string-name name-style="western">
+<surname>Alshammari</surname>, <given-names>F. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Alamri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Aljohani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Sabbah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>O'malley</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Glenny</surname>
+</string-name>. <year>2021</year>. “<article-title>Dental Caries in Saudi Arabia: A Systematic Review</article-title>.” <source>Journal of Taibah University Medical Sciences</source>
+<volume>16</volume>, no. <issue>5</issue>: <fpage>643</fpage>–<lpage>656</lpage>. <pub-id pub-id-type="doi">10.1016/j.jtumed.2021.06.008</pub-id>.<pub-id pub-id-type="pmid">34690643</pub-id>
+<pub-id pub-id-type="pmcid">PMC8498786</pub-id></mixed-citation></ref><ref id="cre270170-bib-0004"><mixed-citation publication-type="journal" id="cre270170-cit-0004">
+<string-name name-style="western">
+<surname>Andari</surname>, <given-names>S. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Ghandour</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chaaya</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Ghafari</surname>
+</string-name>. <year>2022</year>. “<article-title>Oral Health Status in a Lebanese Geriatric Population</article-title>.” <source>Eastern Mediterranean Health Journal</source>
+<volume>28</volume>, no. <issue>6</issue>: <fpage>425</fpage>–<lpage>433</lpage>. <pub-id pub-id-type="doi">10.26719/emhj.22.034</pub-id>.<pub-id pub-id-type="pmid">35815874</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0005"><mixed-citation publication-type="journal" id="cre270170-cit-0005">
+<string-name name-style="western">
+<surname>Azami‐Aghdash</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Pournaghi‐Azar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moosavi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mohseni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Derakhshani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Kalajahi</surname>
+</string-name>. <year>2021</year>. “<article-title>Oral Health and Related Quality of Life in Older People: A Systematic Review and Meta‐Analysis</article-title>.” <source>Iranian Journal of Public Health</source>
+<volume>50</volume>, no. <issue>4</issue>: <fpage>689</fpage>–<lpage>700</lpage>. <pub-id pub-id-type="doi">10.18502/ijph.v50i4.5993</pub-id>.<pub-id pub-id-type="pmid">34183918</pub-id>
+<pub-id pub-id-type="pmcid">PMC8219627</pub-id></mixed-citation></ref><ref id="cre270170-bib-0006"><mixed-citation publication-type="journal" id="cre270170-cit-0006">
+<string-name name-style="western">
+<surname>Baniasadi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Armoon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Higgs</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>The Association of Oral Health Status and Socio‐Economic Determinants With Oral Health‐Related Quality of Life Among the Elderly: A Systematic Review and Meta‐Analysis</article-title>.” <source>International Journal of Dental Hygiene</source>
+<volume>19</volume>, no. <issue>2</issue>: <fpage>153</fpage>–<lpage>165</lpage>.<pub-id pub-id-type="pmid">33523593</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/idh.12489</pub-id></mixed-citation></ref><ref id="cre270170-bib-0007"><mixed-citation publication-type="journal" id="cre270170-cit-0007">
+<string-name name-style="western">
+<surname>Barrio‐Cortes</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Castaño‐Reguillo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Beca‐Martínez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bandeira‐de Oliveira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>López‐Rodríguez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. Á.</given-names>
+<surname>Jaime‐Sisó</surname>
+</string-name>. <year>2021</year>. “<article-title>Chronic Diseases in the Geriatric Population: Morbidity and Use of Primary Care Services According to Risk Level</article-title>.” <source>BMC Geriatrics</source>
+<volume>21</volume>, no. <issue>1</issue>: <fpage>278</fpage>. <pub-id pub-id-type="doi">10.1186/s12877-021-02217-7</pub-id>.<pub-id pub-id-type="pmid">33902470</pub-id>
+<pub-id pub-id-type="pmcid">PMC8074273</pub-id></mixed-citation></ref><ref id="cre270170-bib-0008"><mixed-citation publication-type="journal" id="cre270170-cit-0008">
+<string-name name-style="western">
+<surname>Bayat</surname>, <given-names>F.</given-names>
+</string-name>
+<year>2018</year>. “<article-title>A Model of Basic Dental Care Service for Iran</article-title>.” <source>Journal of Dental School, Shahid Beheshti University of Medical Sciences</source>
+<volume>36</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>6</lpage>.</mixed-citation></ref><ref id="cre270170-bib-0009"><mixed-citation publication-type="journal" id="cre270170-cit-0009">
+<string-name name-style="western">
+<surname>Bozdemir</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yilmaz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Orhan</surname>
+</string-name>. <year>2016</year>. “<article-title>General Health and Oral Health Status in Elderly Dental Patients in Isparta, Turkey</article-title>.” <source>Eastern Mediterranean Health Journal</source>
+<volume>22</volume>: <fpage>579</fpage>–<lpage>585</lpage>. <pub-id pub-id-type="doi">10.26719/2016.22.8.579</pub-id>.<pub-id pub-id-type="pmid">27834439</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0010"><mixed-citation publication-type="journal" id="cre270170-cit-0010">
+<string-name name-style="western">
+<surname>Chan</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tamrakar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Leung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Lo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Chu</surname>
+</string-name>. <year>2021</year>. “<article-title>Oral Health Care of Older Adults in Hong Kong</article-title>.” <source>Geriatrics (Basel, Switzerland)</source>
+<volume>6</volume>, no. <issue>4</issue>: <elocation-id>97</elocation-id>. <pub-id pub-id-type="doi">10.3390/geriatrics6040097</pub-id>.<pub-id pub-id-type="pmid">34698199</pub-id>
+<pub-id pub-id-type="pmcid">PMC8544457</pub-id></mixed-citation></ref><ref id="cre270170-bib-0011"><mixed-citation publication-type="journal" id="cre270170-cit-0011">
+<string-name name-style="western">
+<surname>Chan</surname>, <given-names>A. K. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ogawa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. H.‐H.</given-names>
+<surname>Lai</surname>
+</string-name>. <year>2024</year>. “<article-title>Improving Oral Health of Older Adults for Healthy Ageing</article-title>.” <source>Journal of Dental Sciences</source>
+<volume>19</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>7</lpage>. <pub-id pub-id-type="doi">10.1016/j.jds.2023.10.018</pub-id>.<pub-id pub-id-type="pmid">38303786</pub-id>
+<pub-id pub-id-type="pmcid">PMC10829734</pub-id></mixed-citation></ref><ref id="cre270170-bib-0012"><mixed-citation publication-type="journal" id="cre270170-cit-0012">
+<string-name name-style="western">
+<surname>Chávez</surname>, <given-names>E. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kossioni</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Fukai</surname>
+</string-name>. <year>2022</year>. “<article-title>Policies Supporting Oral Health in Ageing Populations Are Needed Worldwide</article-title>.” <source>International Dental Journal</source>
+<volume>72</volume>, no. <issue>4s</issue>: <fpage>S27</fpage>–<lpage>S38</lpage>. <pub-id pub-id-type="doi">10.1016/j.identj.2022.06.014</pub-id>.<pub-id pub-id-type="pmid">36031323</pub-id>
+<pub-id pub-id-type="pmcid">PMC9437798</pub-id></mixed-citation></ref><ref id="cre270170-bib-0013"><mixed-citation publication-type="journal" id="cre270170-cit-0013">
+<string-name name-style="western">
+<surname>Cheng</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Schwebel</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Population Ageing and Mortality During 1990–2017: A Global Decomposition Analysis</article-title>.” <source>PLoS Medicine</source>
+<volume>17</volume>, no. <issue>6</issue>: <elocation-id>e1003138</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pmed.1003138</pub-id>.<pub-id pub-id-type="pmid">32511229</pub-id>
+<pub-id pub-id-type="pmcid">PMC7279585</pub-id></mixed-citation></ref><ref id="cre270170-bib-0014"><mixed-citation publication-type="journal" id="cre270170-cit-0014">
+<string-name name-style="western">
+<surname>Choufani</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Folliguet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>El‐Osta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rammal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Doumit</surname>
+</string-name>. <year>2020</year>. “<article-title>Oral Health Status and Care of Institutionalized Elderly Individuals in Lebanon</article-title>.” <source>Indian Journal of Dental Research</source>
+<volume>31</volume>, no. <issue>4</issue>: <fpage>507</fpage>–<lpage>514</lpage>. <pub-id pub-id-type="doi">10.4103/ijdr.IJDR_208_20</pub-id>.<pub-id pub-id-type="pmid">33107448</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0015"><mixed-citation publication-type="journal" id="cre270170-cit-0015">
+<string-name name-style="western">
+<surname>Chu</surname>, <given-names>C. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Chau</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. C.</given-names>
+<surname>Lo</surname>
+</string-name>. <year>2015</year>. “<article-title>Oral Health Status of Elderly Chinese With Dementia in Hong Kong</article-title>.” <source>Oral Health &amp; Preventive Dentistry</source>
+<volume>13</volume>, no. <issue>1</issue>: <fpage>51</fpage>–<lpage>57</lpage>. <pub-id pub-id-type="doi">10.3290/j.ohpd.a32343</pub-id>.<pub-id pub-id-type="pmid">25019106</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0016"><mixed-citation publication-type="journal" id="cre270170-cit-0016">
+<string-name name-style="western">
+<surname>Desai</surname>, <given-names>J. P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R. U.</given-names>
+<surname>Nair</surname>
+</string-name>. <year>2023</year>. “<article-title>Oral Health Factors Related to Rapid Oral Health Deterioration Among Older Adults: A Narrative Review</article-title>.” <source>Journal of Clinical Medicine</source>
+<volume>12</volume>, no. <issue>9</issue>: <elocation-id>3202</elocation-id>. <pub-id pub-id-type="doi">10.3390/jcm12093202</pub-id>.<pub-id pub-id-type="pmid">37176641</pub-id>
+<pub-id pub-id-type="pmcid">PMC10179735</pub-id></mixed-citation></ref><ref id="cre270170-bib-0017"><mixed-citation publication-type="journal" id="cre270170-cit-0017">
+<string-name name-style="western">
+<surname>Dye</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Albino</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. N.</given-names>
+<surname>D'Souza</surname>
+</string-name>. <year>2022</year>. “<article-title>Oral Health Problems Are Global and Need to Be Addressed in the USA</article-title>.” <source>Lancet</source>
+<volume>399</volume>, no. <issue>10320</issue>: <fpage>127</fpage>–<lpage>128</lpage>. <pub-id pub-id-type="doi">10.1016/S0140-6736(21)02842-7</pub-id>.<pub-id pub-id-type="pmid">34951949</pub-id>
+<pub-id pub-id-type="pmcid">PMC8735891</pub-id></mixed-citation></ref><ref id="cre270170-bib-0018"><mixed-citation publication-type="journal" id="cre270170-cit-0018">
+<string-name name-style="western">
+<surname>Ekanayake</surname>, <given-names>L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Perera</surname>
+</string-name>. <year>2004</year>. “<article-title>The Association Between Clinical Oral Health Status and Oral Impacts Experienced by Older Individuals in Sri Lanka</article-title>.” <source>Journal of Oral Rehabilitation</source>
+<volume>31</volume>, no. <issue>9</issue>: <fpage>831</fpage>–<lpage>836</lpage>. <pub-id pub-id-type="doi">10.1111/j.1365-2842.2004.01311.x</pub-id>.<pub-id pub-id-type="pmid">15369461</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0019"><mixed-citation publication-type="journal" id="cre270170-cit-0019">
+<string-name name-style="western">
+<surname>Esfahanizadeh</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Farajollahi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Hajmaleki</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Daneshparvar</surname>
+</string-name>. <year>2013</year>. “<article-title>Evaluation of the Periodontal Status Among the Institutionalized Iranian Elderly Supervised by Behzisti Organization in Tehran (2011) [بررسی وضعیت پریودنتال و عوامل مرتبط با آن در خانه های سالمندان مراکز تحت پوشش سازمان بهزیستی شهر تهران در سال 1390]</article-title>.” <source>Journal of Research in Dental Science</source>
+<volume>10</volume>, no. <issue>3</issue>: <fpage>199</fpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://jrds.ir/article-1-327-en.html" ext-link-type="uri">http://jrds.ir/article-1-327-en.html</ext-link>.</mixed-citation></ref><ref id="cre270170-bib-0020"><mixed-citation publication-type="journal" id="cre270170-cit-0020">
+<string-name name-style="western">
+<surname>Gil‐Montoya</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Ferreira de Mello</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Barrios</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Gonzalez‐Moles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bravo</surname>
+</string-name>. <year>2015</year>. “<article-title>Oral Health in the Elderly Patient and Its Impact on General Well‐Being: A Nonsystematic Review</article-title>.” <source>Clinical Interventions in Aging</source>
+<volume>10</volume>: <fpage>461</fpage>–<lpage>467</lpage>. <pub-id pub-id-type="doi">10.2147/cia.S54630</pub-id>.<pub-id pub-id-type="pmid">25709420</pub-id>
+<pub-id pub-id-type="pmcid">PMC4334280</pub-id></mixed-citation></ref><ref id="cre270170-bib-0021"><mixed-citation publication-type="journal" id="cre270170-cit-0021">
+<string-name name-style="western">
+<surname>Guarnizo‐Herreño</surname>, <given-names>C. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. K.</given-names>
+<surname>Celeste</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Peres</surname>
+</string-name>. <year>2024</year>. “<article-title>The Ongoing Fight for Population Oral Health</article-title>.” <source>Lancet</source>
+<volume>404</volume>, no. <issue>10453</issue>: <fpage>635</fpage>–<lpage>638</lpage>. <pub-id pub-id-type="doi">10.1016/S0140-6736(24)00536-1</pub-id>.<pub-id pub-id-type="pmid">38518794</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0022"><mixed-citation publication-type="journal" id="cre270170-cit-0022">
+<string-name name-style="western">
+<surname>Hakeem</surname>, <given-names>F. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>AlQobaly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Mubarak</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Almuzaini</surname>
+</string-name>. <year>2024</year>. “<article-title>Validity of Self‐Reported Number of Teeth Among Saudi Older Adults: A Public Health Perspective</article-title>.” <source>Journal of Taibah University Medical Sciences</source>
+<volume>19</volume>, no. <issue>1</issue>: <fpage>122</fpage>–<lpage>129</lpage>. <pub-id pub-id-type="doi">10.1016/j.jtumed.2023.10.001</pub-id>.<pub-id pub-id-type="pmid">37964862</pub-id>
+<pub-id pub-id-type="pmcid">PMC10641271</pub-id></mixed-citation></ref><ref id="cre270170-bib-0023"><mixed-citation publication-type="journal" id="cre270170-cit-0023">
+<string-name name-style="western">
+<surname>Heydari</surname>, <given-names>M.‐H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Sharifi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sobhaninejad</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>The Association Between Dental Caries, Periodontal Diseases, and Tooth Loss With Diabetes Mellitus Among the Elderly Population</article-title>.” <source>Journal of Diabetes and Metabolic Disorders</source>
+<volume>23</volume>, no. <issue>1</issue>: <fpage>1371</fpage>–<lpage>1380</lpage>. <pub-id pub-id-type="doi">10.1007/s40200-024-01434-2</pub-id>.<pub-id pub-id-type="pmid">38932804</pub-id>
+<pub-id pub-id-type="pmcid">PMC11196431</pub-id></mixed-citation></ref><ref id="cre270170-bib-0024"><mixed-citation publication-type="journal" id="cre270170-cit-0024">
+<string-name name-style="western">
+<surname>Heydecke</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Tedesco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Kowalski</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Inglehart</surname>
+</string-name>. <year>2004</year>. “<article-title>Complete Dentures and Oral Health‐Related Quality of Life – Do Coping Styles Matter?</article-title>” <source>Community Dentistry and Oral Epidemiology</source>
+<volume>32</volume>, no. <issue>4</issue>: <fpage>297</fpage>–<lpage>306</lpage>. <pub-id pub-id-type="doi">10.1111/j.1600-0528.2004.00169.x</pub-id>.<pub-id pub-id-type="pmid">15239781</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0025"><mixed-citation publication-type="journal" id="cre270170-cit-0025">
+<string-name name-style="western">
+<surname>Jamalinasab</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Tahani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Maracy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Keshvari</surname>
+</string-name>. <year>2024</year>. “<article-title>Oral Health and Oral Health‐Related Quality of Life Among Elderly People in Iran</article-title>.” <source>Iranian Journal of Nursing and Midwifery Research</source>
+<volume>29</volume>, no. <issue>2</issue>: <fpage>217</fpage>–<lpage>223</lpage>. <pub-id pub-id-type="doi">10.4103/ijnmr.ijnmr_16_23</pub-id>.<pub-id pub-id-type="pmid">38721248</pub-id>
+<pub-id pub-id-type="pmcid">PMC11075922</pub-id></mixed-citation></ref><ref id="cre270170-bib-0026"><mixed-citation publication-type="journal" id="cre270170-cit-0026">
+<string-name name-style="western">
+<surname>Kassebaum</surname>, <given-names>N. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. G. C.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bernabé</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Global, Regional, and National Prevalence, Incidence, and Disability‐Adjusted Life Years for Oral Conditions for 195 Countries, 1990–2015: A Systematic Analysis for the Global Burden of Diseases, Injuries, and Risk Factors</article-title>.” <source>Journal of Dental Research</source>
+<volume>96</volume>, no. <issue>4</issue>: <fpage>380</fpage>–<lpage>387</lpage>. <pub-id pub-id-type="doi">10.1177/0022034517693566</pub-id>.<pub-id pub-id-type="pmid">28792274</pub-id>
+<pub-id pub-id-type="pmcid">PMC5912207</pub-id></mixed-citation></ref><ref id="cre270170-bib-0027"><mixed-citation publication-type="journal" id="cre270170-cit-0027">
+<string-name name-style="western">
+<surname>Khoshnevisan</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ghasemianpour</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Samadzadeh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Baez</surname>
+</string-name>. <year>2018</year>. “<article-title>Oral Health Status and Healthcare System in IR Iran</article-title>.” <source>Journal of Contemporary Medical Sciences</source>
+<volume>4</volume>, no. <issue>3</issue>: <fpage>107</fpage>–<lpage>118</lpage>.</mixed-citation></ref><ref id="cre270170-bib-0028"><mixed-citation publication-type="journal" id="cre270170-cit-0028">
+<string-name name-style="western">
+<surname>Knodel</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Teerawichitchainan</surname>
+</string-name>. <year>2017</year>. “<article-title>Aging in Myanmar</article-title>.” <source>Gerontologist</source>
+<volume>57</volume>, no. <issue>4</issue>: <fpage>599</fpage>–<lpage>605</lpage>. <pub-id pub-id-type="doi">10.1093/geront/gnw211</pub-id>.<pub-id pub-id-type="pmid">28077450</pub-id></mixed-citation></ref><ref id="cre270170-bib-0029"><mixed-citation publication-type="journal" id="cre270170-cit-0029">
+<string-name name-style="western">
+<surname>Lo</surname>, <given-names>E. C. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Schwarz</surname>
+</string-name>. <year>1994</year>. “<article-title>Tooth and Root Conditions in the Middle‐Aged and the Elderly in Hong Kong</article-title>.” <source>Community Dentistry and Oral Epidemiology</source>
+<volume>22</volume>, no. <issue>5 Pt 2</issue>: <fpage>381</fpage>–<lpage>385</lpage>. <pub-id pub-id-type="doi">10.1111/j.1600-0528.1994.tb01597.x</pub-id>.<pub-id pub-id-type="pmid">7835035</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0030"><mixed-citation publication-type="journal" id="cre270170-cit-0030">
+<string-name name-style="western">
+<surname>Miyazaki</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Jones</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. D.</given-names>
+<surname>Beltrán‐Aguilar</surname>
+</string-name>. <year>2017</year>. “<article-title>Surveillance and Monitoring of Oral Health in Elderly People</article-title>.” <source>International Dental Journal</source>
+<volume>67</volume>: <fpage>34</fpage>–<lpage>41</lpage>. <pub-id pub-id-type="doi">10.1111/idj.12348</pub-id>.<pub-id pub-id-type="pmid">29023740</pub-id>
+<pub-id pub-id-type="pmcid">PMC9378885</pub-id></mixed-citation></ref><ref id="cre270170-bib-0031"><mixed-citation publication-type="journal" id="cre270170-cit-0031">
+<string-name name-style="western">
+<surname>Mohammadpour</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Bastani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Brennan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ghanbarzadegan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bahmaei</surname>
+</string-name>. <year>2020</year>. “<article-title>Oral Health Policymaking Challenges in Iran: A Qualitative Approach</article-title>.” <source>BMC Oral Health</source>
+<volume>20</volume>, no. <issue>1</issue>: <fpage>158</fpage>. <pub-id pub-id-type="doi">10.1186/s12903-020-01148-w</pub-id>.<pub-id pub-id-type="pmid">32487152</pub-id>
+<pub-id pub-id-type="pmcid">PMC7268740</pub-id></mixed-citation></ref><ref id="cre270170-bib-0032"><mixed-citation publication-type="journal" id="cre270170-cit-0032">
+<string-name name-style="western">
+<surname>Moodi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Firoozabadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kazemi</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Birjand Longitudinal Aging Study (BLAS): the Objectives, Study Protocol and Design (Wave I: Baseline Data Gathering)</article-title>.” <source>Journal of Diabetes &amp; Metabolic Disorders</source>
+<volume>19</volume>, no. <issue>1</issue>: <fpage>551</fpage>–<lpage>559</lpage>. <pub-id pub-id-type="doi">10.1007/s40200-020-00504-5</pub-id>.<pub-id pub-id-type="pmid">32550207</pub-id>
+<pub-id pub-id-type="pmcid">PMC7271344</pub-id></mixed-citation></ref><ref id="cre270170-bib-0033"><mixed-citation publication-type="journal" id="cre270170-cit-0033">
+<string-name name-style="western">
+<surname>Morales‐Suárez‐Varela</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ibáñez‐Cabanell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Gimeno‐Clemente</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Roig‐García</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Nieto‐García</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Llopis‐González</surname>
+</string-name>. <year>2011</year>. “<article-title>Oral and Dental Health of Non‐Institutionalized Elderly People in Spain</article-title>.” <source>Archives of Gerontology and Geriatrics</source>
+<volume>52</volume>, no. <issue>2</issue>: <fpage>159</fpage>–<lpage>163</lpage>. <pub-id pub-id-type="doi">10.1016/j.archger.2010.03.007</pub-id>.<pub-id pub-id-type="pmid">20413167</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0034"><mixed-citation publication-type="journal" id="cre270170-cit-0034">
+<string-name name-style="western">
+<surname>Omidpanah</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Mohamadinejad</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Safari faramani</surname>
+</string-name>. <year>2021</year>. “<article-title>Prevalence of Oral Mucosal Lesions in Nursing Homes Elderly People in Western Iran</article-title>.” <source>Clinical Epidemiology and Global Health</source>
+<volume>11</volume>: <elocation-id>100749</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.cegh.2021.100749</pub-id>.</mixed-citation></ref><ref id="cre270170-bib-0036"><mixed-citation publication-type="journal" id="cre270170-cit-0036">
+<string-name name-style="western">
+<surname>Pakize</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mehryari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hajimirzamohammad</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Evaluation of Oral Health‐Related Quality of Life in Elderly People With Type II Diabetes Mellitus</article-title>.” <source>Iranian Journal of Health Science</source>
+<volume>8</volume>, no. <issue>3</issue>: <fpage>10</fpage>–<lpage>20</lpage>. <pub-id pub-id-type="doi">10.18502/jhs.v8i3.4308</pub-id>.</mixed-citation></ref><ref id="cre270170-bib-0037"><mixed-citation publication-type="journal" id="cre270170-cit-0037">
+<string-name name-style="western">
+<surname>Pakshir</surname>, <given-names>H. R.</given-names>
+</string-name>
+<year>2004</year>. “<article-title>Oral Health in Iran</article-title>.” <source>International Dental Journal</source>
+<volume>54</volume>: <fpage>367</fpage>–<lpage>372</lpage>.<pub-id pub-id-type="pmid">15631098</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1875-595x.2004.tb00013.x</pub-id></mixed-citation></ref><ref id="cre270170-bib-0038"><mixed-citation publication-type="journal" id="cre270170-cit-0038">
+<string-name name-style="western">
+<surname>Pallegedara</surname>, <given-names>C.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ekanayake</surname>
+</string-name>. <year>2005</year>. “<article-title>Tooth Loss, the Wearing of Dentures and Associated Factors in Sri Lankan Older Individuals</article-title>.” <source>Gerodontology</source>
+<volume>22</volume>, no. <issue>4</issue>: <fpage>193</fpage>–<lpage>199</lpage>. <pub-id pub-id-type="doi">10.1111/j.1741-2358.2005.00079.x</pub-id>.<pub-id pub-id-type="pmid">16329226</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0039"><mixed-citation publication-type="journal" id="cre270170-cit-0039">
+<string-name name-style="western">
+<surname>Paredes‐Rodríguez</surname>, <given-names>V. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Torrijos‐Gómez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>González‐Serrano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>López‐Pintor‐Muñoz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. Á.</given-names>
+<surname>López‐Bermejo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Hernández‐Vallejo</surname>
+</string-name>. <year>2016</year>. “<article-title>Quality of Life and Oral Health in Elderly</article-title>.” <source>Journal of Clinical and Experimental Dentistry</source>
+<volume>8</volume>, no. <issue>5</issue>: <fpage>590</fpage>. <pub-id pub-id-type="doi">10.4317/jced.53317</pub-id>.<pub-id pub-id-type="pmcid">PMC5149097</pub-id><pub-id pub-id-type="pmid">27957276</pub-id></mixed-citation></ref><ref id="cre270170-bib-0040"><mixed-citation publication-type="book" id="cre270170-cit-0040">
+<string-name name-style="western">
+<surname>Petersen</surname>, <given-names>P. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Baez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>World Health</surname>
+</string-name>. <year>2013</year>. <source>Oral Health Surveys: Basic Methods</source>. <edition>5th ed</edition>. <publisher-name>World Health Organization</publisher-name>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://apps.who.int/iris/handle/10665/97035" ext-link-type="uri">https://apps.who.int/iris/handle/10665/97035</ext-link>.</mixed-citation></ref><ref id="cre270170-bib-0041"><mixed-citation publication-type="journal" id="cre270170-cit-0041">
+<string-name name-style="western">
+<surname>Petersen</surname>, <given-names>P. E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Yamamoto</surname>
+</string-name>. <year>2005</year>. “<article-title>Improving the Oral Health of Older People: The Approach of the WHO Global Oral Health Programme</article-title>.” <source>Community Dentistry and Oral Epidemiology</source>
+<volume>33</volume>, no. <issue>2</issue>: <fpage>81</fpage>–<lpage>92</lpage>. <pub-id pub-id-type="doi">10.1111/j.1600-0528.2004.00219.x</pub-id>.<pub-id pub-id-type="pmid">15725170</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0042"><mixed-citation publication-type="journal" id="cre270170-cit-0042">
+<string-name name-style="western">
+<surname>Poudel</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Paudel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Acharya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>George</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. S.</given-names>
+<surname>Borgnakke</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Rawal</surname>
+</string-name>. <year>2024</year>. “<article-title>Oral Health and Healthy Ageing: A Scoping Review</article-title>.” <source>BMC Geriatrics</source>
+<volume>24</volume>, no. <issue>1</issue>: <fpage>33</fpage>. <pub-id pub-id-type="doi">10.1186/s12877-023-04613-7</pub-id>.<pub-id pub-id-type="pmid">38191307</pub-id>
+<pub-id pub-id-type="pmcid">PMC10773108</pub-id></mixed-citation></ref><ref id="cre270170-bib-0043"><mixed-citation publication-type="journal" id="cre270170-cit-0043">
+<string-name name-style="western">
+<surname>Prakash</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Dubey</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>The Status, Need, and Influence of Dental Prosthetics on Oral Health‐Related Quality of Life in the Geriatric Population: An Epidemiological Survey</article-title>.” <source>Cureus</source>
+<volume>14</volume>, no. <issue>8</issue>: <elocation-id>27637</elocation-id>. <pub-id pub-id-type="doi">10.7759/cureus.27637</pub-id>.<pub-id pub-id-type="pmcid">PMC9438554</pub-id><pub-id pub-id-type="pmid">36072187</pub-id></mixed-citation></ref><ref id="cre270170-bib-0044"><mixed-citation publication-type="journal" id="cre270170-cit-0044">
+<string-name name-style="western">
+<surname>Shoaee</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.‐H.</given-names>
+<surname>Heydari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hessari</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Development and Initial Validation of the Comprehensive Geriatric Oral Health Assessment Tool</article-title>.” <source>Clinical and Experimental Dental Research</source>
+<volume>9</volume>, no. <issue>5</issue>: <fpage>879</fpage>–<lpage>886</lpage>. <pub-id pub-id-type="doi">10.1002/cre2.791</pub-id>.<pub-id pub-id-type="pmid">37767734</pub-id>
+<pub-id pub-id-type="pmcid">PMC10582220</pub-id></mixed-citation></ref><ref id="cre270170-bib-0045"><mixed-citation publication-type="journal" id="cre270170-cit-0045">
+<string-name name-style="western">
+<surname>Shoaee</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Masinaei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Moghaddam</surname>
+</string-name>, et al. <year>2024a</year>. “<article-title>National and Subnational Trend of Dental Caries of Permanent Teeth in Iran, 1990–2017</article-title>.” <source>International Dental Journal</source>
+<volume>74</volume>, no. <issue>1</issue>: <fpage>129</fpage>–<lpage>137</lpage>.<pub-id pub-id-type="pmid">37574408</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.identj.2023.07.012</pub-id><pub-id pub-id-type="pmcid">PMC10829359</pub-id></mixed-citation></ref><ref id="cre270170-bib-0046"><mixed-citation publication-type="journal" id="cre270170-cit-0046">
+<string-name name-style="western">
+<surname>Shoaee</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Sharifi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ghavidel‐Parsa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sobhaninejad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.‐H.</given-names>
+<surname>Heydari</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sofi‐Mahmudi</surname>
+</string-name>. <year>2024b</year>. “<article-title>Dental Caries Among the Elderly in Iran: A Meta‐Analysis</article-title>.” <source>Medical Journal of the Islamic Republic of Iran</source>
+<volume>38</volume>, no. <issue>1</issue>: <elocation-id>11</elocation-id>. <pub-id pub-id-type="doi">10.47176/mjiri.38.11</pub-id>.<pub-id pub-id-type="pmid">38586500</pub-id>
+<pub-id pub-id-type="pmcid">PMC10999012</pub-id></mixed-citation></ref><ref id="cre270170-bib-0047"><mixed-citation publication-type="journal" id="cre270170-cit-0047">
+<string-name name-style="western">
+<surname>Di Spirito</surname>, <given-names>F.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>Oral and Systemic Health in the Elderly</article-title>.” <source>Applied Sciences</source>
+<volume>12</volume>, no. <issue>22</issue>: <elocation-id>11718</elocation-id>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.mdpi.com/2076-3417/12/22/11718" ext-link-type="uri">https://www.mdpi.com/2076-3417/12/22/11718</ext-link>.</mixed-citation></ref><ref id="cre270170-bib-0048"><mixed-citation publication-type="journal" id="cre270170-cit-0048">
+<string-name name-style="western">
+<surname>Steele</surname>, <given-names>J. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Sanders</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Slade</surname>
+</string-name>, et al. <year>2004</year>. “<article-title>How Do Age and Tooth Loss Affect Oral Health Impacts and Quality of Life? A Study Comparing Two National Samples</article-title>.” <source>Community Dentistry and Oral Epidemiology</source>
+<volume>32</volume>, no. <issue>2</issue>: <fpage>107</fpage>–<lpage>114</lpage>. <pub-id pub-id-type="doi">10.1111/j.0301-5661.2004.00131.x</pub-id>.<pub-id pub-id-type="pmid">15061859</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0049"><mixed-citation publication-type="journal" id="cre270170-cit-0049">
+<string-name name-style="western">
+<surname>Techapiroontong</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Limpuangthip</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Tumrasvin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sirotamarat</surname>
+</string-name>. <year>2022</year>. “<article-title>The Impact of Poor Dental Status and Removable Dental Prosthesis Quality on Body Composition, Masticatory Performance and Oral Health‐Related Quality of Life: A Cross‐Sectional Study in Older Adults</article-title>.” <source>BMC Oral Health</source>
+<volume>22</volume>, no. <issue>1</issue>: <fpage>147</fpage>. <pub-id pub-id-type="doi">10.1186/s12903-022-02103-7</pub-id>.<pub-id pub-id-type="pmid">35477491</pub-id>
+<pub-id pub-id-type="pmcid">PMC9044772</pub-id></mixed-citation></ref><ref id="cre270170-bib-0050"><mixed-citation publication-type="journal" id="cre270170-cit-0050">
+<string-name name-style="western">
+<surname>Ünlüer</surname>, <given-names>Ş.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gökalp</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. G.</given-names>
+<surname>Doğan</surname>
+</string-name>. <year>2007</year>. “<article-title>Oral Health Status of the Elderly in a Residential Home in Turkey</article-title>.” <source>Gerodontology</source>
+<volume>24</volume>, no. <issue>1</issue>: <fpage>22</fpage>–<lpage>29</lpage>. <pub-id pub-id-type="doi">10.1111/j.1741-2358.2007.00136.x</pub-id>.<pub-id pub-id-type="pmid">17302927</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0051"><mixed-citation publication-type="journal" id="cre270170-cit-0051">
+<string-name name-style="western">
+<surname>Watt</surname>, <given-names>R. G.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Aida</surname>
+</string-name>. <year>2022</year>. “<article-title>Time to Take Oral Health Seriously</article-title>.” <source>Lancet Healthy Longevity</source>
+<volume>3</volume>, no. <issue>11</issue>: <fpage>e727</fpage>–<lpage>e728</lpage>. <pub-id pub-id-type="doi">10.1016/S2666-7568(22)00246-X</pub-id>.<pub-id pub-id-type="pmid">36356620</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0052"><mixed-citation publication-type="journal" id="cre270170-cit-0052">
+<string-name name-style="western">
+<surname>Watt</surname>, <given-names>R. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Daly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Allison</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>The Lancet Oral Health Series: Implications for Oral and Dental Research</article-title>.” <source>Journal of Dental Research</source>
+<volume>99</volume>, no. <issue>1</issue>: <fpage>8</fpage>–<lpage>10</lpage>. <pub-id pub-id-type="doi">10.1177/0022034519889050</pub-id>.<pub-id pub-id-type="pmid">31859586</pub-id>
+</mixed-citation></ref><ref id="cre270170-bib-0053"><mixed-citation publication-type="miscellaneous" id="cre270170-cit-0053">
+<collab collab-type="authors">WHO</collab>
+. <year>2012</year>. World Health Statistics, 2012. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.who.int/docs/default-source/gho-documents/world-health-statistic-reports/world-health-statistics-2012.pdf" ext-link-type="uri">https://www.who.int/docs/default-source/gho-documents/world-health-statistic-reports/world-health-statistics-2012.pdf</ext-link>.</mixed-citation></ref><ref id="cre270170-bib-0035"><mixed-citation publication-type="book" id="cre270170-cit-0035">
+<collab collab-type="authors">World Health Organization</collab>
+. <year>2020</year>. <source>World Health Statistics 2020: Monitoring Health for the SDGs, Sustainable Development Goals</source>. <publisher-name>World Health Organization</publisher-name>.</mixed-citation></ref><ref id="cre270170-bib-0054"><mixed-citation publication-type="journal" id="cre270170-cit-0054">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>S. X.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. C. M.</given-names>
+<surname>Leung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Jiang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. C. M.</given-names>
+<surname>Lo</surname>
+</string-name>. <year>2021</year>. “<article-title>Dental Care Services for Older Adults in Hong Kong—A Shared Funding, Administration, and Provision Mode</article-title>.” <source>Healthcare</source>
+<volume>9</volume>, no. <issue>4</issue>: <fpage>390</fpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.mdpi.com/2227-9032/9/4/390" ext-link-type="uri">https://www.mdpi.com/2227-9032/9/4/390</ext-link>.<pub-id pub-id-type="pmid">33915802</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/healthcare9040390</pub-id><pub-id pub-id-type="pmcid">PMC8067220</pub-id></mixed-citation></ref><ref id="cre270170-bib-0055"><mixed-citation publication-type="journal" id="cre270170-cit-0055">
+<string-name name-style="western">
+<surname>Yen</surname>, <given-names>Y.‐Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.‐E.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐M.</given-names>
+<surname>Wu</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Impact of Removable Dentures on Oral Health‐Related Quality of Life Among Elderly Adults in Taiwan</article-title>.” <source>BMC Oral Health</source>
+<volume>15</volume>, no. <issue>1</issue>: <elocation-id>1</elocation-id>. <pub-id pub-id-type="doi">10.1186/1472-6831-15-1</pub-id>.<pub-id pub-id-type="pmid">25559722</pub-id>
+<pub-id pub-id-type="pmcid">PMC4298049</pub-id></mixed-citation></ref><ref id="cre270170-bib-0056"><mixed-citation publication-type="journal" id="cre270170-cit-0056">
+<string-name name-style="western">
+<surname>Zin</surname>, <given-names>P. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. M.</given-names>
+<surname>Saw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. N.</given-names>
+<surname>Saw</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Assessment of Quality of Life Among Elderly in Urban and Peri‐Urban Areas, Yangon Region, Myanmar</article-title>.” <source>PLoS One</source>
+<volume>15</volume>, no. <issue>10</issue>: <elocation-id>e0241211</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0241211</pub-id>.<pub-id pub-id-type="pmid">33119697</pub-id>
+<pub-id pub-id-type="pmcid">PMC7595434</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

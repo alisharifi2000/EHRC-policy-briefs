@@ -1,0 +1,886 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="edm270196" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Endocrinol Diabetes Metab</journal-id><journal-id journal-id-type="iso-abbrev">Endocrinol Diabetes Metab</journal-id><journal-id journal-id-type="pmc-domain-id">3614</journal-id><journal-id journal-id-type="pmc-domain">edm</journal-id><journal-id journal-id-type="nlm-id">101732442</journal-id><journal-id journal-id-type="publisher-id">EDM2</journal-id><journal-title-group><journal-title>Endocrinology, Diabetes &amp; Metabolism</journal-title></journal-title-group><issn pub-type="epub">2398-9238</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13065220</article-id><article-id pub-id-type="pmcid-ver">PMC13065220.1</article-id><article-id pub-id-type="pmcaid">13065220</article-id><article-id pub-id-type="pmcaiid">13065220</article-id><article-id pub-id-type="pmid">41955463</article-id><article-id pub-id-type="doi">10.1002/edm2.70196</article-id><article-id pub-id-type="publisher-id">EDM270196</article-id><article-id pub-id-type="other">9248658</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study</article-title></title-group><contrib-group><contrib id="edm270196-cr-0001" contrib-type="author"><name name-style="western"><surname>Darabi</surname><given-names initials="M">Mahboubeh</given-names></name><xref rid="edm270196-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="edm270196-cr-0002" contrib-type="author"><name name-style="western"><surname>Tajik</surname><given-names initials="A">Amirmohammad</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3767-9921</contrib-id><xref rid="edm270196-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="edm270196-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="edm270196-cr-0003" contrib-type="author"><name name-style="western"><surname>Movahedi Aliabadi</surname><given-names initials="M">Mehraneh</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0456-1994</contrib-id><xref rid="edm270196-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="edm270196-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="edm270196-cr-0004" contrib-type="author"><name name-style="western"><surname>Shakeri</surname><given-names initials="Z">Zeinab</given-names></name><xref rid="edm270196-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="edm270196-cr-0005" contrib-type="author"><name name-style="western"><surname>Mohammadi</surname><given-names initials="M">Maryam</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1106-984X</contrib-id><xref rid="edm270196-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="edm270196-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="edm270196-cr-0006" contrib-type="author"><name name-style="western"><surname>Fakhrzadeh</surname><given-names initials="H">Hossein</given-names></name><xref rid="edm270196-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="edm270196-cr-0007" contrib-type="author"><name name-style="western"><surname>Moudi</surname><given-names initials="M">Mitra</given-names></name><xref rid="edm270196-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><xref rid="edm270196-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="edm270196-cr-0008" contrib-type="author"><name name-style="western"><surname>Khorashadizadeh</surname><given-names initials="M">Masoumeh</given-names></name><xref rid="edm270196-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="edm270196-cr-0009" contrib-type="author" corresp="yes"><name name-style="western"><surname>Varmaghani</surname><given-names initials="M">Mehdi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6249-821X</contrib-id><xref rid="edm270196-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="edm270196-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><address><email>varmaghanim@mums.ac.ir</email><email>mehdivarmaghani@gmail.com</email></address></contrib><contrib id="edm270196-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Sharifi</surname><given-names initials="F">Farshad</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2035-6587</contrib-id><xref rid="edm270196-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref><xref rid="edm270196-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref><address><email>farshad.sharifi@gmail.com</email></address></contrib></contrib-group><aff id="edm270196-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Management Sciences and Health Economy, Faculty of Health</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Pharmacy</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Health Policy Research Center, Institute of Health</named-content>
+<institution>Shiraz University of Medical Sciences</institution>
+<city>Shiraz</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Orthopedics Research Center</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Health Education and Health Promotion, School of Health</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Social Determinants of Health Research Center</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Geriatric Health Research Center</named-content>
+<institution>Birjand University of Medical Sciences</institution>
+<city>Birjand</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">School of Public Health</named-content>
+<institution>Birjand University of Medical Sciences</institution>
+<city>Birjand</city>
+<country country="IR">Iran</country>
+</aff><aff id="edm270196-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<named-content content-type="organisation-division">Department of Gerontology, School of Rehabilitation</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Mehdi Varmaghani (<email>varmaghanim@mums.ac.ir</email>; <email>mehdivarmaghani@gmail.com</email>)<break/>
+Farshad Sharifi (<email>farshad.sharifi@gmail.com</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>09</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>5</month><year>2026</year></pub-date><volume>9</volume><issue seq="190">3</issue><issue-id pub-id-type="pmc-issue-id">511031</issue-id><issue-id pub-id-type="doi">10.1002/edm2.v9.3</issue-id><elocation-id>e70196</elocation-id><history><date date-type="rev-recd"><day>21</day><month>2</month><year>2026</year></date><date date-type="received"><day>13</day><month>10</month><year>2025</year></date><date date-type="accepted"><day>26</day><month>2</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>10</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-10 16:25:14.767"><day>10</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Endocrinology, Diabetes &amp; Metabolism</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="EDM2-9-e70196.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:EDM2-9-e70196.pdf"/><abstract><title>ABSTRACT</title><sec id="edm270196-sec-0001"><title>Background</title><p>Type 2 diabetes mellitus (T2DM) is a growing public health concern among older adults worldwide including in Iran. Despite extensive research on the metabolic effects of dairy products, their association with T2DM remains inconsistent, particularly in non‐Western populations. This study examined the relationship between dairy consumption including specific types, and T2DM among older adults in eastern Iran.</p></sec><sec id="edm270196-sec-0002"><title>Methods</title><p>This cross‐sectional study utilised baseline data from the Birjand Longitudinal Aging Study (BLAS), which included community‐dwelling adults aged 60 years and older. Dietary intake was assessed using structured questionnaires, and participants were categorised into tertiles based on dairy consumption (low, moderate, high). T2DM status was determined by FBS ≥ 126 mg/dL or a previous physician diagnosis. Logistic regression models estimated the odds ratios (ORs) and 95% confidence intervals (CIs) for T2DM across different levels of dairy intake, adjusting for potential confounders.</p></sec><sec id="edm270196-sec-0003"><title>Results</title><p>Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%. Individuals in the highest tertiles of yogurt and cheese intake had significantly increased odds of T2DM (OR = 1.454, 95% CI = 1.08–2.20, <italic toggle="no">p</italic> = 0.08; OR = 1.44, 95% CI = 1.04–2.00, <italic toggle="no">p</italic> = 0.029). No significant association was found between milk consumption and T2DM risk. Total dairy consumption showed no significant association with T2DM in the fully adjusted model (OR = 1.42, 95% CI = 1.00–2.403, <italic toggle="no">p</italic> = 0.05).</p></sec><sec id="edm270196-sec-0004"><title>Conclusions</title><p>This study reveals a complex association between dairy intake and the risk of T2DM in Iran, in which high consumption of yogurt and cheese was paradoxically associated with increased odds of disease. This finding may be explained by the high fat content of these products, residual confounding from unmeasured dietary patterns, or biological pathways related to diabetes pathology and gut microbiota modulation that were not captured in our analysis.</p></sec></abstract><abstract abstract-type="graphical"><p>Among 1348 Iranian adults aged ≥ 60 years in the BLAS baseline, total dairy intake showed no clear association with prevalent T2DM (adjusted OR: 1.42, <italic toggle="no">p</italic> = 0.05). Higher yogurt (OR: 1.48–1.54) and cheese (OR: 1.44) intakes were linked to greater odds, whereas milk was not.<boxed-text position="anchor" content-type="graphic" id="edm270196-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="EDM2-9-e70196-g001.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="edm270196-kwd-0001">cheese</kwd><kwd id="edm270196-kwd-0002">dairy products</kwd><kwd id="edm270196-kwd-0004">health services for aged</kwd><kwd id="edm270196-kwd-0003">type 2 diabetes mellitus</kwd><kwd id="edm270196-kwd-0005">yogurt</kwd></kwd-group><counts><fig-count count="1"/><table-count count="5"/><page-count count="11"/><word-count count="8000"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:09.04.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="edm270196-body-0001"><sec id="edm270196-sec-0005"><label>1</label><title>Introduction</title><p>Type 2 diabetes mellitus (T2DM) is a multifactorial disease characterised by insulin resistance and impaired glucose regulation. T2DM, in particular, is one of the fastest‐growing non‐communicable diseases globally, with profound implications for aging populations [<xref rid="edm270196-bib-0001" ref-type="bibr">1</xref>]. Age is a significant risk factor in the development of T2DM, with the risk increasing as individuals age [<xref rid="edm270196-bib-0002" ref-type="bibr">2</xref>].</p><p>According to the latest estimates from the International Diabetes Federation (IDF) for 2025, approximately 589 million people (aged 20–79 years) worldwide are living with diabetes, representing about 11.1% of the global adult population (roughly one in every nine adults). A significant majority of these individuals (over 90%) have T2DM. By 2050, it is estimated that 1 in 8 adults, approximately 853 million, will be living with diabetes, marking a 46% increase. It is worth noting that over 4 in 5 adults (81%) with diabetes live in low‐ and middle‐income countries [<xref rid="edm270196-bib-0003" ref-type="bibr">3</xref>]. Iran mirrors this global trend, with national data indicating a diabetes prevalence of approximately 10%, disproportionately affecting older adults and women [<xref rid="edm270196-bib-0004" ref-type="bibr">4</xref>, <xref rid="edm270196-bib-0005" ref-type="bibr">5</xref>]. The most recent data from the IDF indicates that approximately 5.5 million people (aged 20–79 years) are living with diabetes in Iran in 2024 [<xref rid="edm270196-bib-0003" ref-type="bibr">3</xref>, <xref rid="edm270196-bib-0004" ref-type="bibr">4</xref>, <xref rid="edm270196-bib-0005" ref-type="bibr">5</xref>]. Although Iran is not currently among the countries with the largest populations of older adults, due to a sharp decline in the population growth rate, it is expected to become one of the countries with the largest populations of older adults in the near future [<xref rid="edm270196-bib-0006" ref-type="bibr">6</xref>]. Therefore, it is crucial to investigate the factors associated with the incidence of T2DM among older Iranian adults, especially those that play a significant role such as diet.</p><p>Although aging is an important factor, environmental and lifestyle factors, particularly diet, are critical in shaping diabetes risk [<xref rid="edm270196-bib-0007" ref-type="bibr">7</xref>]. Among dietary components, dairy products have garnered considerable attention due to their complex nutrient profile, which includes calcium, vitamin D, whey proteins, and bioactive compounds [<xref rid="edm270196-bib-0008" ref-type="bibr">8</xref>, <xref rid="edm270196-bib-0009" ref-type="bibr">9</xref>]. Several mechanisms have been proposed to explain the potential antidiabetic properties of dairy [<xref rid="edm270196-bib-0010" ref-type="bibr">10</xref>, <xref rid="edm270196-bib-0011" ref-type="bibr">11</xref>]. For instance, whey protein has been shown to stimulate postprandial insulin secretion, reduce appetite via incretin pathways (e.g., GLP‐1), and delay gastric emptying [<xref rid="edm270196-bib-0012" ref-type="bibr">12</xref>, <xref rid="edm270196-bib-0013" ref-type="bibr">13</xref>]. Fermented dairy products, such as yogurt, are rich in probiotics that may modulate gut microbiota, leading to reduced endotoxemia and improved insulin sensitivity [<xref rid="edm270196-bib-0014" ref-type="bibr">14</xref>, <xref rid="edm270196-bib-0015" ref-type="bibr">15</xref>]. Additionally, dairy‐derived saturated fats may have a different metabolic profile compared to those from animal meat, particularly in terms of cardiometabolic outcomes [<xref rid="edm270196-bib-0016" ref-type="bibr">16</xref>, <xref rid="edm270196-bib-0017" ref-type="bibr">17</xref>]. However, the relationship between dairy intake and the risk of T2DM remains inconclusive [<xref rid="edm270196-bib-0018" ref-type="bibr">18</xref>]. Studies from different regions of the world yield conflicting results. Western populations generally show an inverse association between dairy consumption and T2DM risk, particularly with yogurt and low‐fat dairy products. In contrast, findings from Asian and Middle Eastern countries have been less consistent, with some suggesting a potential increased risk, possibly due to factors like lactose intolerance, dietary habits, or types of dairy products consumed [<xref rid="edm270196-bib-0009" ref-type="bibr">9</xref>, <xref rid="edm270196-bib-0019" ref-type="bibr">19</xref>, <xref rid="edm270196-bib-0020" ref-type="bibr">20</xref>, <xref rid="edm270196-bib-0021" ref-type="bibr">21</xref>, <xref rid="edm270196-bib-0022" ref-type="bibr">22</xref>, <xref rid="edm270196-bib-0023" ref-type="bibr">23</xref>, <xref rid="edm270196-bib-0024" ref-type="bibr">24</xref>].</p><p>In Iran, dairy consumption is both nutritionally and culturally significant but differs markedly from Western norms. Full‐fat yogurt and cheese are commonly consumed in high quantities, often with added salt, sugar, or preservatives. Low‐fat or unflavoured alternatives, which are commonly studied in other regions, are less prevalent [<xref rid="edm270196-bib-0025" ref-type="bibr">25</xref>, <xref rid="edm270196-bib-0026" ref-type="bibr">26</xref>]. Therefore, the generalizability of international findings to Iranian populations, particularly older adults, is limited. Moreover, few studies in Iran have examined the association between specific dairy subtypes (e.g., yogurt, milk and cheese) and diabetes risk, and even fewer have focused on older adults, despite their increased vulnerability to diet‐related chronic conditions.</p><p>To address this knowledge gap, the present study investigates the association between dairy consumption and T2DM among older adults using data from the Birjand Longitudinal Aging Study (BLAS). BLAS is a population‐based cohort of community‐dwelling individuals aged 60 years or older in eastern Iran [<xref rid="edm270196-bib-0027" ref-type="bibr">27</xref>]. This study not only explores overall dairy intake but also examines the potential differential effects of specific dairy products, namely milk, yogurt and cheese, on diabetes prevalence, whereas accounting for key confounders such as obesity, physical activity and hypertension. This approach seeks to provide culturally relevant evidence in the field of nutritional epidemiology, particularly regarding the relationship between dairy consumption and T2DM risk in aging populations in Iran, where findings often contradict those from Western studies and cannot be directly generalised to non‐Western populations.</p></sec><sec sec-type="methods" id="edm270196-sec-0006"><label>2</label><title>Methods</title><sec id="edm270196-sec-0007"><label>2.1</label><title>Study Design and Population</title><p>This cross‐sectional study analysed data from the first wave of the Birjand Longitudinal Aging Study (BLAS). The BLAS is a prospective cohort study involving older adults aged 60 years and above, residing in the city of Birjand, located in eastern Iran. Data for the first phase of BLAS, which involved 1420 participants, were collected between October 2018 and April 2019. Inclusion criteria required participants to be aged 60 or older, residing in Birjand, and able to attend the research center, complete the questionnaire, undergo physical examination and provide laboratory data. Exclusion criteria included bedridden individuals, those with severe cognitive impairments, or those unable to communicate effectively. Additionally, older adults who declined to participate were excluded from the study [<xref rid="edm270196-bib-0027" ref-type="bibr">27</xref>].</p><p>Eight trained researchers conducted face‐to‐face interviews with the participants, with one researcher responsible for data collection in each domain. Data were gathered using an online software tool called Digit, which ensures the validation of values and prevents incomplete form submissions [<xref rid="edm270196-bib-0027" ref-type="bibr">27</xref>]. Additional details regarding the study design and data collection process can be found elsewhere [<xref rid="edm270196-bib-0028" ref-type="bibr">28</xref>, <xref rid="edm270196-bib-0029" ref-type="bibr">29</xref>, <xref rid="edm270196-bib-0030" ref-type="bibr">30</xref>, <xref rid="edm270196-bib-0031" ref-type="bibr">31</xref>].</p></sec><sec id="edm270196-sec-0008"><label>2.2</label><title>Assessment of Baseline Characteristics</title><p>The collected data included demographic information such as age, sex, marital status, educational level and occupation. Height and weight were measured without shoes and with minimal clothing, using a precision of 0.5 cm and 0.1 kg, respectively. BMI was calculated by dividing weight (in kilograms) by the square of height (in meters) and categorised into two groups: non‐obese (BMI &lt; 30 kg/m<sup>2</sup>) and obese (BMI ≥ 30 kg/m<sup>2</sup>). Waist circumference was measured using a nonelastic tape held horizontally just above the iliac crest in a standing position after a normal exhalation. Waist circumference was categorised into two groups: non‐abdominal obesity (male: &lt; 102 cm, female: &lt; 88 cm) and abdominal obesity (male: ≥ 102 cm, female: ≥ 88 cm). Physical activity was assessed using the Longitudinal Aging Study Amsterdam Physical Activity Questionnaire (LAPAQ), which evaluates physical activity levels at work and during leisure time. The LAPAQ is an 18‐item tool that assesses the frequency and duration of various activities over the past 2 weeks. The results were converted to metabolic equivalents of tasks (METs) to represent physical activity levels [<xref rid="edm270196-bib-0032" ref-type="bibr">32</xref>]. Physical activity levels were categorised as inactive (&lt; 600 MET‐minutes/week) and active (≥ 600 MET‐minutes/week).</p></sec><sec id="edm270196-sec-0009"><label>2.3</label><title>Diabetes and Hypertension Diagnosis</title><p>Chronic diseases, including hypertension and T2DM, were defined by self‐report or informant‐reported clinician diagnosis, in combination with two‐time blood pressure measurements (mean blood pressure ≥ 140/90 mmHg) and fasting blood sugar (FBS) ≥ 126 mg/dL [<xref rid="edm270196-bib-0033" ref-type="bibr">33</xref>]. Participants who reported a medical diagnosis of hypertension or diabetes and were using blood pressure or glucose‐lowering medications were also included. FBS was measured using the glucose oxidase enzymatic method with colorimetric detection [<xref rid="edm270196-bib-0027" ref-type="bibr">27</xref>].</p></sec><sec id="edm270196-sec-0010"><label>2.4</label><title>Assessment of Dairy Consumption</title><p>To assess dairy product intake, we utilised the standardised Iranian adaptation of the Food Frequency Questionnaire (FFQ)‐14 [<xref rid="edm270196-bib-0034" ref-type="bibr">34</xref>]. Participants were asked about the frequency of their consumption (daily, weekly, monthly, yearly) of five dairy items: milk, yogurt, doogh (an Iranian yogurt drink), curd and cheese. The survey also inquired about the daily quantity of dairy products consumed (in servings). Participants were categorised into three levels of dairy intake: less than 1 serving daily (first tertile), 1–2 servings daily (second tertile) and ≥ 3 servings daily (third tertile).</p></sec><sec id="edm270196-sec-0011"><label>2.5</label><title>Statistical Analysis</title><p>After data collection and verification, all statistical analyses were performed using Stata version 16 (StataCorp LP, College Station, Texas, USA). Continuous variables were described using the mean and standard deviation (SD), whereas categorical variables were summarised as frequencies (percentages). The Chi‐square test was used to examine relationships between qualitative variables and diabetes mellitus. This test assessed the significance of differences in frequency distributions across groups. The independent <italic toggle="yes">t</italic>‐test was used to compare the means of quantitative variables between diabetic and non‐diabetic individuals. Normality was assessed using the Kolmogorov–Smirnov test before conducting <italic toggle="yes">t</italic>‐tests. To examine the relationship between dairy consumption and diabetes, a logistic regression model was applied, adjusting for potential confounders such as age, sex, education, marital status, occupation, physical activity level, BMI, waist circumference, hypertension, high‐fat dairy intake, wholegrain bread and number of servings of red meat per day. Results are presented as odds ratios (OR) with 95% confidence intervals (CIs), and a <italic toggle="yes">p</italic>‐value less than 0.05 was considered statistically significant.</p></sec></sec><sec sec-type="results" id="edm270196-sec-0012"><label>3</label><title>Results</title><sec id="edm270196-sec-0013"><label>3.1</label><title>Baseline Characteristics of Participants</title><p>A total of 1420 subjects were initially enrolled in the first phase of the BLAS. After excluding participants with incomplete data, a cohort of 1348 older adults aged 60 years and above, with a mean age of 69.73 ± 7.53 years, was analysed in this study. The demographic and clinical characteristics of the participants are summarised in Table <xref rid="edm270196-tbl-0001" ref-type="table">1</xref>. Among the study cohort, 48.29% were male and 51.71% were female. The largest proportion of participants (56.16%) was aged 60–69 years, whereas 31.31% were in the 70–79 age range, and 12.54% were aged 80 years or older. Regarding educational attainment, a significant proportion of participants (44.96%) were classified as illiterate. Examination of marital status revealed that 18.18% of participants were single, whereas the majority were married. In terms of employment, a substantial majority (82.42%) were either homemakers or retirees, with a smaller proportion employed (12.61%) or unemployed (4.97%). Regarding medical conditions, 27.15% of participants were diagnosed with T2DM, and 56.53% had hypertension. The distribution of obesity types revealed nearly equal proportions of individuals with and without abdominal obesity (49.41% and 50.59%, respectively). Additionally, a majority of participants (78.86%) were classified as non‐obese based on BMI, whereas 21.14% were categorised as obese according to standard criteria.</p><table-wrap position="float" id="edm270196-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Basic characteristics of study participants.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="2" valign="bottom" colspan="1">Characteristics</th><th align="center" colspan="2" valign="bottom" rowspan="1">Diabetes</th><th align="center" rowspan="2" valign="bottom" colspan="1">Total (<italic toggle="yes">N</italic> = 1348)</th><th align="center" rowspan="2" valign="bottom" colspan="1">
+<italic toggle="yes">p</italic>
+<xref rid="edm270196-note-0001" ref-type="table-fn">*</xref>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">No (<italic toggle="yes">N</italic> = 982, 72.85%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Yes (<italic toggle="yes">N</italic> = 366, 27.15%)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age, years (<italic toggle="yes">M</italic> ± SD)</td><td align="center" valign="top" rowspan="1" colspan="1">69.88 ± 7.66</td><td align="center" valign="top" rowspan="1" colspan="1">69.33 ± 7.39</td><td align="center" valign="top" rowspan="1" colspan="1">69.73 ± 7.53</td><td align="center" valign="top" rowspan="1" colspan="1">0.235</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Age group (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">60–69</td><td align="center" valign="top" rowspan="1" colspan="1">539, 71.20</td><td align="center" valign="top" rowspan="1" colspan="1">218, 28.80</td><td align="center" valign="top" rowspan="1" colspan="1">757, 56.16</td><td align="center" rowspan="3" valign="top" colspan="1">0.100</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">70–79</td><td align="center" valign="top" rowspan="1" colspan="1">309, 73.22</td><td align="center" valign="top" rowspan="1" colspan="1">113, 26.78</td><td align="center" valign="top" rowspan="1" colspan="1">422, 31.31</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&gt; 80</td><td align="center" valign="top" rowspan="1" colspan="1">134, 79.29</td><td align="center" valign="top" rowspan="1" colspan="1">35, 20.71</td><td align="center" valign="top" rowspan="1" colspan="1">169, 12.54</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Sex (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female</td><td align="center" valign="top" rowspan="1" colspan="1">484, 69.44</td><td align="center" valign="top" rowspan="1" colspan="1">213, 30.56</td><td align="center" valign="top" rowspan="1" colspan="1">697, 51.71</td><td align="center" rowspan="2" valign="top" colspan="1">
+<bold>0.004</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male</td><td align="center" valign="top" rowspan="1" colspan="1">498, 76.50</td><td align="center" valign="top" rowspan="1" colspan="1">153, 23.50</td><td align="center" valign="top" rowspan="1" colspan="1">651, 48.29</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Education, years (<italic toggle="yes">M</italic> ± SD)</td><td align="center" valign="top" rowspan="1" colspan="1">4.14 ± 4.96</td><td align="center" valign="top" rowspan="1" colspan="1">4.94 ± 5.23</td><td align="center" valign="top" rowspan="1" colspan="1">4.36 ± 5.04</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.009</bold>
+</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Education level (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Illiterate</td><td align="center" valign="top" rowspan="1" colspan="1">460, 75.91</td><td align="center" valign="top" rowspan="1" colspan="1">146, 24.09</td><td align="center" valign="top" rowspan="1" colspan="1">606, 44.96</td><td align="center" rowspan="4" valign="top" colspan="1">0.124</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Lower than a diploma</td><td align="center" valign="top" rowspan="1" colspan="1">356, 71.06</td><td align="center" valign="top" rowspan="1" colspan="1">145, 28.94</td><td align="center" valign="top" rowspan="1" colspan="1">501, 37.17</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diploma</td><td align="center" valign="top" rowspan="1" colspan="1">93, 69.92</td><td align="center" valign="top" rowspan="1" colspan="1">40, 30.08</td><td align="center" valign="top" rowspan="1" colspan="1">133, 9.87</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Academic</td><td align="center" valign="top" rowspan="1" colspan="1">73, 67.59</td><td align="center" valign="top" rowspan="1" colspan="1">35, 32.41</td><td align="center" valign="top" rowspan="1" colspan="1">108, 8.01</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Marital status (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Single</td><td align="center" valign="top" rowspan="1" colspan="1">177, 72.24</td><td align="center" valign="top" rowspan="1" colspan="1">68, 27.76</td><td align="center" valign="top" rowspan="1" colspan="1">245, 18.19</td><td align="center" rowspan="2" valign="top" colspan="1">0.798</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Married</td><td align="center" valign="top" rowspan="1" colspan="1">805, 73.05</td><td align="center" valign="top" rowspan="1" colspan="1">297, 26.95</td><td align="center" valign="top" rowspan="1" colspan="1">1102, 81.81</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Job status (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Retired</td><td align="center" valign="top" rowspan="1" colspan="1">359, 71.23</td><td align="center" valign="top" rowspan="1" colspan="1">145, 28.77</td><td align="center" valign="top" rowspan="1" colspan="1">504, 37.39</td><td align="center" rowspan="4" valign="top" colspan="1">
+<bold>0.001</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Employed</td><td align="center" valign="top" rowspan="1" colspan="1">140, 82.35</td><td align="center" valign="top" rowspan="1" colspan="1">30, 17.65</td><td align="center" valign="top" rowspan="1" colspan="1">170, 12.61</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Housekeeper</td><td align="center" valign="top" rowspan="1" colspan="1">425, 70.02</td><td align="center" valign="top" rowspan="1" colspan="1">182, 29.98</td><td align="center" valign="top" rowspan="1" colspan="1">607, 45.03</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Unemployed</td><td align="center" valign="top" rowspan="1" colspan="1">58, 86.57</td><td align="center" valign="top" rowspan="1" colspan="1">9, 2.46</td><td align="center" valign="top" rowspan="1" colspan="1">67, 4.97</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Hypertension (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">489, 83.45</td><td align="center" valign="top" rowspan="1" colspan="1">97, 16.55</td><td align="center" valign="top" rowspan="1" colspan="1">586, 43.47</td><td align="center" rowspan="2" valign="top" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">493, 64.70</td><td align="center" valign="top" rowspan="1" colspan="1">269, 35.30</td><td align="center" valign="top" rowspan="1" colspan="1">762, 56.53</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BMI (<italic toggle="yes">M</italic> ± SD)</td><td align="center" valign="top" rowspan="1" colspan="1">25.85 ± 5.21</td><td align="center" valign="top" rowspan="1" colspan="1">27.93 ± 5.28</td><td align="center" valign="top" rowspan="1" colspan="1">26.42 ± 5.31</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">BMI (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Not obese</td><td align="center" valign="top" rowspan="1" colspan="1">801, 75.35</td><td align="center" valign="top" rowspan="1" colspan="1">262, 24.65</td><td align="center" valign="top" rowspan="1" colspan="1">1063, 78.86</td><td align="center" rowspan="2" valign="top" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Obese</td><td align="center" valign="top" rowspan="1" colspan="1">181, 63.51</td><td align="center" valign="top" rowspan="1" colspan="1">104, 36.49</td><td align="center" valign="top" rowspan="1" colspan="1">285, 21.14</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">METs minute weekly (<italic toggle="yes">M</italic> ± SD)</td><td align="center" valign="top" rowspan="1" colspan="1">1665.53 ± 2501.08</td><td align="center" valign="top" rowspan="1" colspan="1">1782.29 ± 3121.14</td><td align="center" valign="top" rowspan="1" colspan="1">1697.23 ± 2682.93</td><td align="center" valign="top" rowspan="1" colspan="1">0.477</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Physical activity (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Inactive</td><td align="center" valign="top" rowspan="1" colspan="1">473, 71.56</td><td align="center" valign="top" rowspan="1" colspan="1">188, 28.44</td><td align="center" valign="top" rowspan="1" colspan="1">661, 49.07</td><td align="center" rowspan="2" valign="top" colspan="1">0.276</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Active</td><td align="center" valign="top" rowspan="1" colspan="1">509, 74.20</td><td align="center" valign="top" rowspan="1" colspan="1">177, 25.80</td><td align="center" valign="top" rowspan="1" colspan="1">686, 50.93</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Waist circumference (<italic toggle="yes">M</italic> ± SD)</td><td align="center" valign="top" rowspan="1" colspan="1">93.67 ± 12.06</td><td align="center" valign="top" rowspan="1" colspan="1">99.45 ± 9.99</td><td align="center" valign="top" rowspan="1" colspan="1">95.24 ± 11.82</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Abdominal obesity (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">531, 79.73</td><td align="center" valign="top" rowspan="1" colspan="1">135, 20.27</td><td align="center" valign="top" rowspan="1" colspan="1">666, 49.41</td><td align="center" rowspan="2" valign="top" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">451, 66.13</td><td align="center" valign="top" rowspan="1" colspan="1">231, 33.87</td><td align="center" valign="top" rowspan="1" colspan="1">682, 50.59</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Dairy consumption (<italic toggle="yes">N</italic>, %)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">First tertile</td><td align="center" valign="top" rowspan="1" colspan="1">328, 72.89</td><td align="center" valign="top" rowspan="1" colspan="1">122, 27.11</td><td align="center" valign="top" rowspan="1" colspan="1">450, 33.38</td><td align="center" rowspan="3" valign="top" colspan="1">0.835</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Second tertile</td><td align="center" valign="top" rowspan="1" colspan="1">331, 73.72</td><td align="center" valign="top" rowspan="1" colspan="1">118, 26.28</td><td align="center" valign="top" rowspan="1" colspan="1">449, 33.31</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Third tertile</td><td align="center" valign="top" rowspan="1" colspan="1">323, 71.94</td><td align="center" valign="top" rowspan="1" colspan="1">126, 28.06</td><td align="center" valign="top" rowspan="1" colspan="1">449, 33.31</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Wholegrain bread consumption</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">277, 28.21</td><td align="center" valign="top" rowspan="1" colspan="1">100, 27.32</td><td align="center" valign="top" rowspan="1" colspan="1">377, 27.97</td><td align="center" rowspan="2" valign="top" colspan="1">0.747</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">705, 71.79</td><td align="center" valign="top" rowspan="1" colspan="1">266, 72.68</td><td align="center" valign="top" rowspan="1" colspan="1">971, 72.03</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Number of serving red meat per day</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≤ 1 serving</td><td align="center" valign="top" rowspan="1" colspan="1">409, 41.65</td><td align="center" valign="top" rowspan="1" colspan="1">156, 42.62</td><td align="center" valign="top" rowspan="1" colspan="1">565, 41.91</td><td align="center" rowspan="3" valign="top" colspan="1">0.475</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">2–4 servings</td><td align="center" valign="top" rowspan="1" colspan="1">560, 57.03</td><td align="center" valign="top" rowspan="1" colspan="1">202, 55.19</td><td align="center" valign="top" rowspan="1" colspan="1">762, 56.53</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≥ 5 servings</td><td align="center" valign="top" rowspan="1" colspan="1">13, 1.32</td><td align="center" valign="top" rowspan="1" colspan="1">8, 2.19</td><td align="center" valign="top" rowspan="1" colspan="1">21, 1.56</td></tr></tbody></table><table-wrap-foot id="edm270196-ntgp-0001"><fn id="edm270196-note-0001"><label>*</label><p>Significant <italic toggle="yes">p</italic>‐values are presented in bold.</p></fn></table-wrap-foot></table-wrap></sec><sec id="edm270196-sec-0014"><label>3.2</label><title>The Association Between Baseline Characteristics and Diabetes</title><p>Table <xref rid="edm270196-tbl-0001" ref-type="table">1</xref> shows a significant correlation between diabetes prevalence and several demographic factors. Diabetes prevalence was significantly higher in females (30.56%) compared to males (23.50%) (<italic toggle="yes">p</italic> = 0.004). The average years of education among individuals with diabetes (4.94 ± 5.23) was significantly greater than that of those without diabetes (4.14 ± 4.96) (<italic toggle="yes">p</italic> = 0.009). Occupational status was also significantly associated with diabetes prevalence (<italic toggle="yes">p</italic> = 0.001). The highest prevalence of diabetes was observed among homemakers (29.98%) and retirees (28.77%), whereas the lowest prevalence was seen in employed individuals (17.65%) and the unemployed (2.46%).</p><p>A robust and significant correlation between anthropometric measures and diabetes prevalence was found. The mean BMI for individuals with diabetes (27.93 ± 5.28) was significantly higher than for those without diabetes (25.85 ± 5.21) (<italic toggle="yes">p</italic> &lt; 0.001). Additionally, the prevalence of diabetes was significantly higher among obese individuals (36.49%) compared to non‐obese individuals (24.65%) (<italic toggle="yes">p</italic> &lt; 0.001). Waist circumference, a measure of central obesity, was strongly associated with diabetes. The mean waist circumference for individuals with diabetes (99.45 ± 9.99 cm) was significantly greater than for those without diabetes (93.67 ± 12.06 cm) (<italic toggle="yes">p</italic> &lt; 0.001). The prevalence of diabetes in individuals with abdominal obesity (33.87%) was significantly higher than in those without abdominal obesity (20.27%) (<italic toggle="yes">p</italic> &lt; 0.001).</p><p>Hypertension was also significantly associated with diabetes. The prevalence of diabetes in individuals with hypertension (35.30%) was higher than in those with normal blood pressure (16.55%). In contrast, physical activity and MET‐minutes/week did not show a significant association with diabetes status (<italic toggle="yes">p</italic> = 0.276 and <italic toggle="yes">p</italic> = 0.477, respectively). Dairy consumption also did not reveal a significant association with diabetes (<italic toggle="yes">p</italic> = 0.835).</p></sec><sec id="edm270196-sec-0015"><label>3.3</label><title>The Association Between Dairy Consumption and Diabetes</title><p>Multiple logistic regression analysis was used to explore the relationship between dairy consumption frequency and the likelihood of developing diabetes. Four sequential regression models were implemented, each adding a new set of control variables to adjust for confounding factors. Dairy consumption was categorised into three groups based on weekly intake: once a week, twice a week, and three times a week, with the once‐a‐week group as the reference. The analysis outcomes are shown in Table <xref rid="edm270196-tbl-0002" ref-type="table">2</xref>. The crude model examined the association between dairy consumption frequency and diabetes prevalence before adjusting for any confounding variables. The results revealed no statistically significant association between dairy consumption and diabetes in the crude model or in models one and two. However, in models three and four, where additional variables were adjusted, the odds ratio for high dairy consumption (third tertile) increased and approached statistical significance. These findings suggest that high dairy consumption may be linked to an elevated risk of diabetes, although the association did not reach significance at <italic toggle="yes">p</italic> &lt; 0.05 (model 3: OR = 1.36, 95% CI = 0.98–1.89, <italic toggle="yes">p</italic> = 0.06; final model: OR = 1.42, 95% CI = 1.00–2.03, <italic toggle="yes">p</italic> = 0.05).</p><table-wrap position="float" id="edm270196-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Adjusted odds ratios and 95% confidence intervals for total dairy consumption categories.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Models</th><th align="center" valign="bottom" rowspan="1" colspan="1">Total dairy consumption category</th><th align="center" valign="bottom" rowspan="1" colspan="1">OR (95% CI)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Std. err.</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Crude</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.95 (0.71–1.28)</td><td align="center" valign="top" rowspan="1" colspan="1">0.14</td><td align="center" valign="top" rowspan="1" colspan="1">−0.28</td><td align="center" valign="top" rowspan="1" colspan="1">0.77</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.04 (0.78–1.40)</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">0.32</td><td align="center" valign="top" rowspan="1" colspan="1">0.75</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 1<xref rid="edm270196-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.99 (0.73–1.33)</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">−0.06</td><td align="center" valign="top" rowspan="1" colspan="1">0.95</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.16 (0.86–1.58)</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">1.02</td><td align="center" valign="top" rowspan="1" colspan="1">0.31</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 2<xref rid="edm270196-note-0003" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.93 (0.68–1.25)</td><td align="center" valign="top" rowspan="1" colspan="1">0.14</td><td align="center" valign="top" rowspan="1" colspan="1">−0.47</td><td align="center" valign="top" rowspan="1" colspan="1">0.64</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.03 (0.75–1.41)</td><td align="center" valign="top" rowspan="1" colspan="1">0.16</td><td align="center" valign="top" rowspan="1" colspan="1">0.21</td><td align="center" valign="top" rowspan="1" colspan="1">0.83</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 3<xref rid="edm270196-note-0004" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.74–1.37)</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">0.06</td><td align="center" valign="top" rowspan="1" colspan="1">0.95</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.36 (0.98–1.89)</td><td align="center" valign="top" rowspan="1" colspan="1">0.22</td><td align="center" valign="top" rowspan="1" colspan="1">1.84</td><td align="center" valign="top" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 4<xref rid="edm270196-note-0005" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.06 (0.76–1.47)</td><td align="center" valign="top" rowspan="1" colspan="1">0.18</td><td align="center" valign="top" rowspan="1" colspan="1">0.35</td><td align="center" valign="top" rowspan="1" colspan="1">0.72</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.42 (1.00–2.03)</td><td align="center" valign="top" rowspan="1" colspan="1">0.26</td><td align="center" valign="top" rowspan="1" colspan="1">1.95</td><td align="center" valign="top" rowspan="1" colspan="1">0.05</td></tr></tbody></table><table-wrap-foot id="edm270196-ntgp-0002"><fn id="edm270196-note-0002"><label>
+<sup>a</sup>
+</label><p>Model 1: Adjusted for age and sex.</p></fn><fn id="edm270196-note-0003"><label>
+<sup>b</sup>
+</label><p>Model 2: Additional adjustment for age, sex, education years, marital status, job status and METs minutes weekly.</p></fn><fn id="edm270196-note-0004"><label>
+<sup>c</sup>
+</label><p>Model 3: Additional adjustment for age, sex, education years, marital status, job status, METs minutes weekly, BMI and waist circumference.</p></fn><fn id="edm270196-note-0005"><label>
+<sup>d</sup>
+</label><p>Model 4: Additional adjustment for age, sex, education years, marital status, job status, METs minutes weekly, BMI, waist circumference, hypertension, high‐fat dairy, wholegrain bread and number of serving red meat per day.</p></fn></table-wrap-foot></table-wrap><p>Further analysis focused on specific dairy products. Table <xref rid="edm270196-tbl-0003" ref-type="table">3</xref> presents the results for yogurt consumption. In model 4, consumption of yogurt in the second and third tertiles was significantly associated with higher odds of diabetes compared to the lowest tertile (OR = 1.48, CI = 1.09–2.02, <italic toggle="yes">p</italic> = 0.012; and OR = 1.54, CI = 1.08–2.20, <italic toggle="yes">p</italic> = 0.018). This indicates that moderate and high yogurt consumers (i.e., second and third tertiles) were 48% and 54% more likely to develop diabetes, respectively, compared to the lowest consumption group (i.e., first tertile).</p><table-wrap position="float" id="edm270196-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Adjusted odds ratios and 95% confidence intervals for tertile yogurt consumption categories.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Models</th><th align="center" valign="bottom" rowspan="1" colspan="1">Yogurt consumption category</th><th align="center" valign="bottom" rowspan="1" colspan="1">OR (95% CI)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Std. err.</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+<xref rid="edm270196-note-0006" ref-type="table-fn">*</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Crude</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.44 (1.09–1.92)</td><td align="center" valign="top" rowspan="1" colspan="1">0.21</td><td align="center" valign="top" rowspan="1" colspan="1">2.55</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.010</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.57 (1.13–2.17)</td><td align="center" valign="top" rowspan="1" colspan="1">0.26</td><td align="center" valign="top" rowspan="1" colspan="1">2.72</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.006</bold>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 1<xref rid="edm270196-note-0007" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.52 (1.14–2.02)</td><td align="center" valign="top" rowspan="1" colspan="1">0.22</td><td align="center" valign="top" rowspan="1" colspan="1">2.86</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.70 (1.22–2.36)</td><td align="center" valign="top" rowspan="1" colspan="1">0.28</td><td align="center" valign="top" rowspan="1" colspan="1">3.16</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.002</bold>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 2<xref rid="edm270196-note-0008" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.44 (1.08–1.93)</td><td align="center" valign="top" rowspan="1" colspan="1">0.21</td><td align="center" valign="top" rowspan="1" colspan="1">2.50</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.012</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.49 (1.06–2.10)</td><td align="center" valign="top" rowspan="1" colspan="1">0.25</td><td align="center" valign="top" rowspan="1" colspan="1">2.34</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.019</bold>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 3<xref rid="edm270196-note-0009" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.42 (1.04–1.92)</td><td align="center" valign="top" rowspan="1" colspan="1">0.21</td><td align="center" valign="top" rowspan="1" colspan="1">2.28</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.020</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.47 (1.03–2.08)</td><td align="center" valign="top" rowspan="1" colspan="1">0.26</td><td align="center" valign="top" rowspan="1" colspan="1">2.15</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.030</bold>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 4<xref rid="edm270196-note-0010" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.48 (1.09–2.02)</td><td align="center" valign="top" rowspan="1" colspan="1">0.23</td><td align="center" valign="top" rowspan="1" colspan="1">2.50</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.012</bold>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.54 (1.08–2.20)</td><td align="center" valign="top" rowspan="1" colspan="1">0.28</td><td align="center" valign="top" rowspan="1" colspan="1">2.37</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.018</bold>
+</td></tr></tbody></table><table-wrap-foot id="edm270196-ntgp-0003"><fn id="edm270196-note-0006"><label>*</label><p>Significant <italic toggle="yes">p</italic>‐values are presented in bold.</p></fn><fn id="edm270196-note-0007"><label>
+<sup>a</sup>
+</label><p>Model 1: Adjusted for age and sex.</p></fn><fn id="edm270196-note-0008"><label>
+<sup>b</sup>
+</label><p>Model 2: Additional adjustment for age, sex, education years, marital status, job status and METs minutes weekly.</p></fn><fn id="edm270196-note-0009"><label>
+<sup>c</sup>
+</label><p>Model 3: Additional adjustment for age, sex, education years, marital status, job status, METs minutes weekly, BMI and waist circumference.</p></fn><fn id="edm270196-note-0010"><label>
+<sup>d</sup>
+</label><p>Model 4: Additional adjustment for age, sex, education years, marital status, job status, METs minutes weekly, BMI, waist circumference, hypertension, high‐fat dairy, wholegrain bread and number of serving red meat per day.</p></fn></table-wrap-foot></table-wrap><p>For cheese consumption, as shown in Table <xref rid="edm270196-tbl-0004" ref-type="table">4</xref>, a statistically significant association with an increased risk of diabetes was observed only in the third tertile of cheese consumption (highest consumption). After adjusting for confounding factors in model 4, individuals in the third tertile of cheese consumption were 39% more likely to develop diabetes compared to the first tertile (OR = 1.44, 95% CI = 1.04–2.00, <italic toggle="yes">p</italic> = 0.029). No such association was found with moderate cheese consumption (second tertile).</p><table-wrap position="float" id="edm270196-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Adjusted odds ratios and 95% confidence intervals for tertile cheese consumption categories.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Models</th><th align="center" valign="bottom" rowspan="1" colspan="1">Cheese consumption category</th><th align="center" valign="bottom" rowspan="1" colspan="1">OR (95% CI)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Std. err.</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+<xref rid="edm270196-note-0011" ref-type="table-fn">*</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Crude</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.27 (0.95–1.69)</td><td align="center" valign="top" rowspan="1" colspan="1">0.18</td><td align="center" valign="top" rowspan="1" colspan="1">1.65</td><td align="center" valign="top" rowspan="1" colspan="1">0.090</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.54 (1.15–2.07)</td><td align="center" valign="top" rowspan="1" colspan="1">0.23</td><td align="center" valign="top" rowspan="1" colspan="1">2.89</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 1<xref rid="edm270196-note-0012" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.26 (0.94–1.68)</td><td align="center" valign="top" rowspan="1" colspan="1">0.18</td><td align="center" valign="top" rowspan="1" colspan="1">1.58</td><td align="center" valign="top" rowspan="1" colspan="1">0.110</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.55 (1.15–2.08)</td><td align="center" valign="top" rowspan="1" colspan="1">0.23</td><td align="center" valign="top" rowspan="1" colspan="1">2.91</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.004</bold>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 2<xref rid="edm270196-note-0013" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.17 (0.87–1.57)</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">1.09</td><td align="center" valign="top" rowspan="1" colspan="1">0.270</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.42 (1.04–1.92)</td><td align="center" valign="top" rowspan="1" colspan="1">0.21</td><td align="center" valign="top" rowspan="1" colspan="1">2.27</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.023</bold>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 3<xref rid="edm270196-note-0014" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.17 (0.86–1.57)</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">1.03</td><td align="center" valign="top" rowspan="1" colspan="1">0.300</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.38 (1.01–1.88)</td><td align="center" valign="top" rowspan="1" colspan="1">0.21</td><td align="center" valign="top" rowspan="1" colspan="1">2.06</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.040</bold>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 4<xref rid="edm270196-note-0015" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.19 (0.87–1.64)</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td><td align="center" valign="top" rowspan="1" colspan="1">1.10</td><td align="center" valign="top" rowspan="1" colspan="1">0.271</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.44 (1.04–2.00)</td><td align="center" valign="top" rowspan="1" colspan="1">0.24</td><td align="center" valign="top" rowspan="1" colspan="1">2.19</td><td align="center" valign="top" rowspan="1" colspan="1">
+<bold>0.029</bold>
+</td></tr></tbody></table><table-wrap-foot id="edm270196-ntgp-0004"><fn id="edm270196-note-0011"><label>*</label><p>Significant <italic toggle="yes">p</italic>‐values are presented in bold.</p></fn><fn id="edm270196-note-0012"><label>
+<sup>a</sup>
+</label><p>Model 1: Adjusted for age and sex.</p></fn><fn id="edm270196-note-0013"><label>
+<sup>b</sup>
+</label><p>Model 2: Additional adjustment for age, sex, education years, marital status, job status and METs minutes weekly.</p></fn><fn id="edm270196-note-0014"><label>
+<sup>c</sup>
+</label><p>Model 3: Additional adjustment for age, sex, education years, marital status, job status, METs minutes weekly, BMI and waist circumference.</p></fn><fn id="edm270196-note-0015"><label>
+<sup>d</sup>
+</label><p>Model 4: Additional adjustment for age, sex, education years, marital status, job status, METs minutes weekly, BMI, waist circumference, hypertension, high‐fat dairy, wholegrain bread and number of serving red meat per day.</p></fn></table-wrap-foot></table-wrap><p>Table <xref rid="edm270196-tbl-0005" ref-type="table">5</xref> shows that milk consumption was not significantly associated with diabetes risk. The odds ratios for the second and third tertiles of milk consumption were close to 1 in all models (OR = 1.09, CI = 0.81–1.48; and OR = 1.01, CI = 0.71–1.43), with <italic toggle="yes">p</italic>‐values well above the significance threshold (<italic toggle="yes">p</italic> = 0.57 and <italic toggle="yes">p</italic> = 0.96), suggesting that milk intake does not significantly impact diabetes risk.</p><table-wrap position="float" id="edm270196-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Adjusted odds ratios and 95% confidence intervals for tertile milk consumption categories.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Models</th><th align="center" valign="bottom" rowspan="1" colspan="1">Milk consumption category</th><th align="center" valign="bottom" rowspan="1" colspan="1">OR (95% CI)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Std. err.</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">Z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Crude</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.04 (0.79–1.38)</td><td align="center" valign="top" rowspan="1" colspan="1">0.14</td><td align="center" valign="top" rowspan="1" colspan="1">0.31</td><td align="center" valign="top" rowspan="1" colspan="1">0.75</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.73–1.37)</td><td align="center" valign="top" rowspan="1" colspan="1">0.16</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td><td align="center" valign="top" rowspan="1" colspan="1">0.98</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 1<xref rid="edm270196-note-0016" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.09 (0.82–1.45)</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">0.66</td><td align="center" valign="top" rowspan="1" colspan="1">0.51</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.07 (0.77–1.48)</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">0.42</td><td align="center" valign="top" rowspan="1" colspan="1">0.67</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 2<xref rid="edm270196-note-0017" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.10 (0.82–1.46)</td><td align="center" valign="top" rowspan="1" colspan="1">0.16</td><td align="center" valign="top" rowspan="1" colspan="1">0.65</td><td align="center" valign="top" rowspan="1" colspan="1">0.51</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.72–1.40)</td><td align="center" valign="top" rowspan="1" colspan="1">0.16</td><td align="center" valign="top" rowspan="1" colspan="1">0.05</td><td align="center" valign="top" rowspan="1" colspan="1">0.96</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 3<xref rid="edm270196-note-0018" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.08 (0.80–1.45)</td><td align="center" valign="top" rowspan="1" colspan="1">0.16</td><td align="center" valign="top" rowspan="1" colspan="1">0.54</td><td align="center" valign="top" rowspan="1" colspan="1">0.58</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.00 (0.71–1.40)</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">0.01</td><td align="center" valign="top" rowspan="1" colspan="1">0.98</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Model 4<xref rid="edm270196-note-0019" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">First (Ref.)</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.09 (0.81–1.48)</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">0.57</td><td align="center" valign="top" rowspan="1" colspan="1">0.57</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.01 (0.71–1.43)</td><td align="center" valign="top" rowspan="1" colspan="1">0.18</td><td align="center" valign="top" rowspan="1" colspan="1">0.05</td><td align="center" valign="top" rowspan="1" colspan="1">0.96</td></tr></tbody></table><table-wrap-foot id="edm270196-ntgp-0005"><fn id="edm270196-note-0016"><label>
+<sup>a</sup>
+</label><p>Model 1: Adjusted for age and sex.</p></fn><fn id="edm270196-note-0017"><label>
+<sup>b</sup>
+</label><p>Model 2: Additional adjustment for age, sex, education years, marital status, job status and METs minutes weekly.</p></fn><fn id="edm270196-note-0018"><label>
+<sup>c</sup>
+</label><p>Model 3: Additional adjustment for age, sex, education years, marital status, job status, METs minutes weekly, BMI and waist circumference.</p></fn><fn id="edm270196-note-0019"><label>
+<sup>d</sup>
+</label><p>Model 4: Additional adjustment for age, sex, education years, marital status, job status, METs minutes weekly, BMI, waist circumference, hypertension, high‐fat dairy, wholegrain bread and number of serving red meat per day.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="discussion" id="edm270196-sec-0016"><label>4</label><title>Discussion</title><p>This cross‐sectional study of older Iranian adults reveals a nuanced association between dairy intake and T2DM. We found that overall dairy consumption had a near‐significant relationship with diabetes; however, high intakes of specific dairy subtypes, particularly yogurt and cheese, were associated with a higher risk of T2DM. These findings are intriguing given the mixed evidence globally on dairy and metabolic health, and they highlight the importance of considering local dietary patterns and product types.</p><p>In Western cohorts, greater dairy consumption (especially yogurt and low‐fat dairy) is often linked to lower incidence of T2DM [<xref rid="edm270196-bib-0035" ref-type="bibr">35</xref>, <xref rid="edm270196-bib-0036" ref-type="bibr">36</xref>, <xref rid="edm270196-bib-0037" ref-type="bibr">37</xref>]. For example, a prospective study in Spanish older adults at high cardiovascular risk (PREDIMED cohort) reported that those with the highest yogurt intake had significantly reduced diabetes risk [<xref rid="edm270196-bib-0036" ref-type="bibr">36</xref>]. Likewise, meta‐analyses of predominantly Western cohorts indicate that total dairy intake, particularly low‐fat dairy and fermented products, tends to have a modest protective effect against T2DM [<xref rid="edm270196-bib-0035" ref-type="bibr">35</xref>, <xref rid="edm270196-bib-0038" ref-type="bibr">38</xref>]. A pooled analysis of three U.S. cohorts estimated a nearly 17% reduction in T2DM incidence per daily serving of yogurt [<xref rid="edm270196-bib-0037" ref-type="bibr">37</xref>]. These benefits have been attributed to dairy's unique nutrients and fermentation byproducts. Calcium and vitamin D may improve insulin action, whereas whey proteins can stimulate insulin secretion and satiety hormones. Additionally, probiotic cultures in yogurt may enhance gut microbiota and metabolic health [<xref rid="edm270196-bib-0039" ref-type="bibr">39</xref>, <xref rid="edm270196-bib-0040" ref-type="bibr">40</xref>]. Such mechanisms could explain the generally inverse association between yogurt consumption and T2DM observed in Western populations.</p><p>In contrast, our results align with a growing body of research from Asian and Middle Eastern settings where dairy's effects appear less favourable or even detrimental [<xref rid="edm270196-bib-0041" ref-type="bibr">41</xref>, <xref rid="edm270196-bib-0042" ref-type="bibr">42</xref>, <xref rid="edm270196-bib-0043" ref-type="bibr">43</xref>]. A comprehensive meta‐analysis found that higher dairy intake was associated with an increased risk of T2DM in Asian and Australian populations, even though no such association was observed in North America or Europe [<xref rid="edm270196-bib-0042" ref-type="bibr">42</xref>]. Recent findings from Iran support our observations: a cross‐sectional analysis from the Persian cohort reported that consuming milk and cheese was positively associated with prevalent T2DM [<xref rid="edm270196-bib-0043" ref-type="bibr">43</xref>]. The authors attributed this discrepancy from Western studies to traditional Iranian dietary habits, notably a generally low milk intake and higher consumption of refined carbohydrates (e.g., bread) paired with dairy, as well as differences in the types of dairy products consumed locally [<xref rid="edm270196-bib-0041" ref-type="bibr">41</xref>]. Similarly, an extensive, multi‐country study (PURE) that included populations from the Middle East and South Asia found that only whole‐fat dairy (not low‐fat) was associated with a lower prevalence of metabolic syndrome and diabetes [<xref rid="edm270196-bib-0023" ref-type="bibr">23</xref>]. Notably, a recent cohort study in Sweden reported that extremely high consumption of non‐fermented milk and cheese was associated with an elevated risk of T2DM, whereas fermented dairy products (yogurt, sour milk) and even butter showed modest protective associations. Those authors observed that an additional 100 g/day of milk increased the risk of diabetes by approximately 4%, whereas a further 100 g of fermented dairy reduced the risk by nearly 3%. Interestingly, the detrimental association of cheese in that study was evident primarily in men [<xref rid="edm270196-bib-0044" ref-type="bibr">44</xref>]. Taken together, global data underscore that the relationship between dairy and diabetes is complex and may vary by dairy subtype, preparation method, intake level, and population characteristics [<xref rid="edm270196-bib-0045" ref-type="bibr">45</xref>].</p><p>Our finding that high yogurt intake was linked to greater diabetes risk runs counter to much of the Western literature. One explanation might lie in how yogurt is prepared and consumed in Iran. Traditional Iranian diets often include yogurt in forms that differ from the plain, probiotic‐rich yogurts studied in Western cohorts. For instance, yogurt in Iran may be served with added salt (e.g., doogh, a salted yogurt drink) or sugar, or used as a condiment with large meals rich in refined carbohydrates. These practices could counteract the potential benefits of yogurt [<xref rid="edm270196-bib-0046" ref-type="bibr">46</xref>]. Salt content is an important consideration, as high sodium intake can contribute to hypertension and insulin resistance, potentially worsening metabolic risk despite yogurt's probiotic qualities. Similarly, any added sugars or sweetened yogurt desserts would increase glycemic load. Moreover, the fermentation process and bacterial strains in locally produced yogurts might differ from those in commercial probiotic yogurts elsewhere. Emerging evidence suggests that the specific microbes and fermentation by‐products in yogurt can influence metabolic outcomes [<xref rid="edm270196-bib-0039" ref-type="bibr">39</xref>]. If Iranian yogurts have fewer live cultures or different strains, their impact on gut microbiota and insulin sensitivity may be diminished. It is also plausible that reverse causation or residual confounding played a role: older adults with diabetes or obesity might gravitate toward consuming more yogurt as a substitute for other desserts or to aid digestion, thereby creating a spurious positive association. Although we adjusted for major confounders, unmeasured factors could still influence the observed link.</p><p>Cheese intake in our study was also positively associated with diabetes risk, a finding that mirrors some reports from Western populations but contradicts others. In the aforementioned U.S. cohorts, a higher consumption of cheese was associated with an increased incidence of T2DM [<xref rid="edm270196-bib-0037" ref-type="bibr">37</xref>]. Researchers speculate that cheese's high saturated fat content may attenuate insulin sensitivity and promote weight gain, thereby increasing the risk of diabetes. Cheese is calorically dense and often high in salt; therefore, frequent cheese consumption may contribute to higher energy intake and increased blood pressure, two factors associated with metabolic syndrome and diabetes [<xref rid="edm270196-bib-0045" ref-type="bibr">45</xref>]. Additionally, in Iranian culture, cheese is commonly eaten with bread (typically refined white flatbread). This pairing may acutely increase postprandial glucose and insulin demands and, over time, could exacerbate insulin resistance. On the other hand, not all studies agree on the benefits of cheese. Some European analyses have found neutral or even inverse associations when consumed in moderation [<xref rid="edm270196-bib-0038" ref-type="bibr">38</xref>]. It has been proposed that minerals like calcium and bioactive peptides from cheese protein may offset some of the adverse effects of dairy fat by improving pancreatic β‐cell function or reducing fat absorption [<xref rid="edm270196-bib-0040" ref-type="bibr">40</xref>]. The net impact of cheese likely depends on the balance between these beneficial nutrients and the harmful loads of saturated fat and salt. Our results suggest that in this Iranian cohort, the latter influences may predominate at high intake levels.</p><p>Interestingly, total dairy intake was not significantly related to T2DM in our analysis, reflecting a net null effect of mixed dairy sources. This outcome aligns with several extensive prospective studies that observed no overall association when all dairy products were combined [<xref rid="edm270196-bib-0038" ref-type="bibr">38</xref>]. It appears that the benefits of certain dairy types can be offset by the risks of others, yielding a neutral aggregate effect [<xref rid="edm270196-bib-0045" ref-type="bibr">45</xref>]. Genetic evidence also suggests that there is no strong causal effect of dairy on diabetes: a recent Mendelian randomization review found no clear link between genetically predicted milk consumption and T2DM risk [<xref rid="edm270196-bib-0047" ref-type="bibr">47</xref>]. Such findings reinforce that it is the type and quality of dairy, rather than total quantity alone, that matters. In our study, milk consumption was relatively low and showed no significant association with T2DM. This may be due in part to the population's genetics. Lactase persistence is relatively uncommon in Iran, with estimates indicating that less than 10% of some ethnic groups carry lactase‐persistence alleles [<xref rid="edm270196-bib-0048" ref-type="bibr">48</xref>]. Consequently, many older adults avoid drinking large amounts of milk and instead rely on yogurt and cheese. The low prevalence of lactase persistence and the generally low per capita milk intake in Iran suggest that the potential benefits of milk observed in other populations may not be fully realised in this context.</p><p>The divergent health effects of dairy products can be partially explained by their composition and processing. Dairy foods are a complex matrix of nutrients and bioactive compounds. On one hand, they provide calcium, magnesium and potassium (which may improve insulin signalling and blood pressure control) and contain specific fatty acids that might be beneficial [<xref rid="edm270196-bib-0040" ref-type="bibr">40</xref>]. Fermented dairy also supplies probiotics and fermentation metabolites that can enhance gut health and potentially reduce systemic inflammation [<xref rid="edm270196-bib-0039" ref-type="bibr">39</xref>, <xref rid="edm270196-bib-0045" ref-type="bibr">45</xref>]. Whey proteins stimulate the release of incretin hormones and insulin, thereby improving postprandial glycemic control. These factors form the biological basis for why moderate dairy intake, especially fermented, low‐fat varieties, has been considered metabolically favourable [<xref rid="edm270196-bib-0049" ref-type="bibr">49</xref>]. On the other hand, dairy products high in saturated fat can promote dyslipidemia and ectopic fat accumulation, leading to insulin resistance [<xref rid="edm270196-bib-0045" ref-type="bibr">45</xref>]. Cheese and some full‐fat yogurts also tend to be high in sodium, and frequent excess salt intake is linked to hypertension and possibly hyperinsulinemia. Additionally, consuming added sugars in flavoured dairy products or alongside sugary foods would increase the glycemic load. Processing methods, such as fermentation type and bacterial strains, may further alter effects [<xref rid="edm270196-bib-0046" ref-type="bibr">46</xref>]. Our findings imply that in the Iranian context, the potentially adverse aspects of yogurt and cheese processing may outweigh their inherent benefits.</p><p>Alternatively, it is possible that the increased odds of diabetes associated with yogurt consumption are not directly causal but rather reflect residual confounding from unmeasured dietary habits. Our analysis may not have fully captured the complexity of participants' overall diets. For instance, yogurt consumption might be correlated with a broader dietary pattern that includes a higher intake of processed or sugary foods, and even alcohol. Furthermore, while cheese contains unsaturated fatty acids that could be beneficial, it may also be part of an overall dietary pattern that, when combined with other factors, contributes to the observed risk. Therefore, yogurt consumption may be acting as a proxy for these unmeasured or inadequately controlled dietary patterns. In addition, changes in the composition of the gut microbiota should also be considered as a potential explanatory mechanism for these associations.</p><p>This study has several notable strengths. First, it focuses on an understudied population, older adults in Iran, thereby filling an essential gap in the global literature on diet and diabetes. Second, rather than examining total dairy intake alone, we separated major dairy subtypes and found distinct associations for yogurt and cheese, which adds nuance to existing evidence. Third, the analysis explicitly considered the cultural and dietary context of Iran, including the widespread consumption of salted doogh or cheese with refined bread, which provides insights that are both realistic and policy‐relevant. Additionally, the use of comprehensive statistical models that adjust for a wide range of demographic, anthropometric and lifestyle covariates strengthens the validity of the results. Finally, by contrasting our findings with those of Western cohorts, this study highlights novel divergences that underscore the importance of regional nutrition research.</p><p>Nevertheless, some limitations must be acknowledged. The cross‐sectional design prevents us from drawing causal inferences, as reverse causation cannot be ruled out. Dietary intake was assessed by self‐report, which is subject to recall bias and potential misclassification. Our dietary data did not distinguish between full‐fat and low‐fat milk, sweetened and plain yogurt, or different types of cheese, which limited the precision of our conclusions. The study sample, drawn from Birjand in eastern Iran, may not be fully representative of other Iranian or Middle Eastern populations with differing dietary habits. Finally, despite careful adjustment for multiple confounders, residual confounding from unmeasured factors, such as overall diet quality, genetic predispositions, or differences in gut microbiome, cannot be excluded.</p></sec><sec sec-type="conclusions" id="edm270196-sec-0017"><label>5</label><title>Conclusions</title><p>The findings of this study suggest a nuanced and context‐dependent relationship between dairy consumption and the risk of T2DM in older adults. Although total dairy intake was nearly significantly associated with diabetes prevalence, specific dairy products commonly consumed in Iranian dietary patterns, such as yogurt and cheese, were linked to an increased risk. This observation contrasts with findings from other populations. These results underscore the importance of distinguishing between different types of dairy, as well as considering their quality and processing methods, when evaluating their metabolic effects. Therefore, public health recommendations should move beyond broad generalisations and be tailored to reflect local dietary practices and cultural contexts. To strengthen the evidence base, future research should prioritise well‐designed, longitudinal studies that account for these contextual factors, enabling the development of nutritional guidelines that are both culturally relevant and clinically effective for aging populations.</p></sec><sec id="edm270196-sec-0018"><title>Author Contributions</title><p>All authors have read and approved the final version of the manuscript, and have contributed significantly to the work, following the recommendations of the International Committee of Medical Journal Editors (ICMJE). Their contributions are detailed below: Conceptualization: Farshad Sharifi, Mehdi Varmaghani and Mitra Moudi. Methodology: Farshad Sharifi and Masoumeh Khorashadizadeh. Software: Mehraneh Movahedi Aliabadi. Data curation: Amirmohammad Tajik, Zeinab Shakeri, Maryam Mohammadi, Hossein Fakhrzadeh, Mitra Moudi and Masoumeh Khorashadizadeh. Investigation: Farshad Sharifi. Formal analysis: Mehdi Varmaghani, Farshad Sharifi, Mahboubeh Darabi and Mitra Moudi. Supervision: Mehdi Varmaghani and Hossein Fakhrzadeh. Funding acquisition: Farshad Sharifi. Project administration: Farshad Sharifi. Writing – original draft: Mahboubeh Darabi, Zeinab Shakeri, Amirmohammad Tajik and Mehdi Varmaghani. Writing – review and editing: Mehdi Varmaghani, Amirmohammad Tajik and Mehraneh Movahedi Aliabadi.</p></sec><sec id="edm270196-sec-0020"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="edm270196-sec-0021"><title>Ethics Statement</title><p>Ethical approval was obtained from the Endocrinology and Metabolism Research Institute of Tehran University of Medical Sciences (Approval ID: IR.TUMS.EMRI.REC.1396.00158) and the ethical committee of Birjand University of Medical Sciences (Approval ID: IR.BUMS.REC.1397.282).</p></sec><sec sec-type="conclusions" id="edm270196-sec-0022"><title>Consent</title><p>Written informed consent was obtained from all participants prior to enrollment. Participants were informed about the study aims, procedures, and their right to withdraw at any time, and confidentiality was strictly maintained.</p></sec><sec sec-type="COI-statement" id="edm270196-sec-0023"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="edm270196-sec-0019"><title>Acknowledgements</title><p>We sincerely thank all individuals who participated in this study and the colleagues who contributed to data collection.</p></ack><sec sec-type="data-availability" id="edm270196-sec-0025"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="edm270196-bibl-0001"><title>References</title><ref id="edm270196-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="edm270196-cit-0001">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ruze</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zou</surname>
+</string-name>, et al., “<article-title>Obesity and Type 2 Diabetes Mellitus: Connections in Epidemiology, Pathogenesis, and Treatments</article-title>,” <source>Frontiers in Endocrinology</source>
+<volume>14</volume> (<year>2023</year>): <elocation-id>1161521</elocation-id>.<pub-id pub-id-type="pmid">37152942</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fendo.2023.1161521</pub-id><pub-id pub-id-type="pmcid">PMC10161731</pub-id></mixed-citation></ref><ref id="edm270196-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="edm270196-cit-0002">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ahmad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lamptey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Webb</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Davies</surname>
+</string-name>, “<article-title>Type 2 Diabetes</article-title>,” <source>Lancet</source>
+<volume>400</volume>, no. <issue>10365</issue> (<year>2022</year>): <fpage>1803</fpage>–<lpage>1820</lpage>.<pub-id pub-id-type="pmid">36332637</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(22)01655-5</pub-id></mixed-citation></ref><ref id="edm270196-bib-0003"><label>3</label><mixed-citation publication-type="book" id="edm270196-cit-0003">
+<source>IDF Diabetes Atlas</source>, <edition designator="11">11th ed.</edition> (<publisher-name>International Diabetes Federation</publisher-name>, <year>2025</year>).</mixed-citation></ref><ref id="edm270196-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="edm270196-cit-0004">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Perseh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Peimani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ghasemi</surname>
+</string-name>, et al., “<article-title>Inequalities in the Prevalence, Diagnosis Awareness, Treatment Coverage and Effective Control of Diabetes: A Small Area Estimation Analysis in Iran</article-title>,” <source>BMC Endocrine Disorders</source>
+<volume>23</volume>, no. <issue>1</issue> (<year>2023</year>): <fpage>17</fpage>.<pub-id pub-id-type="pmid">36650506</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12902-023-01271-z</pub-id><pub-id pub-id-type="pmcid">PMC9847158</pub-id></mixed-citation></ref><ref id="edm270196-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="edm270196-cit-0005">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Azadnajafabad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ahmadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Rezaei</surname>
+</string-name>, et al., “<article-title>Evaluation of the Diabetes Care Cascade and Compliance With WHO Global Coverage Targets in Iran Based on Steps Survey 2021</article-title>,” <source>Scientific Reports</source>
+<volume>13</volume>, no. <issue>1</issue> (<year>2023</year>): <fpage>13528</fpage>.<pub-id pub-id-type="pmid">37598214</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-023-39433-7</pub-id><pub-id pub-id-type="pmcid">PMC10439917</pub-id></mixed-citation></ref><ref id="edm270196-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="edm270196-cit-0006">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Doshmangir</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Khabiri</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V. S.</given-names>
+<surname>Gordeev</surname>
+</string-name>, “<article-title>Policies to Address the Impact of an Ageing Population in Iran</article-title>,” <source>Lancet</source>
+<volume>401</volume>, no. <issue>10382</issue> (<year>2023</year>): <fpage>1078</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(23)00179-4</pub-id><pub-id pub-id-type="pmid">37003695</pub-id></mixed-citation></ref><ref id="edm270196-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="edm270196-cit-0007">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Luo</surname>
+</string-name>, et al., “<article-title>Metabolic Diseases and Healthy Aging: Identifying Environmental and Behavioral Risk Factors and Promoting Public Health</article-title>,” <source>Frontiers in Public Health</source>
+<volume>11</volume> (<year>2023</year>): <elocation-id>1253506</elocation-id>.<pub-id pub-id-type="pmid">37900047</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fpubh.2023.1253506</pub-id><pub-id pub-id-type="pmcid">PMC10603303</pub-id></mixed-citation></ref><ref id="edm270196-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="edm270196-cit-0008">
+<string-name name-style="western">
+<given-names>I. A. L.</given-names>
+<surname>Slurink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Magliano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Kupper</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Smeets</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Soedamah‐Muthu</surname>
+</string-name>, “<article-title>Dairy Product Consumption and Incident Prediabetes in the Australian Diabetes, Obesity, and Lifestyle Study With 12 Years of Follow‐Up</article-title>,” <source>Journal of Nutrition</source>
+<volume>153</volume>, no. <issue>6</issue> (<year>2023</year>): <fpage>1742</fpage>–<lpage>1752</lpage>.<pub-id pub-id-type="pmid">37003506</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tjnut.2023.03.032</pub-id></mixed-citation></ref><ref id="edm270196-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="edm270196-cit-0009">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Bagheri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Akhavan‐Mahdavi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Sarabi‐Aghdam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mirarab Razi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Singh Beniwal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rashidinejad</surname>
+</string-name>, “<article-title>Targeted Dairy Fortification: Leveraging Bioactive Compounds to Enhance Nutritional Value</article-title>,” <source>Critical Reviews in Food Science and Nutrition</source>
+<volume>66</volume>, no. <issue>2</issue> (<year>2025</year>): <fpage>295</fpage>–<lpage>319</lpage>.<pub-id pub-id-type="pmid">40586585</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/10408398.2025.2522991</pub-id></mixed-citation></ref><ref id="edm270196-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="edm270196-cit-0010">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Shirkhan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mirdamadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mirzaei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Akbari‐adergani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Nasoohi</surname>
+</string-name>, “<article-title>The Role of Lactic Acid Bacteria in Production of Bioactive Peptides in Fermented Milk With Antioxidant and Antidiabetic Properties</article-title>,” <source>Journal of Food Measurement and Characterization</source>
+<volume>17</volume>, no. <issue>5</issue> (<year>2023</year>): <fpage>4727</fpage>–<lpage>4738</lpage>.</mixed-citation></ref><ref id="edm270196-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="edm270196-cit-0011">
+<string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>Hirahatake</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Slavin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. C.</given-names>
+<surname>Maki</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Adams</surname>
+</string-name>, “<article-title>Associations Between Dairy Foods, Diabetes, and Metabolic Health: Potential Mechanisms and Future Directions</article-title>,” <source>Metabolism</source>
+<volume>63</volume>, no. <issue>5</issue> (<year>2014</year>): <fpage>618</fpage>–<lpage>627</lpage>.<pub-id pub-id-type="pmid">24636056</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.metabol.2014.02.009</pub-id><pub-id pub-id-type="pmcid">PMC5367265</pub-id></mixed-citation></ref><ref id="edm270196-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="edm270196-cit-0012">
+<string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Chiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. W.</given-names>
+<surname>Loh</surname>
+</string-name>, et al., “<article-title>Whey Protein Supplementation Improves Postprandial Glycemia in Persons With Type 2 Diabetes Mellitus: A Systematic Review and Meta‐Analysis of Randomized Controlled Trials</article-title>,” <source>Nutrition Research</source>
+<volume>104</volume> (<year>2022</year>): <fpage>44</fpage>–<lpage>54</lpage>.<pub-id pub-id-type="pmid">35605541</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.nutres.2022.04.002</pub-id></mixed-citation></ref><ref id="edm270196-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="edm270196-cit-0013">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Babaei</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nouri</surname>
+</string-name>, “<article-title>Effects of Whey Protein on Appetite: An Overview With a Mechanistic Insight</article-title>,” <source>Journal of Clinical Images and Medical Case Reports</source>
+<volume>3</volume>, no. <issue>9</issue> (<year>2022</year>): <elocation-id>2065</elocation-id>.</mixed-citation></ref><ref id="edm270196-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="edm270196-cit-0014">
+<string-name name-style="western">
+<given-names>C. I.</given-names>
+<surname>Le Roy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kurilshikov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. R.</given-names>
+<surname>Leeming</surname>
+</string-name>, et al., “<article-title>Yoghurt Consumption Is Associated With Changes in the Composition of the Human Gut Microbiome and Metabolome</article-title>,” <source>BMC Microbiology</source>
+<volume>22</volume>, no. <issue>1</issue> (<year>2022</year>): <elocation-id>39</elocation-id>.<pub-id pub-id-type="pmid">35114943</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12866-021-02364-2</pub-id><pub-id pub-id-type="pmcid">PMC8812230</pub-id></mixed-citation></ref><ref id="edm270196-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="edm270196-cit-0015">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hasegawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Raghuvanshi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. W.</given-names>
+<surname>Bolling</surname>
+</string-name>, “<article-title>Yogurt Supplementation Attenuates Insulin Resistance in Obese Mice by Reducing Metabolic Endotoxemia and Inflammation</article-title>,” <source>Journal of Nutrition</source>
+<volume>153</volume>, no. <issue>3</issue> (<year>2023</year>): <fpage>703</fpage>–<lpage>712</lpage>.<pub-id pub-id-type="pmid">36774230</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tjnut.2023.01.021</pub-id></mixed-citation></ref><ref id="edm270196-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="edm270196-cit-0016">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Singer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. T.</given-names>
+<surname>Pickering</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Moore</surname>
+</string-name>, “<article-title>Saturated Fat From Dairy Sources Is Associated With Lower Cardiometabolic Risk in the Framingham Offspring Study</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>116</volume>, no. <issue>6</issue> (<year>2022</year>): <fpage>1682</fpage>–<lpage>1692</lpage>.<pub-id pub-id-type="pmid">36307959</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ajcn/nqac224</pub-id><pub-id pub-id-type="pmcid">PMC9761752</pub-id></mixed-citation></ref><ref id="edm270196-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="edm270196-cit-0017">
+<string-name name-style="western">
+<given-names>V. M.</given-names>
+<surname>Taormina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Unger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kraft</surname>
+</string-name>, “<article-title>Full‐Fat Dairy Products and Cardiometabolic Health Outcomes: Does the Dairy‐Fat Matrix Matter?</article-title>,” <source>Frontiers in Nutrition</source>
+<volume>11</volume> (<year>2024</year>): <elocation-id>1386257</elocation-id>.<pub-id pub-id-type="pmid">39135556</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnut.2024.1386257</pub-id><pub-id pub-id-type="pmcid">PMC11317386</pub-id></mixed-citation></ref><ref id="edm270196-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="edm270196-cit-0018">
+<string-name name-style="western">
+<given-names>J.‐P.</given-names>
+<surname>Drouin‐Chartier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hernández‐Alonso</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Guasch‐Ferré</surname>
+</string-name>, et al., “<article-title>Dairy Consumption, Plasma Metabolites, and Risk of Type 2 Diabetes</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>114</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>163</fpage>–<lpage>174</lpage>.<pub-id pub-id-type="pmid">33742198</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ajcn/nqab047</pub-id><pub-id pub-id-type="pmcid">PMC8246603</pub-id></mixed-citation></ref><ref id="edm270196-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="edm270196-cit-0019">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Lim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shin</surname>
+</string-name>, “<article-title>Dairy Product Consumption and Type 2 Diabetes Among Korean Adults: A Prospective Cohort Study Based on the Health Examinees (HEXA) Study</article-title>,” <source>Epidemiology and Health</source>
+<volume>44</volume> (<year>2022</year>): <elocation-id>e2022019</elocation-id>.<pub-id pub-id-type="pmid">35130419</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4178/epih.e2022019</pub-id><pub-id pub-id-type="pmcid">PMC9117095</pub-id></mixed-citation></ref><ref id="edm270196-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="edm270196-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Medina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. V.</given-names>
+<surname>Cureau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Schaan</surname>
+</string-name>, et al., “<article-title>Association Between Dairy Products Consumption and the Prevalences of Combined Prediabetes and Type 2 Diabetes Mellitus in Brazilian Adolescents: A Cross‐Sectional Study</article-title>,” <source>British Journal of Nutrition</source>
+<volume>130</volume>, no. <issue>12</issue> (<year>2023</year>): <fpage>2162</fpage>–<lpage>2173</lpage>.<pub-id pub-id-type="pmid">37323002</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0007114523001356</pub-id></mixed-citation></ref><ref id="edm270196-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="edm270196-cit-0021">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hruby</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Rogers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Meigs</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. F.</given-names>
+<surname>Jacques</surname>
+</string-name>, “<article-title>Associations of Dairy Intake With Incident Prediabetes or Diabetes in Middle‐Aged Adults Vary by Both Dairy Type and Glycemic Status</article-title>,” <source>Journal of Nutrition</source>
+<volume>147</volume>, no. <issue>9</issue> (<year>2017</year>): <fpage>1764</fpage>–<lpage>1775</lpage>.<pub-id pub-id-type="pmid">28768835</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3945/jn.117.253401</pub-id><pub-id pub-id-type="pmcid">PMC5572495</pub-id></mixed-citation></ref><ref id="edm270196-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="edm270196-cit-0022">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Na</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xi</surname>
+</string-name>, et al., “<article-title>Association Between Dairy Consumption and the Risk of Diabetes: A Prospective Cohort Study From the China Health and Nutrition Survey</article-title>,” <source>Frontiers in Nutrition</source>
+<volume>9</volume> (<year>2022</year>): <elocation-id>997636</elocation-id>.<pub-id pub-id-type="pmid">36225884</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnut.2022.997636</pub-id><pub-id pub-id-type="pmcid">PMC9550167</pub-id></mixed-citation></ref><ref id="edm270196-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="edm270196-cit-0023">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Bhavadharini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dehghan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Mente</surname>
+</string-name>, et al., “<article-title>Association of Dairy Consumption With Metabolic Syndrome, Hypertension and Diabetes in 147 812 Individuals From 21 Countries</article-title>,” <source>BMJ Open Diabetes Research &amp; Care</source>
+<volume>8</volume>, no. <issue>1</issue> (<year>2020</year>): <elocation-id>e000826</elocation-id>.<pub-id pub-id-type="pmid">32423962</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmjdrc-2019-000826</pub-id><pub-id pub-id-type="pmcid">PMC7326257</pub-id></mixed-citation></ref><ref id="edm270196-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="edm270196-cit-0024">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Aljefree</surname>
+</string-name> and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ahmed</surname>
+</string-name>, “<article-title>Association Between Dietary Pattern and Risk of Cardiovascular Disease Among Adults in the Middle East and North Africa Region: A Systematic Review</article-title>,” <source>Food &amp; Nutrition Research</source>
+<volume>59</volume>, no. <issue>1</issue> (<year>2015</year>): <fpage>27486</fpage>.<pub-id pub-id-type="pmid">26088003</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3402/fnr.v59.27486</pub-id><pub-id pub-id-type="pmcid">PMC4472555</pub-id></mixed-citation></ref><ref id="edm270196-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="edm270196-cit-0025">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Yuzbashian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Asghari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Mirmiran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Chan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Azizi</surname>
+</string-name>, “<article-title>Changes in Dairy Product Consumption and Subsequent Type 2 Diabetes Among Individuals With Prediabetes: Tehran Lipid and Glucose Study</article-title>,” <source>Nutrition Journal</source>
+<volume>20</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>88</fpage>.<pub-id pub-id-type="pmid">34715878</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12937-021-00745-x</pub-id><pub-id pub-id-type="pmcid">PMC8556890</pub-id></mixed-citation></ref><ref id="edm270196-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="edm270196-cit-0026">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Bahadoran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Mirmiran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Azizi</surname>
+</string-name>, “<article-title>Usual Intake of Dairy Products and the Chance of Pre‐Diabetes Regression to Normal Glycemia or Progression to Type 2 Diabetes: A 9‐Year Follow‐Up</article-title>,” <source>Nutrition &amp; Diabetes</source>
+<volume>14</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>15</fpage>.<pub-id pub-id-type="pmid">38594262</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41387-024-00257-7</pub-id><pub-id pub-id-type="pmcid">PMC11004158</pub-id></mixed-citation></ref><ref id="edm270196-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="edm270196-cit-0027">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Moodi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Firoozabadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kazemi</surname>
+</string-name>, et al., “<article-title>Birjand Longitudinal Aging Study (Blas): The Objectives, Study Protocol and Design (Wave i: Baseline Data Gathering)</article-title>,” <source>Journal of Diabetes and Metabolic Disorders</source>
+<volume>19</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>551</fpage>–<lpage>559</lpage>.<pub-id pub-id-type="pmid">32550207</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40200-020-00504-5</pub-id><pub-id pub-id-type="pmcid">PMC7271344</pub-id></mixed-citation></ref><ref id="edm270196-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="edm270196-cit-0028">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tajik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Varmaghani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shirazinia</surname>
+</string-name>, et al., “<article-title>Association Between Individual Social Capital and Depressed Mood in Older Adults in Iran: Results From Baseline Data of Birjand Longitudinal Aging Study</article-title>,” <source>BMJ Open</source>
+<volume>15</volume>, no. <issue>8</issue> (<year>2025</year>): <elocation-id>e096145</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmjopen-2024-096145</pub-id><pub-id pub-id-type="pmcid">PMC12336472</pub-id><pub-id pub-id-type="pmid">40764074</pub-id></mixed-citation></ref><ref id="edm270196-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="edm270196-cit-0029">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nikkhah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Fakhrzadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Moodi</surname>
+</string-name>, et al., “<article-title>Handgrip Strength and Gait Speed Relationships With Cognitive Impairment in Iranian Older Adults: Birjand Longitudinal Aging Study</article-title>,” <source>Geriatric Nursing</source>
+<volume>63</volume> (<year>2025</year>): <fpage>280</fpage>–<lpage>287</lpage>.<pub-id pub-id-type="pmid">40222209</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.gerinurse.2025.03.052</pub-id></mixed-citation></ref><ref id="edm270196-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="edm270196-cit-0030">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nazari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Moodi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Fakhrzadeh</surname>
+</string-name>, et al., “<article-title>The Association of Depressive Symptoms With Handgrip Strength and Gait Speed in Community‐Dwelling Older Adults: Data From the Baseline Phase of Birjand Longitudinal Aging Study</article-title>,” <source>BMC Geriatrics</source>
+<volume>24</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>393</fpage>.<pub-id pub-id-type="pmid">38702602</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12877-024-04944-z</pub-id><pub-id pub-id-type="pmcid">PMC11069203</pub-id></mixed-citation></ref><ref id="edm270196-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="edm270196-cit-0031">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mohammadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mohammadnabizadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Varmaghani</surname>
+</string-name>, et al., “<article-title>Analyzing the Association of Social Capital and Sleep Quality of the Elderly Community</article-title>,” <source>Health Science Reports</source>
+<volume>8</volume>, no. <issue>5</issue> (<year>2025</year>): <elocation-id>e70766</elocation-id>.<pub-id pub-id-type="pmid">40391259</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hsr2.70766</pub-id><pub-id pub-id-type="pmcid">PMC12086793</pub-id></mixed-citation></ref><ref id="edm270196-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="edm270196-cit-0032">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Siebeling</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wiebers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Beem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Puhan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>ter Riet</surname>
+</string-name>, “<article-title>Validity and Reproducibility of a Physical Activity Questionnaire for Older Adults: Questionnaire Versus Accelerometer for Assessing Physical Activity in Older Adults</article-title>,” <source>Clinical Epidemiology</source>
+<volume>4</volume> (<year>2012</year>): <fpage>171</fpage>–<lpage>180</lpage>.<pub-id pub-id-type="pmid">22866018</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2147/CLEP.S30848</pub-id><pub-id pub-id-type="pmcid">PMC3410686</pub-id></mixed-citation></ref><ref id="edm270196-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="edm270196-cit-0033">
+<collab collab-type="authors">Committee ADAPP</collab>
+, “<article-title>2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2025</article-title>,” <source>Diabetes Care</source>
+<volume>48</volume>, no. <issue>Supplement_1</issue> (<year>2024</year>): <fpage>S27</fpage>–<lpage>S49</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/dc26-S002</pub-id><pub-id pub-id-type="pmcid">PMC12690183</pub-id><pub-id pub-id-type="pmid">41358893</pub-id></mixed-citation></ref><ref id="edm270196-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="edm270196-cit-0034">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Eghtesad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hekmatdoost</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Faramarzi</surname>
+</string-name>, et al., “<article-title>Validity and Reproducibility of a Food Frequency Questionnaire Assessing Food Group Intake in the Persian Cohort Study</article-title>,” <source>Frontiers in Nutrition</source>
+<volume>10</volume> (<year>2023</year>): <elocation-id>1059870</elocation-id>.<pub-id pub-id-type="pmid">37599697</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnut.2023.1059870</pub-id><pub-id pub-id-type="pmcid">PMC10436288</pub-id></mixed-citation></ref><ref id="edm270196-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="edm270196-cit-0035">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ning</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>Dairy Products Consumption and Risk of Type 2 Diabetes: Systematic Review and Dose‐Response Meta‐Analysis</article-title>,” <source>PLoS One</source>
+<volume>8</volume>, no. <issue>9</issue> (<year>2013</year>): <elocation-id>e73965</elocation-id>.<pub-id pub-id-type="pmid">24086304</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0073965</pub-id><pub-id pub-id-type="pmcid">PMC3785489</pub-id></mixed-citation></ref><ref id="edm270196-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="edm270196-cit-0036">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Díaz‐López</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bulló</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Martínez‐González</surname>
+</string-name>, et al., “<article-title>Dairy Product Consumption and Risk of Type 2 Diabetes in an Elderly Spanish Mediterranean Population at High Cardiovascular Risk</article-title>,” <source>European Journal of Nutrition</source>
+<volume>55</volume>, no. <issue>1</issue> (<year>2016</year>): <fpage>349</fpage>–<lpage>360</lpage>.<pub-id pub-id-type="pmid">25663611</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00394-015-0855-8</pub-id></mixed-citation></ref><ref id="edm270196-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="edm270196-cit-0037">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Giovannucci</surname>
+</string-name>, et al., “<article-title>Dairy Consumption and Risk of Type 2 Diabetes: 3 Cohorts of Us Adults and an Updated Meta‐Analysis</article-title>,” <source>BMC Medicine</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>215</fpage>.<pub-id pub-id-type="pmid">25420418</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12916-014-0215-1</pub-id><pub-id pub-id-type="pmcid">PMC4243376</pub-id></mixed-citation></ref><ref id="edm270196-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="edm270196-cit-0038">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Schwingshackl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Hoffmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.‐M.</given-names>
+<surname>Lampousi</surname>
+</string-name>, et al., “<article-title>Food Groups and Risk of Type 2 Diabetes Mellitus: A Systematic Review and Meta‐Analysis of Prospective Studies</article-title>,” <source>European Journal of Epidemiology</source>
+<volume>32</volume>, no. <issue>5</issue> (<year>2017</year>): <fpage>363</fpage>–<lpage>375</lpage>.<pub-id pub-id-type="pmid">28397016</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10654-017-0246-y</pub-id><pub-id pub-id-type="pmcid">PMC5506108</pub-id></mixed-citation></ref><ref id="edm270196-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="edm270196-cit-0039">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sharma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ozogul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bartkiene</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Rocha</surname>
+</string-name>, “<article-title>Impact of Lactic Acid Bacteria and Their Metabolites on the Techno‐Functional Properties and Health Benefits of Fermented Dairy Products</article-title>,” <source>Critical Reviews in Food Science and Nutrition</source>
+<volume>63</volume>, no. <issue>21</issue> (<year>2023</year>): <fpage>4819</fpage>–<lpage>4841</lpage>.<pub-id pub-id-type="pmid">34845955</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/10408398.2021.2007844</pub-id></mixed-citation></ref><ref id="edm270196-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="edm270196-cit-0040">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lordan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tsoupras</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Mitra</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Zabetakis</surname>
+</string-name>, “<article-title>Dairy Fats and Cardiovascular Disease: Do We Really Need to Be Concerned?</article-title>,” <source>Food</source>
+<volume>7</volume>, no. <issue>3</issue> (<year>2018</year>): <elocation-id>29</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/foods7030029</pub-id><pub-id pub-id-type="pmcid">PMC5867544</pub-id><pub-id pub-id-type="pmid">29494487</pub-id></mixed-citation></ref><ref id="edm270196-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="edm270196-cit-0041">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zaroudi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yazdani Charati</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mehrabi</surname>
+</string-name>, et al., “<article-title>Dietary Patterns Are Associated With Risk of Diabetes Type 2: A Population‐Based Case‐Control Study</article-title>,” <source>Archives of Iranian Medicine</source>
+<volume>19</volume>, no. <issue>3</issue> (<year>2016</year>): <fpage>166</fpage>–<lpage>172</lpage>.<pub-id pub-id-type="pmid">26923887</pub-id>
+</mixed-citation></ref><ref id="edm270196-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="edm270196-cit-0042">
+<string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Gudi</surname>
+</string-name>, “<article-title>Dairy Consumption and Risk of Type‐2 Diabetes: The Untold Story</article-title>,” <source>Annals of Pediatric Endocrinology &amp; Metabolism</source>
+<volume>26</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>14</fpage>–<lpage>18</lpage>.<pub-id pub-id-type="pmid">32759631</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.6065/apem.2040074.037</pub-id><pub-id pub-id-type="pmcid">PMC8026335</pub-id></mixed-citation></ref><ref id="edm270196-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="edm270196-cit-0043">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Fathi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Vahdat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Saeedirad</surname>
+</string-name>, et al., “<article-title>The Association Between Consumption of Dairy Products and Risk of Type 2 Diabetes</article-title>,” <source>Cardiovascular Endocrinology &amp; Metabolism</source>
+<volume>14</volume>, no. <issue>1</issue> (<year>2025</year>): <elocation-id>e00318</elocation-id>.<pub-id pub-id-type="pmid">39649678</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/XCE.0000000000000318</pub-id><pub-id pub-id-type="pmcid">PMC11620717</pub-id></mixed-citation></ref><ref id="edm270196-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="edm270196-cit-0044">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Janzi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Du</surname>
+</string-name>, et al., “<article-title>Dairy Intake, Plasma Metabolome, and Risk of Type 2 Diabetes in a Population‐Based Cohort</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>121</volume>, no. <issue>5</issue> (<year>2025</year>): <fpage>1137</fpage>–<lpage>1148</lpage>.<pub-id pub-id-type="pmid">40318879</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajcnut.2025.02.023</pub-id><pub-id pub-id-type="pmcid">PMC12107495</pub-id></mixed-citation></ref><ref id="edm270196-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="edm270196-cit-0045">
+<string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Drouin‐Chartier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Ardisson Korat</surname>
+</string-name>, et al., “<article-title>Changes in Dairy Product Consumption and Risk of Type 2 Diabetes: Results From 3 Large Prospective Cohorts of Us Men and Women</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>110</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>1201</fpage>–<lpage>1212</lpage>.<pub-id pub-id-type="pmid">31504094</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ajcn/nqz180</pub-id><pub-id pub-id-type="pmcid">PMC6821541</pub-id></mixed-citation></ref><ref id="edm270196-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="edm270196-cit-0046">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ramsing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Santo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. F.</given-names>
+<surname>Kim</surname>
+</string-name>, et al., “<article-title>Dairy and Plant‐Based Milks: Implications for Nutrition and Planetary Health</article-title>,” <source>Current Environmental Health Reports</source>
+<volume>10</volume>, no. <issue>3</issue> (<year>2023</year>): <fpage>291</fpage>–<lpage>302</lpage>.<pub-id pub-id-type="pmid">37300651</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40572-023-00400-z</pub-id><pub-id pub-id-type="pmcid">PMC10504201</pub-id></mixed-citation></ref><ref id="edm270196-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="edm270196-cit-0047">
+<string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Jensen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Timofeeva</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Berg‐Beckhoff</surname>
+</string-name>, “<article-title>Milk Consumption and the Risk of Type 2 Diabetes: A Systematic Review of Mendelian Randomization Studies</article-title>,” <source>Nutrition, Metabolism, and Cardiovascular Diseases</source>
+<volume>33</volume>, no. <issue>7</issue> (<year>2023</year>): <fpage>1316</fpage>–<lpage>1322</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.numecd.2023.04.013</pub-id><pub-id pub-id-type="pmid">37246077</pub-id></mixed-citation></ref><ref id="edm270196-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="edm270196-cit-0048">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Charati</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>Correction to: The Evolutionary Genetics of Lactase Persistence in Seven Ethnic Groups Across the Iranian Plateau</article-title>,” <source>Human Genomics</source>
+<volume>15</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>56</fpage>.<pub-id pub-id-type="pmid">34429156</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40246-021-00355-y</pub-id><pub-id pub-id-type="pmcid">PMC8383351</pub-id></mixed-citation></ref><ref id="edm270196-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="edm270196-cit-0049">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Bowden Davies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Stevenson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>West</surname>
+</string-name>, “<article-title>The Clinical Application of Mealtime Whey Protein for the Treatment of Postprandial Hyperglycaemia for People With Type 2 Diabetes: A Long Whey to Go</article-title>,” <source>Frontiers in Nutrition</source>
+<volume>7</volume> (<year>2020</year>): <elocation-id>587843</elocation-id>.<pub-id pub-id-type="pmid">33195375</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnut.2020.587843</pub-id><pub-id pub-id-type="pmcid">PMC7607659</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

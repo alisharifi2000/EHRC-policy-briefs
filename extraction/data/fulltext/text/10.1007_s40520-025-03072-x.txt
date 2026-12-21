@@ -1,0 +1,1377 @@
+RESEARCH
+Aging Clinical and Experimental Research (2025) 37:198 
+https://doi.org/10.1007/s40520-025-03072-x
+such as falls, fractures, reduced daily activities, decreased 
+quality of life, increased hospital admissions, and higher 
+mortality rates [3]. The prevalence of sarcopenia is esti­
+mated to be between 10% and 16% among individuals aged 
+60 years and older [4]. However, in a community-dwelling 
+population over 60, the prevalence is reported to be 9% in 
+Introduction
+Sarcopenia is generally defined as a pathological and pro­
+gressive loss of muscle mass and strength, particularly prev­
+alent in the aging population [1, 2]. It is a significant public 
+health concern due to its association with adverse outcomes, 
+Amir Nasrollahizadeh and Sepide Javankiani contributed equally to 
+this work.
+Extended author information available on the last page of the article
+Abstract
+Background  Sarcopenia is a progressive syndrome associated with adverse outcomes in older adults. This study aimed 
+to assess the prevalence of sarcopenia and its associated risk and protective factors among community-dwelling elderly 
+individuals.
+Methods  As a part of the Birjand Longitudinal Aging Study (BLAS), this retrospective cross-sectional study assesses 
+patients older than 60 years old. Basic characteristics, nutritional status, comorbidities, and sociodemographic data were 
+collected. Logistic regression analyses were performed to identify factors associated with sarcopenia severity.
+Results  A total of 1,348 participants (mean age: 69.73 ± 7.53 years) were classified into four groups: robust (58.85%), prob­
+able sarcopenia (31.03%), sarcopenia (4.76%), and severe sarcopenia (5.36%). On univariate analysis, being overweight or 
+obese, any formal education, regular physical activity, and hypertension were accompanied by lower odds of sarcopenia, 
+whereas dementia and anemia increased its odds. In the fully adjusted model, age > 70 years (OR 1.39, 95% CI 1.05–1.83) 
+and > 80 years (OR 4.93, 95% CI 3.15–7.71), malnutrition risk (OR 1.36, 95% CI 1.02–1.82), living alone (OR 1.88, 95% 
+CI 1.12–3.22) and dementia (OR 1.03 per 6-CIT point, 95% CI 1.01–1.05) were independent risk factors, while education 
+lower than diploma (OR 0.63, 95% CI 0.46–0.86) and diploma (OR 0.39, 95% CI 0.22–0.67), exercise more than once per 
+week (with different ORs regarding variable physical activity frequencies) and hypertension (OR = 0.62, 95% CI: 0.47–0.81, 
+P-value < 0.01) were related to lower odds of sarcopenia.
+Conclusions  Those aged > 70, at risk of malnutrition, and having dementia had higher odds of sarcopenia. In contrast, having 
+an educational level of a diploma or lower, ≥ one session of physical activity per week, and having hypertension showed a 
+reverse association with sarcopenia. Findings underscore the importance of targeted interventions to mitigate sarcopenia risk 
+in aging populations.
+Keywords  Aged · Chronic diseases · Geriatrics · Sarcopenia
+Received: 5 December 2024 / Accepted: 8 May 2025
+© The Author(s) 2025
+Sarcopenia association with physical and psychological indices in 
+community-dwelling aged population, Birjand Longitudinal Aging 
+Study (BLAS)
+Amir Nasrollahizadeh1 · Sepide Javankiani1 · Pouya Ebrahimi1 · Farshad Sharifi2,3 · Parnian Soltani4 · Majid Amiri5 · 
+Mitra Moodi6 · Masoumeh Khorashadizadeh6 · Hossein Fakhrzadeh3 · Pedram Ramezani1 · Fatemeh Naderi7 · 
+Maryam Taheri1 · Mahbube Ebrahimpur8 · Moloud Payab1
+1 3
+
+Aging Clinical and Experimental Research (2025) 37:198 
+women and 11% in men [5]. This prevalence is significantly 
+higher among hospitalized patients and those in nursing 
+homes, at approximately 25% and 50%, respectively [5]. 
+Understanding the prevalence and impact of sarcopenia is 
+crucial for developing effective prevention and management 
+strategies for this growing public health issue.
+The underlying causes and associated factors of sarco­
+penia are not yet fully understood. While aging is the most 
+strongly associated factor, several other features have been 
+shown to accelerate this syndrome. These include inappro­
+priate nutrition, lack of physical activity, hormonal imbal­
+ances, inflammatory conditions, and vascular pathologies 
+that compromise blood supply to tissues [6–8]. Some stud­
+ies have also shown that sarcopenia can lead to the rapid 
+progression of chronic liver and pulmonary diseases, as well 
+as a higher risk of Major Adverse Cardiovascular Events 
+(MACE) and hospitalization for heart failure (HHF) in 
+patients with coronary artery disease [9–11]. Additionally, 
+neurological diseases such as Parkinson’s disease, depres­
+sion, and cognitive impairments, as well as endocrinological 
+disorders like diabetes and osteoporosis, are also correlated 
+with sarcopenia [12–14].
+High BMI, obesity, and elevated levels of abdominal 
+visceral fat are correlated with sarcopenia due to the oxi­
+dative effects of lipids, which can accelerate muscle loss 
+and decrease strength. Conversely, sarcopenia can worsen 
+overweight and obesity by leading to inactivity caused by 
+muscle loss and reduced strength [15]. The term “sarcope­
+nic obesity” refers to the simultaneous coexistence of sarco­
+penia and obesity [16].
+Despite extensive research, the factors associated with 
+sarcopenia remain inconsistent across populations. For 
+instance, while the Bushehr Elderly Health program identi­
+fied age, high-fat mass, and BMI as key risk factors [17], 
+the SARIR study linked sarcopenia to elevated CRP lev­
+els [18]. To address this variability and the lack of com­
+prehensive data from Eastern Iran, the study draws on the 
+BLAS to investigate sarcopenia in a uniquely understudied, 
+community-dwelling Middle Eastern population. Notably, it 
+includes both physical and psychological indices, such as 
+depression, anxiety, and cognitive function, offering a mul­
+tidimensional perspective often absent in regional research. 
+Although cross-sectional, it is embedded within a longitu­
+dinal framework, enabling future follow-up on disease pro­
+gression. With advanced statistical modeling and validation 
+techniques, the findings hold significant implications for 
+public health and aging policy in developing contexts.
+Materials and methods
+This part of the stage one baseline of the Birjand Lon­
+gitudinal Aging Study (BLAS) is a community-based 
+retrospective cross-sectional study conducted on a commu­
+nity-dwelling population sample aged ≥ 60 years in Birjand 
+County, a provincial capital city in eastern Iran [19]. The 
+sample size included 1,348 males and females. Exclusion 
+criteria were: [1] completely bedridden patients [2], indi­
+viduals with severe cognitive impairment or Alzheimer’s 
+disease [3], those unable to communicate [4], critically ill 
+patients with a life expectancy of less than six months, and 
+[5] individuals with insufficient recorded data on medical 
+or anthropometric conditions. To ensure clarity and repro­
+ducibility, the Cognitive Impairment Test-6 (CIT-6) was 
+employed, with participants scoring above 20 excluded, as 
+this threshold indicates severe cognitive impairment that 
+could compromise reliable participation in the study.
+The primary characteristics of participants, including 
+age, marital status, education level, weight, height, medical 
+history, history of drug use, and smoking status, were col­
+lected through interviews conducted by trained interview­
+ers. Disease history was documented based on information 
+provided by patients. Smoking status was assessed using a 
+validated questionnaire that inquired about current cigarette 
+use, past smoking habits, and the number of packs smoked 
+per year over their lifetimes. Physical activity was evaluated 
+with the Longitudinal Aging Study Amsterdam Physical 
+Activity Questionnaire (LAPAQ), which measured activity 
+at work and during leisure time among older adults. This 
+validated instrument examines various dimensions of physi­
+cal activity, including occupational, household, and leisure 
+activities. Participants reported their activities’ frequency, 
+duration, and intensity over the past two weeks, facilitat­
+ing a thorough assessment of their habitual physical activity 
+(Once, twice, three times, or 5 times a week).
+Depressed mood and the severity of depression were 
+assessed using the Patient Health Questionnaire-9 (PHQ-9), 
+which includes ten questions covering DSM-IV depression 
+diagnostic criteria and leading symptoms of depression, with 
+a scoring range from 0 to 27. The last question addresses the 
+impact of difficulties participants experienced daily [20]. A 
+score of 10 or higher was used as a threshold for diagnos­
+ing major depressive disorder, as it balances sensitivity and 
+specificity. Additionally, the PHQ-9 can monitor changes in 
+symptom severity over time, aiding in treatment planning 
+and evaluation. Sleep duration, pattern, and quality were 
+assessed using seven selected questions from the Pittsburgh 
+Sleep Quality Index (PSQI). Participants were also asked if 
+they regularly take naps, and if so, “What is its duration?” 
+Nutritional status was evaluated using the Mini Nutritional 
+Assessment (MNA), which consists of 16 items divided into 
+1 3
+ 198 
+ 
+Page 2 of 10
+
+Aging Clinical and Experimental Research (2025) 37:198 
+two parts: screening and assessment used to screen older 
+adults for malnutrition. The range of scores is between 
+zero and 30, higher scores indicate better nutritional status. 
+Scores 24 to 30 were defined as well nourished, scores 17 
+to 23.5 indicate subjects at risk of malnutrition, and scores 
+16.5 and below show the group with malnutrition [21, 22]. 
+Polypharmacy, defined as taking five or more medications 
+daily, was also noted.
+Anthropometric factors were assessed using the man­
+ual anthropometric procedures of the National Health and 
+Nutrition Examination Survey (NHANES) [23]. Partici­
+pants’ weights were measured without shoes using a digital 
+scale that was accurate to 100 g. Heights were measured 
+to the nearest 0.1 cm in a standing position. BMI was cal­
+culated as body weight in kilograms divided by height in 
+square meters. Patients were categorized based on their 
+BMI as underweight (BMI < 18.5  kg/m²), normal weight 
+(18.5 ≤ BMI < 25  kg/m²), overweight (25.0 ≤ BMI < 30  kg/
+m²), and obese (BMI ≥ 30 kg/m²) according to WHO clas­
+sification [24].
+Blood pressure was measured using a mercury manom­
+eter while participants were seated. According to the BLAS 
+protocol, elevated blood pressure was defined as a systolic 
+pressure above 140 mm Hg or a diastolic pressure above 
+90 mm Hg. Cognitive function was assessed using the Sixitem Cognitive Impairment (6-CIT) Test. 6-CIT is assessed 
+by asking three questions about orientation (ask the patient 
+what year, month, and time it is, one calculation question, 
+and one about delayed memory in a 5-element address. The 
+sum scores range from 0 to 28; a score ≥ 8 is considered 
+dementia. It is regarded as one of the most reliable cogni­
+tive tests [25, 26].
+Diagnosis of sarcopenia
+Sarcopenia was diagnosed by an expert older adult special­
+ist using the European Working Group on Sarcopenia in 
+Older People (EWGSOP) 2 criteria. We define three levels 
+of sarcopenia: probable sarcopenia, identified by low grip 
+strength; sarcopenia, confirmed when low grip strength 
+and low appendicular skeletal muscle mass were present; 
+and severe sarcopenia, diagnosed when low grip strength, 
+low appendicular skeletal muscle mass, and low physical 
+performance (defined by low gait speed) were all present. 
+The maximum grip strength < 27 kg for men and < 16 kg for 
+women is considered for definition low grip strength. Gait 
+speed ≤ 0.8 m/s was considered a low gait speed. Moreover, 
+we measured appendicular skeletal muscle mass (ASM) 
+using bioelectrical impedance analysis (BIA) the results 
+were divided by the square of height. ASM/height2 less than 
+7 kg/m2 for males and less than 5.5 kg/m2 for females were 
+defined as a low ASM [27].
+Statistical analysis
+P-values less than 0.05 were deemed statistically signifi­
+cant. Parametric continuous variables were presented as 
+means with standard deviations, while categorical variables 
+were reported as counts and percentages. A t-test and chisquare were utilized to compare the means between the two 
+groups or the proportion between two or more groups. Uni­
+variate and multiple logistic regression models were used to 
+explore the associations between varying severities of sar­
+copenia and the identified potential associated factors. The 
+analysis was performed using STATA 12.
+Results
+Part 1: Basic characteristics of participants
+A total of 1,348 participants were enrolled, with a mean 
+age of 69.73 years (SD: 7.53). Among the participants, 791 
+(58.85%) were categorized as robust, 417 (31.03%) were 
+classified as probable sarcopenia, 64 (4.76%) were diag­
+nosed with sarcopenia, and 72 (5.36%) were identified as 
+having severe sarcopenia (Table 1) The majority of patients 
+with severe sarcopenia were female (75%, n = 54). Severe 
+sarcopenia was more prevalent in the female population, 
+with a higher percentage of sarcopenia observed in par­
+ticipants aged > 70 years and, more prominently, in those 
+aged > 80 years. Being 80 years old or older was signifi­
+cantly associated with severe sarcopenia (Table 1)
+The results of the univariate regression analysis, as shown 
+in Table 2, indicate that being overweight or obese (OR = 0.67, 
+95% CI: 0.52–0.86, P-value < 0.01 and OR = 0.73, 95% 
+CI: 0.54–0.99, P-value 0.04, respectively) being married 
+(OR = 0.48, 95% CI: 0.36–0.63, P-value < 0.01) and hav­
+ing an educational level lower than a diploma (OR = 0.46, 
+95% CI: 0.36–0.59, P-value < 0.01), a diploma (OR = 0.19, 
+95% CI: 0.12–0.30, P-value 0.02), or more than diploma 
+(OR = 0.27, 95% CI: 0.17–0.43, P-value < 0.01) were accom­
+panied by lower odds of sarcopenia. Additionally, physical 
+activity more than once per week and a history of hyperten­
+sion were associated with lower odds of sarcopenia. Other­
+wise, dementia (based on 6-CIT score) (OR = 1.07, 95% CI: 
+1.05–1.08, P-value < 0.01) and anemia (OR = 1.88, 95% CI: 
+1.35–2.63, P-value < 0.01) were correlated with higher odds 
+of sarcopenia.
+As presented in multinomial logistic regression (Sup­
+plementary Material) being over 70 years old (OR = 6.64, 
+95% CI: 2.67–16.51, P-value < 0.01) was associated with 
+a higher rate of severe sarcopenia incidence, while being 
+over 80 years old was linked to a higher rate of all severi­
+ties of sarcopenia (OR = 39.20, 95% CI: 13.92-109.33, 
+1 3
+Page 3 of 10 
+ 198 
+
+Aging Clinical and Experimental Research (2025) 37:198 
+Variables
+Sarcopenia Status
+Robust
+(%)
+Probable
+(%)
+Sarcopenia
+(%)
+Severe Sarcopenia (%)
+Age (year)
+60–69
+519 (68.65)
+203 (26.85)
+27 (3.57)
+7 (0.93)
+70–79
+236 (56.19)
+130 (30.95)
+25 (5.95)
+29 (6.90)
+≥ 80
+36 (21.43)
+84 (50.00)
+12 (7.14)
+36 (21.43)
+Gender
+Male
+396 (61.21)
+201 (31.07)
+32 (4.95)
+18 (2.78)
+Female
+395 (56.67)
+216 (30.99)
+32 (4.59)
+54 (7.75)
+BMI
+Normal
+263 (54.23)
+142 (29.28)
+35
+(7.22)
+45
+(9.28)
+Underweight
+25 (39.68)
+6 (9.52)
+20 (31.75)
+12 (19.05)
+Overweight
+327 (63.99)
+167 (32.68)
+8 (1.57)
+9 (1.76)
+Obese
+176 (61.75)
+102 (35.79)
+1 (0.35)
+6 (2.11)
+Marital status:
+Single
+108
+(44.08)
+88
+(35.92)
+13
+(5.31)
+36
+(14.69)
+Married
+683 (62.20)
+328
+(29.87)
+51
+(4.64)
+36
+(3.28)
+Educational level
+illiterate
+278 (45.87)
+223
+(36.80)
+45 (7.43)
+60
+(2.21)
+Lower than diploma
+322 (64.79)
+149 (29.98)
+15 (3.02)
+11 (9.90)
+diploma
+109 (81.95)
+22 (16.54)
+1 (0.75)
+1 (0.75)
+academic
+82 (75.93)
+23 (21.30)
+3 (2.78)
+0 (0.00)
+Sleep duration
+6–8 h
+340 (59.44)
+189 (33.04)
+17 (2.97)
+26 (4.55)
+< 6 h
+427 (60.48)
+203 (28.75)
+41 (5.81)
+35 (4.96)
+> 8 h
+24 (36.36)
+25 (37.88)
+6 (9.09)
+11 (16.67)
+Physical activity
+Inactive
+352 (53.58)
+232 (35.31)
+34 (5.18)
+39 (5.94)
+At least once per week
+438
+63.85
+185
+(26.97)
+30
+(4.37)
+33 (4.81)
+MNA total
+well nourished
+622 (62.96)
+289 (29.25)
+41 (4.15)
+36 (3.64)
+at risk of malnutrition
+165 (48.39)
+123 (36.07)
+21 (6.16)
+32 (9.38)
+malnutrition
+4 (26.67)
+5 (33.33)
+2 (13.33)
+4 (26.67)
+Positive smoking history
+no
+732 (58.65)
+393 (31.49)
+55 (4.41)
+68 (5.45)
+yes
+59 (61.46)
+24 (25.00)
+9 (9.38)
+4 (4.17)
+Osteoporosis
+Negative
+705 (59.49)
+362 (30.55)
+58 (4.89)
+60 (5.06)
+Positive
+80 (52.98)
+53 (35.10)
+6 (3.97)
+12 (7.95)
+Osteoarthritis
+Negative
+634 (58.38)
+331 (30.48)
+60 5.52
+61 (5.62)
+Positive
+153 (60.71)
+85 (33.73)
+3 (1.19)
+11 (4.37)
+Cognitive integrity (6- CIT)
+Neurocognitive
+517 (69.77)
+190 (25.64)
+24 (3.24)
+10 (1.35)
+cognitive impairment
+267 (44.95)
+226 38.05
+39 6.57
+62 10.44
+Depression
+(PHQ-9)
+Negative
+655 (61.04)
+317 (29.54)
+54 (5.03)
+47 (4.38)
+Positive
+133 (49.81)
+99 (37.08)
+10 (3.75)
+25 (9.36)
+Weight loss
+Negative
+716 (59.27)
+372 (30.79)
+58 (4.80)
+62 (5.13)
+Positive
+73 (54.48)
+45 (33.58)
+6 (4.48)
+10 (7.46)
+Anorexia
+Negative
+690 (60.53)
+338 (29.65)
+58 (5.09)
+54 (4.74)
+Positive
+101 (49.51)
+79 (38.73)
+6 (2.94)
+18 (8.82)
+Anemia
+Negative
+718 (60.69)
+364 (30.77)
+46 (3.89)
+55 (4.65)
+Positive
+72 (45.00)
+53 (33.13)
+18 (11.25)
+17 (10.63)
+COPD
+Negative
+777 (58.69)
+412 (31.12)
+64 (4.82)
+71 (5.36)
+Positive
+13 (81.25)
+3 (18.75)
+0
+0
+CHF
+Negative
+706 (59.23)
+359 (30.12)
+60 (5.03)
+67 (5.62)
+Positive
+85 (55.92)
+58 (38.16)
+4 (2.63)
+5 (3.29)
+CVD
+Negative
+673 (59.35)
+337 (29.72)
+60 (5.29)
+64 (5.64)
+Positive
+118 (56.19)
+80 (38.10)
+4 (1.90)
+8 (3.81)
+HTN
+Negative
+325 (55.46)
+185 (31.57)
+39 (6.66)
+37 (6.31)
+Positive
+466 (61.48)
+232 (30.61)
+25 (3.30)
+35 (4.62)
+Table 1  Primary characteristics of the participants
+1 3
+ 198 
+ 
+Page 4 of 10
+
+Aging Clinical and Experimental Research (2025) 37:198 
+statistically significant, was mild. Interestingly, hyperten­
+sion (OR = 0.62, 95% CI: 0.47–0.81, P-value < 0.01) showed 
+a negative correlation with this syndrome, indicating that 
+participants with hypertension had lower odds of sarcopenia 
+(Table 3). In this model of analysis, no statistically signifi­
+cant association was detected between cardiovascular dis­
+ease, congestive heart failure, diabetes, and polypharmacy 
+with the risk of sarcopenia.
+Discussion
+In this study, we evaluated the prevalence of sarcopenia in 
+a community-dwelling aged population and investigated its 
+association with various factors. In the assessed population 
+aged > 60, the prevalence was higher in the order of healthy 
+population, probable sarcopenia, sarcopenia, and severe 
+sarcopenia, respectively. Additionally, being aged > 70 and 
+> 80 years, being female, having dementia, and being at risk 
+of malnutrition were associated with higher odds of sarco­
+penia. Conversely, having an education level of a diploma 
+or lower, hypertension, living with somebody, and engaging 
+in regular physical activity more than once per week were 
+associated with lower odds of sarcopenia. The prevalence of 
+sarcopenia varied among studies due to different diagnostic 
+criteria. However, its prevalence in individuals aged > 60 and 
+> 80 years was approximately 5–13% and 11–50%, respec­
+tively [28]. Another study estimated that the prevalence is 
+about 10% in the population over 60 [29]. The results of 
+our study demonstrated that the prevalence in the examined 
+population was lower than in most previous studies. This 
+discrepancy may be attributed to variations in ethnicity, diet, 
+physical activity habits, and measurement criteria between 
+studies. In an earlier study, there were no significant dif­
+ferences in the prevalence of sarcopenia between sexes. 
+However, in our study, the rate of severe sarcopenia was 
+significantly higher in women compared to men. Notably, 
+our findings, which aligned with previous studies [3, 4, 9], 
+showed that increasing age is correlated with a higher inci­
+dence rate of sarcopenia. The incidence rate of sarcopenia in 
+P-value < 0.01). There was a significant correlation between 
+being female and the incidence rate of severe sarcopenia. 
+The incidence rate of severe sarcopenia in men was nearly 
+one-fourth that of women (OR = 0.26, 95% CI: 0.11–0.63, 
+P-value < 0.01). According to WHO categorization, low 
+body weight was significantly associated with a higher inci­
+dence rate of severe sarcopenia (OR = 2.81, 95% CI: 1.02–
+7.73, P-value 0.04).
+Conversely, being obese was associated with lower 
+odds of severe sarcopenia (OR = 0.02, 95% CI: 0.07–0.56, 
+P-value < 0.01).
+In evaluating sarcopenia in the final multivariate logistic 
+regression model (categorized based on sex, age, physical 
+activity, BMI, WHO marital status, literature, MNA catego­
+rization, smoking, 6-CIT, total CHF history, CVD, DM), 
+both protective factors and risk factors were identified in 
+this population. Age older than 70 years (OR = 1.39, 95% 
+CI: 1.05–1.83, P-value 0.02) and age 80 years (OR = 4.93, 
+95% CI: 3.15–7.71, P-value < 0.01) were both associated 
+with higher odds of sarcopenia. The correlation becomes 
+stronger with increasing age, with the association of age > 80 
+being approximately fourfold that of age > 70. While a BMI 
+lower than 25 was insignificantly associated with higher 
+odds of sarcopenia (OR = 1.53, 95% CI: 0.82–2.85, P-value 
+0.18), no significant relationship was observed between 
+obesity and overweight and the risk of sarcopenia.
+Having an educational level lower than a diploma 
+(OR = 0.63, 95% CI: 0.46–0.86, P-value < 0.01) and having 
+a diploma (OR = 0.39, 95% CI: 0.22–0.67, P-value < 0.01) 
+were both correlated with lower odds of sarcopenia. Simi­
+larly, engaging in physical activity more than once per week 
+(OR = 0.63, 95% CI: 0.43–0.91, P-value 0.01) was signifi­
+cantly associated with lower odds of sarcopenia. There was 
+a direct relationship between the frequency of exercise ses­
+sions and decreased odds of sarcopenia.
+Participants who were at risk of malnutrition (OR = 1.36, 
+95% CI: 1.02–1.82, P-value 0.03) and those living alone 
+(OR = 1.88, 95% CI: 1.12–3.22, P-value 0.01), and the aged 
+population affected by dementia (OR = 1.03, 95% CI: 1.01–
+1.05, P-value < 0.01) had higher odds of being sarcopenic. 
+The association between dementia and sarcopenia, although 
+Variables
+Sarcopenia Status
+Robust
+(%)
+Probable
+(%)
+Sarcopenia
+(%)
+Severe Sarcopenia (%)
+DM
+Negative
+571 (58.27)
+292 (29.00)
+56 (5.17)
+61 (6.22)
+Positive
+220 (60.44)
+125 (34.34)
+8 (2.20)
+11 (3.02)
+Polypharmacy
+Negative
+677 (59.39)
+343 (30.09)
+59 (5.18)
+61 (5.35)
+Positive
+114 (55.88)
+74 (36.27)
+5 (2.45)
+11 (5.39)
+Abbreviations: BMI: Body mass index, MNA: Mini-nutritional assessment, 6-CIT: Six-Item Cognitive Impairment Test, PHQ: Patient Health 
+Questionnaire, COPD: Chronic obstructive pulmonary disease, CVD: Cardiovascular diseases, CHF: Congestive heart failure, HTN: Hyper­
+tension, DM: Diabetes Mellitus, WHO: World Health Organization
+Table 1  (continued)
+ 
+1 3
+Page 5 of 10 
+ 198 
+
+Aging Clinical and Experimental Research (2025) 37:198 
+Table 2  Univariate logistic regression analysis of the association 
+between sarcopenia and other factors
+Variable
+Sarcopenia Status: Sarcopenia
+OR
+P-value
+95% CI
+Age (Years)
+60–69
+Reference Group
+70–79
+1.71
+< 0.01
+1.34–2.18
+≥ 80
+8.03
+< 0.01
+5.39–11.97
+Sex
+Female vs. Male
+1.20
+0.09
+0.97–1.49
+BMI
+Normal
+Reference Group
+Low body weight
+1.80
+0.03
+1.05–3.07
+Overweight
+0.67
+< 0.01
+0.52–0.86
+Obese
+0.73
+0.04
+0.54–0.99
+Marital status
+Married vs. 
+Single
+0.48
+< 0.01
+0.36–0.63
+Living 
+arrangement
+Alone vs. Living 
+with someone
+1.36
+0.06
+0.98–1.89
+Educational 
+level
+Illiterate
+Reference Group
+Lower than 
+diploma
+0.46
+< 0.01
+0.36–0.59
+Diploma
+0.19
+< 0.01
+0.12–0.30
+≥Diploma
+0.27
+< 0.01
+0.17–0.43
+Physical 
+Activity
+None
+Reference Group
+Once per week
+1.35
+0.22
+0.84–2.16
+Twice per week
+0.65
+0.02
+0.45–0.94
+Three times per 
+week
+0.53
+< 0.01
+0.38–0.73
+≥ 5 times per 
+week
+0.61
+< 0.01
+0.45–0.83
+Sleep duration
+(hours)
+≤ 6 h
+Reference Group
+6–8 h
+0.96
+0.71
+0.76–1.20
+≥ 8 h
+2.56
+< 0.01
+1.51–4.35
+MNA total? 
+Well nourished
+Reference Group
+At risk of 
+malnutrition
+1.81
+< 0.01
+1.41–2.32
+Malnourished
+4.67
+< 0.01
+1.48–14.78
+Smoking
+0.89
+0.59
+0.58–1.36
+Osteoporosis
+1.30
+0.12
+0.93–1.83
+Dementia (6-CIT score)
+1.07
+< 0.01
+1.05–1.08
+Depression
+1.58
+< 0.01
+1.20–2.06
+Weight loss (5% over 6 months)
+1.21
+0.28
+0.85–1.74
+Anemia
+1.88
+< 0.01
+1.35–2.63
+History of CVD
+1.13
+0.39
+0.84–1.53
+CHF
+1.14
+0.43
+0.81–1.61
+HTN
+0.78
+0.02
+0.63–0.97
+DM
+0.91
+0.47
+0.71–1.17
+Polypharmacy
+1.15
+0.35
+0.85–1.56
+The analysis was performed based on univariate logistic regression 
+based on sex, age, physical activity, BMI, WHO marital, literature, 
+MNA categorization, history of smoking, 6-CIT, CHF history, CVD, 
+and DM, *Background diseases are included based on the patients 
+self-declare. Abbreviations: BMI: Body mass index, MNA: Mininutritional assessment, 6-CIT: Six-Item Cognitive Impairment Test, 
+PHQ: Patient Health Questionnaire, COPD: Chronic obstructive pul­
+monary disease, CVD: Cardiovascular diseases, CHF: Congestive 
+heart failure, HTN: Hypertension, DM: Diabetes Mellitus, WHO: 
+World Health Organization
+Table 3  Final model performed based on multiple logistic regression 
+analysis
+Variable
+Sarcopenia Status: Sarcopenia
+OR
+P-value
+95% CI
+Age (Years)
+60–69
+Reference Group
+70–79
+1.39
+0.02
+1.05–1.83
+≥ 80
+4.93
+< 0.01
+3.15–7.71
+Sex
+Female vs. Male
+1.21
+0.23
+0.89–1.66
+BMI
+Normal
+Reference Group
+Low body weight
+1.53
+0.18
+0.82–2.85
+Overweight
+0.92
+0.58
+0.69–1.23
+Obese
+1.01
+0.99
+0.70–1.43
+Marital status
+Married vs. 
+Single
+0.85
+0.36
+0.60–1.02
+Living 
+arrangement
+Alone vs. Living 
+with someone
+1.88
+0.01
+1.12–3.22
+Educational 
+level
+Illiterate
+Reference Group
+Lower than 
+diploma
+0.63
+< 0.01
+0.46–0.86
+Diploma
+0.39
+< 0.01
+0.22–0.67
+≥Diploma
+0.58
+0.06
+0.32–1.04
+Physical 
+Activity
+None
+Reference Group
+Once per week
+1.71
+0.04
+1.01–2.81
+Twice per week
+0.66
+0.04
+0.44–0.99
+Three times per 
+week
+0.62
+0.01
+0.42–0.89
+≥ 5 times per 
+week
+0.67
+0.02
+0.46–0.94
+Sleep duration
+(hours)
+≤ 6 h
+Reference Group
+6–8 h
+0.90
+0.46
+0.70–1.17
+≥ 8 h
+1.48
+0.20
+0-80-2.73
+MNA total
+Well nourished
+Reference Group
+At risk of 
+malnutrition
+1.36
+0.03
+1.02–1.82
+Malnourished
+2.25
+0.21
+0.63–8.05
+Smoking
+0.83
+0.48
+0.50–1.38
+Osteoporosis
+1.26
+0.25
+0.85–1.87
+Dementia (6-CIT score)
+1.03
+< 0.01
+1.01–1.05
+Depression
+0.94
+0.73
+0.69–1.30
+Weight loss (5% over 6 months)
+0.99
+0.97
+0.66–1.47
+Anemia
+1.41
+0.07
+0.97–2.06
+History of CVD
+0.98
+0.94
+0.53–1.79
+CHF
+1.06
+0.77
+0.70–1.59
+HTN
+0.62
+< 0.01
+0.47–0.81
+DM
+1.08
+0.58
+0.80–1.45
+Polypharmacy
+1.26
+0.23
+0.86–1.86
+The analysis was performed based on the final model multivariable 
+multivariate logistic regression categorized based on sex, age, physi­
+cal activity, BMI, WHO marital, literature, MNA categorization, 
+Cigarette smoking, Six-item Cognitive Impairment Test (6-CIT), 
+congestive heart failure history, cardiovascular disorder, Diabetes 
+Mellitus Abbreviations: BMI: Body mass index, MNA: Mini-nutri­
+tional assessment, 6-CIT: Six-Item Cognitive Impairment Test, PHQ: 
+Patient Health Questionnaire, COPD: Chronic obstructive pulmo­
+nary disease, CVD: Cardiovascular diseases, CHF: Congestive heart 
+failure, HTN: Hypertension, DM: Diabetes Mellitus, WHO: World 
+Health Organization
+1 3
+ 198 
+ 
+Page 6 of 10
+
+Aging Clinical and Experimental Research (2025) 37:198 
+be attributed to variations in ethnicity, diet, physical activ­
+ity habits, and measurement criteria between studies. For 
+example, it has been shown that the correlations and sever­
+ity between sarcopenia and various factors differed between 
+multiple races and ethnicities [4, 40]. Moreover, the effect 
+of nutritional habits, physical activity, and lifestyle is effec­
+tive in the prevalence and incidence of sarcopenia, which 
+might be another difference between the present study’s out­
+comes and others [41, 42].
+Conclusion
+Sarcopenia is a pathological and progressive loss of mus­
+cle mass that predominantly occurs in older adults, with 
+its prevalence increasing with age. While there is no com­
+mon consensus among previous studies regarding the fac­
+tors related to this condition, most have found correlations 
+between sarcopenia and chronic diseases, malnutrition, 
+depression, and smoking. In our study, some of these asso­
+ciations were consistent with previous findings. However, 
+other results showed notable differences, such as the lack 
+of association between cardiovascular diseases and sarco­
+penia. Additionally, hypertension was correlated with lower 
+odds of sarcopenia. These findings highlight the need for 
+further research to understand the various factors influenc­
+ing sarcopenia and to develop targeted interventions.
+Recommendations
+The precise associations between chronic conditions, diet, 
+and physical activity with sarcopenia have yet to be fully 
+elucidated. It is recommended that these correlations be 
+thoroughly investigated across a wide range of populations 
+and with greater detail. Given that cardiovascular diseases 
+are a significant cause of death in patients with sarcopenia, 
+more focus on this aspect is warranted. Additionally, fac­
+tors that may help prevent sarcopenia, such as specific diets 
+or exercise regimens, should be investigated and identified 
+to reduce the prevalence and incidence of this syndrome in 
+older adult populations.
+Strengths
+This study utilizes data from the BLAS, offering a unique 
+opportunity to investigate sarcopenia in an understudied 
+Middle Eastern population. While sarcopenia has been 
+extensively examined in Western and East Asian cohorts, 
+research on community-dwelling older adults in this region 
+remains limited. Given the Middle East’s distinct lifestyle, 
+dietary habits, genetic predispositions, and socio-cultural 
+patients older than 80 was three times higher than in those 
+aged 70–79 years.
+The factors associated with sarcopenia should be inter­
+preted cautiously, as data and evidence regarding these 
+associations are still insufficient. Few prospective cohort 
+studies have evaluated the factors associated with sarcope­
+nia [4]. The relationship between being overweight, obesity, 
+and sarcopenia is complex. Although obesity, as measured 
+by BMI, is inversely related to the incidence rate of sarco­
+penia, when adjusted for pure muscle mass index, elevated 
+BMI has a direct correlation with the prevalence of sarco­
+penia [12, 30]. Our study’s results were inconsistent with 
+these conclusions. This discrepancy may be attributed to 
+variations in ethnicity, diet, physical activity habits, and 
+measurement criteria between studies. Furthermore, our 
+study did not measure the pure muscle mass index, making 
+a comprehensive comparison difficult.
+Many previous studies have shown that lifestyle factors, 
+such as appropriate nutrition and physical activity, are asso­
+ciated with a lower incidence rate of sarcopenia [31–33]. 
+Our findings are consistent with these studies, demonstrat­
+ing that individuals at risk of malnutrition and those lacking 
+physical activity have a higher incidence rate of sarcopenia. 
+Additionally, previous research has indicated that shorter 
+and longer than normal sleep durations are associated with 
+an elevated risk of sarcopenia [12, 34]. However, our study 
+found no significant association between sleep duration and 
+the prevalence of sarcopenia.
+Previous studies have shown a direct correlation between 
+the incidence of several diseases and the risk of sarcopenia, 
+including diabetes mellitus (DM), cardiovascular disease 
+(CVD), cognitive deficits, Parkinson’s disease, respiratory 
+diseases, depression, and anorexia [12–14]. The etiology 
+of the association between chronic diseases such as DM, 
+CVD, and sarcopenia is not fully understood. However, 
+these associations are often attributed to chronic inflamma­
+tion, excessive oxidative stress, insulin resistance, endothe­
+lial dysfunction, and liver dysfunction [35–37]. In our study, 
+anemia and cognitive disorders were associated with higher 
+odds of sarcopenia, while hypertension was correlated with 
+a lower prevalence of sarcopenia. Considering the proven 
+protective effect of a few types of antihypertensives on sar­
+copenia, prevalence, and progression, this decline in preva­
+lence might be attributed to this medication use [38, 39]. 
+It has been shown that renin-angiotensin system inhibitors 
+and angiotensin-converting enzyme (ACE) inhibitors can 
+decrease or even stop the process of bone and muscle mass, 
+which can finally result in protection against sarcopenia and 
+bone mass loss [39]. No significant association was found 
+between sarcopenia and cardiovascular diseases, DM, 
+congestive heart failure, depression, osteoporosis, smok­
+ing, polypharmacy, or weight loss. These differences may 
+1 3
+Page 7 of 10 
+ 198 
+
+Aging Clinical and Experimental Research (2025) 37:198 
+Open Access  This article is licensed under a Creative Commons 
+Attribution-NonCommercial-NoDerivatives 4.0 International License, 
+which permits any non-commercial use, sharing, distribution and 
+reproduction in any medium or format, as long as you give appropri­
+ate credit to the original author(s) and the source, provide a link to the 
+Creative Commons licence, and indicate if you modified the licensed 
+material. You do not have permission under this licence to share 
+adapted material derived from this article or parts of it. The images or 
+other third party material in this article are included in the article’s Cre­
+ative Commons licence, unless indicated otherwise in a credit line to 
+the material. If material is not included in the article’s Creative Com­
+mons licence and your intended use is not permitted by statutory regu­
+lation or exceeds the permitted use, you will need to obtain permission 
+directly from the copyright holder. To view a copy of this licence, visit ​
+h​t​t​p​:​/​/​c​r​e​a​t​i​v​e​c​o​m​m​o​n​s​.​o​r​g​/​l​i​c​e​n​s​e​s​/​b​y​-​n​c​-​n​d​/​4​.​0​/.
+References
+1. 
+Vellas B, Fielding RA, Bens C, Bernabei R, Cawthon PM, 
+Cederholm T et al (2018) Implications of ICD-10 for sarcope­
+nia clinical practice and clinical trials: report by the international 
+conference on frailty and sarcopenia research task force. J Frailty 
+Aging 7(1):2–9
+2. 
+Shiraishi R, Araki S, Ogawa T (2024) Association of sarcopenia 
+and its components with depression symptoms in older patients 
+with stroke. Ann Geriatr Med Res 28(3):315–322
+3. 
+Alhmly HF, Fielding RA (2024) A critical review of current world­
+wide definitions of sarcopenia. Calcif Tissue Int 114(1):74–81
+4. 
+Yuan S, Larsson SC (2023) Epidemiology of sarcopenia: preva­
+lence, risk factors, and consequences. Metabolism 144:155533
+5. 
+Papadopoulou SK, Tsintavis P, Potsaki G, Papandreou D (2020) 
+Differences in the prevalence of sarcopenia in CommunityDwelling, nursing home and hospitalized individuals. A system­
+atic review and Meta-Analysis. J Nutr Health Aging 24(1):83–90
+6. 
+Senior HE, Henwood TR, Beller EM, Mitchell GK, Keogh JW 
+(2015) Prevalence and risk factors of sarcopenia among adults 
+living in nursing homes. Maturitas 82(4):418–423
+7. 
+Englund DA, Zhang X, Aversa Z, LeBrasseur NK (2021) Skeletal 
+muscle aging, cellular senescence, and senotherapeutics: current 
+knowledge and future directions. Mech Ageing Dev 200:111595
+8. 
+Coletta G, Phillips SM (2023) An elusive consensus definition of 
+sarcopenia impedes research and clinical treatment: A narrative 
+review. Ageing Res Rev 86:101883
+9. 
+Xue Q, Wu J, Ren Y, Hu J, Yang K, Cao J (2021) Sarcopenia 
+predicts adverse outcomes in an elderly population with coronary 
+artery disease: a systematic review and meta-analysis. BMC Geri­
+atr 21(1):493
+10. Yu R, Shi Q, Liu L, Chen L (2018) Relationship of sarcopenia 
+with steatohepatitis and advanced liver fibrosis in non-alcoholic 
+fatty liver disease: a meta-analysis. BMC Gastroenterol 18(1):51
+11. Wijarnpreecha K, Werlang M, Panjawatanan P, Kroner PT, 
+Cheungpasitporn W, Lukens FJ et al (2020) Association between 
+sarcopenia and hepatic encephalopathy: A systematic review and 
+meta-analysis. Ann Hepatol 19(3):245–250
+12. Gao Q, Hu K, Yan C, Zhao B, Mei F, Chen F et al (2021) Associ­
+ated factors of sarcopenia in community-dwelling older adults: A 
+systematic review and Meta-Analysis. Nutrients.;13(12)
+13. Li Z, Tong X, Ma Y, Bao T, Yue J (2022) Prevalence of depres­
+sion in patients with sarcopenia and correlation between the two 
+diseases: systematic review and meta-analysis. J Cachexia Sarco­
+penia Muscle 13(1):128–144
+14. Ponsoni A, Sardeli AV, Costa FP, Mourão LF (2023) Prevalence 
+of sarcopenia in Parkinson’s disease: A systematic review and 
+meta-analysis. Geriatr Nurs 49:44–49
+factors, our findings provide novel, region-specific insights 
+that may diverge from previous studies.
+Another critical strength of this study lies in evaluating 
+a wide range of factors associated with sarcopenia in a rela­
+tively large cohort of older adults across various age groups. 
+The study assessed the correlation of sarcopenia with car­
+diovascular, endocrine, metabolic, nutritional, and mental 
+disorders, as well as lifestyle-related factors such as weight, 
+physical activity, smoking, and sleep patterns.
+Limitations
+However, a limitation of this study is that it was conducted 
+in a specific region, which did not encompass a wide range 
+of ethnicities and races. Additionally, the need for more 
+detailed information on individuals’ diet and exercise hab­
+its in the questionnaires is another limitation that should be 
+addressed in future investigations. Finally, the absence of 
+pure muscle mass index data, which could guide the inter­
+pretation of BMI’s effect on the risk of sarcopenia, is a nota­
+ble limitation of our study.
+Supplementary 
+Information  The 
+online 
+version 
+contains 
+supplementary material available at ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​0​0​7​/​s​4​0​5​2​0​-​0​
+2​5​-​0​3​0​7​2​-​x.
+Acknowledgements  The author’s team appreciates the participants 
+and all local healthcare providers who contributed to the project’s data 
+gathering and conduct.
+Author contributions  P.E., M.E.P., A.N., S.J., P.S., M.T., and F.S. con­
+tributed to data curation, supervision, project administration, data col­
+lection, analysis, writing the initial draft, and revising the final manu­
+script. M.M., M.KH., H.F., P.R., M.P., F.N., and M.A. contributed to 
+data collection, analysis, data curation, writing the initial draft, and 
+revising the final manuscript. All authors have read and approved the 
+final version of the manuscript.
+Funding  No external funding was received for this study.
+Data availability  No datasets were generated or analysed during the 
+current study.
+Declarations
+Ethical approval  The study was approved by the Research Ethics 
+Committee of the Endocrinology & Metabolism Research Institute 
+(Ethical code: IR.TUMS.EMRI.REC.1401.129). Informed consent 
+was obtained from all participants. For patients with confirmed cogni­
+tive impairment, as determined by the Mini-Mental Status Exam, per­
+mission was obtained from their families or legal guardians. All meth­
+ods were performed according to relevant guidelines and regulations. 
+All steps of the Study involving human research participants have been 
+performed by the Declaration of Helsinki. All of the patients who were 
+involved in this study have signed an informed consent.
+Competing interests  The authors declare no competing interests.
+1 3
+ 198 
+ 
+Page 8 of 10
+
+Aging Clinical and Experimental Research (2025) 37:198 
+review and meta- analysis of general population studies. J Diabe­
+tes Metab Disord 16:21
+30. Liu C, Wong PY, Chung YL, Chow SK, Cheung WH, Law SW 
+et al (2023) Deciphering the obesity paradox in the elderly: A 
+systematic review and meta-analysis of sarcopenic obesity. Obes 
+Rev 24(2):e13534
+31. Shen Y, Chen J, Chen X, Hou L, Lin X, Yang M (2019) Preva­
+lence and associated factors of sarcopenia in nursing home resi­
+dents: A systematic review and Meta-analysis. J Am Med Dir 
+Assoc 20(1):5–13
+32. Feng L, Gao Q, Hu K, Wu M, Wang Z, Chen F et al (2022) Preva­
+lence and risk factors of sarcopenia in patients with diabetes: A 
+Meta-analysis. J Clin Endocrinol Metab 107(5):1470–1483
+33. Steffl M, Bohannon RW, Sontakova L, Tufano JJ, Shiells K, Hol­
+merova I (2017) Relationship between sarcopenia and physical 
+activity in older people: a systematic review and meta-analysis. 
+Clin Interv Aging 12:835–845
+34. Pourmotabbed A, Ghaedi E, Babaei A, Mohammadi H, Khazaie 
+H, Jalili C et al (2020) Sleep duration and sarcopenia risk: a sys­
+tematic review and dose-response meta-analysis. Sleep Breath 
+24(4):1267–1278
+35. Kuchay MS, Martínez-Montoro JI, Kaur P, Fernández-García JC, 
+Ramos-Molina B (2022) Non-alcoholic fatty liver disease-related 
+fibrosis and sarcopenia: an altered liver-muscle crosstalk leading 
+to increased mortality risk. Ageing Res Rev 80:101696
+36. Cleasby ME, Jamieson PM, Atherton PJ (2016) Insulin resistance 
+and sarcopenia: mechanistic links between common co-morbidi­
+ties. J Endocrinol 229(2):R67–81
+37. Pizzimenti M, Meyer A, Charles A-L, Giannini M, Chakfé 
+N, Lejay A, Geny B (2020) Sarcopenia and peripheral arte­
+rial disease: a systematic review. J cachexia Sarcopenia Muscle 
+11(4):866–886
+38. Kingsley J, Torimoto K, Hashimoto T, Eguchi S (2021) Angioten­
+sin II Inhibition: a potential treatment to slow the progression of 
+sarcopenia. Clin Sci 135(21):2503–2520
+39. Hashimoto H, Mandai S, Shikuma S, Kimura M, Toma H, Saka­
+guchi Y et al (2024) The effect of antihypertensive therapy on 
+skeletal muscle mass and bone mineral density in patients with 
+End-Stage kidney disease. J Ren Nutr 34(3):223–234
+40. G B (2021), As R. Implications of race and ethnicity in sarcopenia 
+US National prevalence of sarcopenia by muscle mass, strength, 
+and function indices. Gerontol Geriatr Res. 4(1)
+41. Mijnarends DM, Koster A, Schols JM, Meijers JM, Halfens RJ, 
+Gudnason V et al (2016) Physical activity and incidence of sarco­
+penia: the population-based AGES-Reykjavik study. Age Ageing 
+45(5):614–620
+42. Papadopoulou SK, Papadimitriou K, Voulgaridou G, Georgaki 
+E, Tsotidou E, Zantidou O, Papandreou D (2021) Exercise and 
+nutrition impact on osteoporosis and Sarcopenia-The incidence 
+of osteosarcopenia: A narrative review. Nutrients. 13(12)
+Publisher’s note  Springer Nature remains neutral with regard to juris­
+dictional claims in published maps and institutional affiliations.
+15. Donini LM, Busetto L, Bischoff SC, Cederholm T, BallesterosPomar MD, Batsis JA et al (2022) Definition and diagnostic 
+criteria for sarcopenic obesity: ESPEN and EASO consensus 
+statement. Obes Facts 15(3):321–335
+16. Barazzoni R, Bischoff SC, Boirie Y, Busetto L, Cederholm T, 
+Dicker D et al (2018) Sarcopenic obesity: time to Meet the chal­
+lenge. Clin Nutr 37(6 Pt A):1787–1793
+17. Shafiee G, Heshmat R, Ostovar A, Khatami F, Fahimfar N, Arza­
+ghi SM et al (2020) Comparison of EWGSOP-1and EWGSOP-2 
+diagnostic criteria on prevalence of and risk factors for sarcopenia 
+among Iranian older people: the Bushehr elderly health (BEH) 
+program. J Diabetes Metab Disord 19(2):727–734
+18. Asoudeh F, Dashti F, Raeesi S, Heshmat R, Bidkhori M, Jalilian 
+Z, Hashemi R (2022) Inflammatory cytokines and sarcopenia in 
+Iranian adults-results from SARIR study. Sci Rep 12(1):5471
+19. Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri 
+MR et al (2020) Birjand longitudinal aging study (BLAS): the 
+objectives, study protocol and design (wave I: baseline data gath­
+ering). J Diabetes Metab Disord 19(1):551–559
+20. Kroenke K, Spitzer RL, Williams JB (2001) The PHQ-9: valid­
+ity of a brief depression severity measure. J Gen Intern Med 
+16(9):606–613
+21. Kaiser MJ, Bauer JM, Ramsch C, Uter W, Guigoz Y, Cederholm 
+T et al (2009) Validation of the Mini nutritional assessment shortform (MNA-SF): a practical tool for identification of nutritional 
+status. J Nutr Health Aging 13(9):782–788
+22. Guigoz Y, Vellas B, Garry PJ (1996) Assessing the nutritional sta­
+tus of the elderly: the Mini nutritional assessment as part of the 
+geriatric evaluation. Nutr Rev 54(1 Pt 2):S59–65
+23. Johnson CL, Paulose-Ram R, Ogden CL, Carroll MD, KruszonMoran D, Dohrmann SM, Curtin LR (2013) National health and 
+nutrition examination survey: analytic guidelines, 1999–2010. 
+Vital Health Stat 2(161):1–24
+24. Weir CB, Jan A (2024) BMI classification percentile and cut off 
+points. StatPearls. Treasure Island (FL): StatPearls publishing 
+copyright © 2024. StatPearls Publishing LLC.
+25. Salis F, Pili D, Collu M, Serchisu L, Laconi R, Mandas A (2023) 
+Six-item cognitive impairment test (6-CIT)’s accuracy as a cogni­
+tive screening tool: best cut-off levels in emergency department 
+setting. Front Med (Lausanne) 10:1186502
+26. Brooke P, Bullock R (1999) Validation of a 6 item cognitive 
+impairment test with a view to primary care usage. Int J Geriatr 
+Psychiatry 14(11):936–940
+27. Arevalo-Rodriguez I, Smailagic N, Roqué-Figuls M, Ciapponi 
+A, Sanchez-Perez E, Giannakou A et al (2021) Mini-Mental state 
+examination (MMSE) for the early detection of dementia in peo­
+ple with mild cognitive impairment (MCI). Cochrane Database 
+Syst Rev 7(7):Cd010783
+28. von Haehling S, Morley JE, Anker SD (2010) An overview of 
+sarcopenia: facts and numbers on prevalence and clinical impact. 
+J Cachexia Sarcopenia Muscle 1(2):129–133
+29. Shafiee G, Keshtkar A, Soltani A, Ahadi Z, Larijani B, Heshmat 
+R (2017) Prevalence of sarcopenia in the world: a systematic 
+1 3
+Page 9 of 10 
+ 198 
+
+Aging Clinical and Experimental Research (2025) 37:198 
+Authors and Affiliations
+Amir Nasrollahizadeh1 · Sepide Javankiani1 · Pouya Ebrahimi1 · Farshad Sharifi2,3 · Parnian Soltani4 · Majid Amiri5 · 
+Mitra Moodi6 · Masoumeh Khorashadizadeh6 · Hossein Fakhrzadeh3 · Pedram Ramezani1 · Fatemeh Naderi7 · 
+Maryam Taheri1 · Mahbube Ebrahimpur8 · Moloud Payab1
+ 
+ Mahbube Ebrahimpur
+m-ebrahimpur@tums.ac.ir
+ 
+ Moloud Payab
+mpayab@tums.ac.ir
+1 
+Non-Communicable Diseases Research Center, 
+Endocrinology and Metabolism Population Sciences 
+Institute, Tehran University of Medical Sciences, Tehran, 
+Iran
+2 
+Elderly Health Research Center, Endocrinology and 
+Metabolism Population Sciences Institute, Tehran University 
+of Medical Sciences, Tehran, Iran
+3 
+Department of Gerontology, School of Rehabilitation, Tehran 
+University of Medical Sciences, Tehran, Iran
+4 
+Cardiovascular Diseases Research Institute, Tehran Heart 
+Center, Tehran University of Medical Sciences, Tehran, Iran
+5 
+Department of Psychology, Payame Noor University, Tehran, 
+Iran
+6 
+Birjand Geriatric Health Research Center, Birjand University 
+of Medical Sciences, Birjand, Iran
+7 
+Department of Cardiology, Rajaie Cardiovascular, Medical 
+and Research Center, Tehran, Iran
+8 
+Endocrinology and Metabolism Research center, 
+Endocrinology and Metabolism Clinical Sciences Institute, 
+Tehran University of Medical Sciences, Tehran, Iran
+1 3
+ 198 
+ 
+Page 10 of 10

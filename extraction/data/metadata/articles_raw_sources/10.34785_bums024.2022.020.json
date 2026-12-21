@@ -1,0 +1,188 @@
+{
+  "doi": "10.34785/bums024.2022.020",
+  "fetched_at": "2026-12-19T10:53:57.660192+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4367171314",
+    "openalex_url": "https://openalex.org/W4367171314",
+    "title": "The association between chronic diseases and physical activity in the elderly in Birjand, Iran",
+    "authors": [
+      "Neda Partovi",
+      "Seyed Ali Moezi Bady",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Nahid Azdaki"
+    ],
+    "year": 2022,
+    "publication_date": "2022-09-13",
+    "type": "article",
+    "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn": null,
+    "publisher": null,
+    "volume": "29",
+    "issue": "2",
+    "pages": "142-153",
+    "cited_by_count": 2,
+    "fwci": 0.3116,
+    "referenced_works_count": 0,
+    "language": "en",
+    "abstract": "Background and Aims: Chronic diseases affect daily life activities. Naturally, as people age, their activity level drops, increasing the risk of diseases. Therefore, physical activity and aging are in a vicious cycle. The present study aimed to investigate the relationship between chronic diseases and physical activity in the elderly in Birjand, Iran. Materials and Methods: This cross-sectional study was part of a cohort study entitled \"Comprehensive Plan for the Elderly in Birjand\" conducted on 1,418 participants aged 60 years and older in 2018. Before data collection, informed consent was obtained, and physical activity was measured using LASA Questionnaire. The standard medical history questionnaire assessed the participant's chronic disease history. Results: Out of 1,418 elderly participants, 683 (48.1%) were male, and 735 (51.8%) were female, 1,063 (74.9%) were in the age range of 60-74. Around 351 (24.8%) of the participants had diabetes, 606 (42.7%) had high blood pressure, 457 (32.2%) suffered from dyslipidemia, and 79 (5.6%) had experienced a heart attack. The results showed that 50% of the geriatrics in the current study had moderate physical activity (more than 600 minutes per week), 37% had no physical activity (less than 300 minutes per week), and 13% had little physical activity (between 300 and 600 minutes per week). Diseases such as arthritis (P=0.03), cancer (P=0.02), hypertension (P=0.001), stroke (P=0.001), myocardial infarction (P=0.04), and heart failure (P=0.03) had a significant relationship with physical activity. Conclusion: As there was a relationship between chronic diseases and physical activity, the results of this study help policymakers in the field of geriatrics' health and proper planning for health and treatment services.",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.34785/bums024.2022.020",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.34785/bums024.2022.020",
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Physical Activity and Health",
+        "score": 0.9965999722480774,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Aging, Health, and Disability",
+        "score": 0.0017999999690800905,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Recreational Sport and Physical Activity",
+        "score": 9.999999747378752e-05,
+        "field": "Social Sciences",
+        "subfield": "Education",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "chronic disease",
+      "physical activity",
+      "older adults",
+      "aging",
+      "hypertension",
+      "diabetes mellitus",
+      "dyslipidemia",
+      "heart failure",
+      "stroke",
+      "myocardial infarction",
+      "arthritis",
+      "cancer",
+      "Birjand"
+    ],
+    "concepts": [
+      {
+        "name": "Association (psychology)",
+        "score": 0.646,
+        "level": 2
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.471,
+        "level": 1
+      },
+      {
+        "name": "Physical activity",
+        "score": 0.466,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.434,
+        "level": 0
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.411,
+        "level": 1
+      },
+      {
+        "name": "Traditional medicine",
+        "score": 0.346,
+        "level": 1
+      },
+      {
+        "name": "Psychology",
+        "score": 0.332,
+        "level": 0
+      },
+      {
+        "name": "Physical therapy",
+        "score": 0.214,
+        "level": 1
+      },
+      {
+        "name": "Psychotherapist",
+        "score": 0.064,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/73e73878c9264000ac9438733b6f98ab",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.34785/bums024.2022.020",
+        "license": null,
+        "version": null,
+        "source_name": "International Institute for the Study of Kurdish Societies (IISKS)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2025,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2023,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": false,
+    "status": 404
+  },
+  "unpaywall": {
+    "found": false,
+    "status": 404
+  },
+  "semanticscholar": {
+    "found": false,
+    "status": 404
+  }
+}

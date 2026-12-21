@@ -1,0 +1,375 @@
+{
+  "doi": "10.1007/s40200-022-00998-1",
+  "fetched_at": "2026-12-19T10:50:18.296334+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4211012205",
+    "openalex_url": "https://openalex.org/W4211012205",
+    "title": "Prevalence of vitamin D deficiency and its association with metabolic syndrome among the elderly population of Birjand, Iran",
+    "authors": [
+      "Fatemeh Hoseinzadeh‐Chahkandak",
+      "Tayebeh Zeinali",
+      "Fatemeh Salmani",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Mehran Rahimlou",
+      "Elham Ansarifar"
+    ],
+    "year": 2022,
+    "publication_date": "2022-02-10",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "21",
+    "issue": "1",
+    "pages": "475-481",
+    "cited_by_count": 7,
+    "fwci": 0.9628,
+    "referenced_works_count": 39,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/pdf/40200_2022_Article_998.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/pdf/40200_2022_Article_998.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/",
+    "license": null,
+    "pmid": "35673492",
+    "pmcid": "9167312",
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Zanjan University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Vitamin D Research Studies",
+        "score": 1.0,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health Studies",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Diabetes, Cardiovascular Risks, and Lipoproteins",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "vitamin D deficiency",
+      "metabolic syndrome",
+      "older adults",
+      "25-hydroxyvitamin D",
+      "waist circumference",
+      "HDL cholesterol",
+      "fasting blood glucose",
+      "anthropometry",
+      "population aging"
+    ],
+    "concepts": [
+      {
+        "name": "Metabolic syndrome",
+        "score": 0.618,
+        "level": 3
+      },
+      {
+        "name": "Association (psychology)",
+        "score": 0.578,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.573,
+        "level": 0
+      },
+      {
+        "name": "vitamin D deficiency",
+        "score": 0.49,
+        "level": 3
+      },
+      {
+        "name": "Vitamin",
+        "score": 0.448,
+        "level": 2
+      },
+      {
+        "name": "Physiology",
+        "score": 0.44,
+        "level": 1
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.393,
+        "level": 1
+      },
+      {
+        "name": "Pediatrics",
+        "score": 0.347,
+        "level": 1
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.32,
+        "level": 1
+      },
+      {
+        "name": "Vitamin D and neurology",
+        "score": 0.306,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-022-00998-1",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/pdf/40200_2022_Article_998.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/35673492",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2025,
+        "cited_by_count": 4
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2023,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2022,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "35673492",
+    "pmcid": "PMC9167312",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35673492/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/",
+    "title": "Prevalence of vitamin D deficiency and its association with metabolic syndrome among the elderly population of Birjand, Iran.",
+    "authors": [
+      "Fatemeh Hoseinzadeh-Chahkandak",
+      "Tayebeh Zeinali",
+      "Fatemeh Salmani",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Mehran Rahimlou",
+      "Elham Ansarifar"
+    ],
+    "abstract": "BACKGROUND: With increasing life expectancy and the aging population of most countries, attention to the diseases of old age has also increased. Due to the high prevalence of vitamin D deficiency in the elderly, the present study was designed and performed to investigate the relationship between serum vitamin D levels in Iranian elderly with the risk of metabolic syndrome (MetS).\nMETHODS: This study was conducted on an elderly population of Birjand (60 and older) in the urban and rural areas of the city. In 1325 elderly men and women, with age range of 60 and older, serum 25-hydroxyvitamin D, anthropometric measurements and laboratory variables were measured.\nRESULTS: Twenty-eight percent of the elderly participants in the study had vitamin D deficiency. We found that participants with higher 25(OH)D had lower odds for elevated waist circumference (WC) (OR = 0.91, 95% CI 0.83-0.98), reduced HDL (OR = 0.96, 95% CI 0.86-0.97) and elevated fasting blood sugar (FBS) ( OR = 0.96, 95% CI 0.89-0.98). We not found any significant association between 25(OH)D levels and other MetS components.\nCONCLUSION: Higher 25(OH)D levels in the elderly are linked to a reduced prevalence of MetS and, specifically, higher levels of favorable HDL-C, WC and FBS. Further intervention studies are needed to substantiate the results of this study.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2022,
+    "volume": "21",
+    "issue": "1",
+    "pages": "475-481",
+    "mesh_terms": [],
+    "keywords": [
+      "Elderly",
+      "Elevated waist circumference",
+      "Metabolic syndrome",
+      "Vitamin D"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "35673492",
+    "source": "MED",
+    "pmid": "35673492",
+    "pmcid": "PMC9167312",
+    "title": "Prevalence of vitamin D deficiency and its association with metabolic syndrome among the elderly population of Birjand, Iran.",
+    "abstract": "Background With increasing life expectancy and the aging population of most countries, attention to the diseases of old age has also increased. Due to the high prevalence of vitamin D deficiency in the elderly, the present study was designed and performed to investigate the relationship between serum vitamin D levels in Iranian elderly with the risk of metabolic syndrome (MetS). Methods This study was conducted on an elderly population of Birjand (60 and older) in the urban and rural areas of the city. In 1325 elderly men and women, with age range of 60 and older, serum 25-hydroxyvitamin D, anthropometric measurements and laboratory variables were measured. Results Twenty-eight percent of the elderly participants in the study had vitamin D deficiency. We found that participants with higher 25(OH)D had lower odds for elevated waist circumference (WC) (OR = 0.91, 95% CI 0.83-0.98), reduced HDL (OR = 0.96, 95% CI 0.86-0.97) and elevated fasting blood sugar (FBS) ( OR = 0.96, 95% CI 0.89-0.98). We not found any significant association between 25(OH)D levels and other MetS components. Conclusion Higher 25(OH)D levels in the elderly are linked to a reduced prevalence of MetS and, specifically, higher levels of favorable HDL-C, WC and FBS. Further intervention studies are needed to substantiate the results of this study.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2022,
+    "cited_by_count": 3,
+    "is_oa": false,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Vitamin D",
+      "Elderly",
+      "metabolic syndrome",
+      "Elevated Waist Circumference"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9167312/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC9167312&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-022-00998-1",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC9167312",
+        "availability": "Free",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC9167312?pdf=render",
+        "availability": "Free",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://doi.org/10.1007/s40200-022-00998-1",
+        "availability": "Free",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/35673492"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Prevalence of vitamin D deficiency and its association with metabolic syndrome among the elderly population of Birjand, Iran",
+    "authors": [
+      "Fatemeh Hoseinzadeh-Chahkandak",
+      "Tayebeh Zeinali",
+      "Fatemeh Salmani",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Mehran Rahimlou",
+      "Elham Ansarifar"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2022,
+    "volume": "21",
+    "issue": "1",
+    "pages": "475-481",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 5,
+    "reference_count": 39,
+    "licenses": [
+      "https://www.springer.com/tdm",
+      "https://www.springer.com/tdm"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-022-00998-1.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-022-00998-1/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-022-00998-1.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Birjand University of Medical Sciences",
+        "award": ""
+      }
+    ],
+    "url": "https://doi.org/10.1007/s40200-022-00998-1"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/pdf/40200_2022_Article_998.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/pdf/40200_2022_Article_998.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "837d9011725f27bab02d41c8fff74f868e306555",
+    "url": "https://www.semanticscholar.org/paper/837d9011725f27bab02d41c8fff74f868e306555",
+    "title": "Prevalence of vitamin D deficiency and its association with metabolic syndrome among the elderly population of Birjand, Iran",
+    "year": 2022,
+    "abstract": "",
+    "citation_count": 5,
+    "influential_citation_count": 1,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167312/",
+    "oa_pdf_status": "GREEN",
+    "tldr": "Higher 25(OH)D levels in the elderly are linked to a reduced prevalence of MetS and, specifically, higher levels of favorable HDL-C, WC and FBS, and further intervention studies are needed to substantiate the results.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "35673492",
+    "pmcid": "9167312"
+  }
+}

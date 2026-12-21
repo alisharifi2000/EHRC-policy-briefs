@@ -1,0 +1,791 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="hsr270766" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Health Sci Rep</journal-id><journal-id journal-id-type="iso-abbrev">Health Sci Rep</journal-id><journal-id journal-id-type="pmc-domain-id">3569</journal-id><journal-id journal-id-type="pmc-domain">hscirep</journal-id><journal-id journal-id-type="nlm-id">101728855</journal-id><journal-id journal-id-type="publisher-id">HSR2</journal-id><journal-title-group><journal-title>Health Science Reports</journal-title></journal-title-group><issn pub-type="epub">2398-8835</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12086793</article-id><article-id pub-id-type="pmcid-ver">PMC12086793.1</article-id><article-id pub-id-type="pmcaid">12086793</article-id><article-id pub-id-type="pmcaiid">12086793</article-id><article-id pub-id-type="pmid">40391259</article-id><article-id pub-id-type="doi">10.1002/hsr2.70766</article-id><article-id pub-id-type="publisher-id">HSR270766</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></article-categories><title-group><article-title>Analyzing the Association of Social Capital and Sleep Quality of the Elderly Community</article-title></title-group><contrib-group><contrib id="hsr270766-cr-0001" contrib-type="author"><name name-style="western"><surname>Mohammadi</surname><given-names initials="M">Maryam</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-1106-984X</contrib-id><xref rid="hsr270766-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="hsr270766-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="hsr270766-cr-0002" contrib-type="author"><name name-style="western"><surname>Mohammadnabizadeh</surname><given-names initials="S">Sahar</given-names></name><xref rid="hsr270766-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="hsr270766-cr-0003" contrib-type="author"><name name-style="western"><surname>Varmaghani</surname><given-names initials="M">Mehdi</given-names></name><xref rid="hsr270766-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="hsr270766-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="hsr270766-cr-0004" contrib-type="author"><name name-style="western"><surname>Moodi</surname><given-names initials="M">Mitra</given-names></name><xref rid="hsr270766-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="hsr270766-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="hsr270766-cr-0005" contrib-type="author"><name name-style="western"><surname>Shrifi</surname><given-names initials="F">Farshad</given-names></name><xref rid="hsr270766-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="hsr270766-cr-0006" contrib-type="author"><name name-style="western"><surname>Shirazinia</surname><given-names initials="M">Matin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-9311-081X</contrib-id><xref rid="hsr270766-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="hsr270766-cr-0007" contrib-type="author"><name name-style="western"><surname>Fakhrzadeh</surname><given-names initials="H">Hossein</given-names></name><xref rid="hsr270766-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="hsr270766-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="hsr270766-cr-0008" contrib-type="author"><name name-style="western"><surname>Payab</surname><given-names initials="M">Moloud</given-names></name><xref rid="hsr270766-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="hsr270766-cr-0009" contrib-type="author"><name name-style="western"><surname>Khorashadizadeh</surname><given-names initials="M">Masoumeh</given-names></name><xref rid="hsr270766-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="hsr270766-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Naderimagham</surname><given-names initials="S">Shohreh</given-names></name><xref rid="hsr270766-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><xref rid="hsr270766-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref><address><email>sh-naderimagham@sina.tums.ac.ir</email></address></contrib></contrib-group><aff id="hsr270766-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Social Determinants of Health Research Center</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Health Education and Health Promotion, School of Health</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Management Sciences and Health Economics, School of Health</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Geriatric Health Research Center</named-content>
+<institution>Birjand University of Medical Sciences</institution>
+<city>Birjand</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">School of Health, Department of Health Promotion and Education, School of Health</named-content>
+<institution>Birjand University of Medical Sciences</institution>
+<city>Birjand</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">School of Rehabilitation</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Non‐Communicable Diseases Research Center, Endocrinology and Metabolism Population Sciences Institute</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="hsr270766-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<named-content content-type="organisation-division">Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute</named-content>
+<institution>Tehran University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Shohreh Naderimagham (<email>sh-naderimagham@sina.tums.ac.ir</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>19</day><month>5</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>5</month><year>2025</year></pub-date><volume>8</volume><issue seq="500">5</issue><issue-id pub-id-type="pmc-issue-id">487457</issue-id><issue-id pub-id-type="doi">10.1002/hsr2.v8.5</issue-id><elocation-id>e70766</elocation-id><history><date date-type="rev-recd"><day>19</day><month>3</month><year>2025</year></date><date date-type="received"><day>06</day><month>5</month><year>2024</year></date><date date-type="accepted"><day>07</day><month>4</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>19</day><month>05</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>19</day><month>05</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-08 00:41:54.510"><day>08</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Health Science Reports</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="HSR2-8-e70766.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:HSR2-8-e70766.pdf"/><abstract><title>ABSTRACT</title><sec id="hsr270766-sec-0010"><title>Purpose</title><p>Given the growing elderly population in developing countries like Iran, and the significance of social capital and sleep quality in the lives of the elderly, this study aimed to explore the relationship between social capital and sleep quality in the elderly community.</p></sec><sec id="hsr270766-sec-0020"><title>Patients and Methods</title><p>This cross‐sectional study was conducted on elderly individuals in Birjand city, Iran, as part of a cohort study. Sampling was carried out by selecting eligible participants based on a simple random entry criterion. To gather data, we used questionnaires on social capital and Pittsburgh Sleep Quality, which were validated for reliability. The questionnaires were administered through interviews. The data was analyzed using STATA software and appropriate descriptive and analytical tests.</p></sec><sec id="hsr270766-sec-0030"><title>Results</title><p>A total of 1348 senior citizens, with an average age of 69.73 (±7.53), were involved in the research conducted. The results of this study revealed a significant association (<italic toggle="yes">p</italic> &lt; 0.05) only in the fifth quintile of social capital when compared to the lowest level. These results also show that the social capital in the group that sleeps more than 6 h is stronger than the group that sleeps less than 6 h. Also, married people in each group with less sleep (RR = 0.92) or more than 6 h (RR = 0.66) had a better condition than single people.</p></sec><sec id="hsr270766-sec-0040"><title>Conclusion</title><p>Improving healthcare availability, implementing intervention strategies such as community and public health initiatives, promoting healthier sleep habits, and enhancing social support are potential methods to prevent low social involvement and, consequently, poor quality of sleep‐in older people.</p></sec></abstract><kwd-group><kwd id="hsr270766-kwd-0001">Birjand</kwd><kwd id="hsr270766-kwd-0002">elderly</kwd><kwd id="hsr270766-kwd-0003">sleep quality</kwd><kwd id="hsr270766-kwd-0004">social capital</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>This study was funded by the Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences.</funding-source></award-group></funding-group><counts><fig-count count="0"/><table-count count="5"/><page-count count="10"/><word-count count="7144"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.6 mode:remove_FC converted:29.05.2025</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="hsr270766-sec-0050"><label>1</label><title>Introduction</title><p>The world continues to experience a sustained change in the age structure of the population, driven by increasing life expectancy and decreasing in the number of births. People are living longer lives, and both the share and the number of older people in the total population are increasing rapidly. Globally, there were 727 million persons aged 65 years or over in the world in 2020. Over the next three decades, the global number of older persons is projected to more than double, reaching over 1.5 billion in 2050. All regions will see an increase in the size of their older population between 2020 and 2050. population aged 65 years or over is expected to increase from 9.3 per cent in 2020 to 16.0 per cent by 2050 [<xref rid="hsr270766-bib-0001" ref-type="bibr">1</xref>]. The phenomenon of aging has always been associated with various physical and mental disorders, and researchers in the fields of medicine, psychiatry, psychology, and sociology have discussed and investigated them [<xref rid="hsr270766-bib-0002" ref-type="bibr">2</xref>].</p><p>Despite the huge amount of money spent annually on health promotion programs, the importance of many determining factors in this field, such as social relations, mutual trust between citizens and social capital, is neglected [<xref rid="hsr270766-bib-0003" ref-type="bibr">3</xref>]. Social capital is one of the most important and basic factors affecting health. This concept manifests as social norms and networks that allow individuals to engage in collective activities and reap reciprocal advantages through participation. Increasing social capital appears to have a significant impact on the quality of life and the health of older individuals [<xref rid="hsr270766-bib-0004" ref-type="bibr">4</xref>, <xref rid="hsr270766-bib-0005" ref-type="bibr">5</xref>].</p><p>Insomnia is one of the most common complaints reported by the elderly, which is characterized by difficulty falling asleep or frequent awakenings. In a survey, it is estimated that 40%–50% of adults over 60 years of age have reported sleep disorders [<xref rid="hsr270766-bib-0006" ref-type="bibr">6</xref>] and one of the common problems of old age is sleep disorder, and this disorder is related to many other diseases and disorders. Poor quality sleep, after headaches and digestive disorders, is the third most common problem among the elderly, which is one of the most common complaints and the reason they go to doctors and psychologists [<xref rid="hsr270766-bib-0007" ref-type="bibr">7</xref>]. Studies comparing the sleep of elderly people with other people have shown that elderly people spend less time in slow wave sleep or deep sleep. Brain function and systemic physiological processes such as metabolism, cardiovascular and immune system function usually change according to the amount of this factor. The low quality of sleep affects recovery, memory, mood and daily performance of a person. This factor usually faces more changes in patients with psychiatric disorders. In general, sleep deprivation causes damage to the body's systems and also leads to mild cognitive impairment, increased risk of type 2 diabetes and cardiovascular disease, and disruption of the body's immune system [<xref rid="hsr270766-bib-0008" ref-type="bibr">8</xref>]. One of the best way to assess the effect of risk factors on the prevalence of common disease in various societies, is through population cohort studies [<xref rid="hsr270766-bib-0009" ref-type="bibr">9</xref>]. While there has been extensive study in various areas of health, the associations between quality of sleep and social capital are not as well understood [<xref rid="hsr270766-bib-0010" ref-type="bibr">10</xref>, <xref rid="hsr270766-bib-0011" ref-type="bibr">11</xref>]. Considering the aforementioned issues and the role of social capital in promoting health, as well as the matter of enhancing sleep quality in the elderly, the researchers of this study opted to examine the relevance between these two factors.</p></sec><sec sec-type="materials-and-methods" id="hsr270766-sec-0060"><label>2</label><title>Materials and Methods</title><sec id="hsr270766-sec-0070"><label>2.1</label><title>Study Design and Sampling</title><p>In this cross‐sectional study, the basic data of Basic Linear Algebra Subprograms (BLAS) was examined. In October 2018, the BLAS began its cohort study of the elderly population in Birjand, Iran. We previously reported a detailed sampling process [<xref rid="hsr270766-bib-0012" ref-type="bibr">12</xref>, <xref rid="hsr270766-bib-0013" ref-type="bibr">13</xref>]. Sampling was done based on multiple levels clusters using random sampling method. Initially, the town was divided into 70 blocks using the Geographic Information System (GIS) and taking into account the elderly population (age 60 years and older). The weight of the age categories 60–69, 70–79, and 80 years old and above was used to conduct sampling in each block. Simple random sampling was used to conduct sampling in rural areas based on a medical registration code. A group of 40 eligible participants was chosen in each of the 10 villages surrounding Birjand. inclusion criteria included: participants who were 60 years old or older and willing to take part and individuals who were bedridden or had a severe illness with a life expectancy of less than 6 months excluded of the study.</p><sec id="hsr270766-sec-0080"><label>2.1.1</label><title>Ethics Approval and Consent to Participate</title><p>This study is based on a research project that was approved by the Ethics Committee of Tehran &amp; Birgand University of Medical Sciences, with the ethical code IR. TUMS. EMRI. REC. All procedures conducted in this study followed the ethical standards set by the institutional and/or national research committee, as well as the 1964 Helsinki Declaration and its subsequent amendments or equivalent. All subjects and/or their legal guardians provided written informed consent. In cases where there was significant cognitive impairment, informed consent was obtained from one of their closest relatives. For illiterate participants, informed consent was obtained from their legal guardians.</p></sec></sec><sec id="hsr270766-sec-0090"><label>2.2</label><title>Data Collection Tools</title><p>The data collection tool was a questionnaire which was completed by the study participants.</p><sec id="hsr270766-sec-0100"><label>2.2.1</label><title>Demographic Information</title><p>Included questions about gender, age, marital status, education level, occupation, and living situation. It also gathered information from participants and their close relatives about any previously diagnosed medical conditions and how long they had been dealing with these health issues.</p></sec><sec id="hsr270766-sec-0110"><label>2.2.2</label><title>Social Capital Questionnaire</title><p>A comprehensive questionnaire consisting of 69 items was utilized to evaluate social capital [<xref rid="hsr270766-bib-0014" ref-type="bibr">14</xref>]. This questionnaire examined various levels of social capital, including immediate family, extended relatives, neighbors, colleagues, friends, individuals from similar ethnic and religious backgrounds, and the general public. The questionnaire covered various domains, including voluntary involvement, collective engagement, trust, social unity, social support, participation in community associations, and overall social interactions. The questionnaire was developed by a diverse team of experts who were involved in the Urban Heart Study conducted in Tehran. The validity and reliability of this social capital assessment tool were previously evaluated [<xref rid="hsr270766-bib-0015" ref-type="bibr">15</xref>].</p></sec><sec id="hsr270766-sec-0120"><label>2.2.3</label><title>Sleep Quality Questionnaire</title><p>To assess sleep quality, we employed the Pittsburgh Sleep Quality Index (PSQ). This survey consists of 19 self‐report questions across seven categories. The questionnaire achieved acceptable levels of internal consistency, test‐retest reliability, and validity. A global PSQI score &gt; 5 yielded a diagnostic sensitivity of 89.6% and specificity of 86.5% (kappa = 0.75, <italic toggle="yes">p</italic> &lt; 0.001) in distinguishing good and poor sleepers [<xref rid="hsr270766-bib-0016" ref-type="bibr">16</xref>].</p></sec></sec><sec id="hsr270766-sec-0130"><label>2.3</label><title>Data Analysis</title><p>The participants were divided into different groups based on their sleep duration for adults (around 6–8 h) [<xref rid="hsr270766-bib-0017" ref-type="bibr">17</xref>]: less than or equal to 6 h per day and more than 6 h per day. We used one‐way analysis of variance (ANOVA) to compares the means of independent groups to determine whether there is statistical evidence that the associated variables mean is significantly different. Also, we used the Chi‐square test to examine the distribution of participants based on general demographic characteristics in each sleep duration category. To measure sleep quality, we calculated multivariable odds ratios and 95% confidence intervals. Confounder used in these models included age, gender, Body mass index (BMI) categories, smoking status, physical activity, consumption of carbonated beverages, and dairy consumption. All variables, except for age, gender, and smoking status, were treated as categorical variables. <italic toggle="yes">p</italic>‐values less than 0.05 were considered statistically significant. These statistical analyses were performed using STATA software version 14 for both males and females.</p></sec></sec><sec sec-type="results" id="hsr270766-sec-0140"><label>3</label><title>Results</title><sec id="hsr270766-sec-0150"><label>3.1</label><title>Population Characteristics</title><p>A total of 1,348 people took part in the research, with 697 (51.71%) being female. The average age of the participants was 69.73 (7.53). Out of the total participants, 245 (18.2%) were not married, and 606 (44.96%) had no formal education (Table <xref rid="hsr270766-tbl-0001" ref-type="table">1</xref>). As the results show, the sleep duration between the two groups with good and bad sleep was significant (<italic toggle="yes">p</italic> = 0000), that is, in the people who were in the bad sleep group, the majority of people (75.39%) had less than 6 h of sleep, and while in the group with good sleep, the majority of people (62.41%) in the group with good sleep had 6 to 8 h (Table <xref rid="hsr270766-tbl-0001" ref-type="table">1</xref>). The majority of the participants were overweight (515, 38.20%). There were 485 (35.98%) individuals with a normal BMI, 285 (21.14%) who were obese, and 63 (4.67%) who were underweight. A total of 977 (76.60%) individuals had at least one chronic disease, and 207 participants were taking multiple medications (Table <xref rid="hsr270766-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="hsr270766-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Demographic variables of the elderly participating in the study.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th rowspan="3" align="left" valign="bottom" colspan="1">PV</th><th colspan="4" align="center" valign="bottom" rowspan="1">Sleep quality</th><th align="center" colspan="2" rowspan="3" valign="bottom">Variables</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th colspan="2" align="left" valign="bottom" rowspan="1">Bad</th><th colspan="2" align="center" valign="bottom" rowspan="1">Good</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Percent</th><th align="center" valign="bottom" rowspan="1" colspan="1">Frequency</th><th align="center" valign="bottom" rowspan="1" colspan="1">Percent</th><th align="center" valign="bottom" rowspan="1" colspan="1">Frequency</th></tr></thead><tbody valign="top"><tr><td rowspan="4" align="left" valign="top" colspan="1">0.57</td><td align="center" valign="top" rowspan="1" colspan="1">57.94</td><td align="center" valign="top" rowspan="1" colspan="1">186</td><td align="center" valign="top" rowspan="1" colspan="1">55.60</td><td align="center" valign="top" rowspan="1" colspan="1">571</td><td align="center" valign="top" rowspan="1" colspan="1">60–69 years</td><td rowspan="4" align="center" valign="top" colspan="1">Age</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">31.15</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">31.25</td><td align="center" valign="top" rowspan="1" colspan="1">322</td><td align="center" valign="top" rowspan="1" colspan="1">70–79 years</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">10.90</td><td align="center" valign="top" rowspan="1" colspan="1">35</td><td align="center" valign="top" rowspan="1" colspan="1">13.05</td><td align="center" valign="top" rowspan="1" colspan="1">134</td><td align="center" valign="top" rowspan="1" colspan="1">80+ years</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">0.00</td><td align="center" valign="top" rowspan="1" colspan="1">63.55</td><td align="center" valign="top" rowspan="1" colspan="1">204</td><td align="center" valign="top" rowspan="1" colspan="1">48.00</td><td align="center" valign="top" rowspan="1" colspan="1">493</td><td align="center" valign="top" rowspan="1" colspan="1">Female</td><td rowspan="3" align="center" valign="top" colspan="1">Sex</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">36.45</td><td align="center" valign="top" rowspan="1" colspan="1">117</td><td align="center" valign="top" rowspan="1" colspan="1">52.00</td><td align="center" valign="top" rowspan="1" colspan="1">534</td><td align="center" valign="top" rowspan="1" colspan="1">Male</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">0.0323</td><td align="center" valign="top" rowspan="1" colspan="1">45.79</td><td align="center" valign="top" rowspan="1" colspan="1">147</td><td align="center" valign="top" rowspan="1" colspan="1">44.69</td><td align="center" valign="top" rowspan="1" colspan="1">459</td><td align="center" valign="top" rowspan="1" colspan="1">Illiterate</td><td rowspan="5" align="center" valign="top" colspan="1">Education level</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">38.01</td><td align="center" valign="top" rowspan="1" colspan="1">122</td><td align="center" valign="top" rowspan="1" colspan="1">36.90</td><td align="center" valign="top" rowspan="1" colspan="1">379</td><td align="center" valign="top" rowspan="1" colspan="1">Lower than diploma</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">10.59</td><td align="center" valign="top" rowspan="1" colspan="1">34</td><td align="center" valign="top" rowspan="1" colspan="1">9.64</td><td align="center" valign="top" rowspan="1" colspan="1">99</td><td align="center" valign="top" rowspan="1" colspan="1">Diploma</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">5.61</td><td align="center" valign="top" rowspan="1" colspan="1">18</td><td align="center" valign="top" rowspan="1" colspan="1">8.76</td><td align="center" valign="top" rowspan="1" colspan="1">90</td><td align="center" valign="top" rowspan="1" colspan="1">Academic</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">0.002</td><td align="center" valign="top" rowspan="1" colspan="1">31.15</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">39.34</td><td align="center" valign="top" rowspan="1" colspan="1">400</td><td align="center" valign="top" rowspan="1" colspan="1">Retired</td><td rowspan="4" align="center" valign="top" colspan="1">Job status</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">10.28</td><td align="center" valign="top" rowspan="1" colspan="1">33</td><td align="center" valign="top" rowspan="1" colspan="1">13.34</td><td align="center" valign="top" rowspan="1" colspan="1">137</td><td align="center" valign="top" rowspan="1" colspan="1">Employed</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">54.52</td><td align="center" valign="top" rowspan="1" colspan="1">175</td><td align="center" valign="top" rowspan="1" colspan="1">42.06</td><td align="center" valign="top" rowspan="1" colspan="1">432</td><td align="center" valign="top" rowspan="1" colspan="1">Housekeeper</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">4.05</td><td align="center" valign="top" rowspan="1" colspan="1">13</td><td align="center" valign="top" rowspan="1" colspan="1">5.26</td><td align="center" valign="top" rowspan="1" colspan="1">54</td><td align="center" valign="top" rowspan="1" colspan="1">Unemployed</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td><td rowspan="4" align="center" valign="top" colspan="1">Marital status</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">0.034</td><td align="center" valign="top" rowspan="1" colspan="1">21.81</td><td align="center" valign="top" rowspan="1" colspan="1">70</td><td align="center" valign="top" rowspan="1" colspan="1">17.06</td><td align="center" valign="top" rowspan="1" colspan="1">175</td><td align="center" valign="top" rowspan="1" colspan="1">Not married</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">78.19</td><td align="center" valign="top" rowspan="1" colspan="1">251</td><td align="center" valign="top" rowspan="1" colspan="1">82.94</td><td align="center" valign="top" rowspan="1" colspan="1">851</td><td align="center" valign="top" rowspan="1" colspan="1">Married</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">0.000</td><td align="center" valign="top" rowspan="1" colspan="1">75.39</td><td align="center" valign="top" rowspan="1" colspan="1">242</td><td align="center" valign="top" rowspan="1" colspan="1">32.15</td><td align="center" valign="top" rowspan="1" colspan="1">330</td><td align="center" valign="top" rowspan="1" colspan="1">Less than 6 h</td><td rowspan="3" align="center" valign="top" colspan="1">Sleep duration</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">21.50</td><td align="center" valign="top" rowspan="1" colspan="1">69</td><td align="center" valign="top" rowspan="1" colspan="1">62.41</td><td align="center" valign="top" rowspan="1" colspan="1">641</td><td align="center" valign="top" rowspan="1" colspan="1">6–8 h</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">3.12</td><td align="center" valign="top" rowspan="1" colspan="1">10</td><td align="center" valign="top" rowspan="1" colspan="1">5.45</td><td align="center" valign="top" rowspan="1" colspan="1">56</td><td align="center" valign="top" rowspan="1" colspan="1">More than 8 h</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="hsr270766-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Physical condition and disease of the elderly participating in the study.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" colspan="4" valign="bottom" rowspan="1">Sleep quality</th><th align="center" colspan="2" rowspan="3" valign="bottom">Variables</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th colspan="2" align="left" valign="bottom" rowspan="1">Bad</th><th colspan="2" align="center" valign="bottom" rowspan="1">Good</th></tr><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">Percent</th><th align="center" valign="bottom" rowspan="1" colspan="1">Frequency</th><th align="center" valign="bottom" rowspan="1" colspan="1">Percent</th><th align="center" valign="bottom" rowspan="1" colspan="1">Frequency</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">81.93</td><td align="center" valign="top" rowspan="1" colspan="1">263</td><td align="center" valign="top" rowspan="1" colspan="1">85.49</td><td align="center" valign="top" rowspan="1" colspan="1">878</td><td align="center" valign="top" rowspan="1" colspan="1">No polypharmacy</td><td rowspan="2" align="center" valign="top" colspan="1">Drug number</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">18.07</td><td align="center" valign="top" rowspan="1" colspan="1">58</td><td align="center" valign="top" rowspan="1" colspan="1">14.51</td><td align="center" valign="top" rowspan="1" colspan="1">149</td><td align="center" valign="top" rowspan="1" colspan="1">Polypharmacy</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">50.00</td><td align="center" valign="top" rowspan="1" colspan="1">152</td><td align="center" valign="top" rowspan="1" colspan="1">57.49</td><td align="center" valign="top" rowspan="1" colspan="1">560</td><td align="center" valign="top" rowspan="1" colspan="1">Less than two morbid</td><td rowspan="3" align="center" valign="top" colspan="1">Multimorbidity</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">50.00</td><td align="center" valign="top" rowspan="1" colspan="1">152</td><td align="center" valign="top" rowspan="1" colspan="1">45.51</td><td align="center" valign="top" rowspan="1" colspan="1">414</td><td align="center" valign="top" rowspan="1" colspan="1">Multimorbidity</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">304</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">974</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">68.54</td><td align="center" valign="top" rowspan="1" colspan="1">220</td><td align="center" valign="top" rowspan="1" colspan="1">74.20</td><td align="center" valign="top" rowspan="1" colspan="1">762</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td rowspan="3" align="center" valign="top" colspan="1">DM final</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">31.46</td><td align="center" valign="top" rowspan="1" colspan="1">101</td><td align="center" valign="top" rowspan="1" colspan="1">25.80</td><td align="center" valign="top" rowspan="1" colspan="1">265</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">45.48</td><td align="center" valign="top" rowspan="1" colspan="1">146</td><td align="center" valign="top" rowspan="1" colspan="1">42.84</td><td align="center" valign="top" rowspan="1" colspan="1">440</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td rowspan="3" align="center" valign="top" colspan="1">Final HTN</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">54.52</td><td align="center" valign="top" rowspan="1" colspan="1">175</td><td align="center" valign="top" rowspan="1" colspan="1">57.16</td><td align="center" valign="top" rowspan="1" colspan="1">587</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">97.81</td><td align="center" valign="top" rowspan="1" colspan="1">313</td><td align="center" valign="top" rowspan="1" colspan="1">99.12</td><td align="center" valign="top" rowspan="1" colspan="1">1015</td><td align="center" valign="top" rowspan="1" colspan="1">Has not</td><td rowspan="3" align="center" valign="top" colspan="1">COPD</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2.19</td><td align="center" valign="top" rowspan="1" colspan="1">7</td><td align="center" valign="top" rowspan="1" colspan="1">0.88</td><td align="center" valign="top" rowspan="1" colspan="1">9</td><td align="center" valign="top" rowspan="1" colspan="1">Has</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">320</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1024</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">58.13</td><td align="center" valign="top" rowspan="1" colspan="1">186</td><td align="center" valign="top" rowspan="1" colspan="1">86.91</td><td align="center" valign="top" rowspan="1" colspan="1">890</td><td align="center" valign="top" rowspan="1" colspan="1">No depressed mood</td><td rowspan="3" align="center" valign="top" colspan="1">Depressed mood</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">41.88</td><td align="center" valign="top" rowspan="1" colspan="1">134</td><td align="center" valign="top" rowspan="1" colspan="1">13.09</td><td align="center" valign="top" rowspan="1" colspan="1">134</td><td align="center" valign="top" rowspan="1" colspan="1">Depressed mood</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">320</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1024</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">41.43</td><td align="center" valign="top" rowspan="1" colspan="1">133</td><td align="center" valign="top" rowspan="1" colspan="1">49.07</td><td align="center" valign="top" rowspan="1" colspan="1">504</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td rowspan="3" align="center" valign="top" colspan="1">Abdominal obesity</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">58.57</td><td align="center" valign="top" rowspan="1" colspan="1">188</td><td align="center" valign="top" rowspan="1" colspan="1">50.93</td><td align="center" valign="top" rowspan="1" colspan="1">523</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">35.51</td><td align="center" valign="top" rowspan="1" colspan="1">114</td><td align="center" valign="top" rowspan="1" colspan="1">36.12</td><td align="center" valign="top" rowspan="1" colspan="1">371</td><td align="center" valign="top" rowspan="1" colspan="1">Ideal body weight</td><td rowspan="5" align="center" valign="top" colspan="1">BMI</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">4.36</td><td align="center" valign="top" rowspan="1" colspan="1">14</td><td align="center" valign="top" rowspan="1" colspan="1">4.77</td><td align="center" valign="top" rowspan="1" colspan="1">49</td><td align="center" valign="top" rowspan="1" colspan="1">Low body weight</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">32.71</td><td align="center" valign="top" rowspan="1" colspan="1">105</td><td align="center" valign="top" rowspan="1" colspan="1">39.92</td><td align="center" valign="top" rowspan="1" colspan="1">410</td><td align="center" valign="top" rowspan="1" colspan="1">Overweight</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">27.41</td><td align="center" valign="top" rowspan="1" colspan="1">88</td><td align="center" valign="top" rowspan="1" colspan="1">19.18</td><td align="center" valign="top" rowspan="1" colspan="1">197</td><td align="center" valign="top" rowspan="1" colspan="1">Obese</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">91.88</td><td align="center" valign="top" rowspan="1" colspan="1">294</td><td align="center" valign="top" rowspan="1" colspan="1">95.31</td><td align="center" valign="top" rowspan="1" colspan="1">975</td><td align="center" valign="top" rowspan="1" colspan="1">Has not</td><td rowspan="3" align="center" valign="top" colspan="1">Asthma</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">8.13</td><td align="center" valign="top" rowspan="1" colspan="1">26</td><td align="center" valign="top" rowspan="1" colspan="1">4.69</td><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">Has</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">320</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1023</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">87.85</td><td align="center" valign="top" rowspan="1" colspan="1">282</td><td align="center" valign="top" rowspan="1" colspan="1">88.90</td><td align="center" valign="top" rowspan="1" colspan="1">913</td><td align="center" valign="top" rowspan="1" colspan="1">Has not</td><td rowspan="3" align="center" valign="top" colspan="1">CHF</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">12.15</td><td align="center" valign="top" rowspan="1" colspan="1">39</td><td align="center" valign="top" rowspan="1" colspan="1">11.10</td><td align="center" valign="top" rowspan="1" colspan="1">114</td><td align="center" valign="top" rowspan="1" colspan="1">Has</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">321</td><td align="center" valign="top" rowspan="1" colspan="1">100</td><td align="center" valign="top" rowspan="1" colspan="1">1027</td><td align="center" valign="top" rowspan="1" colspan="1">Total</td></tr></tbody></table><table-wrap-foot><fn id="hsr270766-tbl2-note-0001"><p>
+<italic toggle="yes">Note:</italic> *DM: Diabetes Mellitus, **HTN: hypertension, ***COPD: Chronic Obstructive Pulmonary Disease, ****BMI: Body Mass Index, *****CHF: Congestive Heart Failure.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="hsr270766-sec-0160"><label>3.2</label><title>Evaluation of the Impacts of Social Capital on Sleep Quality</title><p>The multivariable stepwise binary logistic regression utilized to evaluate the influence of the overall social capital score on sleep quality (Table <xref rid="hsr270766-tbl-0003" ref-type="table">3</xref>). The crude model revealed a significant association (<italic toggle="yes">p</italic> &lt; 0.001) only in fifth quintiles of social capital when compared to the lowest level. Furthermore, when adjusting for potential confounding factors, only the highest level of social capital (fifth quintile) in model 1, model 2, model 3, and the final model demonstrated a significant association compared to the lowest level (<italic toggle="yes">p</italic> &lt; 0.05). (Table <xref rid="hsr270766-tbl-0003" ref-type="table">3</xref>) The final model was determined using the backward elimination method. These results were also observed in the final model with depression in fifth quintiles, OR: 0.87, 95% CI: 0.39 to 0.94, <italic toggle="yes">p</italic> &lt; 0.001.</p><table-wrap position="float" id="hsr270766-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Multivariable logistic regression of the effect of social capital on sleep quality.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr><th rowspan="2" align="left" valign="bottom" colspan="1"/><th rowspan="2" align="center" valign="bottom" colspan="1">
+<bold>Quintiles of social capital</bold>
+</th><th align="center" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">
+<bold>Sleep quality dual</bold>
+</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" valign="bottom" rowspan="1" colspan="1">OR (95% CI)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody valign="top"><tr><td rowspan="5" align="left" valign="top" colspan="1">Crude model</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.82 (0.55–1.21)</td><td align="center" valign="top" rowspan="1" colspan="1">0.325</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">0.82 (0.55–1.23)</td><td align="center" valign="top" rowspan="1" colspan="1">0.352</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">0.69 (0.46–1.03)</td><td align="center" valign="top" rowspan="1" colspan="1">0.074</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.48 (0.31–0.74)</td><td align="center" valign="top" rowspan="1" colspan="1">0.001</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">Model 1</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.84 (0.56–1.25)</td><td align="center" valign="top" rowspan="1" colspan="1">0.410</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">0.87 (0.58–1.30)</td><td align="center" valign="top" rowspan="1" colspan="1">0.517</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">0.75 (0.49–1.13)</td><td align="center" valign="top" rowspan="1" colspan="1">0.175</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.56 (0.36–0.88)</td><td align="center" valign="top" rowspan="1" colspan="1">0.012</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">Model 2</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.85 (0.57–1.27)</td><td align="center" valign="top" rowspan="1" colspan="1">0.439</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">0.87 (0.58–1.30)</td><td align="center" valign="top" rowspan="1" colspan="1">0.515</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">0.75 (0.49–1.13)</td><td align="center" valign="top" rowspan="1" colspan="1">0.175</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.56 (0.36–0.87)</td><td align="center" valign="top" rowspan="1" colspan="1">0.011</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">Model 3</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.86 (0.58–1.29)</td><td align="center" valign="top" rowspan="1" colspan="1">0.487</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">0.88 (0.59–1.32)</td><td align="center" valign="top" rowspan="1" colspan="1">0.551</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">0.76 (0.50–1.16)</td><td align="center" valign="top" rowspan="1" colspan="1">0.212</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.56 (0.36–0.88)</td><td align="center" valign="top" rowspan="1" colspan="1">0.013</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">Model 4</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">1.05 (0.67–1.63)</td><td align="center" valign="top" rowspan="1" colspan="1">0.826</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.14 (0.73–1.78)</td><td align="center" valign="top" rowspan="1" colspan="1">0.540</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">0.96 (0.61–1.52)</td><td align="center" valign="top" rowspan="1" colspan="1">0.888</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.73 (0.45–1.19)</td><td align="center" valign="top" rowspan="1" colspan="1">0.218</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">Final model with depression</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.98 (0.64–1.50)</td><td align="center" valign="top" rowspan="1" colspan="1">0.960</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.02 (0.67–1.57)</td><td align="center" valign="top" rowspan="1" colspan="1">0.901</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">0.90 (0.58–1.39)</td><td align="center" valign="top" rowspan="1" colspan="1">0.638</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.72 (0.45–1.14)</td><td align="center" valign="top" rowspan="1" colspan="1">0.169</td></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">Final model without depression</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.87 (0.58 to 1.30)</td><td align="center" valign="top" rowspan="1" colspan="1">0.519</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">0.91 (0.61 to 1.36)</td><td align="center" valign="top" rowspan="1" colspan="1">0.661</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">0.80 (0.53 to 1.22)</td><td align="center" valign="top" rowspan="1" colspan="1">0.313</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.60 (0.39 to 0.94)</td><td align="center" valign="top" rowspan="1" colspan="1">0.027</td></tr></tbody></table><table-wrap-foot><fn id="hsr270766-tbl3-note-0001"><p>
+<italic toggle="yes">Note:</italic> Model 1: controlled for demographic variables (age, gender), Model 2: controlled for extra physical characteristics (age, gender, education, marital status), Model 3: controlled for additional chronic conditions (age, gender, education, marital status, BMI, abdominal obesity), Model 4: controlled for additional lifestyle factors (age, gender, education, marital status, BMI, abdominal obesity, level of physical activity, smoking, diabetes, hypertension, COPD, asthma, congestive heart failure, multiple chronic conditions, depressive symptoms, hypnotic drugs).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The results in Table <xref rid="hsr270766-tbl-0003" ref-type="table">3</xref> also indicate that in comparison to the reference [<xref rid="hsr270766-bib-0001" ref-type="bibr">1</xref>], the best odds ratio was observed in the fifth quintile in the initial model (0.48), suggesting that a higher social capital status of 0.52 had an impact on the likelihood of better sleep quality. The odds ratio in only model 4, quintiles 2 and 3, and in the final model, showed a worse sleep condition in quintile 3 (more than one). In the other models, a positive relationship was observed.</p><p>Table number <xref rid="hsr270766-tbl-0004" ref-type="table">4</xref>, considering those who slept 6 to 8 h as the baseline group, shows that in people who slept less than 6 h, the amount of sleep quality in quantiles 3 and 4 with 95% confidence (i.e., adjusting lifestyle factors and the state of chronic diseases) relative risk is higher (1.23, 1.01) than the group that sleeps more than 6 h a day. These results show that the social capital in the group that sleeps more than 6 h is stronger than the group that sleeps less than 6 h. But in those who slept more than 6 h a night, the relative risk was not high in any of the quintiles) RR &lt; 1).</p><table-wrap position="float" id="hsr270766-tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>The survey of social capital in the elderly who slept more or less than 6 h' day and night.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col align="center" style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col align="center" style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col align="center" style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col align="center" style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col align="center" style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><col align="center" style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Sleep duration</th><th align="center" valign="bottom" rowspan="1" colspan="1">Quintiles of social capital</th><th align="center" valign="bottom" rowspan="1" colspan="1">RRR</th><th align="center" valign="bottom" rowspan="1" colspan="1">Std. err</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> &gt; |z|</th><th align="center" valign="bottom" rowspan="1" colspan="1">[95% CI]</th></tr></thead><tbody valign="top"><tr><td rowspan="5" valign="top" colspan="1">Lower than 6 h</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td colspan="4" align="center" valign="top" rowspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.78</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">−1.20</td><td align="center" valign="top" rowspan="1" colspan="1">0.23</td><td align="center" valign="top" rowspan="1" colspan="1">0.53–1.16</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">1.23</td><td align="center" valign="top" rowspan="1" colspan="1">0.24</td><td align="center" valign="top" rowspan="1" colspan="1">1.08</td><td align="center" valign="top" rowspan="1" colspan="1">0.28</td><td align="center" valign="top" rowspan="1" colspan="1">0.83–1.83</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">1.01</td><td align="center" valign="top" rowspan="1" colspan="1">0.20</td><td align="center" valign="top" rowspan="1" colspan="1">0.07</td><td align="center" valign="top" rowspan="1" colspan="1">0.94</td><td align="center" valign="top" rowspan="1" colspan="1">0.68–1.49</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.97</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td><td align="center" valign="top" rowspan="1" colspan="1">−0.12</td><td align="center" valign="top" rowspan="1" colspan="1">0.90</td><td align="center" valign="top" rowspan="1" colspan="1">0.65–1.45</td></tr><tr><td rowspan="5" valign="top" colspan="1">More than 6 h</td><td align="center" valign="top" rowspan="1" colspan="1">First</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td colspan="4" align="center" valign="top" rowspan="1"/></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Second</td><td align="center" valign="top" rowspan="1" colspan="1">0.34</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">−2.34</td><td align="center" valign="top" rowspan="1" colspan="1">0.019</td><td align="center" valign="top" rowspan="1" colspan="1">0.14–0.84</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Third</td><td align="center" valign="top" rowspan="1" colspan="1">0.58</td><td align="center" valign="top" rowspan="1" colspan="1">0.24</td><td align="center" valign="top" rowspan="1" colspan="1">−1.30</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td><td align="center" valign="top" rowspan="1" colspan="1">0.25–1.31</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fourth</td><td align="center" valign="top" rowspan="1" colspan="1">0.35</td><td align="center" valign="top" rowspan="1" colspan="1">0.16</td><td align="center" valign="top" rowspan="1" colspan="1">−2.18</td><td align="center" valign="top" rowspan="1" colspan="1">0.03</td><td align="center" valign="top" rowspan="1" colspan="1">0.13–0.90</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">Fifth</td><td align="center" valign="top" rowspan="1" colspan="1">0.39</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td><td align="center" valign="top" rowspan="1" colspan="1">−1.93</td><td align="center" valign="top" rowspan="1" colspan="1">0.05</td><td align="center" valign="top" rowspan="1" colspan="1">0.15–1.01</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>The results of Table <xref rid="hsr270766-tbl-0005" ref-type="table">5</xref> show the status of social capital in demographic variables, taking into 95% confidence interval, as it can be seen in the results of this table, those who slept less than 6 h on gender, women have a better status in social capital than men (RR = 0.72). Also, those who were over 80 years old and slept less than 6 h had a better condition (RR = 0.71) than people under 80 years old (RR = 1.20), but in those who slept more than 6 h in people under 80 years old, they showed a better condition (RR = 2.46). Also, married people in each group with less sleep (RR = 0.92) or more than 6 h (RR = 0.66) had a better condition than single people.</p><table-wrap position="float" id="hsr270766-tbl-0005" content-type="Table" orientation="portrait"><label>Table 5</label><caption><p>Associations of sleep pattern with some demographic factors.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="left" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><col style="border-right:solid 1px #000000; border-bottom:solid 1px #000000" align="center" span="1"/><thead valign="bottom"><tr valign="bottom" style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">[95% CI]</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> &gt; |z|</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Std. err</th><th align="center" valign="bottom" rowspan="1" colspan="1">RRR</th><th colspan="2" align="center" valign="bottom" rowspan="1">Variables</th><th align="center" valign="bottom" rowspan="1" colspan="1">Sleep duration</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">0.51–1.01</td><td align="center" valign="top" rowspan="1" colspan="1">0.061</td><td align="center" valign="top" rowspan="1" colspan="1">−1.87</td><td align="center" valign="top" rowspan="1" colspan="1">0.12</td><td align="center" valign="top" rowspan="1" colspan="1">0.72</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Sex</td><td rowspan="20" align="center" valign="top" colspan="1">Lower than 6 h</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.90–1.58</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td><td align="center" valign="top" rowspan="1" colspan="1">1.28</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">1.20</td><td align="center" valign="top" rowspan="1" colspan="1">70–79</td><td rowspan="2" align="center" valign="top" colspan="1">Age</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.45–1.11</td><td align="center" valign="top" rowspan="1" colspan="1">0.13</td><td align="center" valign="top" rowspan="1" colspan="1">−1.49</td><td align="center" valign="top" rowspan="1" colspan="1">0.16</td><td align="center" valign="top" rowspan="1" colspan="1">0.71</td><td align="center" valign="top" rowspan="1" colspan="1">80+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1.02–1.82</td><td align="center" valign="top" rowspan="1" colspan="1">0.034</td><td align="center" valign="top" rowspan="1" colspan="1">2.12</td><td align="center" valign="top" rowspan="1" colspan="1">0.20</td><td align="center" valign="top" rowspan="1" colspan="1">1.36</td><td align="center" valign="top" rowspan="1" colspan="1">Lower than diploma</td><td rowspan="3" align="center" valign="top" colspan="1">Education</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1.11–2.74</td><td align="center" valign="top" rowspan="1" colspan="1">0.016</td><td align="center" valign="top" rowspan="1" colspan="1">2.41</td><td align="center" valign="top" rowspan="1" colspan="1">0.40</td><td align="center" valign="top" rowspan="1" colspan="1">1.74</td><td align="center" valign="top" rowspan="1" colspan="1">Diploma</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.88–2.27</td><td align="center" valign="top" rowspan="1" colspan="1">0.14</td><td align="center" valign="top" rowspan="1" colspan="1">1.44</td><td align="center" valign="top" rowspan="1" colspan="1">0.34</td><td align="center" valign="top" rowspan="1" colspan="1">1.41</td><td align="center" valign="top" rowspan="1" colspan="1">Academic</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.58–1.51</td><td align="center" valign="top" rowspan="1" colspan="1">0.80</td><td align="center" valign="top" rowspan="1" colspan="1">−0.24</td><td align="center" valign="top" rowspan="1" colspan="1">0.22</td><td align="center" valign="top" rowspan="1" colspan="1">0.94</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Marital</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.73–2.12</td><td align="center" valign="top" rowspan="1" colspan="1">0.41</td><td align="center" valign="top" rowspan="1" colspan="1">0.81</td><td align="center" valign="top" rowspan="1" colspan="1">0.33</td><td align="center" valign="top" rowspan="1" colspan="1">1.24</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Living arrangement</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.65–2.48</td><td align="center" valign="top" rowspan="1" colspan="1">0.47</td><td align="center" valign="top" rowspan="1" colspan="1">0.72</td><td align="center" valign="top" rowspan="1" colspan="1">0.43</td><td align="center" valign="top" rowspan="1" colspan="1">1.27</td><td align="center" valign="top" rowspan="1" colspan="1">Low body weight</td><td rowspan="3" align="center" valign="top" colspan="1">BMI</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.89–1.67</td><td align="center" valign="top" rowspan="1" colspan="1">0.20</td><td align="center" valign="top" rowspan="1" colspan="1">1.26</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td><td align="center" valign="top" rowspan="1" colspan="1">1.22</td><td align="center" valign="top" rowspan="1" colspan="1">Over weight</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1.07–2.44</td><td align="center" valign="top" rowspan="1" colspan="1">0.20</td><td align="center" valign="top" rowspan="1" colspan="1">2.33</td><td align="center" valign="top" rowspan="1" colspan="1">0.33</td><td align="center" valign="top" rowspan="1" colspan="1">1.62</td><td align="center" valign="top" rowspan="1" colspan="1">Obese</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.58–1.21</td><td align="center" valign="top" rowspan="1" colspan="1">0.36</td><td align="center" valign="top" rowspan="1" colspan="1">−0.91</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">0.84</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Abdominal obesity</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.86–1.63</td><td align="center" valign="top" rowspan="1" colspan="1">0.28</td><td align="center" valign="top" rowspan="1" colspan="1">1.06</td><td align="center" valign="top" rowspan="1" colspan="1">0.19</td><td align="center" valign="top" rowspan="1" colspan="1">1.18</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">DM final</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.68–1.23</td><td align="center" valign="top" rowspan="1" colspan="1">0.57</td><td align="center" valign="top" rowspan="1" colspan="1">−0.56</td><td align="center" valign="top" rowspan="1" colspan="1">0.13</td><td align="center" valign="top" rowspan="1" colspan="1">0.91</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Final HTN</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.63–10.56</td><td align="center" valign="top" rowspan="1" colspan="1">0.18</td><td align="center" valign="top" rowspan="1" colspan="1">1.33</td><td align="center" valign="top" rowspan="1" colspan="1">1.85</td><td align="center" valign="top" rowspan="1" colspan="1">2.59</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">COPD</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.76–2.28</td><td align="center" valign="top" rowspan="1" colspan="1">0.32</td><td align="center" valign="top" rowspan="1" colspan="1">0.99</td><td align="center" valign="top" rowspan="1" colspan="1">0.37</td><td align="center" valign="top" rowspan="1" colspan="1">1.32</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Asthma</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.89–2.03</td><td align="center" valign="top" rowspan="1" colspan="1">0.15</td><td align="center" valign="top" rowspan="1" colspan="1">1.43</td><td align="center" valign="top" rowspan="1" colspan="1">0.28</td><td align="center" valign="top" rowspan="1" colspan="1">1.35</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">CHF</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.72–1.46</td><td align="center" valign="top" rowspan="1" colspan="1">0.86</td><td align="center" valign="top" rowspan="1" colspan="1">0.17</td><td align="center" valign="top" rowspan="1" colspan="1">0.18</td><td align="center" valign="top" rowspan="1" colspan="1">1.03</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Multi morbidity</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1.31–2.48</td><td align="center" valign="top" rowspan="1" colspan="1">0.00</td><td align="center" valign="top" rowspan="1" colspan="1">3.65</td><td align="center" valign="top" rowspan="1" colspan="1">0.29</td><td align="center" valign="top" rowspan="1" colspan="1">1.80</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Depressed mood</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1.43</td><td align="center" valign="top" rowspan="1" colspan="1">0.56</td><td align="center" valign="top" rowspan="1" colspan="1">−0.57</td><td align="center" valign="top" rowspan="1" colspan="1">0.22</td><td align="center" valign="top" rowspan="1" colspan="1">0.86</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Cons</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.44–1.62</td><td align="center" valign="top" rowspan="1" colspan="1">0.61</td><td align="center" valign="top" rowspan="1" colspan="1">−0.50</td><td align="center" valign="top" rowspan="1" colspan="1">0.28</td><td align="center" valign="top" rowspan="1" colspan="1">0.84</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Sex</td><td rowspan="20" align="center" valign="top" colspan="1">More than 6 h</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.79–3.05</td><td align="center" valign="top" rowspan="1" colspan="1">0.20</td><td align="center" valign="top" rowspan="1" colspan="1">1.28</td><td align="center" valign="top" rowspan="1" colspan="1">0.53</td><td align="center" valign="top" rowspan="1" colspan="1">1.55</td><td align="center" valign="top" rowspan="1" colspan="1">70–79</td><td rowspan="2" align="center" valign="top" colspan="1">Age</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1.16–5.21</td><td align="center" valign="top" rowspan="1" colspan="1">0.01</td><td align="center" valign="top" rowspan="1" colspan="1">2.35</td><td align="center" valign="top" rowspan="1" colspan="1">0.94</td><td align="center" valign="top" rowspan="1" colspan="1">2.46</td><td align="center" valign="top" rowspan="1" colspan="1">80+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.35–1.41</td><td align="center" valign="top" rowspan="1" colspan="1">0.32</td><td align="center" valign="top" rowspan="1" colspan="1">−0.98</td><td align="center" valign="top" rowspan="1" colspan="1">0.24</td><td align="center" valign="top" rowspan="1" colspan="1">0.70</td><td align="center" valign="top" rowspan="1" colspan="1">Lower than diploma</td><td rowspan="3" align="center" valign="top" colspan="1">Education</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.57–4.10</td><td align="center" valign="top" rowspan="1" colspan="1">0.39</td><td align="center" valign="top" rowspan="1" colspan="1">0.86</td><td align="center" valign="top" rowspan="1" colspan="1">0.77</td><td align="center" valign="top" rowspan="1" colspan="1">1.53</td><td align="center" valign="top" rowspan="1" colspan="1">Diploma</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.35–2.17</td><td align="center" valign="top" rowspan="1" colspan="1">0.22</td><td align="center" valign="top" rowspan="1" colspan="1">−1.22</td><td align="center" valign="top" rowspan="1" colspan="1">0.29</td><td align="center" valign="top" rowspan="1" colspan="1">0.27</td><td align="center" valign="top" rowspan="1" colspan="1">Academic</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.25–1.72</td><td align="center" valign="top" rowspan="1" colspan="1">0.39</td><td align="center" valign="top" rowspan="1" colspan="1">−0.85</td><td align="center" valign="top" rowspan="1" colspan="1">0.32</td><td align="center" valign="top" rowspan="1" colspan="1">0.66</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Marital</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.41–3.35</td><td align="center" valign="top" rowspan="1" colspan="1">0.75</td><td align="center" valign="top" rowspan="1" colspan="1">0.31</td><td align="center" valign="top" rowspan="1" colspan="1">0.62</td><td align="center" valign="top" rowspan="1" colspan="1">1.18</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Living arrangement</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">2.06–11.36</td><td align="center" valign="top" rowspan="1" colspan="1">0.00</td><td align="center" valign="top" rowspan="1" colspan="1">3.63</td><td align="center" valign="top" rowspan="1" colspan="1">2.10</td><td align="center" valign="top" rowspan="1" colspan="1">4.84</td><td align="center" valign="top" rowspan="1" colspan="1">Low body weight</td><td rowspan="3" align="center" valign="top" colspan="1">BMI</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.30–1.39</td><td align="center" valign="top" rowspan="1" colspan="1">0.27</td><td align="center" valign="top" rowspan="1" colspan="1">−1.10</td><td align="center" valign="top" rowspan="1" colspan="1">0.25</td><td align="center" valign="top" rowspan="1" colspan="1">0.65</td><td align="center" valign="top" rowspan="1" colspan="1">Over weight</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.54–2.64</td><td align="center" valign="top" rowspan="1" colspan="1">0.64</td><td align="center" valign="top" rowspan="1" colspan="1">0.46</td><td align="center" valign="top" rowspan="1" colspan="1">0.48</td><td align="center" valign="top" rowspan="1" colspan="1">1.20</td><td align="center" valign="top" rowspan="1" colspan="1">Obese</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.34–2.03</td><td align="center" valign="top" rowspan="1" colspan="1">0.68</td><td align="center" valign="top" rowspan="1" colspan="1">−0.40</td><td align="center" valign="top" rowspan="1" colspan="1">0.38</td><td align="center" valign="top" rowspan="1" colspan="1">0.83</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Abdominal obesity</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.51–2.52</td><td align="center" valign="top" rowspan="1" colspan="1">0.73</td><td align="center" valign="top" rowspan="1" colspan="1">0.33</td><td align="center" valign="top" rowspan="1" colspan="1">0.46</td><td align="center" valign="top" rowspan="1" colspan="1">1.14</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">DM final</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.44–2.00</td><td align="center" valign="top" rowspan="1" colspan="1">0.88</td><td align="center" valign="top" rowspan="1" colspan="1">−0.15</td><td align="center" valign="top" rowspan="1" colspan="1">0.36</td><td align="center" valign="top" rowspan="1" colspan="1">0.94</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Final HTN</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">067–0.37</td><td align="center" valign="top" rowspan="1" colspan="1">0.11</td><td align="center" valign="top" rowspan="1" colspan="1">1.57</td><td align="center" valign="top" rowspan="1" colspan="1">5.10</td><td align="center" valign="top" rowspan="1" colspan="1">4.99</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">COPD</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.33–2.78</td><td align="center" valign="top" rowspan="1" colspan="1">0.94</td><td align="center" valign="top" rowspan="1" colspan="1">−0.06</td><td align="center" valign="top" rowspan="1" colspan="1">0.63</td><td align="center" valign="top" rowspan="1" colspan="1">0.96</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Asthma</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.33–2.78</td><td align="center" valign="top" rowspan="1" colspan="1">0.94</td><td align="center" valign="top" rowspan="1" colspan="1">−0.06</td><td align="center" valign="top" rowspan="1" colspan="1">0.52</td><td align="center" valign="top" rowspan="1" colspan="1">0.96</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">CHF</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.48–2.76</td><td align="center" valign="top" rowspan="1" colspan="1">0.75</td><td align="center" valign="top" rowspan="1" colspan="1">0.32</td><td align="center" valign="top" rowspan="1" colspan="1">0.51</td><td align="center" valign="top" rowspan="1" colspan="1">1.15</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Multi morbidity</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.73–2.75</td><td align="center" valign="top" rowspan="1" colspan="1">0.29</td><td align="center" valign="top" rowspan="1" colspan="1">1.04</td><td align="center" valign="top" rowspan="1" colspan="1">0.47</td><td align="center" valign="top" rowspan="1" colspan="1">1.42</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Depressed mood</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">0.04–0.47</td><td align="center" valign="top" rowspan="1" colspan="1">0.00</td><td align="center" valign="top" rowspan="1" colspan="1">−3.21</td><td align="center" valign="top" rowspan="1" colspan="1">0.88</td><td align="center" valign="top" rowspan="1" colspan="1">0.14</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">Cons</td></tr></tbody></table><table-wrap-foot><fn id="hsr270766-tbl5-note-0001"><p>Abbreviation: RRR: Relative Risk Regression.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec><sec sec-type="discussion" id="hsr270766-sec-0170"><label>4</label><title>Discussion</title><p>Numerous studies have established a strong correlation between social factors, such as social capital, and the overall well‐being of individuals [<xref rid="hsr270766-bib-0018" ref-type="bibr">18</xref>, <xref rid="hsr270766-bib-0019" ref-type="bibr">19</xref>]. Social capital may play a crucial role in sleep disorders due to its impact on emotional perception and psychological state [<xref rid="hsr270766-bib-0020" ref-type="bibr">20</xref>].</p><p>According to our findings, after accounting for potential factors that could influence the results, we observed a significant relationship between the highest social capital level (fifth quintile) and quality of sleep. This could be attributed to the support and sense of belonging provided by social connections, which can reduce stress and enhance safety feelings. insufficient social capital has been associated with inadequate quality of sleep, heightened sleep disturbances, and an elevated susceptibility to disorders of sleep [<xref rid="hsr270766-bib-0011" ref-type="bibr">11</xref>]. Individuals experiencing feelings of isolation may encounter difficulties in both initiating and maintaining sleep due to heightened levels of stress and anxiety. Moreover, those with strong social ties tend to experience better sleep due to a heightened sense of safety and security. In summary, these findings underscore the significance of social supports and connection in fostering a healthy sleep pattern [<xref rid="hsr270766-bib-0011" ref-type="bibr">11</xref>, <xref rid="hsr270766-bib-0021" ref-type="bibr">21</xref>].</p><p>There is a dearth of research that investigates the potential connection between quality of sleep social capital among older individuals [<xref rid="hsr270766-bib-0022" ref-type="bibr">22</xref>, <xref rid="hsr270766-bib-0023" ref-type="bibr">23</xref>]. Nevertheless, it is crucial to acknowledge that sleep issues are more common among older adults in comparison to younger individuals. Additionally, research has linked poor quality of sleep among older individuals with impaired cognitive functioning [<xref rid="hsr270766-bib-0024" ref-type="bibr">24</xref>]. Robbins et al. conducted a study to investigate the correlation between various aspects of sleep, including daytime sleepiness, sleep duration, and insomnia and social capital. Their findings showed that although not all connections between components of social capital and sleep were statistically significant, there was an overall tendency suggesting a link between insufficient social capital and inadequate sleep quality [<xref rid="hsr270766-bib-0021" ref-type="bibr">21</xref>]. In a separate cohort study among old people in Britain, it was discovered that increased exposure to positive support was linked to improved quality of sleep. This suggests that having positive social relationships can contribute to better sleep quality [<xref rid="hsr270766-bib-0025" ref-type="bibr">25</xref>]. According to Masoudnia's research findings, individuals who possessed stronger and more extensive social connections, along with strong relations with religious organizations, friends, and family, experienced higher sleep quality levels [<xref rid="hsr270766-bib-0026" ref-type="bibr">26</xref>]. Additionally, a study by Win et al demonstrated that perceived trust in social capital was linked to individuals' health. they proposed that fostering social capital could potentially enhance sleep quality among Japanese women [<xref rid="hsr270766-bib-0027" ref-type="bibr">27</xref>]. Furthermore, Young et al. put forth the argument that American adults who had lower levels of network social capital experienced poorer sleep quality [<xref rid="hsr270766-bib-0028" ref-type="bibr">28</xref>]. These studies underscoring the significance of positive social connections in fostering improved sleep outcomes.</p><p>One possible mechanism through which social capital and social relationships can affect sleep quality is through susceptibility feeling. For instance, Hawkley and Cacioppo's research indicated that the experience of feeling susceptible can lead to heightened vigilance, ultimately leading to a decline in sleep quality [<xref rid="hsr270766-bib-0029" ref-type="bibr">29</xref>]. Social capital can help mitigate environmental and psychosocial stressors that disrupt sleep by fostering mental well‐being through social support, reciprocal trust, extensive social networks, reciprocal actions [<xref rid="hsr270766-bib-0030" ref-type="bibr">30</xref>]. Furthermore, residing in a community characterized by trustworthiness can cultivate feelings of safety and security, thereby facilitating easier sleep onset. Sleep is acknowledged as a behavior influenced by psychological factors, and changes in these factors resulting from stress can adversely affect sleep quality [<xref rid="hsr270766-bib-0031" ref-type="bibr">31</xref>]. For example, according to Xiao et al., their research revealed that social capital had a significant impact on anxiety and stress levels, with anxiety affecting directly quality of sleep [<xref rid="hsr270766-bib-0020" ref-type="bibr">20</xref>]. Furthermore, individuals with more social capital often have access to spiritual or material support from others, which can help reduce stress levels. Stress can negatively impact sleep quality as it can lead to mental pressure, physical tension, excessive focus on sleep, and increased sensitivity to the environment of sleeping [<xref rid="hsr270766-bib-0032" ref-type="bibr">32</xref>]. Moreover, investigations offer valuable insights into the connection between quality of sleep and social cohesion [<xref rid="hsr270766-bib-0033" ref-type="bibr">33</xref>].</p><p>Our results show that the social capital in the group that sleeps more than 6 h is stronger than the group that sleeps less than 6 h. Old people who have limited social involvements and few social ties are likely to engage in less physical activity, which may have an impact on their sleep quality, too [<xref rid="hsr270766-bib-0034" ref-type="bibr">34</xref>]. Moreover, individuals who have limited participation in activities in social and possess low levels of social trust as part of their social capital may encounter feelings of boredom and a stimulation deficiency in day, which can make it more challenging to sleep during the night [<xref rid="hsr270766-bib-0035" ref-type="bibr">35</xref>]. Additionally, older adults who have limited social engagement may encounter feelings of depression and loneliness, that may disorder sleep patterns [<xref rid="hsr270766-bib-0036" ref-type="bibr">36</xref>]. Furthermore, insufficient engagement and connectivity within social circles have been linked to a higher occurrence of chronic health ailments among elderly individuals, and these health issues can subsequently worsen the overall quality of sleep [<xref rid="hsr270766-bib-0037" ref-type="bibr">37</xref>]. These can result in adverse effects and potentially develop into dependency as time goes on [<xref rid="hsr270766-bib-0038" ref-type="bibr">38</xref>]. Takahashi and colleagues discovered that individuals with stronger social connections in their social environment had better sleep quantity [<xref rid="hsr270766-bib-0039" ref-type="bibr">39</xref>]. Alhasan et al's research revealed that individuals with low social attachments tended to have shorter duration of sleep [<xref rid="hsr270766-bib-0040" ref-type="bibr">40</xref>]. Nutakor et al's study found that poor social capital was linked to higher short sleep risk [<xref rid="hsr270766-bib-0041" ref-type="bibr">41</xref>]. Several investigations suggest that sleep is influenced by psychological factors and the stress‐relieving impact of a supportive and secure social environment on asleep status [<xref rid="hsr270766-bib-0032" ref-type="bibr">32</xref>, <xref rid="hsr270766-bib-0042" ref-type="bibr">42</xref>]. When individuals experience stress, they often feel mental and physical tension [<xref rid="hsr270766-bib-0043" ref-type="bibr">43</xref>], becoming more vulnerable to their sleeping environment, potentially impacting duration of sleep. 32 For older adults, social integrations are essential for their health condition, which in turn can enhance better sleep.</p><p>When examining the connection between demographic characteristics, social capital, and sleep duration in the elderly, there was a limited availability of articles on this topic. This study was constrained by the lack of literature, which restricted further discussion on the subject. As a result, comparisons in this area were based on only a small number of existing studies.</p><p>Our findings indicated that women with less than 6 h of sleep had higher levels of social capital compared to men. It was suggested that women may benefit from social connections when participating in health‐related behaviors, as well as utilizing social support more effectively than men, which could impact their sleep. Conversely, men may involve in different social activities that they do not necessarily need social cohesion. Previous research has also found stronger associations between aspects of the sleep dimensions and social environment in women compared to men [<xref rid="hsr270766-bib-0044" ref-type="bibr">44</xref>, <xref rid="hsr270766-bib-0045" ref-type="bibr">45</xref>]. Studies by Young et al and Win et al also highlighted gender differences in the relationship between social capital and sleep duration [<xref rid="hsr270766-bib-0027" ref-type="bibr">27</xref>, <xref rid="hsr270766-bib-0028" ref-type="bibr">28</xref>]. Moreover, women may have developed better strategies for dealing with sleep deprivation, enabling them to remain engaged in social activities and uphold their social connections despite their lack of sleep. Additionally, investigation by Kim and Woo demonstrated that perceived trust in social capital was related to self‐rated health through duration of sleep among women, suggesting that promoting social capital could improve sleep duration for this demographic [<xref rid="hsr270766-bib-0046" ref-type="bibr">46</xref>]. According to socioecological theories, previous research suggested that women's increased susceptibility to the social environment is attributed to the specific stressors they encounter in their daily social roles and how they are affected by support network. However, despite these considerations, previous studies focusing on sleep status and social capital did not display any significant differences based on gender [<xref rid="hsr270766-bib-0047" ref-type="bibr">47</xref>, <xref rid="hsr270766-bib-0048" ref-type="bibr">48</xref>]. While various mechanisms have been proposed to explain the link between duration of sleep and social capital, it was until now unclear whether there were sex differences in these relations. According to these conflicting results, more research is necessary to indicate if these findings regarding sex differences are consistent to identify potential underlying factors.</p><p>Our results showed that those who were over 80 years old and slept less than 6 h had a better social capital condition than people under 80 years old. However, the assessment of age and sleep status is confounded and influenced by various factors. It is important to consider age as a factor when studying the effects of sleep on social capital. Further research is needed to better understand the complex relationship between age, sleep duration, and social capital. In the elderly population, interpreting data is specially challenging due to the presence of comorbid situations. Polysomnographic findings suggest that sleep time decrease with age [<xref rid="hsr270766-bib-0049" ref-type="bibr">49</xref>]. Elderly population may be more affected by their social environment compared to younger population, possibly due to a decreased network relationship resulting from factors such as loss of loved ones, retirement, and health compromised [<xref rid="hsr270766-bib-0050" ref-type="bibr">50</xref>]. Overall, elderly population tend to shorter sleep than young population, indicating negative relations between duration of sleep and age. Sleep situation changes can be influenced by lifestyle and medical disorders [<xref rid="hsr270766-bib-0051" ref-type="bibr">51</xref>]. It's important to note that more investigations are required to understand the basic procedures driving such as findings. While there aren't more investigations available for comparison, these results suggest the potential benefit of intervening in sleep patterns earlier to health improvement.</p><p>The study revealed that married individuals, regardless of their sleep duration, exhibited better social capital condition compared to single individuals. It indicates that being married may be associated with better social connections and support networks. There is limited information available on the distribution of social capital based on demographic factors such as marital status, with only a few studies presenting relevant results. Married couples frequently share their lives with a partner, leading to shared social connections and networks. This can expand their social circle, making it more varied and extensive. Additionally, the stability that comes with marriage can foster a heightened sense of security and belonging, positively influencing an individual's capacity to establish and sustain social connections. Based on the Stone and Hughes study, individuals who have partner tend to have higher social capital compared to people living alone and with no partner [<xref rid="hsr270766-bib-0052" ref-type="bibr">52</xref>]. Similarly, Nieminen et al indicated that married individuals appeared to have higher levels of social capital [<xref rid="hsr270766-bib-0053" ref-type="bibr">53</xref>]. Based on this evidence, it can be inferred that social capital may serve as an indicator of overall health. These findings could be valuable for related organizations in focusing their efforts on individuals with social exclusion high risk.</p><p>Improving healthcare availability, applying interventional planning like community and public plans, promoting habit of healthier sleep, and promoting social supports are possible methods to prevent the low social involvements and consequently poor quality of sleep‐in old people. Experimental studies can be designed to explore whether improving the levels of social capital among older people leads to benefits in sleep status. More research is needed to fully understand the mediating or moderating effects of social capital on sleep quality. Therefore, it can be inferred that decreasing social isolation and improving social capital among elderly population could have significant impacts on their situation of their sleep. Design and use health promotion interventions like increasing accessibility of healthcare, community educational interventions, and improving social support are suitable methods to evaluate the relationships of social factors situation and their relations to short sleep duration among elderly population. These efforts could potentially lead to improved overall well‐being and health outcomes for older adults.</p></sec><sec sec-type="conclusions" id="hsr270766-sec-0180"><label>5</label><title>Conclusion</title><p>The results revealed that the social capital of the group that slept more than 6 h is stronger than that of the group that slept less than 6 h. Design and use health promotion interventions like increasing accessibility of healthcare, community educational interventions, and improving social support are suitable methods to evaluate the relationships of social factors and their relationships to short sleep duration among the elderly population. These actions could improve the overall well‐being and health outcomes of older adults.</p></sec><sec id="hsr270766-sec-0190"><title>Author Contributions</title><p>
+<bold>Maryam Mohammadi:</bold> writing – original draft, writing – review and editing. <bold>Sahar Mohammadnabizadeh:</bold> writing – review and editing. <bold>Mehdi Varmaghani:</bold> writing – review and editing, software. <bold>Mitra Moodi:</bold> conceptualization, project administration. <bold>Farshad Shrifi:</bold> conceptualization, investigation, methodology, formal analysis. <bold>Matin Shirazinia:</bold> formal analysis, funding acquisition. <bold>Hossein Fakhrzadeh:</bold> conceptualization, visualization. <bold>Moloud Payab:</bold> conceptualization, supervision, data curation. <bold>Masoumeh Khorashadizadeh:</bold> conceptualization, investigation, supervision. <bold>Shohreh Naderimagham:</bold> conceptualization, project administration, writing – original draft, supervision, validation.</p></sec><sec sec-type="COI-statement" id="hsr270766-sec-0210"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="hsr270766-sec-0250"><title>Transparency Statement</title><p>The lead author Shohreh Naderimagham affirms that this manuscript is an honest, accurate, and transparent account of the study being reported; that no important aspects of the study have been omitted; and that any discrepancies from the study as planned (and, if relevant, registered) have been explained.</p></sec></body><back><ack id="hsr270766-sec-0200"><title>Acknowledgments</title><p>The authors of the study express their sincere gratitude of Mashhad University of Medical Sciences. We would like to thanks all participants who assisted the authors to run this study.</p></ack><sec sec-type="data-availability" id="hsr270766-sec-0230"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request. Data will be provided by the corresponding author upon request.</p></sec><ref-list content-type="cited-references" id="hsr270766-bibl-0001"><title>References</title><ref id="hsr270766-bib-0001"><label>1</label><mixed-citation publication-type="book" id="hsr270766-cit-0001">
+<source>World Population Ageing</source> (<publisher-name>United nation DoEaSA</publisher-name>, <year>2020</year>). <volume>2020</volume>, <fpage>7</fpage>.</mixed-citation></ref><ref id="hsr270766-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="hsr270766-cit-0002">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Fa</surname>
+</string-name>, “<article-title>Older People's Pain</article-title>,” <source>International Association for the Study of Pain</source>
+<volume>14</volume>, no. <issue>3</issue> (<year>2006</year>): <fpage>1</fpage>–<lpage>4</lpage>.</mixed-citation></ref><ref id="hsr270766-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="hsr270766-cit-0003">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Radan</surname>
+</string-name>, “<article-title>Study on the Effect of Social Capital on the Quality of Life for the Drug Addicts in Tehran City</article-title>,” <source>Journal of Cultural Management</source>
+<volume>9</volume>, no. <issue>29</issue> (<year>2016</year>): <fpage>49</fpage>–<lpage>60</lpage>.</mixed-citation></ref><ref id="hsr270766-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="hsr270766-cit-0004">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Rashedi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Gharib</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Yazdani</surname>
+</string-name>, “<article-title>Social Participation and Mental Health Among Older Adults in Iran. Original Research Articles</article-title>,” <source>Iranian Rehabilitation Journal</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>9</fpage>–<lpage>13</lpage>.</mixed-citation></ref><ref id="hsr270766-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="hsr270766-cit-0005">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Holtan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dieterlen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Sullivan</surname>
+</string-name>, “<article-title>Social Life Under Cover: Tree Canopy and Social Capital in Baltimore, Maryland</article-title>,” <source>Environment and Behavior</source>
+<volume>47</volume> (<year>2014</year>): <fpage>1</fpage>–<lpage>24</lpage>, <pub-id pub-id-type="doi">10.1177/0013916513518064</pub-id>.</mixed-citation></ref><ref id="hsr270766-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="hsr270766-cit-0006">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ancoli‐Israel</surname>
+</string-name>, “<article-title>Insomnia in the Elderly: A Review for the Primary Care Practitioner</article-title>,” <source>Sleep</source>
+<volume>23 Suppl 1</volume>, no. <issue>Suppl 1</issue> (<year>2000</year>): <fpage>23</fpage>–<lpage>30</lpage>.<pub-id pub-id-type="pmid">10755805</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="hsr270766-cit-0007">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Akman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Yavuzsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Sevgen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ellidokuz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. U.</given-names>
+<surname>Yilmaz</surname>
+</string-name>, “<article-title>Evaluation of Sleep Disorders in Cancer Patients Based on Pittsburgh Sleep Quality Index</article-title>,” <source>European Journal of Cancer Care</source>
+<volume>24</volume>, no. <issue>4</issue> (<year>2015</year>): <fpage>553</fpage>–<lpage>559</lpage>, <pub-id pub-id-type="doi">10.1111/ecc.12296</pub-id>.<pub-id pub-id-type="pmid">25727241</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="hsr270766-cit-0008">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Foulkes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>McMillan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Gregory</surname>
+</string-name>, “<article-title>A Bad Night's Sleep on Campus: An Interview Study of First‐Year University Students With Poor Sleep Quality</article-title>,” <source>Sleep Health</source>
+<volume>5</volume>, no. <issue>3</issue> (<year>2019</year>): <fpage>280</fpage>–<lpage>287</lpage>, <pub-id pub-id-type="doi">10.1016/j.sleh.2019.01.003</pub-id>.<pub-id pub-id-type="pmid">31208711</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="hsr270766-cit-0009">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mansouri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Sharifi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Varmaghani</surname>
+</string-name>, et al., “<article-title>Iranian University Students Lifestyle and Health Status Survey: Study Profile</article-title>,” <source>Journal of Diabetes &amp; Metabolic Disorders</source>
+<volume>16</volume> (<year>2017</year>): <elocation-id>48</elocation-id>. <pub-id pub-id-type="doi">10.1186/s40200-017-0329-z</pub-id>.<pub-id pub-id-type="pmid">29270393</pub-id>
+<pub-id pub-id-type="pmcid">PMC5738704</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="hsr270766-cit-0010">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Economou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Madianos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Peppou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Souliotis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Patelakis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Stefanis</surname>
+</string-name>, “<article-title>Cognitive Social Capital and Mental Illness During Economic Crisis: A Nationwide Population‐Based Study in Greece</article-title>,” <source>Social Science &amp; Medicine</source>
+<volume>100</volume> (<year>2014</year>): <fpage>141</fpage>–<lpage>147</lpage>, <pub-id pub-id-type="doi">10.1016/j.socscimed.2013.11.006</pub-id>.<pub-id pub-id-type="pmid">24444849</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="hsr270766-cit-0011">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lindström</surname>
+</string-name> and <string-name name-style="western">
+<given-names>G. N.</given-names>
+<surname>Giordano</surname>
+</string-name>, “<article-title>The 2008 Financial Crisis: Changes in Social Capital and Its Association With Psychological Wellbeing in the United Kingdom—A Panel Study</article-title>,” <source>Social Science &amp; Medicine</source>
+<volume>153</volume> (<year>2016</year>): <fpage>71</fpage>–<lpage>80</lpage>, <pub-id pub-id-type="doi">10.1016/j.socscimed.2016.02.008</pub-id>.<pub-id pub-id-type="pmid">26889949</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="hsr270766-cit-0012">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Moodi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Firoozabadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Kazemi</surname>
+</string-name>, et al., “<article-title>Birjand Longitudinal Aging Study (BLAS): the Objectives, Study Protocol and Design (Wave I: Baseline Data Gathering)</article-title>,” <source>Journal of Diabetes &amp; Metabolic Disorders</source>
+<volume>19</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>551</fpage>–<lpage>559</lpage>, <pub-id pub-id-type="doi">10.1007/s40200-020-00504-5</pub-id>.<pub-id pub-id-type="pmid">32550207</pub-id>
+<pub-id pub-id-type="pmcid">PMC7271344</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="hsr270766-cit-0013">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mortazavi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Delbari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Vahedi</surname>
+</string-name>, et al., “<article-title>Low Physical Activity and Depression Are the Prominent Predictive Factors for Falling in Older Adults: The Birjand Longitudinal Aging Study (BLAS)</article-title>,” <source>BMC Geriatrics</source>
+<volume>23</volume>, no. <issue>1</issue> (<year>2023</year>): <elocation-id>758</elocation-id>. <pub-id pub-id-type="doi">10.1186/s12877-023-04469-x</pub-id>.<pub-id pub-id-type="pmid">37986050</pub-id>
+<pub-id pub-id-type="pmcid">PMC10662773</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="hsr270766-cit-0014">
+<string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Buysse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Reynolds</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Monk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Berman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Kupfer</surname>
+</string-name>, “<article-title>The Pittsburgh Sleep Quality Index: A New Instrument for Psychiatric Practice and Research</article-title>,” <source>Psychiatry Research</source>
+<volume>28</volume>, no. <issue>2</issue> (<year>1989</year>): <fpage>193</fpage>–<lpage>213</lpage>, <pub-id pub-id-type="doi">10.1016/0165-1781(89)90047-4</pub-id>.<pub-id pub-id-type="pmid">2748771</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="hsr270766-cit-0015">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shiani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Mousavi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zare</surname>
+</string-name>, “<article-title>The Measurement of Social Capital in Tehran</article-title>,” <source>Iranian Economic Review</source>
+<volume>21</volume>, no. <issue>2</issue> (<year>2017</year>): <fpage>431</fpage>–<lpage>447</lpage>, <pub-id pub-id-type="doi">10.22059/ier.2017.62111</pub-id>.</mixed-citation></ref><ref id="hsr270766-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="hsr270766-cit-0016">
+<string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Buysse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. F.</given-names>
+<surname>Reynolds</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Monk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Berman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Kupfer</surname>
+</string-name>, “<article-title>The Pittsburgh Sleep Quality Index: A New Instrument for Psychiatric Practice and Research</article-title>,” <source>Psychiatry Research</source>
+<volume>28</volume> (<year>1989</year>): <fpage>193</fpage>–<lpage>213</lpage>.<pub-id pub-id-type="pmid">2748771</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0165-1781(89)90047-4</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="hsr270766-cit-0017">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Varmaghani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mansouri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shams‐Beyranvand</surname>
+</string-name>, et al., “<article-title>The Relationship Between Lifestyle and Anthropometric Factors With the Sleep Characteristics Among University Students in Iran: The Mephasous Study</article-title>,” <source>Journal of Diabetes &amp; Metabolic Disorders</source>
+<volume>19</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>1019</fpage>–<lpage>1026</lpage>, <pub-id pub-id-type="doi">10.1007/s40200-020-00598-x</pub-id>.<pub-id pub-id-type="pmid">33520820</pub-id>
+<pub-id pub-id-type="pmcid">PMC7843753</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="hsr270766-cit-0018">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Fujiwara</surname>
+</string-name> and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Kawachi</surname>
+</string-name>, “<article-title>Social Capital and Health</article-title>,” <source>American Journal of Preventive Medicine</source>
+<volume>35</volume>, no. <issue>2</issue> (<year>2008</year>): <fpage>139</fpage>–<lpage>144</lpage>.<pub-id pub-id-type="pmid">18617082</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.amepre.2008.04.015</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="hsr270766-cit-0019">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Khajedadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shiani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Karimloo</surname>
+</string-name>, “<article-title>Relationship Between Social Capital and Health Among Mothers</article-title>,” <source>Social Welfare Quarterly</source>
+<volume>8</volume>, no. <issue>30</issue> (<year>2008</year>): <fpage>83</fpage>–<lpage>102</lpage>.</mixed-citation></ref><ref id="hsr270766-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="hsr270766-cit-0020">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Yang</surname>
+</string-name>, “<article-title>Social Capital and Sleep Quality in Individuals Who Self‐Isolated for 14 Days During the Coronavirus Disease 2019 (COVID‐19) Outbreak in January 2020 in China</article-title>,” <source>Medical Science Monitor: International Medical Journal of Experimental and Clinical Research</source> Mar 20 <volume>26</volume> (<year>2020</year>): <elocation-id>e923921</elocation-id>, <pub-id pub-id-type="doi">10.12659/msm.923921</pub-id>.<pub-id pub-id-type="pmid">32194290</pub-id>
+<pub-id pub-id-type="pmcid">PMC7111105</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="hsr270766-cit-0021">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Robbins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Jean‐Louis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Gallagher</surname>
+</string-name>, et al., “<article-title>Examining Social Capital in Relation to Sleep Duration, Insomnia, and Daytime Sleepiness</article-title>,” <source>Sleep Medicine</source>
+<volume>60</volume> (<year>2019</year>): <fpage>165</fpage>–<lpage>172</lpage>, <pub-id pub-id-type="doi">10.1016/j.sleep.2019.03.019</pub-id>.<pub-id pub-id-type="pmid">31175050</pub-id>
+<pub-id pub-id-type="pmcid">PMC6642663</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="hsr270766-cit-0022">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Steptoe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Niu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. W.</given-names>
+<surname>Ku</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Prospective Associations of Social Isolation and Loneliness With Poor Sleep Quality in Older Adults</article-title>,” <source>Quality of Life Research</source>
+<volume>27</volume>, no. <issue>3</issue> (<year>2018</year>): <fpage>683</fpage>–<lpage>691</lpage>, <pub-id pub-id-type="doi">10.1007/s11136-017-1752-9</pub-id>.<pub-id pub-id-type="pmid">29188485</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="hsr270766-cit-0023">
+<string-name name-style="western">
+<given-names>G. H. L.</given-names>
+<surname>Cheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Malhotra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Østbye</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Lo</surname>
+</string-name>, “<article-title>Weak Social Networks and Restless Sleep Interrelate Through Depressed Mood Among Elderly</article-title>,” <source>Quality of Life Research</source>
+<volume>27</volume>, no. <issue>10</issue> (<year>2018</year>): <fpage>2517</fpage>–<lpage>2524</lpage>, <pub-id pub-id-type="doi">10.1007/s11136-018-1895-3</pub-id>.<pub-id pub-id-type="pmid">29869296</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="hsr270766-cit-0024">
+<string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Neikrug</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ancoli‐Israel</surname>
+</string-name>, “<article-title>Sleep Disorders in the Older Adult—A Mini‐Review</article-title>,” <source>Gerontology</source>
+<volume>56</volume>, no. <issue>2</issue> (<year>2010</year>): <fpage>181</fpage>–<lpage>189</lpage>, <pub-id pub-id-type="doi">10.1159/000236900</pub-id>.<pub-id pub-id-type="pmid">19738366</pub-id>
+<pub-id pub-id-type="pmcid">PMC2842167</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="hsr270766-cit-0025">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Stafford</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Bendayan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Tymoszuk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kuh</surname>
+</string-name>, “<article-title>Social Support From the Closest Person and Sleep Quality in Later Life: Evidence From a British Birth Cohort Study</article-title>,” <source>Journal of Psychosomatic Research</source>
+<volume>98</volume> (<year>2017</year>): <fpage>1</fpage>–<lpage>9</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpsychores.2017.04.014</pub-id>.<pub-id pub-id-type="pmid">28554363</pub-id>
+<pub-id pub-id-type="pmcid">PMC5478069</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="hsr270766-cit-0026">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Masoudnia</surname>
+</string-name>, “<article-title>Impact of Weak Social Ties and Networks on Poor Sleep Quality: A Case Study of Iranian Employees</article-title>,” <source>Asian Journal of Psychiatry</source>
+<volume>18</volume> (<year>2015</year>): <fpage>42</fpage>–<lpage>48</lpage>, <pub-id pub-id-type="doi">10.1016/j.ajp.2015.10.005</pub-id>.<pub-id pub-id-type="pmid">26494526</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="hsr270766-cit-0027">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Win</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Yamazaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kanda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Tajima</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sokejima</surname>
+</string-name>, “<article-title>Neighborhood Social Capital and Sleep Duration: A Population Based Cross‐Sectional Study in a Rural Japanese Town</article-title>,” <source>BMC Public Health</source>
+<volume>18</volume>, no. <issue>1</issue> (<year>2018</year>): <fpage>343</fpage>, <pub-id pub-id-type="doi">10.1186/s12889-018-5204-4</pub-id>.<pub-id pub-id-type="pmid">29529998</pub-id>
+<pub-id pub-id-type="pmcid">PMC5848537</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="hsr270766-cit-0028">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Young</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Gerber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ash</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Horan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Taveras</surname>
+</string-name>, “<article-title>Neighborhood Social Cohesion and Sleep Outcomes in the Native Hawaiian and Pacific Islander National Health Interview Survey</article-title>,” <source>Sleep</source>
+<volume>41</volume>, no. <issue>9</issue> (<year>2018</year>): <elocation-id>zsy097</elocation-id>. <pub-id pub-id-type="doi">10.1093/sleep/zsy097</pub-id>.<pub-id pub-id-type="pmid">29771373</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="hsr270766-cit-0029">
+<string-name name-style="western">
+<given-names>L. C.</given-names>
+<surname>Hawkley</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Cacioppo</surname>
+</string-name>, “<article-title>Loneliness Matters: A Theoretical and Empirical Review of Consequences and Mechanisms</article-title>,” <source>Annals of Behavioral Medicine</source>
+<volume>40</volume>, no. <issue>2</issue> (<year>2010</year>): <fpage>218</fpage>–<lpage>227</lpage>, <pub-id pub-id-type="doi">10.1007/s12160-010-9210-8</pub-id>.<pub-id pub-id-type="pmid">20652462</pub-id>
+<pub-id pub-id-type="pmcid">PMC3874845</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="hsr270766-cit-0030">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Novak</surname>
+</string-name> and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Kawachi</surname>
+</string-name>, “<article-title>Influence of Different Domains of Social Capital on Psychological Distress Among Croatian High School Students</article-title>,” <source>International Journal of Mental Health Systems</source>
+<volume>9</volume>, no. <issue>1</issue> (<year>2015</year>): <fpage>18</fpage>, <pub-id pub-id-type="doi">10.1186/s13033-015-0010-1</pub-id>.<pub-id pub-id-type="pmid">25901179</pub-id>
+<pub-id pub-id-type="pmcid">PMC4404674</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="hsr270766-cit-0031">
+<string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Hamilton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Nelson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Stevens</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kitzman</surname>
+</string-name>, “<article-title>Sleep and Psychological Well‐Being</article-title>,” <source>Social Indicators Research</source>
+<volume>82</volume> (<year>2006</year>): <fpage>147</fpage>–<lpage>163</lpage>, <pub-id pub-id-type="doi">10.1007/s11205-006-9030-1</pub-id>.</mixed-citation></ref><ref id="hsr270766-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="hsr270766-cit-0032">
+<string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Jarrin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ivers</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Morin</surname>
+</string-name>, “<article-title>The Role of Vulnerability in Stress‐Related Insomnia, Social Support and Coping Styles on Incidence and Persistence of Insomnia</article-title>,” <source>Journal of Sleep Research</source>
+<volume>23</volume>, no. <issue>6</issue> (<year>2014</year>): <fpage>681</fpage>–<lpage>688</lpage>, <pub-id pub-id-type="doi">10.1111/jsr.12172</pub-id>.<pub-id pub-id-type="pmid">25040302</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0033"><label>33</label><mixed-citation publication-type="miscellaneous" id="hsr270766-cit-0033">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Dahl</surname>
+</string-name> “The Regulation of Sleep‐Arousal, Affect, and Attention in Adolescence: Some Questions and Speculations,” <year>2001</year>: <fpage>269</fpage>–<lpage>284</lpage>.</mixed-citation></ref><ref id="hsr270766-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="hsr270766-cit-0034">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Alnawwar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. I.</given-names>
+<surname>Alraddadi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Algethmi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Salem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Salem</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Alharbi</surname>
+</string-name>, “<article-title>The Effect of Physical Activity on Sleep Quality and Sleep Disorder: A Systematic Review</article-title>,” <source>Cureus</source>
+<volume>15</volume>, no. <issue>8</issue> (<year>2023</year>): <elocation-id>e43595</elocation-id>, <pub-id pub-id-type="doi">10.7759/cureus.43595</pub-id>.<pub-id pub-id-type="pmid">37719583</pub-id>
+<pub-id pub-id-type="pmcid">PMC10503965</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="hsr270766-cit-0035">
+<string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Mesas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>Peppard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hale</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Friedman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. J.</given-names>
+<surname>Nieto</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. W.</given-names>
+<surname>Hagen</surname>
+</string-name>, “<article-title>Individuals' Perceptions of Social Support From Family and Friends Are Associated With Lower Risk of Sleep Complaints and Short Sleep Duration</article-title>,” <source>Sleep Health</source>
+<volume>6</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>110</fpage>–<lpage>116</lpage>, <pub-id pub-id-type="doi">10.1016/j.sleh.2019.08.013</pub-id>.<pub-id pub-id-type="pmid">31740375</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="hsr270766-cit-0036">
+<string-name name-style="western">
+<given-names>T. K. M.</given-names>
+<surname>Cudjoe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Roth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Szanton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Wolff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Boyd</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Thorpe</surname>
+</string-name>, “<article-title>The Epidemiology of Social Isolation: National Health and Aging Trends Study</article-title>,” <source>Journals of Gerontology: Series B</source>
+<volume>75</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>107</fpage>–<lpage>113</lpage>, <pub-id pub-id-type="doi">10.1093/geronb/gby037</pub-id>.<pub-id pub-id-type="pmcid">PMC7179802</pub-id><pub-id pub-id-type="pmid">29590462</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="hsr270766-cit-0037">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Koutsogeorgou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Davies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Aranda</surname>
+</string-name>, et al., “<article-title>Healthy and Active Ageing: Social Capital in Health Promotion</article-title>,” <source>Health Education Journal</source>
+<volume>73</volume>, no. <issue>6</issue> (<year>2014</year>): <fpage>627</fpage>–<lpage>641</lpage>.</mixed-citation></ref><ref id="hsr270766-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="hsr270766-cit-0038">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zaidel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Musich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Karl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kraemer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Yeh</surname>
+</string-name>, “<article-title>Psychosocial Factors Associated With Sleep Quality and Duration Among Older Adults With Chronic Pain</article-title>,” <source>Population Health Management</source>
+<volume>24</volume>, no. <issue>1</issue> (<year>2021</year>): <fpage>101</fpage>–<lpage>109</lpage>.<pub-id pub-id-type="pmid">32049579</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/pop.2019.0165</pub-id><pub-id pub-id-type="pmcid">PMC7875123</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="hsr270766-cit-0039">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Takahashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tsutsumi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kurioka</surname>
+</string-name>, et al., “<article-title>Occupational and Socioeconomic Differences in Actigraphically Measured Sleep</article-title>,” <source>Journal of Sleep Research</source>
+<volume>23</volume>, no. <issue>4</issue> (<year>2014</year>): <fpage>458</fpage>–<lpage>462</lpage>, <pub-id pub-id-type="doi">10.1111/jsr.12136</pub-id>.<pub-id pub-id-type="pmid">24628714</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="hsr270766-cit-0040">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Alhasan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Gaston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Jackson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. C.</given-names>
+<surname>Williams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Kawachi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Jackson</surname>
+</string-name>, “<article-title>Neighborhood Social Cohesion and Sleep Health by Age, Sex/Gender, and Race/Ethnicity in the United States</article-title>,” <source>International Journal of Environmental Research and Public Health</source>
+<volume>17</volume>, no. <issue>24</issue> (<year>2020</year>): <elocation-id>9475</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijerph17249475</pub-id>.<pub-id pub-id-type="pmid">33348851</pub-id>
+<pub-id pub-id-type="pmcid">PMC7767208</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="hsr270766-cit-0041">
+<string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Nutakor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Larnyo</surname>
+</string-name>, et al., “<article-title>The Relationship Between Social Capital and Sleep Duration Among Older Adults in Ghana: A Cross‐Sectional Study</article-title>,” <source>International Journal of Public Health</source>
+<volume>68</volume> (<year>2023</year>): <elocation-id>1605876</elocation-id>, <pub-id pub-id-type="doi">10.3389/ijph.2023.1605876</pub-id>.<pub-id pub-id-type="pmid">37457843</pub-id>
+<pub-id pub-id-type="pmcid">PMC10338686</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="hsr270766-cit-0042">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Tong</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Zhu</surname>
+</string-name>, “<article-title>Longitudinal Evidence on Social Trust and Happiness in China: Causal Effects and Mechanisms</article-title>,” <source>Journal of Happiness Studies</source>
+<volume>21</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>1841</fpage>–<lpage>1858</lpage>, <pub-id pub-id-type="doi">10.1007/s10902-019-00159-x</pub-id>.</mixed-citation></ref><ref id="hsr270766-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="hsr270766-cit-0043">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mohammadnabizadeh</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Najafpoor</surname>
+</string-name>, “<article-title>Evaluation of COVID‐19‐Related Anxiety and Mental Health Status During the Pandemic Among Students of Mashhad University of Medical Sciences, 2022</article-title>,” <source>Journal of Community Health Research</source>
+<volume>1</volume> (<year>2023</year>): <fpage>1</fpage>.</mixed-citation></ref><ref id="hsr270766-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="hsr270766-cit-0044">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Xiao</surname>
+</string-name> and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hale</surname>
+</string-name>, “<article-title>Neighborhood Socioeconomic Status, Sleep Duration, and Napping in Middle‐to‐Old Aged us Men and Women</article-title>,” <source>Sleep</source>
+<volume>41</volume>, no. <issue>7</issue> (<year>2018</year>): <elocation-id>zsy076</elocation-id>. <pub-id pub-id-type="doi">10.1093/sleep/zsy076</pub-id>.<pub-id pub-id-type="pmid">29697844</pub-id>
+<pub-id pub-id-type="pmcid">PMC6047422</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="hsr270766-cit-0045">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bassett</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Moore</surname>
+</string-name>, “<article-title>Neighbourhood Disadvantage, Network Capital and Restless Sleep: Is the Association Moderated by Gender in Urban‐Dwelling Adults?</article-title>,” <source>Social Science &amp; Medicine</source>
+<volume>108</volume> (<year>2014</year>): <fpage>185</fpage>–<lpage>193</lpage>, <pub-id pub-id-type="doi">10.1016/j.socscimed.2014.02.029</pub-id>.<pub-id pub-id-type="pmid">24650740</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="hsr270766-cit-0046">
+<string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. J.</given-names>
+<surname>Hong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Kim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Kim</surname>
+</string-name>, “<article-title>Relationship Between Self‐Esteem and Self‐Consciousness in Adolescents: An Eye‐Tracking Study</article-title>,” <source>Psychiatry Investigation</source>
+<volume>16</volume>, no. <issue>4</issue> (<year>2019</year>): <fpage>306</fpage>–<lpage>313</lpage>, <pub-id pub-id-type="doi">10.30773/pi.2019.02.10.3</pub-id>.<pub-id pub-id-type="pmid">31042693</pub-id>
+<pub-id pub-id-type="pmcid">PMC6504767</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="hsr270766-cit-0047">
+<string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Desantis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Diez Roux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Moore</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Baron</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Mujahid</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F. J.</given-names>
+<surname>Nieto</surname>
+</string-name>, “<article-title>Associations of Neighborhood Characteristics With Sleep Timing and Quality: The Multi‐Ethnic Study of Atherosclerosis</article-title>,” <source>Sleep</source>
+<volume>36</volume>, no. <issue>10</issue> (<year>2013</year>): <fpage>1543</fpage>–<lpage>1551</lpage>, <pub-id pub-id-type="doi">10.5665/sleep.3054</pub-id>.<pub-id pub-id-type="pmid">24082314</pub-id>
+<pub-id pub-id-type="pmcid">PMC3773204</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="hsr270766-cit-0048">
+<string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Lisabeth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hickson</surname>
+</string-name>, et al., “<article-title>The Social Patterning of Sleep in African Americans: Associations of Socioeconomic Position and Neighborhood Characteristics With Sleep in the Jackson Heart Study</article-title>,” <source>Sleep</source>
+<volume>39</volume>, no. <issue>9</issue> (<year>2016</year>): <fpage>1749</fpage>–<lpage>1759</lpage>, <pub-id pub-id-type="doi">10.5665/sleep.6106</pub-id>.<pub-id pub-id-type="pmid">27253767</pub-id>
+<pub-id pub-id-type="pmcid">PMC4989264</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="hsr270766-cit-0049">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bixler</surname>
+</string-name>, “<article-title>Sleep and Society: An Epidemiological Perspective</article-title>,” <source>Sleep Medicine</source>
+<volume>10</volume>, no. <issue>Suppl 1</issue> (<year>2009</year>): <fpage>S3</fpage>–<lpage>S6</lpage>, <pub-id pub-id-type="doi">10.1016/j.sleep.2009.07.005</pub-id>.<pub-id pub-id-type="pmid">19660985</pub-id>
+</mixed-citation></ref><ref id="hsr270766-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="hsr270766-cit-0050">
+<string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Adams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Sallis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. L.</given-names>
+<surname>Conway</surname>
+</string-name>, et al., “<article-title>Neighborhood Environment Profiles for Physical Activity Among Older Adults</article-title>,” <source>American Journal of Health Behavior</source>
+<volume>36</volume>, no. <issue>6</issue> (<year>2012</year>): <fpage>757</fpage>–<lpage>769</lpage>, <pub-id pub-id-type="doi">10.5993/AJHB.36.6.4</pub-id>.<pub-id pub-id-type="pmid">23026035</pub-id>
+<pub-id pub-id-type="pmcid">PMC7162696</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="hsr270766-cit-0051">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Miner</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Kryger</surname>
+</string-name>, “<article-title>Sleep in the Aging Population</article-title>,”<source>Sleep Medicine Clinics</source>
+<volume>12</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>31</fpage>–<lpage>38</lpage>, <pub-id pub-id-type="doi">10.1016/j.jsmc.2016.10.008</pub-id>.<pub-id pub-id-type="pmid">28159095</pub-id>
+<pub-id pub-id-type="pmcid">PMC5300306</pub-id></mixed-citation></ref><ref id="hsr270766-bib-0052"><label>52</label><mixed-citation publication-type="miscellaneous" id="hsr270766-cit-0052">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Stone</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hughes</surname>
+</string-name>, “Social Capital: Empirical Meaning and Measurement Validity 01/01 Aust Inst Family Stud,” <year>2002</year>, 27.</mixed-citation></ref><ref id="hsr270766-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="hsr270766-cit-0053">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nieminen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Martelin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Koskinen</surname>
+</string-name>, et al., “<article-title>Measurement and Socio‐Demographic Variation of Social Capital in a Large Population‐Based Survey</article-title>,” <source>Social Indicators Research</source>
+<volume>85</volume>, no. <issue>3</issue> (<year>2007</year>): <fpage>405</fpage>–<lpage>423</lpage>, <pub-id pub-id-type="doi">10.1007/s11205-007-9102-x</pub-id>.</mixed-citation></ref></ref-list></back></article></pmc-articleset>

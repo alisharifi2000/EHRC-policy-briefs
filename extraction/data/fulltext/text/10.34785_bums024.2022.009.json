@@ -1,0 +1,35 @@
+{
+  "article_id": "ART-063",
+  "doi": "10.34785/bums024.2022.009",
+  "safe_id": "10.34785_bums024.2022.009",
+  "title": "Assessment of tetanus immunity in elderly people over 60 years old in Birjand, Iran, 2018-2019",
+  "year": 2022,
+  "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "OpenAlex",
+  "source_url": "https://doi.org/10.34785/bums024.2022.009",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.34785_bums024.2022.009.txt",
+  "word_count": 233,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "Tetanus is a neurological disease associated with increased muscle contraction and spasm in patients. The risk and progression of the disease are higher in elderly patients. Numerous elderly people in our country, especially in rural areas, lack tetanus vaccination in childhood. Due to the weakness of the immune system in the elderly, this study aimed to assess the tetanus immunity in the elderly over 60 years old in Birjand, Iran, 2018-2019. In this cross-sectional descriptive study, the level of tetanus antibody was measured in serum samples of 186 individuals from the elderly population of Birjand in 2018-2019. The mean level of tetanus antibody was estimated at 0.355±0.63 IU/ml, showing that 132 (71%) cases lacked immunity against tetanus (95% CI: 0.23-0.36). In the present study, the level of tetanus antibody decreased significantly with aging (P=0.002), and a significant difference was observed between the job and the level of tetanus antibody (P=0.003). The mean level of tetanus antibody increased significantly in individuals with an increase in education level (P=0.018). However, the mean level of tetanus antibody showed no significant difference with the living place (P=0.232) and gender (P=0.872). In this study, more than 70% of the elderly lacked immunity against tetanus, indicating the need for more attention in providing more health services to the elderly."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "html",
+      "source": "openalex",
+      "url": "https://doi.org/10.34785/bums024.2022.009",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:59:05.148309+00:00"
+}

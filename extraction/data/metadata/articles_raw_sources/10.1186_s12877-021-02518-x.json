@@ -1,0 +1,416 @@
+{
+  "doi": "10.1186/s12877-021-02518-x",
+  "fetched_at": "2026-12-19T10:52:41.423897+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W3209713407",
+    "openalex_url": "https://openalex.org/W3209713407",
+    "title": "Nutrition assessment and geriatric associated conditions among free living elderly people in Birjand, East of Iran: a cross-sectional study",
+    "authors": [
+      "Fatemeh Hoseinzadeh‐Chahkandak",
+      "Mehran Rahimlou",
+      "Fatemeh Salmani",
+      "Elham Ansarifar",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Tayebeh Zeinali"
+    ],
+    "year": 2021,
+    "publication_date": "2021-10-30",
+    "type": "article",
+    "journal": "BMC Geriatrics",
+    "issn": "1471-2318",
+    "publisher": "BioMed Central",
+    "volume": "21",
+    "issue": "1",
+    "pages": "612-612",
+    "cited_by_count": 10,
+    "fwci": 0.5234,
+    "referenced_works_count": 54,
+    "language": "en",
+    "abstract": "BACKGROUND: Few data are available on the nutritional status of Iranian geriatric population. The present study aimed to determine the nutritional status of older adults' population in Birjand, East of Iran. METHODS: The community-based cohort study was performed on older adults population (60 years and older) living in urban and rural areas of Birjand. The mini nutritional assessment (MNA) questionnaire was used to assess nutritional status. Anthropometric and biochemical evaluation were also performed for all of the participants. RESULTS: A total of 1417 geriatric person were enrolled in this study, which, most of them were female (51.9 %). According to MNA tool, most of the participants (73.3 %) had normal nutrition (MNA score ≥ 24). Malnourished (MNA score < 17) and at high risk of malnutrition (MNA score: 17- 23.5) were constituted 0.9 % and 25.8 % of the participants, respectively. Marital status, occupation, period of education and family member were associated with nutritional status. Multiple logistic regression showed that with increase of body mass index (BMI) (OR = 0.96), education years (OR = 0.95), hemoglobin (OR = 0.86) and lymphocyte (OR = 0.98), the odds of malnutrition decreased, but with increase of age the odds (1.03) of malnutrition is also elevated. CONCLUSIONS: MNA could successfully forecast the risk of malnutrition and malnourished people. Sociodemographic factors are associated with the nutritional status.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+    "best_oa_landing_url": "https://doi.org/10.1186/s12877-021-02518-x",
+    "license": "cc-by",
+    "pmid": "34717587",
+    "pmcid": "8557026",
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Zanjan University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.9990000128746033,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Body Composition Measurement Techniques",
+        "score": 0.0003000000142492354,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health Studies",
+        "score": 9.999999747378752e-05,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "nutritional status",
+      "malnutrition",
+      "older adults",
+      "Mini Nutritional Assessment",
+      "geriatric conditions",
+      "sociodemographic factors",
+      "body mass index",
+      "hemoglobin",
+      "lymphocyte count",
+      "Birjand"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.884,
+        "level": 0
+      },
+      {
+        "name": "Malnutrition",
+        "score": 0.793,
+        "level": 2
+      },
+      {
+        "name": "Anthropometry",
+        "score": 0.679,
+        "level": 2
+      },
+      {
+        "name": "Marital status",
+        "score": 0.616,
+        "level": 3
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.551,
+        "level": 2
+      },
+      {
+        "name": "Body mass index",
+        "score": 0.531,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.522,
+        "level": 2
+      },
+      {
+        "name": "Odds ratio",
+        "score": 0.506,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.479,
+        "level": 1
+      },
+      {
+        "name": "Cohort",
+        "score": 0.459,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+        "landing_page_url": "https://doi.org/10.1186/s12877-021-02518-x",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "BMC Geriatrics",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://europepmc.org/articles/PMC8557026",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "Europe PMC (PubMed Central)",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8557026/",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/34717587",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/74c9e25344174b9da290a0b2879b520f",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 5
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 3
+      },
+      {
+        "year": 2023,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "34717587",
+    "pmcid": "PMC8557026",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34717587/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8557026/",
+    "title": "Nutrition assessment and geriatric associated conditions among free living elderly people in Birjand, East of Iran: a cross-sectional study.",
+    "authors": [
+      "Fatemeh Hoseinzadeh-Chahkandak",
+      "Mehran Rahimlou",
+      "Fatemeh Salmani",
+      "Elham Ansarifar",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Tayebeh Zeinali"
+    ],
+    "abstract": "BACKGROUND: Few data are available on the nutritional status of Iranian geriatric population. The present study aimed to determine the nutritional status of older adults' population in Birjand, East of Iran.\nMETHODS: The community-based cohort study was performed on older adults population (60 years and older) living in urban and rural areas of Birjand. The mini nutritional assessment (MNA) questionnaire was used to assess nutritional status. Anthropometric and biochemical evaluation were also performed for all of the participants.\nRESULTS: A total of 1417 geriatric person were enrolled in this study, which, most of them were female (51.9 %). According to MNA tool, most of the participants (73.3 %) had normal nutrition (MNA score ≥ 24). Malnourished (MNA score &lt; 17) and at high risk of malnutrition (MNA score: 17- 23.5) were constituted 0.9 % and 25.8 % of the participants, respectively. Marital status, occupation, period of education and family member were associated with nutritional status. Multiple logistic regression showed that with increase of body mass index (BMI) (OR = 0.96), education years (OR = 0.95), hemoglobin (OR = 0.86) and lymphocyte (OR = 0.98), the odds of malnutrition decreased, but with increase of age the odds (1.03) of malnutrition is also elevated.\nCONCLUSIONS: MNA could successfully forecast the risk of malnutrition and malnourished people. Sociodemographic factors are associated with the nutritional status.",
+    "journal": "BMC geriatrics",
+    "year": 2021,
+    "volume": "21",
+    "issue": "1",
+    "pages": "612",
+    "mesh_terms": [
+      "Aged",
+      "Cohort Studies",
+      "Cross-Sectional Studies",
+      "Female",
+      "Geriatric Assessment",
+      "Humans",
+      "Iran",
+      "Nutrition Assessment"
+    ],
+    "keywords": [
+      "Aged",
+      "Association",
+      "Malnutrition",
+      "Nutrition assessment",
+      "Nutritional status"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "34717587",
+    "source": "MED",
+    "pmid": "34717587",
+    "pmcid": "PMC8557026",
+    "title": "Nutrition assessment and geriatric associated conditions among free living elderly people in Birjand, East of Iran: a cross-sectional study.",
+    "abstract": "Background Few data are available on the nutritional status of Iranian geriatric population. The present study aimed to determine the nutritional status of older adults' population in Birjand, East of Iran. Methods The community-based cohort study was performed on older adults population (60 years and older) living in urban and rural areas of Birjand. The mini nutritional assessment (MNA) questionnaire was used to assess nutritional status. Anthropometric and biochemical evaluation were also performed for all of the participants. Results A total of 1417 geriatric person were enrolled in this study, which, most of them were female (51.9 %). According to MNA tool, most of the participants (73.3 %) had normal nutrition (MNA score ≥ 24). Malnourished (MNA score Conclusions MNA could successfully forecast the risk of malnutrition and malnourished people. Sociodemographic factors are associated with the nutritional status.",
+    "journal": "BMC geriatrics",
+    "year": 2021,
+    "cited_by_count": 7,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Association",
+      "Aged",
+      "Nutrition assessment",
+      "Malnutrition",
+      "nutritional status"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8557026/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8557026&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Unpaywall"
+      },
+      {
+        "url": "https://doi.org/10.1186/s12877-021-02518-x",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC8557026",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC8557026?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/34717587"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Nutrition assessment and geriatric associated conditions among free living elderly people in Birjand, East of Iran: a cross-sectional study",
+    "authors": [
+      "Fatemeh Hoseinzadeh-Chahkandak",
+      "Mehran Rahimlou",
+      "Fatemeh Salmani",
+      "Elham Ansarifar",
+      "Mitra Moodi",
+      "Farshad Sharifi",
+      "Tayebeh Zeinali"
+    ],
+    "journal": "BMC Geriatrics",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2021,
+    "volume": "21",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "Abstract Background Few data are available on the nutritional status of Iranian geriatric population. The present study aimed to determine the nutritional status of older adults’ population in Birjand, East of Iran. Methods The community-based cohort study was performed on older adults population (60 years and older) living in urban and rural areas of Birjand. The mini nutritional assessment (MNA) questionnaire was used to assess nutritional status. Anthropometric and biochemical evaluation were also performed for all of the participants. Results A total of 1417 geriatric person were enrolled in this study, which, most of them were female (51.9 %). According to MNA tool, most of the participants (73.3 %) had normal nutrition (MNA score ≥ 24). Malnourished (MNA score &lt; 17) and at high risk of malnutrition (MNA score: 17- 23.5) were constituted 0.9 % and 25.8 % of the participants, respectively. Marital status, occupation, period of education and family member were associated with nutritional status. Multiple logistic regression showed that with increase of body mass index (BMI) (OR = 0.96), education years (OR = 0.95), hemoglobin (OR = 0.86) and lymphocyte (OR = 0.98), the odds of malnutrition decreased, but with increase of age the odds (1.03) of malnutrition is also elevated. Conclusions MNA could successfully forecast the risk of malnutrition and malnourished people. Sociodemographic factors are associated with the nutritional status.",
+    "cited_by_count": 7,
+    "reference_count": 56,
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s12877-021-02518-x.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1186/s12877-021-02518-x/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s12877-021-02518-x.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1186/s12877-021-02518-x"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+    "best_oa_landing_url": "https://doi.org/10.1186/s12877-021-02518-x",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+        "url_for_landing_page": "https://doi.org/10.1186/s12877-021-02518-x",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://europepmc.org/articles/PMC8557026",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8557026/",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "85ed3db9b00c312129963ff386567a6a8c6990fb",
+    "url": "https://www.semanticscholar.org/paper/85ed3db9b00c312129963ff386567a6a8c6990fb",
+    "title": "Nutrition assessment and geriatric associated conditions among free living elderly people in Birjand, East of Iran: a cross-sectional study",
+    "year": 2021,
+    "abstract": "Background Few data are available on the nutritional status of Iranian geriatric population. The present study aimed to determine the nutritional status of older adults’ population in Birjand, East of Iran. Methods The community-based cohort study was performed on older adults population (60 years and older) living in urban and rural areas of Birjand. The mini nutritional assessment (MNA) questionnaire was used to assess nutritional status. Anthropometric and biochemical evaluation were also performed for all of the participants. Results A total of 1417 geriatric person were enrolled in this study, which, most of them were female (51.9 %). According to MNA tool, most of the participants (73.3 %) had normal nutrition (MNA score ≥ 24). Malnourished (MNA score < 17) and at high risk of malnutrition (MNA score: 17- 23.5) were constituted 0.9 % and 25.8 % of the participants, respectively. Marital status, occupation, period of education and family member were associated with nutritional status. Multiple logistic regression showed that with increase of body mass index (BMI) (OR = 0.96), education years (OR = 0.95), hemoglobin (OR = 0.86) and lymphocyte (OR = 0.98), the odds of malnutrition decreased, but with increase of age the odds (1.03) of malnutrition is also elevated. Conclusions MNA could successfully forecast the risk of malnutrition and malnourished people. Sociodemographic factors are associated with the nutritional status.",
+    "citation_count": 7,
+    "influential_citation_count": 1,
+    "is_oa": true,
+    "oa_pdf_url": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+    "oa_pdf_status": "GOLD",
+    "tldr": "MNA could successfully forecast the risk of malnutrition and malnourished people and Sociodemographic factors are associated with the nutritional status.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "34717587",
+    "pmcid": "8557026"
+  }
+}

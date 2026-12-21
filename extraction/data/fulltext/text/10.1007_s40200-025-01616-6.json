@@ -1,0 +1,83 @@
+{
+  "article_id": "ART-015",
+  "doi": "10.1007/s40200-025-01616-6",
+  "safe_id": "10.1007_s40200-025-01616-6",
+  "title": "Abdominal obesity as a risk factor for sarcopenia among the community-dwelling older adults: data from baseline phase of Birjand longitudinal aging study",
+  "year": 2025,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.1007/s40200-025-01616-6",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-025-01616-6.txt",
+  "word_count": 234,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "OBJECTIVES: Sarcopenia could be linked to abdominal obesity through various mechanisms. The aim of the current study was to evaluate the association between sarcopenia and abdominal obesity among community-dwelling aged population.\nMETHODS: Data were collected from 1356 eligible older adults (≥ 60 years) who participated in the baseline phase of Birjand Longitudinal Aging Study (BLAS) in 2019. Body mass index (BMI), waist circumference (WC), hip circumference (HC), waist-to-height ratio (WHtR), waist-to-hip ratio (WHR), a body shape index (ABSI), body roundness index (BRI), and body adiposity index (BAI) were measured. Sarcopenia was assessed based on hand grip strength, appendicular skeletal muscle mass (ASMM) and gait speed.\nRESULTS: In the studied population, 834 individuals were sarcopenic. The best predictors of sarcopenia and low gait speed were BAI and WHtR (AUC = 0.61 to 0.65). All abdominal obesity indices were risk factors for sarcopenia, except for WHR. ABSI was significantly and directly associated with sarcopenia, only in the crude model (OR (95%CI): 1.14 (1.02; 1.28), P = 0.02). WHR, WHtR, BMI, and WC increased and ABSI decreased the odds of low handgrip strength.\nCONCLUSIONS: Most abdominal obesity indices were identified as risk factors for sarcopenia except for WHR. Anthropometric indices can be considered for evaluating the risk of sarcopenia in the elderly.\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-025-01616-6."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11972270&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    },
+    {
+      "kind": "xml",
+      "source": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11972270/fullTextXml",
+      "result": "HTTP_404"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11972270&blobtype=pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/pdf/40200_2025_Article_1616.pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC11972270?pdf=render",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01616-6.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "pmc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972270/",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC11972270",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://doi.org/10.1007/s40200-025-01616-6",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:52.924288+00:00"
+}

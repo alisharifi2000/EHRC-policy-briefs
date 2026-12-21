@@ -1,0 +1,389 @@
+{
+  "doi": "10.1007/s40200-024-01434-2",
+  "fetched_at": "2026-12-19T10:50:24.116612+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4396633437",
+    "openalex_url": "https://openalex.org/W4396633437",
+    "title": "The association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus among the elderly population",
+    "authors": [
+      "Mohammad‐Hossein Heydari",
+      "Farshad Sharifi",
+      "Shayan Sobhaninejad",
+      "Ali Sharifi",
+      "Leili Alizadeh",
+      "Soheila Darmiani",
+      "Shima Bijari",
+      "Parvin Parvaie",
+      "Soheila Bakhshandeh",
+      "Shervan Shoaee",
+      "Mohammad Hossein Khoshnevisan"
+    ],
+    "year": 2024,
+    "publication_date": "2024-05-04",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "23",
+    "issue": "1",
+    "pages": "1371-1380",
+    "cited_by_count": 11,
+    "fwci": 2.1189,
+    "referenced_works_count": 46,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196431/pdf/40200_2024_Article_1434.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196431/pdf/40200_2024_Article_1434.pdf",
+    "best_oa_landing_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11196431",
+    "license": null,
+    "pmid": "38932804",
+    "pmcid": "11196431",
+    "institutions": [
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Non-Communicable Diseases Research Center",
+      "Shahid Beheshti University of Medical Sciences",
+      "Tehran University of Medical Sciences",
+      "Birjand University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Oral microbiology and periodontitis research",
+        "score": 0.7778000235557556,
+        "field": "Dentistry",
+        "subfield": "Periodontics",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Dental Health and Care Utilization",
+        "score": 0.2190999984741211,
+        "field": "Dentistry",
+        "subfield": "General Dentistry",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Diabetic Foot Ulcer Assessment and Management",
+        "score": 0.00019999999494757503,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "dental caries",
+      "periodontitis",
+      "gingivitis",
+      "tooth loss",
+      "edentulism",
+      "diabetes mellitus",
+      "uncontrolled diabetes",
+      "older adults",
+      "oral health",
+      "HbA1c",
+      "DMFT index",
+      "Iranian older adults",
+      "oral health education",
+      "oral health services",
+      "dental workforce"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.951,
+        "level": 0
+      },
+      {
+        "name": "Edentulism",
+        "score": 0.925,
+        "level": 3
+      },
+      {
+        "name": "Diabetes mellitus",
+        "score": 0.829,
+        "level": 2
+      },
+      {
+        "name": "Gingivitis",
+        "score": 0.825,
+        "level": 2
+      },
+      {
+        "name": "Periodontitis",
+        "score": 0.808,
+        "level": 2
+      },
+      {
+        "name": "Tooth loss",
+        "score": 0.681,
+        "level": 3
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.638,
+        "level": 2
+      },
+      {
+        "name": "Dentistry",
+        "score": 0.553,
+        "level": 1
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.514,
+        "level": 1
+      },
+      {
+        "name": "Population",
+        "score": 0.49,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-024-01434-2",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196431/pdf/40200_2024_Article_1434.pdf",
+        "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11196431",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38932804",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 5
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 5
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "38932804",
+    "pmcid": "PMC11196431",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38932804/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196431/",
+    "title": "The association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus among the elderly population.",
+    "authors": [
+      "Mohammad-Hossein Heydari",
+      "Farshad Sharifi",
+      "Shayan Sobhaninejad",
+      "Ali Sharifi",
+      "Leili Alizadeh",
+      "Soheila Darmiani",
+      "Shima Bijari",
+      "Parvin Parvaie",
+      "Soheila Bakhshandeh",
+      "Shervan Shoaee",
+      "Mohammad-Hossein Khoshnevisan"
+    ],
+    "abstract": "PURPOSE: Our study investigated the association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus (DM) among the elderly population, representing the first study of its kind in Iran.\nMETHODS: This was a cross-sectional community-based study as a part of the second wave of the Birjand longitudinal aging study (BLAS, 2021-2022) for people older than 60. We used the Comprehensive Geriatric Oral Health Assessment Tool (CGOHAT) for the oral health evaluation. Participants were initially categorized into diabetic and non-diabetic groups. Those patients with DM were further categorised into uncontrolled and controlled diabetes based on their HbA1c level. The association between periodontitis, gingivitis, and edentulism with type II diabetes mellitus and uncontrolled diabetes was assessed using logistic regression.\nRESULTS: Among the 1,011 participants, 324 (32.04%) had DM. The mean ± SD DMFT was 27.06 ± 7.71 and 27.07 ± 7.72 among those with and without DM, respectively ( p = 0.976 ). The M index comprised 85.46% of the total DMFT among those without DM and 84.51% among those with DM. The prevalence of periodontitis was higher among those without DM (110, 32.84%, p = 0.390 ). The prevalence of gingivitis was higher among those with DM (73, 45.06%, p = 0.617 ). Among the diabetic group, 137 (42.28%) had controlled DM. Based on the adjusted matched multivariate logistic model, decayed teeth (1.24, 95%CI: 1.06 - 1.46, p-value = 0.006 ), periodontitis (2.78, 95%CI: 1.02 - 7.56, p-value = 0.044 ), and moderate tooth loss (5.73, 95%CI: 1.13 - 28.88, p-value = 0.034 ) were significantly associated with increased odds of uncontrolled DM.\nCONCLUSIONS: Based on the findings of this study, tooth loss was highly prevalent among the elderly Iranians regardless of their diabetes status. Also, periodontitis, tooth loss, and decayed teeth were significantly associated with increased odds of poor glycemic control among those with DM. Thus, it can be concluded that improving the oral health of the geriatric population may be a crucial part of improving the glycemic control among those with diabetes which has been frequently neglected.\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-024-01434-2.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2024,
+    "volume": "23",
+    "issue": "1",
+    "pages": "1371-1380",
+    "mesh_terms": [],
+    "keywords": [
+      "DMFT",
+      "Diabetes mellitus",
+      "Geriatrics",
+      "Gingivitis",
+      "Periodontitis",
+      "Tooth loss"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "38932804",
+    "source": "MED",
+    "pmid": "38932804",
+    "pmcid": "PMC11196431",
+    "title": "The association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus among the elderly population.",
+    "abstract": "Purpose Our study investigated the association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus (DM) among the elderly population, representing the first study of its kind in Iran. Methods This was a cross-sectional community-based study as a part of the second wave of the Birjand longitudinal aging study (BLAS, 2021-2022) for people older than 60. We used the Comprehensive Geriatric Oral Health Assessment Tool (CGOHAT) for the oral health evaluation. Participants were initially categorized into diabetic and non-diabetic groups. Those patients with DM were further categorised into uncontrolled and controlled diabetes based on their HbA1c level. The association between periodontitis, gingivitis, and edentulism with type II diabetes mellitus and uncontrolled diabetes was assessed using logistic regression. Results Among the 1,011 participants, 324 (32.04%) had DM. The mean ± SD DMFT was 27.06 ± 7.71 and 27.07 ± 7.72 among those with and without DM, respectively ( p = 0.976 ). The M index comprised 85.46% of the total DMFT among those without DM and 84.51% among those with DM. The prevalence of periodontitis was higher among those without DM (110, 32.84%, p = 0.390 ). The prevalence of gingivitis was higher among those with DM (73, 45.06%, p = 0.617 ). Among the diabetic group, 137 (42.28%) had controlled DM. Based on the adjusted matched multivariate logistic model, decayed teeth (1.24, 95%CI: 1.06 - 1.46, p-value = 0.006 ), periodontitis (2.78, 95%CI: 1.02 - 7.56, p-value = 0.044 ), and moderate tooth loss (5.73, 95%CI: 1.13 - 28.88, p-value = 0.034 ) were significantly associated with increased odds of uncontrolled DM. Conclusions Based on the findings of this study, tooth loss was highly prevalent among the elderly Iranians regardless of their diabetes status. Also, periodontitis, tooth loss, and decayed teeth were significantly associated with increased odds of poor glycemic control among those with DM. Thus, it can be concluded that improving the oral health of the geriatric population may be a crucial part of improving the glycemic control among those with diabetes which has been frequently neglected. Supplementary information The online version contains supplementary material available at 10.1007/s40200-024-01434-2.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2024,
+    "cited_by_count": 6,
+    "is_oa": false,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Diabetes mellitus",
+      "Periodontitis",
+      "Tooth loss",
+      "Geriatrics",
+      "Gingivitis",
+      "Dmft"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11196431/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC11196431&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-024-01434-2",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC11196431",
+        "availability": "Free",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC11196431?pdf=render",
+        "availability": "Free",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://doi.org/10.1007/s40200-024-01434-2",
+        "availability": "Free",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/38932804"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "The association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus among the elderly population",
+    "authors": [
+      "Mohammad-Hossein Heydari",
+      "Farshad Sharifi",
+      "Shayan Sobhaninejad",
+      "Ali Sharifi",
+      "Leili Alizadeh",
+      "Soheila Darmiani",
+      "Shima Bijari",
+      "Parvin Parvaie",
+      "Soheila Bakhshandeh",
+      "Shervan Shoaee",
+      "Mohammad-Hossein Khoshnevisan"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2024,
+    "volume": "23",
+    "issue": "1",
+    "pages": "1371-1380",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 6,
+    "reference_count": 50,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-024-01434-2.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-024-01434-2/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-024-01434-2.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40200-024-01434-2"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196431/pdf/40200_2024_Article_1434.pdf",
+    "best_oa_landing_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11196431",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196431/pdf/40200_2024_Article_1434.pdf",
+        "url_for_landing_page": "https://www.ncbi.nlm.nih.gov/pmc/articles/11196431",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "860a06f6443eeb0957afbc7cf5a6d4993156a0af",
+    "url": "https://www.semanticscholar.org/paper/860a06f6443eeb0957afbc7cf5a6d4993156a0af",
+    "title": "The association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus among the elderly population",
+    "year": 2024,
+    "abstract": "",
+    "citation_count": 7,
+    "influential_citation_count": 1,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196431/pdf/40200_2024_Article_1434.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "Tooth loss was highly prevalent among the elderly Iranians regardless of their diabetes status and periodontitis, tooth loss, and decayed teeth were significantly associated with increased odds of poor glycemic control among those with DM.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "38932804",
+    "pmcid": "11196431"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "doi": "10.3233/mnm-230087",
+  "fetched_at": "2026-12-19T10:48:29.023620+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4400582458",
+    "openalex_url": "https://openalex.org/W4400582458",
+    "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Zohreh Sajadi Hezaveh",
+      "Atefe Kami",
+      "Seyed Masoud Arzaghi",
+      "Aliakbar Esmaeili",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2024,
+    "publication_date": "2024-07-12",
+    "type": "article",
+    "journal": "Mediterranean Journal of Nutrition and Metabolism",
+    "issn": "1973-798X",
+    "publisher": "IOS Press",
+    "volume": "17",
+    "issue": "3",
+    "pages": "179-189",
+    "cited_by_count": 3,
+    "fwci": 0.6894,
+    "referenced_works_count": 27,
+    "language": "en",
+    "abstract": "BACKGROUND: Egg consumption may be associated with the risk of depression. OBJECTIVES: We aimed to assess this possible relationship in the context of the Birjand longitudinal aging study (BLAS). METHODS: In this cross-sectional study PHQ-9 was used to assess depression in a total of 1364 adults above 60 years of age, participating in the first stage of BLAS between September 2018 to April 2019. Socio-demographic information, anthropometric indices, and number of whole eggs consumed per week were assessed. Depression was assessed across the egg consumption groups: low (≤1 eggs/week), moderate (≥2 to ≤3 eggs/week), and high (≥4 eggs/week), and the association was investigated using logistic regression. RESULTS: Mean egg intake in the studied population was 2.4 eggs/week. In the crude model and after adjustment for age and sex, moderate and high egg consumption were both associated with lower risk of depression in older adults (P≤0.05). Adjustment for more confounding variables revealed that only moderate egg consumption protected against depression, while high egg consumers were still at risk of depression. CONCLUSION: Both moderate and high egg intake had reverse association with depression, and reduced the odds of depression among the elderly to approximately 30–40%. Future longitudinal studies could better confirm this association.",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Birjand University of Medical Sciences",
+      "The University of Sydney",
+      "Golestan University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR",
+      "AU"
+    ],
+    "topics": [
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.986299991607666,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health Studies",
+        "score": 0.003599999938160181,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.0020000000949949026,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "depression",
+      "older adults",
+      "dietary intake",
+      "protective effect",
+      "PHQ-9"
+    ],
+    "concepts": [
+      {
+        "name": "Depression (economics)",
+        "score": 0.643,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.594,
+        "level": 2
+      },
+      {
+        "name": "Association (psychology)",
+        "score": 0.505,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.44,
+        "level": 0
+      },
+      {
+        "name": "Medicine",
+        "score": 0.362,
+        "level": 0
+      },
+      {
+        "name": "Economics",
+        "score": 0.044,
+        "level": 0
+      },
+      {
+        "name": "Macroeconomics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Pathology",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Psychotherapist",
+        "score": 0.0,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.3233/mnm-230087",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Mediterranean Journal of Nutrition and Metabolism",
+        "host_type": "journal"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Zohreh Sajadi Hezaveh",
+      "Atefe Kami",
+      "Seyed Masoud Arzaghi",
+      "Aliakbar Esmaeili",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Mediterranean Journal of Nutrition and Metabolism",
+    "publisher": "SAGE Publications",
+    "year": 2024,
+    "volume": "17",
+    "issue": "3",
+    "pages": "179-189",
+    "type": "journal-article",
+    "abstract": "BACKGROUND: Egg consumption may be associated with the risk of depression. OBJECTIVES: We aimed to assess this possible relationship in the context of the Birjand longitudinal aging study (BLAS). METHODS: In this cross-sectional study PHQ-9 was used to assess depression in a total of 1364 adults above 60 years of age, participating in the first stage of BLAS between September 2018 to April 2019. Socio-demographic information, anthropometric indices, and number of whole eggs consumed per week were assessed. Depression was assessed across the egg consumption groups: low (≤1 eggs/week), moderate (≥2 to ≤3 eggs/week), and high (≥4 eggs/week), and the association was investigated using logistic regression. RESULTS: Mean egg intake in the studied population was 2.4 eggs/week. In the crude model and after adjustment for age and sex, moderate and high egg consumption were both associated with lower risk of depression in older adults (P≤0.05). Adjustment for more confounding variables revealed that only moderate egg consumption protected against depression, while high egg consumers were still at risk of depression. CONCLUSION: Both moderate and high egg intake had reverse association with depression, and reduced the odds of depression among the elderly to approximately 30–40%. Future longitudinal studies could better confirm this association.",
+    "cited_by_count": 2,
+    "reference_count": 30,
+    "licenses": [],
+    "links": [
+      {
+        "url": "https://content.iospress.com/download?id=10.3233/MNM-230087",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.3233/mnm-230087"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "312cf5cb9efcd80749f8c2a46abbaadbc80ae329",
+    "url": "https://www.semanticscholar.org/paper/312cf5cb9efcd80749f8c2a46abbaadbc80ae329",
+    "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "abstract": "BACKGROUND: Egg consumption may be associated with the risk of depression. OBJECTIVES: We aimed to assess this possible relationship in the context of the Birjand longitudinal aging study (BLAS). METHODS: In this cross-sectional study PHQ-9 was used to assess depression in a total of 1364 adults above 60 years of age, participating in the first stage of BLAS between September 2018 to April 2019. Socio-demographic information, anthropometric indices, and number of whole eggs consumed per week were assessed. Depression was assessed across the egg consumption groups: low (≤1 eggs/week), moderate (≥2 to ≤3 eggs/week), and high (≥4 eggs/week), and the association was investigated using logistic regression. RESULTS: Mean egg intake in the studied population was 2.4 eggs/week. In the crude model and after adjustment for age and sex, moderate and high egg consumption were both associated with lower risk of depression in older adults (P≤0.05). Adjustment for more confounding variables revealed that only moderate egg consumption protected against depression, while high egg consumers were still at risk of depression. CONCLUSION: Both moderate and high egg intake had reverse association with depression, and reduced the odds of depression among the elderly to approximately 30–40%. Future longitudinal studies could better confirm this association.",
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": null,
+    "tldr": "Both moderate and high egg intake had reverse association with depression, and reduced the odds of depression among the elderly to approximately 30–40%.",
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "article_id": "ART-013",
+  "doi": "10.1016/j.gerinurse.2025.03.052",
+  "safe_id": "10.1016_j.gerinurse.2025.03.052",
+  "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study",
+  "year": 2025,
+  "journal": "Geriatric Nursing",
+  "is_oa": false,
+  "oa_status": "closed",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "SemanticScholar",
+  "source_url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1016_j.gerinurse.2025.03.052.txt",
+  "word_count": 157,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "BACKGROUND\nCognitive impairment prevalence is rising with population aging. This study examined the relationship between handgrip strength and gait speed with cognitive impairment and performance in older adults.\n\n\nMETHODS\nThis cross-sectional study used baseline data from Birjand Longitudinal Aging Study (BLAS), including 1347 older adults. Cognitive function was evaluated using the six-item Cognitive Impairment Test (6-CIT). Gait speed was measured over six meters, and grip strength was assessed with hand dynamometers.\n\n\nRESULTS\nAfter adjusting for potential confounders, the association between low handgrip strength and cognitive impairment lost its significance (relative risk ratio (RRR) = 1.07, 95% CI: 0.70, 1.63). However, low gait speed remained significantly associated with dementia (RRR = 1.92, 95% CI: 1.23, 3.01) after adjusting for age, sex, education, body mass index (BMI), hypertension, and depressive symptoms.\n\n\nCONCLUSION\nLow gait speed is significantly associated with dementia, highlighting the importance of incorporating physical function measures into dementia risk assessments."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "crossref",
+      "url": "https://api.elsevier.com/content/article/PII:S0197457225001399?httpAccept=text/xml",
+      "result": "INVALID_OR_NON_FULLTEXT_XML"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:39.720368+00:00"
+}

@@ -1,0 +1,394 @@
+{
+  "doi": "10.1007/s40520-026-03419-y",
+  "fetched_at": "2026-12-19T10:51:01.823815+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7162530934",
+    "openalex_url": "https://openalex.org/W7162530934",
+    "title": "Associations between pain and cognitive impairment in older adults: findings from the birjand longitudinal aging study",
+    "authors": [
+      "Akam Ramezani",
+      "Shakiba Rahimi",
+      "Azin Soltani",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2026,
+    "publication_date": "2026-05-27",
+    "type": "article",
+    "journal": "Aging Clinical and Experimental Research",
+    "issn": "1594-0667",
+    "publisher": "Springer Science+Business Media",
+    "volume": "38",
+    "issue": "1",
+    "pages": "164",
+    "cited_by_count": 1,
+    "fwci": 2.1259,
+    "referenced_works_count": 74,
+    "language": "en",
+    "abstract": "BACKGROUND: Chronic pain is highly prevalent among older adults and has been shown to be associated with differences in cognitive function. While pain intensity reflects the severity of pain, pain interference assesses the extent to which pain disrupts daily activities. Distinguishing between these dimensions of pain and their associations with cognitive function may improve understanding of how pain relates to cognitive health in older populations. METHODS: This cross-sectional study was conducted using baseline data from the Birjand Longitudinal Aging Study (BLAS). Pain was assessed using the Brief Pain Inventory (BPI), with pain severity defined as the mean of items 3-6 and pain interference assessed using item 9. Cognitive impairment was determined based on the combination results of the Six Item Cognitive Impairment Test (6-CIT), the Abbreviated Mental Test Score (AMTS), and the Category Fluency Test (CFT). Multiple logistic regression models were employed to examine associations between pain measures and cognitive impairment, adjusting for potential confounders. RESULTS: Among 1,343 participants (mean age: 69.73 ± 7.53 years; 51.82% female), 59.64% were classified as cognitively impaired. In analyses adjusted for covariates selected based on the DAG-informed model, both pain severity and pain interference were significantly associated with cognitive impairment (pain severity: OR = 1.09, 95% CI: 1.02-1.15, p = 0.005; pain interference: OR = 1.13, 95% CI: 1.04-1.22, p = 0.003). Sensitivity analyses showed consistent findings, with significant associations observed for both pain severity (OR = 1.12, 95% CI: 1.03-1.21, p = 0.004) and pain interference (OR = 1.16, 95% CI: 1.05-1.28, p = 0.002). CONCLUSION: Both pain severity and pain interference were significantly associated with cognitive impairment after adjustment for key confounders. These findings highlight the importance of addressing pain's impact on daily functioning to mitigate cognitive decline in this population.",
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1007/s40520-026-03419-y",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-026-03419-y",
+    "license": "cc-by-nc-nd",
+    "pmid": "42201471",
+    "pmcid": "13391442",
+    "institutions": [
+      "Iran University of Medical Sciences",
+      "Metabolomics and Genomics Research Center",
+      "Endocrinology and Metabolism Molecular-Cellular Sciences Institute",
+      "Tehran University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.8446999788284302,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Pain Management and Opioid Use",
+        "score": 0.06679999828338623,
+        "field": "Medicine",
+        "subfield": "Anesthesiology and Pain Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Musculoskeletal pain and rehabilitation",
+        "score": 0.02070000022649765,
+        "field": "Health Professions",
+        "subfield": "Physical Therapy, Sports Therapy and Rehabilitation",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "chronic pain",
+      "cognitive impairment",
+      "older adults",
+      "pain intensity",
+      "pain interference",
+      "cognitive decline",
+      "Brief Pain Inventory"
+    ],
+    "concepts": [
+      {
+        "name": "Cognition",
+        "score": 0.657,
+        "level": 2
+      },
+      {
+        "name": "Verbal fluency test",
+        "score": 0.52,
+        "level": 4
+      },
+      {
+        "name": "Brief Pain Inventory",
+        "score": 0.481,
+        "level": 3
+      },
+      {
+        "name": "Pain catastrophizing",
+        "score": 0.479,
+        "level": 3
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.478,
+        "level": 2
+      },
+      {
+        "name": "Chronic pain",
+        "score": 0.472,
+        "level": 2
+      },
+      {
+        "name": "Cognitive impairment",
+        "score": 0.437,
+        "level": 3
+      },
+      {
+        "name": "Medicine",
+        "score": 0.422,
+        "level": 0
+      },
+      {
+        "name": "Psychology",
+        "score": 0.421,
+        "level": 0
+      },
+      {
+        "name": "Cognitive test",
+        "score": 0.406,
+        "level": 3
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40520-026-03419-y",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "Aging Clinical and Experimental Research",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.researchsquare.com/article/rs-8852522/latest.pdf",
+        "landing_page_url": "https://doi.org/10.21203/rs.3.rs-8852522/v1",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "source_name": "Research Square",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13391442/pdf/40520_2026_Article_3419.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13391442/",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42201471",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "42201471",
+    "pmcid": "PMC13391442",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42201471/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13391442/",
+    "title": "Associations between pain and cognitive impairment in older adults: findings from the birjand longitudinal aging study.",
+    "authors": [
+      "Akam Ramezani",
+      "Shakiba Rahimi",
+      "Azin Soltani",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "abstract": "BACKGROUND: Chronic pain is highly prevalent among older adults and has been shown to be associated with differences in cognitive function. While pain intensity reflects the severity of pain, pain interference assesses the extent to which pain disrupts daily activities. Distinguishing between these dimensions of pain and their associations with cognitive function may improve understanding of how pain relates to cognitive health in older populations.\nMETHODS: This cross-sectional study was conducted using baseline data from the Birjand Longitudinal Aging Study (BLAS). Pain was assessed using the Brief Pain Inventory (BPI), with pain severity defined as the mean of items 3-6 and pain interference assessed using item 9. Cognitive impairment was determined based on the combination results of the Six Item Cognitive Impairment Test (6-CIT), the Abbreviated Mental Test Score (AMTS), and the Category Fluency Test (CFT). Multiple logistic regression models were employed to examine associations between pain measures and cognitive impairment, adjusting for potential confounders.\nRESULTS: Among 1,343 participants (mean age: 69.73 ± 7.53 years; 51.82% female), 59.64% were classified as cognitively impaired. In analyses adjusted for covariates selected based on the DAG-informed model, both pain severity and pain interference were significantly associated with cognitive impairment (pain severity: OR = 1.09, 95% CI: 1.02-1.15, p = 0.005; pain interference: OR = 1.13, 95% CI: 1.04-1.22, p = 0.003). Sensitivity analyses showed consistent findings, with significant associations observed for both pain severity (OR = 1.12, 95% CI: 1.03-1.21, p = 0.004) and pain interference (OR = 1.16, 95% CI: 1.05-1.28, p = 0.002).\nCONCLUSION: Both pain severity and pain interference were significantly associated with cognitive impairment after adjustment for key confounders. These findings highlight the importance of addressing pain's impact on daily functioning to mitigate cognitive decline in this population.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2026,
+    "volume": "38",
+    "issue": "1",
+    "pages": null,
+    "mesh_terms": [
+      "Humans",
+      "Female",
+      "Aged",
+      "Longitudinal Studies",
+      "Cross-Sectional Studies",
+      "Aging",
+      "Male",
+      "Cognitive Dysfunction",
+      "Pain Measurement",
+      "Pain",
+      "Chronic Pain",
+      "Middle Aged"
+    ],
+    "keywords": [
+      "Birjand Longitudinal Aging Study",
+      "Chronic pain",
+      "cognitive impairment",
+      "older adults",
+      "pain interference"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "42201471",
+    "source": "MED",
+    "pmid": "42201471",
+    "pmcid": "PMC13391442",
+    "title": "Associations between pain and cognitive impairment in older adults: findings from the birjand longitudinal aging study.",
+    "abstract": "Background Chronic pain is highly prevalent among older adults and has been shown to be associated with differences in cognitive function. While pain intensity reflects the severity of pain, pain interference assesses the extent to which pain disrupts daily activities. Distinguishing between these dimensions of pain and their associations with cognitive function may improve understanding of how pain relates to cognitive health in older populations. Methods This cross-sectional study was conducted using baseline data from the Birjand Longitudinal Aging Study (BLAS). Pain was assessed using the Brief Pain Inventory (BPI), with pain severity defined as the mean of items 3-6 and pain interference assessed using item 9. Cognitive impairment was determined based on the combination results of the Six Item Cognitive Impairment Test (6-CIT), the Abbreviated Mental Test Score (AMTS), and the Category Fluency Test (CFT). Multiple logistic regression models were employed to examine associations between pain measures and cognitive impairment, adjusting for potential confounders. Results Among 1,343 participants (mean age: 69.73 ± 7.53 years; 51.82% female), 59.64% were classified as cognitively impaired. In analyses adjusted for covariates selected based on the DAG-informed model, both pain severity and pain interference were significantly associated with cognitive impairment (pain severity: OR = 1.09, 95% CI: 1.02-1.15, p = 0.005; pain interference: OR = 1.13, 95% CI: 1.04-1.22, p = 0.003). Sensitivity analyses showed consistent findings, with significant associations observed for both pain severity (OR = 1.12, 95% CI: 1.03-1.21, p = 0.004) and pain interference (OR = 1.16, 95% CI: 1.05-1.28, p = 0.002). Conclusion Both pain severity and pain interference were significantly associated with cognitive impairment after adjustment for key confounders. These findings highlight the importance of addressing pain's impact on daily functioning to mitigate cognitive decline in this population.",
+    "journal": "Aging clinical and experimental research",
+    "year": 2026,
+    "cited_by_count": 1,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by-nc-nd",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Chronic pain",
+      "Cognitive impairment",
+      "Older Adults",
+      "Pain Interference",
+      "Birjand Longitudinal Aging Study"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13391442/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13391442&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40520-026-03419-y",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC13391442",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC13391442?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/42201471"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Associations between pain and cognitive impairment in older adults: findings from the birjand longitudinal aging study",
+    "authors": [
+      "Akam Ramezani",
+      "Shakiba Rahimi",
+      "Azin Soltani",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Aging Clinical and Experimental Research",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2026,
+    "volume": "38",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 1,
+    "reference_count": 74,
+    "licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s40520-026-03419-y",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03419-y.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40520-026-03419-y.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40520-026-03419-y"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1007/s40520-026-03419-y",
+    "license": "cc-by-nc-nd",
+    "oa_locations": [
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://doi.org/10.1007/s40520-026-03419-y",
+        "host_type": "publisher",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://www.researchsquare.com/article/rs-8852522/latest.pdf",
+        "url_for_landing_page": "https://doi.org/10.21203/rs.3.rs-8852522/v1",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13391442/pdf/40520_2026_Article_3419.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13391442/",
+        "host_type": "repository",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "9a00e69a2eaaee6864ce9f14e686149284e02b36",
+    "url": "https://www.semanticscholar.org/paper/9a00e69a2eaaee6864ce9f14e686149284e02b36",
+    "title": "Associations between pain and cognitive impairment in older adults: findings from the birjand longitudinal aging study",
+    "year": 2026,
+    "abstract": "Chronic pain is highly prevalent among older adults and has been shown to be associated with differences in cognitive function. While pain intensity reflects the severity of pain, pain interference assesses the extent to which pain disrupts daily activities. Distinguishing between these dimensions of pain and their associations with cognitive function may improve understanding of how pain relates to cognitive health in older populations. This cross-sectional study was conducted using baseline data from the Birjand Longitudinal Aging Study (BLAS). Pain was assessed using the Brief Pain Inventory (BPI), with pain severity defined as the mean of items 3–6 and pain interference assessed using item 9. Cognitive impairment was determined based on the combination results of the Six Item Cognitive Impairment Test (6-CIT), the Abbreviated Mental Test Score (AMTS), and the Category Fluency Test (CFT). Multiple logistic regression models were employed to examine associations between pain measures and cognitive impairment, adjusting for potential confounders. Among 1,343 participants (mean age: 69.73 ± 7.53 years; 51.82% female), 59.64% were classified as cognitively impaired. In analyses adjusted for covariates selected based on the DAG-informed model, both pain severity and pain interference were significantly associated with cognitive impairment (pain severity: OR = 1.09, 95% CI: 1.02–1.15, p = 0.005; pain interference: OR = 1.13, 95% CI: 1.04–1.22, p = 0.003). Sensitivity analyses showed consistent findings, with significant associations observed for both pain severity (OR = 1.12, 95% CI: 1.03–1.21, p = 0.004) and pain interference (OR = 1.16, 95% CI: 1.05–1.28, p = 0.002). Both pain severity and pain interference were significantly associated with cognitive impairment after adjustment for key confounders. These findings highlight the importance of addressing pain’s impact on daily functioning to mitigate cognitive decline in this population.",
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://doi.org/10.1007/s40520-026-03419-y",
+    "oa_pdf_status": "HYBRID",
+    "tldr": "Both pain severity and pain interference were significantly associated with cognitive impairment after adjustment for key confounders, highlighting the importance of addressing pain’s impact on daily functioning to mitigate cognitive decline in this population of older adults.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "42201471",
+    "pmcid": "13391442"
+  }
+}

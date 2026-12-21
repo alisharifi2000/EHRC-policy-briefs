@@ -1,0 +1,259 @@
+{
+  "doi": "10.1007/s12126-025-09619-7",
+  "fetched_at": "2026-12-19T10:50:34.897569+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4414590648",
+    "openalex_url": "https://openalex.org/W4414590648",
+    "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+    "authors": [
+      "Yasaman Khorshidi",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Fateme Ettehad Marvasti",
+      "Keyvan Karimi",
+      "Pardis Zarepour",
+      "Masoumeh Khorashadizadeh",
+      "Huriye Khodabakhshi",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2025,
+    "publication_date": "2025-09-29",
+    "type": "article",
+    "journal": "Ageing International",
+    "issn": "0163-5158",
+    "publisher": "Springer Science+Business Media",
+    "volume": "50",
+    "issue": "4",
+    "pages": "42",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 57,
+    "language": "en",
+    "abstract": "",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Shahid Beheshti University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Frailty in Older Adults",
+        "score": 0.8051999807357788,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health in Aging",
+        "score": 0.19040000438690186,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.000699999975040555,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "frailty",
+      "malnutrition",
+      "nutritional status",
+      "food group intake",
+      "older adults",
+      "fruit and vegetable intake",
+      "dairy consumption",
+      "frailty index",
+      "Fried frailty phenotype",
+      "pre-frailty",
+      "Mini Nutritional Assessment"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.766,
+        "level": 0
+      },
+      {
+        "name": "Multinomial logistic regression",
+        "score": 0.617,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.574,
+        "level": 1
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.558,
+        "level": 1
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.527,
+        "level": 2
+      },
+      {
+        "name": "Frailty Index",
+        "score": 0.476,
+        "level": 2
+      },
+      {
+        "name": "Food group",
+        "score": 0.432,
+        "level": 2
+      },
+      {
+        "name": "Food intake",
+        "score": 0.425,
+        "level": 2
+      },
+      {
+        "name": "Analysis of variance",
+        "score": 0.424,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.385,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s12126-025-09619-7",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Ageing International",
+        "host_type": "journal"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+    "authors": [
+      "Yasaman Khorshidi",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Fateme Ettehad-Marvasti",
+      "Keyvan Karimi",
+      "Pardis Zarepour",
+      "Masoumeh Khorashadizadeh",
+      "Huriye Khodabakhshi",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Ageing International",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2025,
+    "volume": "50",
+    "issue": "4",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 0,
+    "reference_count": 59,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s12126-025-09619-7.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s12126-025-09619-7",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s12126-025-09619-7.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences",
+        "award": "Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences"
+      },
+      {
+        "name": "Birjand University of Medical Sciences",
+        "award": "Birjand University of Medical Sciences"
+      }
+    ],
+    "url": "https://doi.org/10.1007/s12126-025-09619-7"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "63d49782aef3f4b4b46bd07bbeaa386a3b24ec59",
+    "url": "https://www.semanticscholar.org/paper/63d49782aef3f4b4b46bd07bbeaa386a3b24ec59",
+    "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+    "year": 2025,
+    "abstract": "",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": null,
+    "tldr": "Fruit, vegetable, and dairy intake may have protective roles against frailty in older adults and poor nutritional status is strongly associated with increased frailty risk in older adults.",
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

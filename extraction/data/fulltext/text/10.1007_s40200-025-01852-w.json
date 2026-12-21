@@ -1,0 +1,71 @@
+{
+  "article_id": "ART-005",
+  "doi": "10.1007/s40200-025-01852-w",
+  "safe_id": "10.1007_s40200-025-01852-w",
+  "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+  "year": 2026,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.1007/s40200-025-01852-w",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-025-01852-w.txt",
+  "word_count": 325,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "BACKGROUND: Malnutrition is a concern among older adults, leading to physical health issues and psychological challenges, including depression. Moreover, poor nutritional habits can adversely impact mood, while depression can, in turn, deteriorate nutritional status. This study examined food group intake and malnutrition of older adults in Birjand, Iran, to determine their association with depression.\nMETHODS: In this cross-sectional study, 1,344 adults aged 60 years and older from the Birjand Longitudinal Aging Study (BLAS) were included. Participants were categorized based on nutritional status into two distinct groups: a well-nourished group and a combined group comprising individuals who were malnourished or at risk of malnutrition. Depression and nutritional status were assessed using the Patient Health Questionnaire-9 (PHQ-9) and the Mini Nutritional Assessment (MNA), respectively. The intake of major food groups was also evaluated.\nRESULTS: Out of 1,344 participants, 268 (20%) were diagnosed with depression. The sample included 648 men and 696 women, with a mean age of 69.7 years. Logistic regression showed that malnourished participants had higher odds of depression than well-nourished individuals (fully adjusted OR = 2.47, 95% CI: 1.95-3.14). In binary analyses, depression was significantly associated with lower intake of animal protein and milk products ( p &lt; 0.01). Ordinal logistic regression indicated that higher intake of animal protein, milk/dairy, and fruits and vegetables, and cereals was related to lower odds of more severe depression (animal protein: OR = 0.59, 95% CI: 0.44-0.78; milk/dairy: OR = 0.54, 95% CI: 0.41-0.69; fruits and vegetables: OR = 0.61, 95% CI: 0.46-0.81; and cereals: OR = 0.72, 95% CI:0.56-0.94), whereas beans were not significantly associated.\nCONCLUSIONS: Malnutrition was significantly associated with depression in community-dwelling older individuals. Higher intake of fruits, vegetables, cereals, dairy, and animal protein was associated with improved depressive symptoms; however, no such association was observed for beans intake."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12876493&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    },
+    {
+      "kind": "xml",
+      "source": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12876493/fullTextXml",
+      "result": "HTTP_404"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12876493&blobtype=pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s40200-025-01852-w.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "pmc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.1007/s40200-025-01852-w",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:34.129427+00:00"
+}

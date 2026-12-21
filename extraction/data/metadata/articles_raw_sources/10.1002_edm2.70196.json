@@ -1,0 +1,392 @@
+{
+  "doi": "10.1002/edm2.70196",
+  "fetched_at": "2026-12-19T10:48:47.525147+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7152380565",
+    "openalex_url": "https://openalex.org/W7152380565",
+    "title": "Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study",
+    "authors": [
+      "Mahboubeh Darabi",
+      "A. Jamil Tajik",
+      "Mehraneh Movahedi Aliabadi",
+      "Zeinab Shakeri",
+      "Maryam Mohammadi",
+      "Hossein Fakhrzadeh",
+      "Mitra Moudi",
+      "Masoumeh Khorashadizadeh",
+      "Mehdi Varmaghani",
+      "Farshad Sharifi"
+    ],
+    "year": 2026,
+    "publication_date": "2026-04-09",
+    "type": "article",
+    "journal": "Endocrinology Diabetes & Metabolism",
+    "issn": "2398-9238",
+    "publisher": "Bioscientifica",
+    "volume": "9",
+    "issue": "3",
+    "pages": "e70196-e70196",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 49,
+    "language": "en",
+    "abstract": "BACKGROUND: Type 2 diabetes mellitus (T2DM) is a growing public health concern among older adults worldwide including in Iran. Despite extensive research on the metabolic effects of dairy products, their association with T2DM remains inconsistent, particularly in non-Western populations. This study examined the relationship between dairy consumption including specific types, and T2DM among older adults in eastern Iran. METHODS: This cross-sectional study utilised baseline data from the Birjand Longitudinal Aging Study (BLAS), which included community-dwelling adults aged 60 years and older. Dietary intake was assessed using structured questionnaires, and participants were categorised into tertiles based on dairy consumption (low, moderate, high). T2DM status was determined by FBS ≥ 126 mg/dL or a previous physician diagnosis. Logistic regression models estimated the odds ratios (ORs) and 95% confidence intervals (CIs) for T2DM across different levels of dairy intake, adjusting for potential confounders. RESULTS: Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%. Individuals in the highest tertiles of yogurt and cheese intake had significantly increased odds of T2DM (OR = 1.454, 95% CI = 1.08-2.20, p = 0.08; OR = 1.44, 95% CI = 1.04-2.00, p = 0.029). No significant association was found between milk consumption and T2DM risk. Total dairy consumption showed no significant association with T2DM in the fully adjusted model (OR = 1.42, 95% CI = 1.00-2.403, p = 0.05). CONCLUSIONS: This study reveals a complex association between dairy intake and the risk of T2DM in Iran, in which high consumption of yogurt and cheese was paradoxically associated with increased odds of disease. This finding may be explained by the high fat content of these products, residual confounding from unmeasured dietary patterns, or biological pathways related to diabetes pathology and gut microbiota modulation that were not captured in our analysis.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1002/edm2.70196",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1002/edm2.70196",
+    "license": "cc-by",
+    "pmid": "41955463",
+    "pmcid": "13065220",
+    "institutions": [
+      "Mashhad University of Medical Sciences",
+      "Shiraz University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Birjand University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.9980000257492065,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health Studies",
+        "score": 0.00019999999494757503,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Probiotics and Fermented Foods",
+        "score": 9.999999747378752e-05,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Food Science",
+        "domain": "Life Sciences"
+      }
+    ],
+    "keywords": [
+      "type 2 diabetes",
+      "dairy consumption",
+      "yogurt",
+      "cheese",
+      "milk consumption",
+      "older adults",
+      "diabetes risk",
+      "dietary fat",
+      "gut microbiota",
+      "Iranian population"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.809,
+        "level": 0
+      },
+      {
+        "name": "Type 2 Diabetes Mellitus",
+        "score": 0.785,
+        "level": 3
+      },
+      {
+        "name": "Odds ratio",
+        "score": 0.685,
+        "level": 2
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.649,
+        "level": 2
+      },
+      {
+        "name": "Confidence interval",
+        "score": 0.566,
+        "level": 2
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.531,
+        "level": 1
+      },
+      {
+        "name": "Consumption (sociology)",
+        "score": 0.504,
+        "level": 2
+      },
+      {
+        "name": "Odds",
+        "score": 0.499,
+        "level": 3
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.488,
+        "level": 2
+      },
+      {
+        "name": "Diabetes mellitus",
+        "score": 0.484,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1002/edm2.70196",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "Endocrinology Diabetes & Metabolism",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065220/pdf/EDM2-9-e70196.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065220/",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41955463",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/c5ca2f2c9f954bfd8185e2af2a1fe5f0",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "41955463",
+    "pmcid": "PMC13065220",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41955463/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065220/",
+    "title": "Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study.",
+    "authors": [
+      "Mahboubeh Darabi",
+      "Amirmohammad Tajik",
+      "Mehraneh Movahedi Aliabadi",
+      "Zeinab Shakeri",
+      "Maryam Mohammadi",
+      "Hossein Fakhrzadeh",
+      "Mitra Moudi",
+      "Masoumeh Khorashadizadeh",
+      "Mehdi Varmaghani",
+      "Farshad Sharifi"
+    ],
+    "abstract": "BACKGROUND: Type 2 diabetes mellitus (T2DM) is a growing public health concern among older adults worldwide including in Iran. Despite extensive research on the metabolic effects of dairy products, their association with T2DM remains inconsistent, particularly in non-Western populations. This study examined the relationship between dairy consumption including specific types, and T2DM among older adults in eastern Iran.\nMETHODS: This cross-sectional study utilised baseline data from the Birjand Longitudinal Aging Study (BLAS), which included community-dwelling adults aged 60 years and older. Dietary intake was assessed using structured questionnaires, and participants were categorised into tertiles based on dairy consumption (low, moderate, high). T2DM status was determined by FBS ≥ 126 mg/dL or a previous physician diagnosis. Logistic regression models estimated the odds ratios (ORs) and 95% confidence intervals (CIs) for T2DM across different levels of dairy intake, adjusting for potential confounders.\nRESULTS: Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%. Individuals in the highest tertiles of yogurt and cheese intake had significantly increased odds of T2DM (OR = 1.454, 95% CI = 1.08-2.20, p = 0.08; OR = 1.44, 95% CI = 1.04-2.00, p = 0.029). No significant association was found between milk consumption and T2DM risk. Total dairy consumption showed no significant association with T2DM in the fully adjusted model (OR = 1.42, 95% CI = 1.00-2.403, p = 0.05).\nCONCLUSIONS: This study reveals a complex association between dairy intake and the risk of T2DM in Iran, in which high consumption of yogurt and cheese was paradoxically associated with increased odds of disease. This finding may be explained by the high fat content of these products, residual confounding from unmeasured dietary patterns, or biological pathways related to diabetes pathology and gut microbiota modulation that were not captured in our analysis.",
+    "journal": "Endocrinology, diabetes & metabolism",
+    "year": 2026,
+    "volume": "9",
+    "issue": "3",
+    "pages": "e70196",
+    "mesh_terms": [
+      "Humans",
+      "Diabetes Mellitus, Type 2",
+      "Iran",
+      "Male",
+      "Cross-Sectional Studies",
+      "Dairy Products",
+      "Aged",
+      "Female",
+      "Longitudinal Studies",
+      "Middle Aged",
+      "Aging",
+      "Diet",
+      "Prevalence",
+      "Risk Factors",
+      "Yogurt"
+    ],
+    "keywords": [
+      "cheese",
+      "dairy products",
+      "health services for aged",
+      "type 2 diabetes mellitus",
+      "yogurt"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "41955463",
+    "source": "MED",
+    "pmid": "41955463",
+    "pmcid": "PMC13065220",
+    "title": "Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study.",
+    "abstract": "Background Type 2 diabetes mellitus (T2DM) is a growing public health concern among older adults worldwide including in Iran. Despite extensive research on the metabolic effects of dairy products, their association with T2DM remains inconsistent, particularly in non-Western populations. This study examined the relationship between dairy consumption including specific types, and T2DM among older adults in eastern Iran. Methods This cross-sectional study utilised baseline data from the Birjand Longitudinal Aging Study (BLAS), which included community-dwelling adults aged 60 years and older. Dietary intake was assessed using structured questionnaires, and participants were categorised into tertiles based on dairy consumption (low, moderate, high). T2DM status was determined by FBS ≥ 126 mg/dL or a previous physician diagnosis. Logistic regression models estimated the odds ratios (ORs) and 95% confidence intervals (CIs) for T2DM across different levels of dairy intake, adjusting for potential confounders. Results Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%. Individuals in the highest tertiles of yogurt and cheese intake had significantly increased odds of T2DM (OR = 1.454, 95% CI = 1.08-2.20, p = 0.08; OR = 1.44, 95% CI = 1.04-2.00, p = 0.029). No significant association was found between milk consumption and T2DM risk. Total dairy consumption showed no significant association with T2DM in the fully adjusted model (OR = 1.42, 95% CI = 1.00-2.403, p = 0.05). Conclusions This study reveals a complex association between dairy intake and the risk of T2DM in Iran, in which high consumption of yogurt and cheese was paradoxically associated with increased odds of disease. This finding may be explained by the high fat content of these products, residual confounding from unmeasured dietary patterns, or biological pathways related to diabetes pathology and gut microbiota modulation that were not captured in our analysis.",
+    "journal": "Endocrinology, diabetes & metabolism",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Cheese",
+      "Type 2 diabetes mellitus",
+      "Yogurt",
+      "Dairy Products",
+      "Health Services For Aged"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13065220/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13065220&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1002/edm2.70196",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC13065220",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC13065220?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/41955463"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study",
+    "authors": [
+      "Mahboubeh Darabi",
+      "Amirmohammad Tajik",
+      "Mehraneh Movahedi Aliabadi",
+      "Zeinab Shakeri",
+      "Maryam Mohammadi",
+      "Hossein Fakhrzadeh",
+      "Mitra Moudi",
+      "Masoumeh Khorashadizadeh",
+      "Mehdi Varmaghani",
+      "Farshad Sharifi"
+    ],
+    "journal": "Endocrinology, Diabetes &amp; Metabolism",
+    "publisher": "Wiley",
+    "year": 2026,
+    "volume": "9",
+    "issue": "3",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "ABSTRACT Background Type 2 diabetes mellitus (T2DM) is a growing public health concern among older adults worldwide including in Iran. Despite extensive research on the metabolic effects of dairy products, their association with T2DM remains inconsistent, particularly in non‐Western populations. This study examined the relationship between dairy consumption including specific types, and T2DM among older adults in eastern Iran. Methods This cross‐sectional study utilised baseline data from the Birjand Longitudinal Aging Study (BLAS), which included community‐dwelling adults aged 60 years and older. Dietary intake was assessed using structured questionnaires, and participants were categorised into tertiles based on dairy consumption (low, moderate, high). T2DM status was determined by FBS ≥ 126 mg/dL or a previous physician diagnosis. Logistic regression models estimated the odds ratios (ORs) and 95% confidence intervals (CIs) for T2DM across different levels of dairy intake, adjusting for potential confounders. Results Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%. Individuals in the highest tertiles of yogurt and cheese intake had significantly increased odds of T2DM (OR = 1.454, 95% CI = 1.08–2.20, p = 0.08; OR = 1.44, 95% CI = 1.04–2.00, p = 0.029). No significant association was found between milk consumption and T2DM risk. Total dairy consumption showed no significant association with T2DM in the fully adjusted model (OR = 1.42, 95% CI = 1.00–2.403, p = 0.05). Conclusions This study reveals a complex association between dairy intake and the risk of T2DM in Iran, in which high consumption of yogurt and cheese was paradoxically associated with increased odds of disease. This finding may be explained by the high fat content of these products, residual confounding from unmeasured dietary patterns, or biological pathways related to diabetes pathology and gut microbiota modulation that were not captured in our analysis.",
+    "cited_by_count": 0,
+    "reference_count": 49,
+    "licenses": [
+      "http://creativecommons.org/licenses/by/4.0/",
+      "http://doi.wiley.com/10.1002/tdm_license_1.1"
+    ],
+    "links": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/edm2.70196",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/edm2.70196",
+        "content_type": "application/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/edm2.70196",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1002/edm2.70196"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1002/edm2.70196",
+    "license": "cc-by",
+    "oa_locations": [
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://doi.org/10.1002/edm2.70196",
+        "host_type": "publisher",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065220/pdf/EDM2-9-e70196.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065220/",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "106aafbaa800e3d18f596c81e84682b3b549d595",
+    "url": "https://www.semanticscholar.org/paper/106aafbaa800e3d18f596c81e84682b3b549d595",
+    "title": "Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study",
+    "year": 2026,
+    "abstract": "Type 2 diabetes mellitus (T2DM) is a growing public health concern among older adults worldwide including in Iran. Despite extensive research on the metabolic effects of dairy products, their association with T2DM remains inconsistent, particularly in non‐Western populations. This study examined the relationship between dairy consumption including specific types, and T2DM among older adults in eastern Iran.",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://doi.org/10.1002/edm2.70196",
+    "oa_pdf_status": "GOLD",
+    "tldr": "Examination of the relationship between dairy consumption including specific types, and T2DM among older adults in eastern Iran found no link between dairy consumption and T2DM.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "41955463",
+    "pmcid": "13065220"
+  }
+}

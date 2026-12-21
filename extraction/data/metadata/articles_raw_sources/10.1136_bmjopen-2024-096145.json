@@ -1,0 +1,390 @@
+{
+  "doi": "10.1136/bmjopen-2024-096145",
+  "fetched_at": "2026-12-19T10:51:05.625867+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4412986553",
+    "openalex_url": "https://openalex.org/W4412986553",
+    "title": "Association between individual social capital and depressed mood in older adults in Iran: results from baseline data of Birjand Longitudinal Aging Study",
+    "authors": [
+      "Amirmohammad Tajik",
+      "Mehdi Varmaghani",
+      "Matin Shirazinia",
+      "Farshad Sharifi",
+      "Sara Honari",
+      "Mitra Moodi",
+      "Hassan Barekati",
+      "Masoumeh Khorashadizadeh",
+      "Shohreh Naderimagham"
+    ],
+    "year": 2025,
+    "publication_date": "2025-08-01",
+    "type": "article",
+    "journal": "BMJ Open",
+    "issn": "2044-6055",
+    "publisher": "BMJ",
+    "volume": "15",
+    "issue": "8",
+    "pages": "e096145-e096145",
+    "cited_by_count": 3,
+    "fwci": 1.3487,
+    "referenced_works_count": 55,
+    "language": "en",
+    "abstract": "OBJECTIVES: To examine the association between individual social capital and depression in older adults in Iran and to test the hypothesis that higher levels of social capital are inversely associated with depressive symptoms. DESIGN: Cross-sectional study using baseline data from a longitudinal cohort. SETTING: Community-based study conducted in primary care settings across urban and rural areas of Birjand County, Eastern Iran. PARTICIPANTS: A total of 1348 community-dwelling individuals aged 60 years and older were recruited through multistage stratified cluster random sampling. Participants who were bedridden or had end-stage disease (life expectancy<6 months) were excluded. PRIMARY AND SECONDARY OUTCOME MEASURES: The primary outcome was depression status, measured using the Patient Health Questionnaire 9 items, with a score≥10 indicating depression. The main explanatory variable was social capital, assessed using a validated 69-item questionnaire capturing domains such as collective activity, social trust and network structure. Univariable and multivariable logistic regression analyses were conducted to estimate adjusted ORs and 95% CIs for associations between depression and social capital dimensions. Statistical analyses were performed using Stata V.12.0 RESULTS: Of the total participants, 268 (19.94%) were identified as having depressive symptoms, with a significantly higher prevalence among women (27.44%) compared with men (11.88%). Depression was more prevalent among those in the lowest wealth quintile (32.09%) and individuals with low literacy levels (28.10%). Participation in collective activities was inversely associated with depression in the second (OR=0.62, 95% CI (0.42 to 0.93)), third (OR=0.45, 95% CI (0.29 to 0.71)), fourth (OR=0.59, 95% CI (0.37 to 0.93)) and fifth (OR=0.37, 95% CI (0.22 to 0.61)) quintiles. Social trust was also associated with lower odds of depression in the third (OR=0.62, 95% CI (0.39 to 0.99)) and fourth (OR=0.64, 95% CI (0.42 to 0.97)) quintiles. Furthermore, the second (OR=0.63, 95% CI (0.40 to 0.99)) and fifth (OR=0.38, 95% CI (0.23 to 0.63)) quintiles of social network structure were inversely related to depression. These findings suggest that higher levels of social capital, particularly in terms of collective participation, trust and social networks, are associated with a reduced likelihood of depressive symptoms in older adults. CONCLUSIONS: Higher levels of social capital, particularly collective engagement, interpersonal trust and diverse social networks, are associated with lower odds of depression in older adults. These findings support the need for community-based interventions to strengthen social capital as a strategy for mental health promotion among the elderly in low-income and middle-income settings.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1136/bmjopen-2024-096145",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1136/bmjopen-2024-096145",
+    "license": "cc-by-nc",
+    "pmid": "40764074",
+    "pmcid": "12336472",
+    "institutions": [
+      "Mashhad University of Medical Sciences",
+      "Shiraz University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Birjand University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Health disparities and outcomes",
+        "score": 0.5659000277519226,
+        "field": "Social Sciences",
+        "subfield": "Health",
+        "domain": "Social Sciences"
+      },
+      {
+        "name": "Aging, Health, and Disability",
+        "score": 0.36010000109672546,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Health and Well-being Studies",
+        "score": 0.04410000145435333,
+        "field": "Psychology",
+        "subfield": "Clinical Psychology",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "social capital",
+      "depressive symptoms",
+      "geriatric depression",
+      "social trust",
+      "social networks",
+      "collective activity",
+      "socioeconomic status",
+      "gender differences in depression",
+      "literacy",
+      "community-dwelling older adults",
+      "Iran",
+      "primary care settings",
+      "urban-rural differences",
+      "social integration",
+      "social exclusion"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.723,
+        "level": 0
+      },
+      {
+        "name": "Depression (economics)",
+        "score": 0.57,
+        "level": 2
+      },
+      {
+        "name": "Demography",
+        "score": 0.549,
+        "level": 1
+      },
+      {
+        "name": "Cohort study",
+        "score": 0.466,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.447,
+        "level": 1
+      },
+      {
+        "name": "Logistic regression",
+        "score": 0.447,
+        "level": 2
+      },
+      {
+        "name": "Cohort",
+        "score": 0.431,
+        "level": 2
+      },
+      {
+        "name": "Social capital",
+        "score": 0.427,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.42,
+        "level": 2
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.111,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1136/bmjopen-2024-096145",
+        "license": "cc-by-nc",
+        "version": "publishedVersion",
+        "source_name": "BMJ Open",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12336472/pdf/",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12336472/",
+        "license": "cc-by-nc",
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40764074",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/56ad4a6d783a43bd9ded6a159cfc32ab",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 2
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "40764074",
+    "pmcid": "PMC12336472",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40764074/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12336472/",
+    "title": "Association between individual social capital and depressed mood in older adults in Iran: results from baseline data of Birjand Longitudinal Aging Study.",
+    "authors": [
+      "Amirmohammad Tajik",
+      "Mehdi Varmaghani",
+      "Matin Shirazinia",
+      "Farshad Sharifi",
+      "Sara Honari",
+      "Mitra Moodi",
+      "Hassan Barekati",
+      "Msoumeh Khorashadizadeh",
+      "Shohreh Naderimagham"
+    ],
+    "abstract": "OBJECTIVES: To examine the association between individual social capital and depression in older adults in Iran and to test the hypothesis that higher levels of social capital are inversely associated with depressive symptoms.\nDESIGN: Cross-sectional study using baseline data from a longitudinal cohort.\nSETTING: Community-based study conducted in primary care settings across urban and rural areas of Birjand County, Eastern Iran.\nPARTICIPANTS: A total of 1348 community-dwelling individuals aged 60 years and older were recruited through multistage stratified cluster random sampling. Participants who were bedridden or had end-stage disease (life expectancy&lt;6 months) were excluded.\nPRIMARY AND SECONDARY OUTCOME MEASURES: The primary outcome was depression status, measured using the Patient Health Questionnaire 9 items, with a score≥10 indicating depression. The main explanatory variable was social capital, assessed using a validated 69-item questionnaire capturing domains such as collective activity, social trust and network structure. Univariable and multivariable logistic regression analyses were conducted to estimate adjusted ORs and 95% CIs for associations between depression and social capital dimensions. Statistical analyses were performed using Stata V.12.0 RESULTS: Of the total participants, 268 (19.94%) were identified as having depressive symptoms, with a significantly higher prevalence among women (27.44%) compared with men (11.88%). Depression was more prevalent among those in the lowest wealth quintile (32.09%) and individuals with low literacy levels (28.10%). Participation in collective activities was inversely associated with depression in the second (OR=0.62, 95% CI (0.42 to 0.93)), third (OR=0.45, 95% CI (0.29 to 0.71)), fourth (OR=0.59, 95% CI (0.37 to 0.93)) and fifth (OR=0.37, 95% CI (0.22 to 0.61)) quintiles. Social trust was also associated with lower odds of depression in the third (OR=0.62, 95% CI (0.39 to 0.99)) and fourth (OR=0.64, 95% CI (0.42 to 0.97)) quintiles. Furthermore, the second (OR=0.63, 95% CI (0.40 to 0.99)) and fifth (OR=0.38, 95% CI (0.23 to 0.63)) quintiles of social network structure were inversely related to depression. These findings suggest that higher levels of social capital, particularly in terms of collective participation, trust and social networks, are associated with a reduced likelihood of depressive symptoms in older adults.\nCONCLUSIONS: Higher levels of social capital, particularly collective engagement, interpersonal trust and diverse social networks, are associated with lower odds of depression in older adults. These findings support the need for community-based interventions to strengthen social capital as a strategy for mental health promotion among the elderly in low-income and middle-income settings.",
+    "journal": "BMJ open",
+    "year": 2025,
+    "volume": "15",
+    "issue": "8",
+    "pages": "e096145",
+    "mesh_terms": [
+      "Humans",
+      "Social Capital",
+      "Female",
+      "Male",
+      "Iran",
+      "Aged",
+      "Cross-Sectional Studies",
+      "Depression",
+      "Longitudinal Studies",
+      "Middle Aged",
+      "Social Support",
+      "Logistic Models",
+      "Aged, 80 and over",
+      "Prevalence"
+    ],
+    "keywords": [
+      "Depression & mood disorders",
+      "GERIATRIC MEDICINE",
+      "Health Services for the Aged",
+      "Social Support"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "40764074",
+    "source": "MED",
+    "pmid": "40764074",
+    "pmcid": "PMC12336472",
+    "title": "Association between individual social capital and depressed mood in older adults in Iran: results from baseline data of Birjand Longitudinal Aging Study.",
+    "abstract": "Objectives To examine the association between individual social capital and depression in older adults in Iran and to test the hypothesis that higher levels of social capital are inversely associated with depressive symptoms. Design Cross-sectional study using baseline data from a longitudinal cohort. Setting Community-based study conducted in primary care settings across urban and rural areas of Birjand County, Eastern Iran. Participants A total of 1348 community-dwelling individuals aged 60 years and older were recruited through multistage stratified cluster random sampling. Participants who were bedridden or had end-stage disease (life expectancy Primary and secondary outcome measures The primary outcome was depression status, measured using the Patient Health Questionnaire 9 items, with a score≥10 indicating depression. The main explanatory variable was social capital, assessed using a validated 69-item questionnaire capturing domains such as collective activity, social trust and network structure. Univariable and multivariable logistic regression analyses were conducted to estimate adjusted ORs and 95% CIs for associations between depression and social capital dimensions. Statistical analyses were performed using Stata V.12.0 RESULTS: Of the total participants, 268 (19.94%) were identified as having depressive symptoms, with a significantly higher prevalence among women (27.44%) compared with men (11.88%). Depression was more prevalent among those in the lowest wealth quintile (32.09%) and individuals with low literacy levels (28.10%). Participation in collective activities was inversely associated with depression in the second (OR=0.62, 95% CI (0.42 to 0.93)), third (OR=0.45, 95% CI (0.29 to 0.71)), fourth (OR=0.59, 95% CI (0.37 to 0.93)) and fifth (OR=0.37, 95% CI (0.22 to 0.61)) quintiles. Social trust was also associated with lower odds of depression in the third (OR=0.62, 95% CI (0.39 to 0.99)) and fourth (OR=0.64, 95% CI (0.42 to 0.97)) quintiles. Furthermore, the second (OR=0.63, 95% CI (0.40 to 0.99)) and fifth (OR=0.38, 95% CI (0.23 to 0.63)) quintiles of social network structure were inversely related to depression. These findings suggest that higher levels of social capital, particularly in terms of collective participation, trust and social networks, are associated with a reduced likelihood of depressive symptoms in older adults. Conclusions Higher levels of social capital, particularly collective engagement, interpersonal trust and diverse social networks, are associated with lower odds of depression in older adults. These findings support the need for community-based interventions to strengthen social capital as a strategy for mental health promotion among the elderly in low-income and middle-income settings.",
+    "journal": "BMJ open",
+    "year": 2025,
+    "cited_by_count": 1,
+    "is_oa": true,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": "cc by-nc",
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Social Support",
+      "Geriatric Medicine",
+      "Health Services For The Aged",
+      "Depression & Mood Disorders"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12336472/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC12336472&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1136/bmjopen-2024-096145",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12336472",
+        "availability": "Open access",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC12336472?pdf=render",
+        "availability": "Open access",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/40764074"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Association between individual social capital and depressed mood in older adults in Iran: results from baseline data of Birjand Longitudinal Aging Study",
+    "authors": [
+      "Amirmohammad Tajik",
+      "Mehdi Varmaghani",
+      "Matin Shirazinia",
+      "Farshad Sharifi",
+      "Sara Honari",
+      "Mitra Moodi",
+      "Hassan Barekati",
+      "Msoumeh Khorashadizadeh",
+      "Shohreh Naderimagham"
+    ],
+    "journal": "BMJ Open",
+    "publisher": "BMJ",
+    "year": 2025,
+    "volume": "15",
+    "issue": "8",
+    "pages": "e096145",
+    "type": "journal-article",
+    "abstract": "Objectives To examine the association between individual social capital and depression in older adults in Iran and to test the hypothesis that higher levels of social capital are inversely associated with depressive symptoms. Design Cross-sectional study using baseline data from a longitudinal cohort. Setting Community-based study conducted in primary care settings across urban and rural areas of Birjand County, Eastern Iran. Participants A total of 1348 community-dwelling individuals aged 60 years and older were recruited through multistage stratified cluster random sampling. Participants who were bedridden or had end-stage disease (life expectancy&lt;6 months) were excluded. Primary and secondary outcome measures The primary outcome was depression status, measured using the Patient Health Questionnaire 9 items, with a score≥10 indicating depression. The main explanatory variable was social capital, assessed using a validated 69-item questionnaire capturing domains such as collective activity, social trust and network structure. Univariable and multivariable logistic regression analyses were conducted to estimate adjusted ORs and 95% CIs for associations between depression and social capital dimensions. Statistical analyses were performed using Stata V.12.0 Results Of the total participants, 268 (19.94%) were identified as having depressive symptoms, with a significantly higher prevalence among women (27.44%) compared with men (11.88%). Depression was more prevalent among those in the lowest wealth quintile (32.09%) and individuals with low literacy levels (28.10%). Participation in collective activities was inversely associated with depression in the second (OR=0.62, 95% CI (0.42 to 0.93)), third (OR=0.45, 95% CI (0.29 to 0.71)), fourth (OR=0.59, 95% CI (0.37 to 0.93)) and fifth (OR=0.37, 95% CI (0.22 to 0.61)) quintiles. Social trust was also associated with lower odds of depression in the third (OR=0.62, 95% CI (0.39 to 0.99)) and fourth (OR=0.64, 95% CI (0.42 to 0.97)) quintiles. Furthermore, the second (OR=0.63, 95% CI (0.40 to 0.99)) and fifth (OR=0.38, 95% CI (0.23 to 0.63)) quintiles of social network structure were inversely related to depression. These findings suggest that higher levels of social capital, particularly in terms of collective participation, trust and social networks, are associated with a reduced likelihood of depressive symptoms in older adults. Conclusions Higher levels of social capital, particularly collective engagement, interpersonal trust and diverse social networks, are associated with lower odds of depression in older adults. These findings support the need for community-based interventions to strengthen social capital as a strategy for mental health promotion among the elderly in low-income and middle-income settings.",
+    "cited_by_count": 2,
+    "reference_count": 54,
+    "licenses": [
+      "http://creativecommons.org/licenses/by-nc/4.0/"
+    ],
+    "links": [
+      {
+        "url": "https://syndication.highwire.org/content/doi/10.1136/bmjopen-2024-096145",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1136/bmjopen-2024-096145"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": "https://doi.org/10.1136/bmjopen-2024-096145",
+    "license": "cc-by-nc",
+    "oa_locations": [
+      {
+        "url_for_pdf": null,
+        "url_for_landing_page": "https://doi.org/10.1136/bmjopen-2024-096145",
+        "host_type": "publisher",
+        "license": "cc-by-nc",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12336472/pdf/",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12336472/",
+        "host_type": "repository",
+        "license": "cc-by-nc",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "03c3b8420fc298d1d9a5500ea9e2ccb05ad2a969",
+    "url": "https://www.semanticscholar.org/paper/03c3b8420fc298d1d9a5500ea9e2ccb05ad2a969",
+    "title": "Association between individual social capital and depressed mood in older adults in Iran: results from baseline data of Birjand Longitudinal Aging Study",
+    "year": 2025,
+    "abstract": "Objectives To examine the association between individual social capital and depression in older adults in Iran and to test the hypothesis that higher levels of social capital are inversely associated with depressive symptoms. Design Cross-sectional study using baseline data from a longitudinal cohort. Setting Community-based study conducted in primary care settings across urban and rural areas of Birjand County, Eastern Iran. Participants A total of 1348 community-dwelling individuals aged 60 years and older were recruited through multistage stratified cluster random sampling. Participants who were bedridden or had end-stage disease (life expectancy<6 months) were excluded. Primary and secondary outcome measures The primary outcome was depression status, measured using the Patient Health Questionnaire 9 items, with a score≥10 indicating depression. The main explanatory variable was social capital, assessed using a validated 69-item questionnaire capturing domains such as collective activity, social trust and network structure. Univariable and multivariable logistic regression analyses were conducted to estimate adjusted ORs and 95% CIs for associations between depression and social capital dimensions. Statistical analyses were performed using Stata V.12.0 Results Of the total participants, 268 (19.94%) were identified as having depressive symptoms, with a significantly higher prevalence among women (27.44%) compared with men (11.88%). Depression was more prevalent among those in the lowest wealth quintile (32.09%) and individuals with low literacy levels (28.10%). Participation in collective activities was inversely associated with depression in the second (OR=0.62, 95% CI (0.42 to 0.93)), third (OR=0.45, 95% CI (0.29 to 0.71)), fourth (OR=0.59, 95% CI (0.37 to 0.93)) and fifth (OR=0.37, 95% CI (0.22 to 0.61)) quintiles. Social trust was also associated with lower odds of depression in the third (OR=0.62, 95% CI (0.39 to 0.99)) and fourth (OR=0.64, 95% CI (0.42 to 0.97)) quintiles. Furthermore, the second (OR=0.63, 95% CI (0.40 to 0.99)) and fifth (OR=0.38, 95% CI (0.23 to 0.63)) quintiles of social network structure were inversely related to depression. These findings suggest that higher levels of social capital, particularly in terms of collective participation, trust and social networks, are associated with a reduced likelihood of depressive symptoms in older adults. Conclusions Higher levels of social capital, particularly collective engagement, interpersonal trust and diverse social networks, are associated with lower odds of depression in older adults. These findings support the need for community-based interventions to strengthen social capital as a strategy for mental health promotion among the elderly in low-income and middle-income settings.",
+    "citation_count": 2,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://doi.org/10.1136/bmjopen-2024-096145",
+    "oa_pdf_status": "GOLD",
+    "tldr": null,
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "40764074",
+    "pmcid": "12336472"
+  }
+}

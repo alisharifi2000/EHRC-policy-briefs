@@ -1,0 +1,375 @@
+{
+  "doi": "10.1016/j.maturitas.2023.107905",
+  "fetched_at": "2026-12-19T10:48:09.837322+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4391036359",
+    "openalex_url": "https://openalex.org/W4391036359",
+    "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Maryam Chehrehgosha",
+      "Ali Sharifi",
+      "Amir Mohammad Meftah",
+      "Hassan Maleki",
+      "Sayed Mahmoud Sajjadi‐Jazi",
+      "Hadi Baharifar",
+      "Kamyar Khoshnevisan",
+      "Farshad Sharifi"
+    ],
+    "year": 2024,
+    "publication_date": "2024-01-21",
+    "type": "article",
+    "journal": "Maturitas",
+    "issn": "0378-5122",
+    "publisher": "Elsevier BV",
+    "volume": "181",
+    "issue": null,
+    "pages": "107905-107905",
+    "cited_by_count": 19,
+    "fwci": 3.6406,
+    "referenced_works_count": 75,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "best_oa_landing_url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "license": null,
+    "pmid": "38237276",
+    "pmcid": null,
+    "institutions": [
+      "Golestan University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences",
+      "Tarbiat Modares University",
+      "Nathan Kline Institute for Psychiatric Research",
+      "Kermanshah University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Islamic Azad University",
+      "Islamic Azad University, Science and Research Branch",
+      "Shahid Beheshti University of Medical Sciences"
+    ],
+    "countries": [
+      "IR",
+      "US"
+    ],
+    "topics": [
+      {
+        "name": "Frailty in Older Adults",
+        "score": 0.9990000128746033,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Aging, Health, and Disability",
+        "score": 0.00019999999494757503,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Aging and Gerontology Research",
+        "score": 9.999999747378752e-05,
+        "field": "Psychology",
+        "subfield": "Developmental and Educational Psychology",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "physical frailty",
+      "cognitive frailty",
+      "psychological frailty",
+      "social frailty",
+      "community-dwelling older adults",
+      "demographic factors",
+      "biological factors",
+      "Fried frailty phenotype",
+      "age and sex effects",
+      "Iran"
+    ],
+    "concepts": [
+      {
+        "name": "Gerontology",
+        "score": 0.722,
+        "level": 1
+      },
+      {
+        "name": "Medicine",
+        "score": 0.66,
+        "level": 0
+      },
+      {
+        "name": "Cognition",
+        "score": 0.62,
+        "level": 2
+      },
+      {
+        "name": "Anthropometry",
+        "score": 0.536,
+        "level": 2
+      },
+      {
+        "name": "Frailty Index",
+        "score": 0.501,
+        "level": 2
+      },
+      {
+        "name": "Marital status",
+        "score": 0.489,
+        "level": 3
+      },
+      {
+        "name": "Cohort",
+        "score": 0.451,
+        "level": 2
+      },
+      {
+        "name": "Cognitive decline",
+        "score": 0.412,
+        "level": 4
+      },
+      {
+        "name": "Cohort study",
+        "score": 0.41,
+        "level": 2
+      },
+      {
+        "name": "Disease",
+        "score": 0.266,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+        "landing_page_url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Maturitas",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38237276",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 7
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 5
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 7
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "38237276",
+    "pmcid": null,
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38237276/",
+    "pmc_url": null,
+    "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS).",
+    "authors": [
+      "Maryam Chehrehgosha",
+      "Ali Sharifi",
+      "Amir Mohammad Meftah",
+      "Hassan Maleki",
+      "Sayed Mahmoud Sajjadi-Jazi",
+      "Hadi Baharifar",
+      "Kamyar Khoshnevisan",
+      "Farshad Sharifi"
+    ],
+    "abstract": "Complex interrelationships may exist among different types of frailty. This study aimed to evaluate the demographic and biological factors that influence the different types of frailty in community-dwelling older adults in Iran through a cross-sectional analysis of data obtained from the Birjand Longitudinal Aging Study. This study is an ongoing cohort study of people aged 60 years and over and employed a multistage stratified cluster random sampling. Anthropometric measures were obtained by nurses. The \"Fried frailty phenotype\" was defined as physical frailty. Cognitive frailty was assessed using the Mini-Mental State Examination. Social frailty was evaluated by some questions, and psychological frailty was assessed using a patient health questionnaire. Blood samples were taken after overnight fasting. All statistical analyses were performed using Stata12 (Texas, USA) and Python. Some type of frailty had been experienced by 62.27 % of the older adults. Cognitive frailty was the dominant type of frailty (55.69 %). Based on multivariate regression analysis, age, sex, education, and marital status were the influencing factors in all types of frailty. Network analysis revealed that physical, cognitive, psychological, and social frailty had synergistic effects on each other, and age and sex had dominant interactions with frailty types. Cognitive frailty was dominant compared with other types of frailty, indicating the need to detect cognitive frailty at the earliest stage and to implement an appropriate program to manage cognitive frailty in older adults.",
+    "journal": "Maturitas",
+    "year": 2024,
+    "volume": "181",
+    "issue": null,
+    "pages": "107905",
+    "mesh_terms": [
+      "Aged",
+      "Humans",
+      "Middle Aged",
+      "Frailty",
+      "Independent Living",
+      "Frail Elderly",
+      "Biological Factors",
+      "Cohort Studies",
+      "Cross-Sectional Studies",
+      "Aging",
+      "Geriatric Assessment",
+      "Cognition"
+    ],
+    "keywords": [
+      "Biological factors",
+      "Cognitive frailty",
+      "Cohort study",
+      "Dementia",
+      "Frailty phenotype",
+      "Older adults",
+      "Physical frailty",
+      "Social frailty"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "38237276",
+    "source": "MED",
+    "pmid": "38237276",
+    "pmcid": null,
+    "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS).",
+    "abstract": "Complex interrelationships may exist among different types of frailty. This study aimed to evaluate the demographic and biological factors that influence the different types of frailty in community-dwelling older adults in Iran through a cross-sectional analysis of data obtained from the Birjand Longitudinal Aging Study. This study is an ongoing cohort study of people aged 60 years and over and employed a multistage stratified cluster random sampling. Anthropometric measures were obtained by nurses. The \"Fried frailty phenotype\" was defined as physical frailty. Cognitive frailty was assessed using the Mini-Mental State Examination. Social frailty was evaluated by some questions, and psychological frailty was assessed using a patient health questionnaire. Blood samples were taken after overnight fasting. All statistical analyses were performed using Stata12 (Texas, USA) and Python. Some type of frailty had been experienced by 62.27 % of the older adults. Cognitive frailty was the dominant type of frailty (55.69 %). Based on multivariate regression analysis, age, sex, education, and marital status were the influencing factors in all types of frailty. Network analysis revealed that physical, cognitive, psychological, and social frailty had synergistic effects on each other, and age and sex had dominant interactions with frailty types. Cognitive frailty was dominant compared with other types of frailty, indicating the need to detect cognitive frailty at the earliest stage and to implement an appropriate program to manage cognitive frailty in older adults.",
+    "journal": "Maturitas",
+    "year": 2024,
+    "cited_by_count": 10,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "Journal Article"
+    ],
+    "keywords": [
+      "Biological factors",
+      "Dementia",
+      "Cohort study",
+      "Older Adults",
+      "Physical Frailty",
+      "Frailty Phenotype",
+      "Cognitive Frailty",
+      "Social Frailty"
+    ],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/38237276"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Maryam Chehrehgosha",
+      "Ali Sharifi",
+      "Amir Mohammad Meftah",
+      "Hassan Maleki",
+      "Sayed Mahmoud Sajjadi-Jazi",
+      "Hadi Baharifar",
+      "Kamyar Khoshnevisan",
+      "Farshad Sharifi"
+    ],
+    "journal": "Maturitas",
+    "publisher": "Elsevier BV",
+    "year": 2024,
+    "volume": "181",
+    "issue": null,
+    "pages": "107905",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 13,
+    "reference_count": 79,
+    "licenses": [
+      "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "https://www.elsevier.com/legal/tdmrep-license",
+      "https://doi.org/10.15223/policy-017",
+      "https://doi.org/10.15223/policy-037",
+      "https://doi.org/10.15223/policy-012",
+      "https://doi.org/10.15223/policy-029",
+      "https://doi.org/10.15223/policy-004"
+    ],
+    "links": [
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S037851222300511X?httpAccept=text/xml",
+        "content_type": "text/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S037851222300511X?httpAccept=text/plain",
+        "content_type": "text/plain",
+        "intended_application": "text-mining"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Tehran University of Medical Sciences and Health Services",
+        "award": ""
+      }
+    ],
+    "url": "https://doi.org/10.1016/j.maturitas.2023.107905"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "bronze",
+    "best_oa_pdf_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "best_oa_landing_url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://www.maturitas.org/article/S037851222300511X/pdf",
+        "url_for_landing_page": "https://doi.org/10.1016/j.maturitas.2023.107905",
+        "host_type": "publisher",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "4e08e28faa2e8541a1c6f8a9343b4af413ed25f0",
+    "url": "https://www.semanticscholar.org/paper/4e08e28faa2e8541a1c6f8a9343b4af413ed25f0",
+    "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS).",
+    "year": 2024,
+    "abstract": "Complex interrelationships may exist among different types of frailty. This study aimed to evaluate the demographic and biological factors that influence the different types of frailty in community-dwelling older adults in Iran through a cross-sectional analysis of data obtained from the Birjand Longitudinal Aging Study. This study is an ongoing cohort study of people aged 60 years and over and employed a multistage stratified cluster random sampling. Anthropometric measures were obtained by nurses. The \"Fried frailty phenotype\" was defined as physical frailty. Cognitive frailty was assessed using the Mini-Mental State Examination. Social frailty was evaluated by some questions, and psychological frailty was assessed using a patient health questionnaire. Blood samples were taken after overnight fasting. All statistical analyses were performed using Stata12 (Texas, USA) and Python. Some type of frailty had been experienced by 62.27 % of the older adults. Cognitive frailty was the dominant type of frailty (55.69 %). Based on multivariate regression analysis, age, sex, education, and marital status were the influencing factors in all types of frailty. Network analysis revealed that physical, cognitive, psychological, and social frailty had synergistic effects on each other, and age and sex had dominant interactions with frailty types. Cognitive frailty was dominant compared with other types of frailty, indicating the need to detect cognitive frailty at the earliest stage and to implement an appropriate program to manage cognitive frailty in older adults.",
+    "citation_count": 13,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "oa_pdf_status": "BRONZE",
+    "tldr": "Cognitive frailty was dominant compared with other types of frailty, indicating the need to detect cognitive frailty at the earliest stage and to implement an appropriate program to manage cognitive frailty in older adults.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "38237276",
+    "pmcid": null
+  }
+}

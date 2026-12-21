@@ -1,0 +1,339 @@
+{
+  "doi": "10.1111/psyg.12809",
+  "fetched_at": "2026-12-19T10:50:04.490899+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4206814248",
+    "openalex_url": "https://openalex.org/W4206814248",
+    "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+    "authors": [
+      "Mozhgan Moshtagh",
+      "Fatemeh Salmani",
+      "Mitra Moodi",
+      "Mohammad R. Miri",
+      "Farshad Sharifi"
+    ],
+    "year": 2022,
+    "publication_date": "2022-01-19",
+    "type": "article",
+    "journal": "Psychogeriatrics",
+    "issn": "1346-3500",
+    "publisher": "Wiley",
+    "volume": "22",
+    "issue": "2",
+    "pages": "252-258",
+    "cited_by_count": 10,
+    "fwci": 1.0425,
+    "referenced_works_count": 38,
+    "language": "en",
+    "abstract": "BACKGROUND: The sense of loneliness is one of the common problems of older people and their quality of life, and is affected by many factors such as personal resources, gender, health condition, and age. This study investigates the determinants of the sense of loneliness between older men and women in Birjand. METHODS: This study was a part of the community-based prospective cohort study of the Birjand Longitudinal Aging Study (BLAS). Individuals over 60 years of age and their families (selected by random cluster sampling) were assessed through structured interviews with questionnaires such as Patient Health Questionnaire, Short-Form-12, Longitudinal Aging Study Amsterdam Physical Activity Questionnaire, loneliness, and social support questions. RESULTS: The mean age of the participants in the study was 68.59 ± 6.72, and 53.2% were women. Based on the findings of pathway analysis, the most critical determinants of loneliness in older men and women were the number of children (total effect = -0.112, P = 0.006) and mood, respectively (total effect = 0.142, P < 0.001). According to results, older people with fewer children feel lonelier. CONCLUSION: Compared with men, emotional loneliness is more common in older women. Older women, who lost their husbands, suffer from loneliness, mental health disorders, and low quality of life.",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": "35048470",
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Health disparities and outcomes",
+        "score": 0.7797999978065491,
+        "field": "Social Sciences",
+        "subfield": "Health",
+        "domain": "Social Sciences"
+      },
+      {
+        "name": "Aging, Health, and Disability",
+        "score": 0.1907999962568283,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Aging and Gerontology Research",
+        "score": 0.009999999776482582,
+        "field": "Psychology",
+        "subfield": "Developmental and Educational Psychology",
+        "domain": "Social Sciences"
+      }
+    ],
+    "keywords": [
+      "loneliness",
+      "older adults",
+      "gender differences",
+      "number of children",
+      "mood",
+      "social support",
+      "quality of life",
+      "bereavement",
+      "mental health",
+      "aging"
+    ],
+    "concepts": [
+      {
+        "name": "Loneliness",
+        "score": 0.979,
+        "level": 2
+      },
+      {
+        "name": "Quality of life (healthcare)",
+        "score": 0.604,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.57,
+        "level": 0
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.536,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.527,
+        "level": 1
+      },
+      {
+        "name": "Perspective (graphical)",
+        "score": 0.516,
+        "level": 2
+      },
+      {
+        "name": "Mental health",
+        "score": 0.477,
+        "level": 2
+      },
+      {
+        "name": "Cohort",
+        "score": 0.463,
+        "level": 2
+      },
+      {
+        "name": "Mood",
+        "score": 0.449,
+        "level": 2
+      },
+      {
+        "name": "Older people",
+        "score": 0.424,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1111/psyg.12809",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Psychogeriatrics",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/35048470",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 5
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2023,
+        "cited_by_count": 2
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "35048470",
+    "pmcid": null,
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35048470/",
+    "pmc_url": null,
+    "title": "A perspective on the sense of loneliness and its determinants in Iranian older people.",
+    "authors": [
+      "Mozhgan Moshtagh",
+      "Fatemeh Salmani",
+      "Mitra Moodi",
+      "Mohammad R Miri",
+      "Farshad Sharifi"
+    ],
+    "abstract": "BACKGROUND: The sense of loneliness is one of the common problems of older people and their quality of life, and is affected by many factors such as personal resources, gender, health condition, and age. This study investigates the determinants of the sense of loneliness between older men and women in Birjand.\nMETHODS: This study was a part of the community-based prospective cohort study of the Birjand Longitudinal Aging Study (BLAS). Individuals over 60 years of age and their families (selected by random cluster sampling) were assessed through structured interviews with questionnaires such as Patient Health Questionnaire, Short-Form-12, Longitudinal Aging Study Amsterdam Physical Activity Questionnaire, loneliness, and social support questions.\nRESULTS: The mean age of the participants in the study was 68.59 ± 6.72, and 53.2% were women. Based on the findings of pathway analysis, the most critical determinants of loneliness in older men and women were the number of children (total effect = -0.112, P = 0.006) and mood, respectively (total effect = 0.142, P &lt; 0.001). According to results, older people with fewer children feel lonelier.\nCONCLUSION: Compared with men, emotional loneliness is more common in older women. Older women, who lost their husbands, suffer from loneliness, mental health disorders, and low quality of life.",
+    "journal": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
+    "year": 2022,
+    "volume": "22",
+    "issue": "2",
+    "pages": "252-258",
+    "mesh_terms": [
+      "Aged",
+      "Female",
+      "Humans",
+      "Iran",
+      "Loneliness",
+      "Male",
+      "Middle Aged",
+      "Prospective Studies",
+      "Quality of Life",
+      "Surveys and Questionnaires"
+    ],
+    "keywords": [
+      "Iran",
+      "emotional and social loneliness",
+      "older people",
+      "psychosocial needs",
+      "social support"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "35048470",
+    "source": "MED",
+    "pmid": "35048470",
+    "pmcid": null,
+    "title": "A perspective on the sense of loneliness and its determinants in Iranian older people.",
+    "abstract": "Background The sense of loneliness is one of the common problems of older people and their quality of life, and is affected by many factors such as personal resources, gender, health condition, and age. This study investigates the determinants of the sense of loneliness between older men and women in Birjand. Methods This study was a part of the community-based prospective cohort study of the Birjand Longitudinal Aging Study (BLAS). Individuals over 60 years of age and their families (selected by random cluster sampling) were assessed through structured interviews with questionnaires such as Patient Health Questionnaire, Short-Form-12, Longitudinal Aging Study Amsterdam Physical Activity Questionnaire, loneliness, and social support questions. Results The mean age of the participants in the study was 68.59 ± 6.72, and 53.2% were women. Based on the findings of pathway analysis, the most critical determinants of loneliness in older men and women were the number of children (total effect = -0.112, P = 0.006) and mood, respectively (total effect = 0.142, P Conclusion Compared with men, emotional loneliness is more common in older women. Older women, who lost their husbands, suffer from loneliness, mental health disorders, and low quality of life.",
+    "journal": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
+    "year": 2022,
+    "cited_by_count": 5,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "Journal Article"
+    ],
+    "keywords": [
+      "Iran",
+      "Older People",
+      "Social Support",
+      "Psychosocial Needs",
+      "Emotional And Social Loneliness"
+    ],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1111/psyg.12809",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/35048470"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+    "authors": [
+      "Mozhgan Moshtagh",
+      "Fatemeh Salmani",
+      "Mitra Moodi",
+      "Mohammad R. Miri",
+      "Farshad Sharifi"
+    ],
+    "journal": "Psychogeriatrics",
+    "publisher": "Wiley",
+    "year": 2022,
+    "volume": "22",
+    "issue": "2",
+    "pages": "252-258",
+    "type": "journal-article",
+    "abstract": "Abstract Background The sense of loneliness is one of the common problems of older people and their quality of life, and is affected by many factors such as personal resources, gender, health condition, and age. This study investigates the determinants of the sense of loneliness between older men and women in Birjand. Methods This study was a part of the community‐based prospective cohort study of the Birjand Longitudinal Aging Study (BLAS). Individuals over 60 years of age and their families (selected by random cluster sampling) were assessed through structured interviews with questionnaires such as Patient Health Questionnaire, Short‐Form‐12, Longitudinal Aging Study Amsterdam Physical Activity Questionnaire, loneliness, and social support questions. Results The mean age of the participants in the study was 68.59 ± 6.72, and 53.2% were women. Based on the findings of pathway analysis, the most critical determinants of loneliness in older men and women were the number of children (total effect = −0.112, P = 0.006) and mood, respectively (total effect = 0.142, P &lt; 0.001). According to results, older people with fewer children feel lonelier. Conclusion Compared with men, emotional loneliness is more common in older women. Older women, who lost their husbands, suffer from loneliness, mental health disorders, and low quality of life.",
+    "cited_by_count": 7,
+    "reference_count": 38,
+    "licenses": [
+      "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+    ],
+    "links": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/psyg.12809",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/psyg.12809",
+        "content_type": "application/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/psyg.12809",
+        "content_type": "unspecified",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1111/psyg.12809"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "9ed14d8bcb97847cfd9260f69b26af7849d6acd2",
+    "url": "https://www.semanticscholar.org/paper/9ed14d8bcb97847cfd9260f69b26af7849d6acd2",
+    "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+    "year": 2022,
+    "abstract": "The sense of loneliness is one of the common problems of older people and their quality of life, and is affected by many factors such as personal resources, gender, health condition, and age. This study investigates the determinants of the sense of loneliness between older men and women in Birjand.",
+    "citation_count": 10,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": null,
+    "tldr": "Compared with men, emotional loneliness is more common in Older women, who lost their husbands, suffer from loneliness, mental health disorders, and low quality of life.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "35048470",
+    "pmcid": null
+  }
+}

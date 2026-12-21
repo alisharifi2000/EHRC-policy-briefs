@@ -1,0 +1,374 @@
+{
+  "doi": "10.1007/s40200-021-00918-9",
+  "fetched_at": "2026-12-19T10:49:26.556037+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W3210627051",
+    "openalex_url": "https://openalex.org/W3210627051",
+    "title": "Prevalence and factors connected with chronic diseases in the elderly residents of Birjand: a community – based study in Birjand, South Khorasan Province, Iran",
+    "authors": [
+      "Marjan Farzad",
+      "MitraMoodi",
+      "Farshad Sharifi",
+      "Hasan Amirabadizadeh",
+      "Alireza Amirabadizadeh",
+      "Toba Kazemi",
+      "Abbas Javadi",
+      "Maziar Nasiri"
+    ],
+    "year": 2021,
+    "publication_date": "2021-11-03",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "20",
+    "issue": "2",
+    "pages": "1655-1662",
+    "cited_by_count": 6,
+    "fwci": 0.1657,
+    "referenced_works_count": 24,
+    "language": "en",
+    "abstract": "",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/pdf/40200_2021_Article_918.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/pdf/40200_2021_Article_918.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/",
+    "license": null,
+    "pmid": "34900817",
+    "pmcid": "8630296",
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Global Health and Epidemiology",
+        "score": 0.6855000257492065,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Healthcare Systems and Public Health",
+        "score": 0.0649000033736229,
+        "field": "Medicine",
+        "subfield": "Epidemiology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Chronic Disease Management Strategies",
+        "score": 0.05829999968409538,
+        "field": "Medicine",
+        "subfield": "Epidemiology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "non-communicable diseases",
+      "older adults",
+      "hypertension",
+      "diabetes mellitus",
+      "stroke",
+      "chronic obstructive pulmonary disease",
+      "cancer",
+      "prevalence",
+      "risk factors",
+      "body mass index",
+      "urban-rural differences",
+      "gender differences",
+      "occupational status",
+      "Birjand"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.809,
+        "level": 0
+      },
+      {
+        "name": "Diabetes mellitus",
+        "score": 0.792,
+        "level": 2
+      },
+      {
+        "name": "Stroke (engine)",
+        "score": 0.656,
+        "level": 2
+      },
+      {
+        "name": "Body mass index",
+        "score": 0.518,
+        "level": 2
+      },
+      {
+        "name": "COPD",
+        "score": 0.513,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.494,
+        "level": 2
+      },
+      {
+        "name": "Rural area",
+        "score": 0.477,
+        "level": 2
+      },
+      {
+        "name": "Odds ratio",
+        "score": 0.465,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.41,
+        "level": 1
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.374,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-021-00918-9",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/pdf/40200_2021_Article_918.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/34900817",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 4
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2024,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "34900817",
+    "pmcid": "PMC8630296",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34900817/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/",
+    "title": "Prevalence and factors connected with chronic diseases in the elderly residents of Birjand: a community - based study in Birjand, South Khorasan Province, Iran.",
+    "authors": [
+      "Marjan Farzad",
+      "MitraMoodi",
+      "Farshad Sharifi",
+      "Hasan Amirabadizadeh",
+      "Alireza Amirabadizadeh",
+      "Toba Kazemi",
+      "Abbas Javadi",
+      "Maziar Nasiri"
+    ],
+    "abstract": "OBJECTIVES: The rapid rise of non-communicable diseases (NCDs) across the elderly has attracted much attention in Iran due to the high rate of population aging in the country. The current survey intended to evaluate the prevalence of and factors associated with five NCDs in the elderly residents of Birjand, a metropolis of South Khorasan, Iran.\nMETHODS: Following an observational design, 1820 elderly dwellers of Birjand aged ≥ 60 years residing in urban or rural areas were explored. Data on the target NCDS and socio-demographic features, health behavioral factors, and objective assessment of height and weight were collected using interviews.\nRESULTS: The prevalence of hypertension, diabetes mellitus, chronic obstructive pulmonary disease (COPD), stroke, and cancer was 55.2% (1004/1819), 25.5% (463/1819), 1.0% (18/1807), 4.4% (80/1810), and 1.8% (33/1816), respectively. There was no gender difference concerning the prevalence of COPD, whereas the prevalence of hypertension, diabetes mellitus, and cancer was higher in women than men. Stroke was conversely higher in males than females. The common correlations of the five main NCDs were locality of residence and low body mass index (BMI). Rural residents had higher odds of diabetes mellitus and hypertension and lower odds of stroke. Diabetes mellitus, hypertension, and stroke were associated with a low BMI. Gender, age, and occupation were found to be associated with some of the NCDs. Retired and housewives had more chance to have hypertension and diabetes mellitus than the unemployed elderly.\nCONCLUSION: The findings demonstrated that hypertension, diabetes mellitus, and stroke are the three prevalent NCDs among elders in the area and warrant a specific focus on reducing the burden of diseases and aligning healthcare services to prepare the whole needs of this population.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2021,
+    "volume": "20",
+    "issue": "2",
+    "pages": "1655-1662",
+    "mesh_terms": [],
+    "keywords": [
+      "Non-Communicable Diseases",
+      "Prevalence",
+      "Risk Factors",
+      "The Elderly"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "34900817",
+    "source": "MED",
+    "pmid": "34900817",
+    "pmcid": "PMC8630296",
+    "title": "Prevalence and factors connected with chronic diseases in the elderly residents of Birjand: a community - based study in Birjand, South Khorasan Province, Iran.",
+    "abstract": "Objectives The rapid rise of non-communicable diseases (NCDs) across the elderly has attracted much attention in Iran due to the high rate of population aging in the country. The current survey intended to evaluate the prevalence of and factors associated with five NCDs in the elderly residents of Birjand, a metropolis of South Khorasan, Iran. Methods Following an observational design, 1820 elderly dwellers of Birjand aged ≥ 60 years residing in urban or rural areas were explored. Data on the target NCDS and socio-demographic features, health behavioral factors, and objective assessment of height and weight were collected using interviews. Results The prevalence of hypertension, diabetes mellitus, chronic obstructive pulmonary disease (COPD), stroke, and cancer was 55.2% (1004/1819), 25.5% (463/1819), 1.0% (18/1807), 4.4% (80/1810), and 1.8% (33/1816), respectively. There was no gender difference concerning the prevalence of COPD, whereas the prevalence of hypertension, diabetes mellitus, and cancer was higher in women than men. Stroke was conversely higher in males than females. The common correlations of the five main NCDs were locality of residence and low body mass index (BMI). Rural residents had higher odds of diabetes mellitus and hypertension and lower odds of stroke. Diabetes mellitus, hypertension, and stroke were associated with a low BMI. Gender, age, and occupation were found to be associated with some of the NCDs. Retired and housewives had more chance to have hypertension and diabetes mellitus than the unemployed elderly. Conclusion The findings demonstrated that hypertension, diabetes mellitus, and stroke are the three prevalent NCDs among elders in the area and warrant a specific focus on reducing the burden of diseases and aligning healthcare services to prepare the whole needs of this population.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2021,
+    "cited_by_count": 2,
+    "is_oa": false,
+    "in_pmc": true,
+    "in_epmc": true,
+    "has_pdf": true,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "keywords": [
+      "Prevalence",
+      "The elderly",
+      "risk factors",
+      "Non-communicable Diseases"
+    ],
+    "full_text_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8630296/fullTextXml",
+    "europepmc_pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8630296&blobtype=pdf",
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-021-00918-9",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC8630296",
+        "availability": "Free",
+        "documentStyle": "html",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://europepmc.org/articles/PMC8630296?pdf=render",
+        "availability": "Free",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC"
+      },
+      {
+        "url": "https://doi.org/10.1007/s40200-021-00918-9",
+        "availability": "Free",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/34900817"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Prevalence and factors connected with chronic diseases in the elderly residents of Birjand: a community – based study in Birjand, South Khorasan Province, Iran",
+    "authors": [
+      "Marjan Farzad",
+      "MitraMoodi",
+      "Farshad Sharifi",
+      "Hasan Amirabadizadeh",
+      "Alireza Amirabadizadeh",
+      "Toba Kazemi",
+      "Abbas Javadi",
+      "Maziar Nasiri"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2021,
+    "volume": "20",
+    "issue": "2",
+    "pages": "1655-1662",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 4,
+    "reference_count": 30,
+    "licenses": [
+      "https://www.springer.com/tdm",
+      "https://www.springer.com/tdm"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-021-00918-9.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-021-00918-9/fulltext.html",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-021-00918-9.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40200-021-00918-9"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/pdf/40200_2021_Article_918.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/pdf/40200_2021_Article_918.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "c4397aaffa49e8b9e04819573d2399f38c31716c",
+    "url": "https://www.semanticscholar.org/paper/c4397aaffa49e8b9e04819573d2399f38c31716c",
+    "title": "Prevalence and factors connected with chronic diseases in the elderly residents of Birjand: a community – based study in Birjand, South Khorasan Province, Iran",
+    "year": 2021,
+    "abstract": "",
+    "citation_count": 3,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/pdf/40200_2021_Article_918.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "It is demonstrated that hypertension, diabetes mellitus, and stroke are the three prevalent NCDs among elders in the area and warrant a specific focus on reducing the burden of diseases and aligning healthcare services to prepare the whole needs of this population.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle",
+      "Review"
+    ],
+    "pmid": "34900817",
+    "pmcid": "8630296"
+  }
+}

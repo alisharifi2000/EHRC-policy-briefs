@@ -1,0 +1,47 @@
+{
+  "article_id": "ART-018",
+  "doi": "10.3233/mnm-230096",
+  "safe_id": "10.3233_mnm-230096",
+  "title": "Association between whole egg consumption and cognitive function in older adults: Birjand longitudinal aging study",
+  "year": 2024,
+  "journal": "Mediterranean Journal of Nutrition and Metabolism",
+  "is_oa": false,
+  "oa_status": "closed",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "OpenAlex",
+  "source_url": "https://doi.org/10.3233/mnm-230096",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.3233_mnm-230096.txt",
+  "word_count": 273,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "Objective Egg consumption could reduce the chance of cognitive decline. We aimed to assess this possible protective effect using data from the Birjand longitudinal aging study (BLAS). Methods In this cross-sectional study, the association between number of whole eggs consumed per week and cognitive impairment was assessed on 1352 participants in the context of the first wave of BLAS conducted on September 2018 to April 2019. Six Item Cognitive Impairment Test (6-CIT), Mini-Mental State Examination (MMSE), Verbal Fluency Test (VFT) and abbreviated mental test (AMT) questionnaires were used to assess the cognitive function. Analyses have been conducted using multiple logistic regression. Results Participants ate an average of 2.4 eggs per week. Older adults with moderate and high egg consumption (2–3 eggs/week and ≥4 eggs/week, respectively) performed better at 6-CIT (OR: 0.61, 95% CI: 0.46; 0.80; and 0.58, 95% CI: 0.41; 0.82), AMT (0.67, 95% CI: 0.52; 0.87; and 0.56, 95% CI: 0.39; 0.80) and all 4 cognitive tests combined (0.47, 95% CI: 0.30; 0.73; and 0.44, 95% CI: 0.24; 0.78). VFT was not associated, and MMSE score was only associated with high egg intake (0.53, 95% CI: 0.38; 0.74). High egg intake was more protective of cognitive decline (≥40%) than the moderate intake (30–40%). The significance of most associations disappeared after adjustment for confounders and covariates. Conclusion In summary, the findings of this study suggest a potential inverse relationship, displaying an ascending trend, between weekly egg consumption and cognitive function among elderly Iranians."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://journals.sagepub.com/doi/pdf/10.3233/MNM-230096",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "xml",
+      "source": "crossref",
+      "url": "https://journals.sagepub.com/doi/full-xml/10.3233/MNM-230096",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "doi_landing",
+      "url": "https://doi.org/10.3233/mnm-230096",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:44.190604+00:00"
+}

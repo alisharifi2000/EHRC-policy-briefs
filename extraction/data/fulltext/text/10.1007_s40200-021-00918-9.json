@@ -1,0 +1,83 @@
+{
+  "article_id": "ART-017",
+  "doi": "10.1007/s40200-021-00918-9",
+  "safe_id": "10.1007_s40200-021-00918-9",
+  "title": "Prevalence and factors connected with chronic diseases in the elderly residents of Birjand: a community – based study in Birjand, South Khorasan Province, Iran",
+  "year": 2021,
+  "journal": "Journal of Diabetes & Metabolic Disorders",
+  "is_oa": true,
+  "oa_status": "green",
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
+  "source_used": "PubMed",
+  "source_url": "https://doi.org/10.1007/s40200-021-00918-9",
+  "binary_file": "",
+  "text_file": "data\\fulltext\\text\\10.1007_s40200-021-00918-9.txt",
+  "word_count": 288,
+  "page_count": null,
+  "tables_count": 0,
+  "sections_found": [
+    "abstract"
+  ],
+  "sections": {
+    "abstract": "OBJECTIVES: The rapid rise of non-communicable diseases (NCDs) across the elderly has attracted much attention in Iran due to the high rate of population aging in the country. The current survey intended to evaluate the prevalence of and factors associated with five NCDs in the elderly residents of Birjand, a metropolis of South Khorasan, Iran.\nMETHODS: Following an observational design, 1820 elderly dwellers of Birjand aged ≥ 60 years residing in urban or rural areas were explored. Data on the target NCDS and socio-demographic features, health behavioral factors, and objective assessment of height and weight were collected using interviews.\nRESULTS: The prevalence of hypertension, diabetes mellitus, chronic obstructive pulmonary disease (COPD), stroke, and cancer was 55.2% (1004/1819), 25.5% (463/1819), 1.0% (18/1807), 4.4% (80/1810), and 1.8% (33/1816), respectively. There was no gender difference concerning the prevalence of COPD, whereas the prevalence of hypertension, diabetes mellitus, and cancer was higher in women than men. Stroke was conversely higher in males than females. The common correlations of the five main NCDs were locality of residence and low body mass index (BMI). Rural residents had higher odds of diabetes mellitus and hypertension and lower odds of stroke. Diabetes mellitus, hypertension, and stroke were associated with a low BMI. Gender, age, and occupation were found to be associated with some of the NCDs. Retired and housewives had more chance to have hypertension and diabetes mellitus than the unemployed elderly.\nCONCLUSION: The findings demonstrated that hypertension, diabetes mellitus, and stroke are the three prevalent NCDs among elders in the area and warrant a specific focus on reducing the burden of diseases and aligning healthcare services to prepare the whole needs of this population."
+  },
+  "tables": [],
+  "attempts": [
+    {
+      "kind": "xml",
+      "source": "ncbi_pmc_efetch",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8630296&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
+      "result": "OK_XML"
+    },
+    {
+      "kind": "xml",
+      "source": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8630296/fullTextXml",
+      "result": "HTTP_404"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8630296&blobtype=pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "unpaywall",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/pdf/40200_2021_Article_918.pdf",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC8630296?pdf=render",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "pdf",
+      "source": "crossref",
+      "url": "https://link.springer.com/content/pdf/10.1007/s40200-021-00918-9.pdf",
+      "result": "HTML_NOT_PDF"
+    },
+    {
+      "kind": "html",
+      "source": "pmc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630296/",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://europepmc.org/articles/PMC8630296",
+      "result": "HTTP_403"
+    },
+    {
+      "kind": "html",
+      "source": "europepmc",
+      "url": "https://doi.org/10.1007/s40200-021-00918-9",
+      "result": "HTTP_403"
+    }
+  ],
+  "extracted_at": "2026-12-19T10:58:53.302643+00:00"
+}

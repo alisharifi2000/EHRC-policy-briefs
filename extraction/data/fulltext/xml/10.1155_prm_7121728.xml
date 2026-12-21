@@ -1,0 +1,741 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="prm7121728" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pain Res Manag</journal-id><journal-id journal-id-type="iso-abbrev">Pain Res Manag</journal-id><journal-id journal-id-type="pmc-domain-id">531</journal-id><journal-id journal-id-type="pmc-domain">painresmgmt</journal-id><journal-id journal-id-type="nlm-id">9612504</journal-id><journal-id journal-id-type="publisher-id">PRM</journal-id><journal-title-group><journal-title>Pain Research &amp; Management</journal-title></journal-title-group><issn pub-type="ppub">1203-6765</issn><issn pub-type="epub">1918-1523</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13329826</article-id><article-id pub-id-type="pmcid-ver">PMC13329826.1</article-id><article-id pub-id-type="pmcaid">13329826</article-id><article-id pub-id-type="pmcaiid">13329826</article-id><article-id pub-id-type="pmid">42396942</article-id><article-id pub-id-type="doi">10.1155/prm/7121728</article-id><article-id pub-id-type="publisher-id">PRM7121728</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Functional Impact of Pain and Its Association With Sarcopenia in the Elderly: The Birjand Longitudinal Aging Study (BLAS)</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Rahimi</surname><given-names initials="S">Shakiba</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-5830-9321</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Zareshahi</surname><given-names initials="N">Negar</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0008-8458-4854</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Soltani</surname><given-names initials="A">Azin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-0471-3305</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Ramezani</surname><given-names initials="A">Akam</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1535-0025</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Fakhrzadeh</surname><given-names initials="H">Hossein</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3475-1884</contrib-id><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Khorashadizadeh</surname><given-names initials="M">Masoumeh</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4637-7597</contrib-id><xref rid="aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ejtahed</surname><given-names initials="HS">Hanieh-Sadat</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6395-4915</contrib-id><xref rid="aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref><address><email>haniejtahed@yahoo.com</email></address></contrib><contrib id="cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Sharifi</surname><given-names initials="F">Farshad</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2035-6587</contrib-id><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><address><email>farshad.sharifi@gmail.com</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0009" contrib-type="editor"><name name-style="western"><surname>Saleem</surname><given-names initials="S">Suraiya</given-names></name><address><email>ssaleem@wiley.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Research Center for Prevention of Cardiovascular Diseases, Endocrinology &amp; Metabolism</named-content>, <named-content content-type="organisation-division">Institute of Endocrinology Metabolism</named-content>, <institution>Iran University of Medical Sciences</institution>, <city>Tehran</city>, <country>Iran</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://iums.ac.ir" ext-link-type="uri">iums.ac.ir</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Endocrinology and Metabolism Research Center</named-content>, <named-content content-type="organisation-division">Endocrinology and Metabolism Clinical Sciences Institute</named-content>, <institution>Tehran University of Medical Sciences</institution>, <city>Tehran</city>, <country>Iran</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://tums.ac.ir" ext-link-type="uri">tums.ac.ir</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Metabolomics and Genomics Research Center</named-content>, <named-content content-type="organisation-division">Endocrinology and Metabolism Molecular-Cellular Sciences Institute</named-content>, <institution>Tehran University of Medical Sciences</institution>, <city>Tehran</city>, <country>Iran</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://tums.ac.ir" ext-link-type="uri">tums.ac.ir</ext-link>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Elderly Health Research Center</named-content>, <named-content content-type="organisation-division">Endocrinology and Metabolism Population Sciences Institute</named-content>, <institution>Tehran University of Medical Sciences</institution>, <city>Tehran</city>, <country>Iran</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://tums.ac.ir" ext-link-type="uri">tums.ac.ir</ext-link>
+</aff><aff id="aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Geriatric Health Research Center</named-content>, <institution>Birjand University of Medical Sciences</institution>, <city>Birjand</city>, <country>Iran</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://bums.ac.ir" ext-link-type="uri">bums.ac.ir</ext-link>
+</aff><aff id="aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">School of Health</named-content>, <institution>Birjand University of Medical Sciences</institution>, <city>Birjand</city>, <country>Iran</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://bums.ac.ir" ext-link-type="uri">bums.ac.ir</ext-link>
+</aff><aff id="aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Obesity and Eating Habits Research Center</named-content>, <named-content content-type="organisation-division">Endocrinology and Metabolism Clinical Sciences Institute</named-content>, <institution>Tehran University of Medical Sciences</institution>, <city>Tehran</city>, <country>Iran</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://tums.ac.ir" ext-link-type="uri">tums.ac.ir</ext-link>
+</aff><aff id="aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Department of Gerontology</named-content>, <named-content content-type="organisation-division">School of Rehabilitation</named-content>, <institution>Tehran University of Medical Sciences</institution>, <city>Tehran</city>, <country>Iran</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://tums.ac.ir" ext-link-type="uri">tums.ac.ir</ext-link>
+</aff><pub-date pub-type="epub"><day>03</day><month>7</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">504521</issue-id><elocation-id>7121728</elocation-id><history><date date-type="rev-recd"><day>11</day><month>5</month><year>2026</year></date><date date-type="received"><day>27</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>11</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>07</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>07</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 18:59:33.783"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Shakiba Rahimi et al. Pain Research and Management published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PRM-2026-7121728.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PRM-2026-7121728.pdf"/><abstract><sec id="sec-0001"><title>Background</title><p>Sarcopenia, characterized by the loss of muscle mass and strength, is a prevalent geriatric condition associated with increased morbidity and healthcare burden. Understanding its multifactorial etiology is essential for effective prevention and management.</p></sec><sec id="sec-0002"><title>Objectives</title><p>This study aimed to investigate the association between chronic pain and sarcopenia and to identify demographic, nutritional, and functional factors associated with sarcopenia in a cohort of older Iranian adults.</p></sec><sec id="sec-0003"><title>Methods</title><p>A cross‐sectional analysis was conducted using baseline data from 1344 participants aged ≥ 60 years from the Birjand Longitudinal Aging Study (BLAS). Participants were classified into four groups based on the European Working Group on Sarcopenia in Older People‐version 2 (EWGSOP2) criteria: robust, probable sarcopenia, sarcopenia, and severe sarcopenia. Pain was assessed using the brief pain inventory (BPI), with pain severity score and pain interference score (BPI9) as primary variables. Multivariable and multinomial logistic regression models adjusted for socioeconomic, nutritional, and functional covariates were used to assess associations.</p></sec><sec id="sec-0004"><title>Results</title><p>In logistic regression analyses, pain interference score was significantly associated with higher odds of sarcopenia across all models, including the fully adjusted model (OR = 1.24, 95% CI: 1.11–1.39, <italic toggle="yes">p</italic> &lt; 0.001), whereas pain severity score was not associated with higher odds of sarcopenia in binary models (<italic toggle="yes">p</italic> &gt; 0.05). In multinomial logistic regression, pain interference score demonstrated a graded association with sarcopenia severity, with the strongest effect observed for severe sarcopenia (final model RRR = 1.32, 95% CI: 1.15–1.52, <italic toggle="yes">p</italic> &lt; 0.001) and a moderate effect for probable sarcopenia (RRR = 1.13, 95% CI: 1.05–1.22, <italic toggle="yes">p</italic> = 0.003). The association between pain severity and sarcopenia severity was not significant in final adjusted model. Sensitivity analyses using an alternative sarcopenia definition confirmed these findings.</p></sec><sec id="sec-0005"><title>Conclusion</title><p>Pain interference, rather than pain severity, is significantly associated with sarcopenia. These findings highlight the importance of addressing pain‐related functional limitations in efforts to prevent and manage sarcopenia, particularly in aging populations within low‐ and middle‐income countries.</p></sec></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">Birjand longitudinal aging study</kwd><kwd id="kwd-0002">muscle mass</kwd><kwd id="kwd-0003">pain</kwd><kwd id="kwd-0004">sarcopenia</kwd></kwd-group><counts><fig-count count="2"/><table-count count="5"/><ref-count count="34"/><page-count count="10"/><word-count count="5639"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.2 mode:remove_FC converted:03.07.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="prm7121728-cit-2001">
+<string-name name-style="western">
+<surname>Rahimi</surname>, <given-names>Shakiba</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zareshahi</surname>, <given-names>Negar</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Soltani</surname>, <given-names>Azin</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ramezani</surname>, <given-names>Akam</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fakhrzadeh</surname>, <given-names>Hossein</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khorashadizadeh</surname>, <given-names>Masoumeh</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ejtahed</surname>, <given-names>Hanieh‐Sadat</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sharifi</surname>, <given-names>Farshad</given-names>
+</string-name>, 
+<article-title>Functional Impact of Pain and Its Association With Sarcopenia in the Elderly: The Birjand Longitudinal Aging Study (BLAS)</article-title>, 
+<source>Pain Research and Management</source>, <volume>2026</volume>, <elocation-id>7121728</elocation-id>, 10 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/prm/7121728</pub-id>
+<pub-id pub-id-type="pmcid">PMC13329826</pub-id><pub-id pub-id-type="pmid">42396942</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Suraiya Saleem</p></fn></fn-group></notes></front><body><sec id="sec-0006"><title>1. Introduction</title><p>Sarcopenia is characterized by the gradual loss of muscle mass and strength [<xref rid="bib-0001" ref-type="bibr">1</xref>]. By the time individuals reach their 50s, muscle mass and strength decline annually at rates of 1%–2% and 1.5%–5%, respectively [<xref rid="bib-0002" ref-type="bibr">2</xref>]. According to a recent analysis conducted on 58,404 individuals, the prevalence of sarcopenia was 10% globally [<xref rid="bib-0003" ref-type="bibr">3</xref>]. Sarcopenia increases the risk of falls, disability, postsurgical complications, and mortality [<xref rid="bib-0004" ref-type="bibr">4</xref>]. Annually $257.1 million budget is allocated to sarcopenic patients in Iran [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Since sarcopenia can be reversed with proper interventions, it is crucial to identify the risk factors associated with this condition [<xref rid="bib-0006" ref-type="bibr">6</xref>]. There is some evidence that pain is one of them. There are some underlying mechanisms in the relationship between pain and sarcopenia, for instance, systemic inflammation and the release of cytokines, especially IL‐6 and TNF‐α, can accelerate sarcopenia [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0008" ref-type="bibr">8</xref>]. According to the fear‐avoidance model, the experience of musculoskeletal pain generates a fear of further pain, leading to avoidance behaviors. This avoidance can result in immobilization and disuse of affected areas, which are known as risk factors for sarcopenia [<xref rid="bib-0009" ref-type="bibr">9</xref>, <xref rid="bib-0010" ref-type="bibr">10</xref>]. Malnourishment and genetic factors are among other common risk factors for both pain and sarcopenia [<xref rid="bib-0011" ref-type="bibr">11</xref>–<xref rid="bib-0013" ref-type="bibr">13</xref>].</p><p>The relationship between pain and sarcopenia remains controversial. A 10‐year longitudinal study of 4102 participants found that severe pain is significantly associated with sarcopenia, regardless of the pain site [<xref rid="bib-0014" ref-type="bibr">14</xref>]. Similarly, a survey of 14,585 elderly individuals in low‐ and middle‐income countries (LMICs) showed a positive correlation between pain levels and sarcopenia [<xref rid="bib-0010" ref-type="bibr">10</xref>]. Another study observed that individuals with persistent chronic or intrusive pain over 5 years had a higher incidence of sarcopenia [<xref rid="bib-0015" ref-type="bibr">15</xref>]. On the other hand, a cross‐sectional study found no association between low back pain and sarcopenia [<xref rid="bib-0016" ref-type="bibr">16</xref>].</p><p>Given the significant burden that sarcopenia places on healthcare systems, along with the high prevalence of pain among older adults and the increasing life expectancy [<xref rid="bib-0017" ref-type="bibr">17</xref>, <xref rid="bib-0018" ref-type="bibr">18</xref>], it is essential to take proactive measures to enhance the quality of life for the elderly. Therefore, for the first time, we aimed to investigate the association between pain and sarcopenia in a community‐based study of older adults in Iran.</p></sec><sec id="sec-0007"><title>2. Methods</title><sec id="sec-0008"><title>2.1. Ethical Considerations</title><p>This study was conducted as part of the Birjand Longitudinal Aging Study (BLAS) in Birjand, Iran. Ethical approval of BLAS was obtained from the Ethics Committees of Birjand University of Medical Sciences (Ethical Code: IR.BUMS.Rec.1397.282) and Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences (Ethical Code: IR.TUMS.EMRI.REC.1396.00158). The current study was also approved by the Ethics Committee of Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences (Ethical Code: IR.TUMS.EMRI.REC.1403.123). All procedures adhered to the Declaration of Helsinki’s guidelines. Informed consent was obtained from all participants; for those with cognitive impairments (Abbreviated Mental Test Score &lt; 7), consent was provided by a close relative or legal guardian. For illiterate participants, the consent form was read aloud by a trusted individual, and consent was indicated via fingerprint.</p></sec><sec id="sec-0009"><title>2.2. Study Design and Population</title><p>This cross‐sectional analysis utilized baseline data from BLAS, a cohort study initiated in 2018 focusing on community‐dwelling older adults aged 60 years and above in Birjand, Iran [<xref rid="bib-0019" ref-type="bibr">19</xref>]. The primary objective of BLAS is to investigate the prevalence and risk factors associated with geriatric syndromes. Participants were selected through multistage cluster random sampling based on postal codes, encompassing both urban and rural areas. Inclusion criteria were: age ≥ 60 years and ability to participate in the study. Exclusion criteria included being bedridden, severe cognitive impairment (scores of less than three measured with abbreviated mental test score), unable to communicate, or a life expectancy of less than 6 months. Data collection was performed through standardized face‐to‐face interviews conducted by trained researchers, ensuring methodological consistency. Data were recorded using the “Digit” online software platform, which incorporated automated validation to ensure data integrity.</p></sec><sec id="sec-0010"><title>2.3. Variables and Measurements</title><sec id="sec-0011"><title>2.3.1. Pain Assessment</title><p>Pain was evaluated using the culturally adapted and validated Iranian version of the brief pain inventory (BPI). The BPI assesses pain in terms of location, intensity, relief measures, and interference with daily activities. Pain severity score was derived from the mean of items 3–6 (worst, least, average, and current pain in the past week), each scored on a 0–10 numeric rating scale. Pain interference was assessed with the BPI‐9 score, which includes seven items evaluating how much pain disrupts general activity, walking ability, work, mood, enjoyment of life, social relationships, and sleep. Each item is rated on a 10‐point Likert scale from 0 (“does not interfere”) to 10 (“completely interferes”), and the overall pain interference score is calculated as the mean of these seven items [<xref rid="bib-0020" ref-type="bibr">20</xref>].</p></sec><sec id="sec-0012"><title>2.3.2. Sarcopenia Assessment</title><p>Sarcopenia was diagnosed based on the criteria established by the European Working Group on Sarcopenia in Older People, version 2 (EWGSOP2) [<xref rid="bib-0001" ref-type="bibr">1</xref>]. The assessment included the following:<list list-type="simple"><list-item><label>•</label><p>
+<bold>Muscle Mass</bold>: Measured using bioelectrical impedance analysis (BIA), with low muscle mass defined as an appendicular skeletal muscle mass index (ASM/height<sup>2</sup>) below 7.0 kg/m<sup>2</sup> for men and 5.5 kg/m<sup>2</sup> for women. All BIA assessments were conducted under standardized conditions. Participants were measured in a fasted state and instructed to avoid strenuous physical activity for at least 12 h prior to assessment, and the same device model was used consistently throughout the study. Additionally, the interpretation of BIA‐derived indices was performed with reference to the device’s established population‐specific norms to improve clarity, transparency, and reproducibility.</p></list-item><list-item><label>•</label><p>
+<bold>Muscle Strength</bold>: Assessed via handgrip strength using a calibrated dynamometer; low muscle strength was defined as &lt; 27 kg for men and &lt; 16 kg for women.</p></list-item><list-item><label>•</label><p>
+<bold>Physical Performance</bold>: Evaluated using the gait speed (cutoff ≤ 0.8 m/s), the short physical performance battery (SPPB) (cutoff ≤ 8 point score), and the timed up and go (TUG) test, with a cutoff time of &gt; 20 s indicating poor performance.</p></list-item></list>
+</p><p>Participants meeting the criteria for low muscle strength were classified as probable sarcopenia. Participants with low muscle strength and low muscle mass were classified as confirmed sarcopenia, and participants with low muscle strength, low muscle mass, and low physical performance were classified as severe sarcopenia.</p></sec><sec id="sec-0013"><title>2.3.3. Covariates</title><p>
+<list list-type="simple"><list-item><label>•</label><p>
+<bold>Demographic variables</bold>: Data on sex, age, and education level (years of formal education) were collected through structured interviews.</p></list-item><list-item><label>•</label><p>
+<bold>Anthropometric measurements</bold>: Height and weight were measured to calculate body mass index (BMI), categorized according to WHO standards: underweight (&lt; 18.5 kg/m<sup>2</sup>), normal weight (18.5–24.99 kg/m<sup>2</sup>), overweight (25–29.99 kg/m<sup>2</sup>), and obese (≥ 30 kg/m<sup>2</sup>).</p></list-item><list-item><label>•</label><p>
+<bold>Smoking status</bold>: Classified as current smoker, former smoker, or never smoked, based on self‐report.</p></list-item><list-item><label>•</label><p>
+<bold>Physical activity</bold>: Evaluated using the Longitudinal Aging Study Amsterdam Physical Activity Questionnaire (LAPAQ) [<xref rid="bib-0021" ref-type="bibr">21</xref>]. The questionnaire assesses physical activity at work and during leisure time. Participants activities’ frequency, duration, and intensity in the past 2 weeks were recorded. Participants with no physical activity were considered inactive, while others with at least once per 2 weeks were considered physically active.</p></list-item><list-item><label>•</label><p>
+<bold>Wealth quintile</bold>: Determined based on self‐reported assets and income, categorizing participants into five socioeconomic groups. The assets included refrigerator, vacuum cleaner, microwave oven, washing machine, dish machine, water purifier, LED television, smartphone, automobile, and house. Principal component analysis (PCA) was conducted to measure wealth index.</p></list-item><list-item><label>•</label><p>
+<bold>Depressed mood:</bold> Assessed using the Patient Health Questionnaire‐9 (PHQ‐9) [<xref rid="bib-0022" ref-type="bibr">22</xref>]. Scores of 10 or higher were considered as depressed mood.</p></list-item><list-item><label>•</label><p>
+<bold>Sleep quality:</bold> Assessed using selected questions of the Pittsburg Sleep Quality Index (PSQI).</p></list-item><list-item><label>•</label><p>
+<bold>Polypharmacy:</bold> Defined as taking five or more medications daily.</p></list-item></list>
+</p></sec></sec><sec id="sec-0014"><title>2.4. Statistical Analysis</title><p>Data analysis was performed using Stata version 17 (StataCorp, College Station, TX, USA). Descriptive statistics were calculated for all variables. Continuous variables were presented as means with standard deviations, and categorical variables as frequencies with percentages. Comparisons between groups were conducted using one‐way analysis of variance (ANOVA) for continuous variables and chi‐square tests for categorical variables.</p><p>In our primary logistic regression analysis, we categorized participants into two groups: those with sarcopenia (including individuals diagnosed with sarcopenia and severe sarcopenia) and those without sarcopenia (comprising robust individuals and those with probable sarcopenia). This primary analysis utilized a more conservative case definition to reduce potential misclassification. This binary classification was utilized to assess the association between pain, as measured by BPI, and the presence of sarcopenia.</p><p>To evaluate the robustness of our findings, we conducted a sensitivity analysis with an alternative classification scheme. In this analysis, adopting a broader definition aligned with the EWGSOP2 conceptual framework, the sarcopenia group encompassed participants with probable sarcopenia, sarcopenia, and severe sarcopenia, while the nonsarcopenia group included only robust individuals. This approach allowed us to examine whether the observed associations persisted under different diagnostic thresholds.</p><p>To examine the association between pain (BPI scores) and sarcopenia, multivariate and multinominal logistic regression models were employed. Sarcopenia’s status served as the dependent variable, and BPI scores were the primary independent variables. Covariate selection for the multivariable models was informed by a directed acyclic graph (DAG) developed using DAGitty (Figure <xref rid="fig-0001" ref-type="fig">1</xref>) [<xref rid="bib-0023" ref-type="bibr">23</xref>]. The final model included 9 covariates with 136 outcome events, yielding an events‐per‐variable (EPV) ratio of approximately 15, above the commonly recommended minimum of 10 [<xref rid="bib-0024" ref-type="bibr">24</xref>]. Multicollinearity among covariates in the final model was assessed using variance inflation factors (VIF). All VIF values were below 1.3 (mean VIF = 1.13), indicating no concerning multicollinearity.</p><fig position="float" fig-type="FIGURE" id="fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Directed acyclic graph (DAG) illustrating the assumed causal relationships among pain (exposure), sarcopenia (outcome), and candidate covariates.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PRM-2026-7121728-g002.jpg"/></fig></sec></sec><sec id="sec-0015"><title>3. Results</title><p>A total of 1344 participants were classified into four groups: Severe Sarcopenia (<italic toggle="yes">n</italic> = 72), Sarcopenia (<italic toggle="yes">n</italic> = 64), Probable Sarcopenia (<italic toggle="yes">n</italic> = 417), and Robust (<italic toggle="yes">n</italic> = 791). Most participants in the Robust group were aged 60–69 years (519 individuals, 65.61%), while the Severe Sarcopenia group had a higher proportion (36 individuals) of individuals aged 80 years and older (<italic toggle="yes">p</italic>‐value&lt; 0.001). There was a roughly equal gender distribution across the groups, although females made up the majority in the Severe Sarcopenia (54 females, 75%) and Sarcopenia (32 females, 50%) groups (<italic toggle="yes">p</italic>‐value = 0.001). The education level varied considerably across groups, with a high percentage of individuals in the Severe Sarcopenia group being illiterate (60 individuals, 83.33%), compared to only 35.15% in the Robust group. The Robust group had a notably higher proportion of individuals with higher education (82 individuals, 10.37%), while those with Severe Sarcopenia had very few with a high school diploma or higher (<italic toggle="yes">p</italic>‐value&lt; 0.001). BMI classification revealed that 62.50% of participants with Severe Sarcopenia had an ideal body weight (45 individuals), while a notable portion (16.67%) were in the low body weight category. The Robust group had a higher prevalence of overweight individuals (327 participants, 41.34%, <italic toggle="yes">p</italic>‐value &lt; 0.001). Additional baseline characteristics are summarized in Table <xref rid="tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline characteristics of the participants.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Variables</th><th align="center" rowspan="1" colspan="1">Severe sarcopenia</th><th align="center" rowspan="1" colspan="1">Sarcopenia</th><th align="center" rowspan="1" colspan="1">Probable sarcopenia</th><th align="center" rowspan="1" colspan="1">Robust</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Total population</td><td align="center" rowspan="1" colspan="1">72 (5.36%)</td><td align="center" rowspan="1" colspan="1">64 (4.76%)</td><td align="center" rowspan="1" colspan="1">417 (31.03%)</td><td align="center" rowspan="1" colspan="1">791 (58.85%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">Age<xref rid="note-0003" ref-type="table-fn">
+<sup>∗</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">78.9 ± 7.6</td><td align="center" rowspan="1" colspan="1">72.6 ± 7.6</td><td align="center" rowspan="1" colspan="1">71.3 ± 8.2</td><td align="center" rowspan="1" colspan="1">67.8 ± 6.1</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1"> 60–69 years</td><td align="center" rowspan="1" colspan="1">7 (9.72%)</td><td align="center" rowspan="1" colspan="1">27 (42.19%)</td><td align="center" rowspan="1" colspan="1">203 (48.68%)</td><td align="center" rowspan="1" colspan="1">519 (65.61%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> 70–79 years</td><td align="center" rowspan="1" colspan="1">29 (40.28%)</td><td align="center" rowspan="1" colspan="1">25 (39.06%)</td><td align="center" rowspan="1" colspan="1">130 (31.18%)</td><td align="center" rowspan="1" colspan="1">236 (29.84%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> 80+ years</td><td align="center" rowspan="1" colspan="1">36 (50%)</td><td align="center" rowspan="1" colspan="1">12 (18.75%)</td><td align="center" rowspan="1" colspan="1">84 (20.14%)</td><td align="center" rowspan="1" colspan="1">36 (4.55%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">Gender</td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1">0.001</td></tr><tr><td align="left" rowspan="1" colspan="1"> Male</td><td align="center" rowspan="1" colspan="1">18 (25%)</td><td align="center" rowspan="1" colspan="1">32 (50%)</td><td align="center" rowspan="1" colspan="1">201 (48.2%)</td><td align="center" rowspan="1" colspan="1">396 (50.06%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Female</td><td align="center" rowspan="1" colspan="1">54 (75%)</td><td align="center" rowspan="1" colspan="1">32 (50%)</td><td align="center" rowspan="1" colspan="1">216 (51.8%)</td><td align="center" rowspan="1" colspan="1">395 (49.94%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">BMI</td><td align="center" rowspan="1" colspan="1">22.84 ± 5.06</td><td align="center" rowspan="1" colspan="1">21.1 ± 4.01</td><td align="center" rowspan="1" colspan="1">27.30 ± 5.21</td><td align="center" rowspan="1" colspan="1">26.70 ± 5.13</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1"> Ideal body weight</td><td align="center" rowspan="1" colspan="1">45 (62.5%)</td><td align="center" rowspan="1" colspan="1">35 (54.7%)</td><td align="center" rowspan="1" colspan="1">142 (34.1%)</td><td align="center" rowspan="1" colspan="1">263 (33.2%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Low body weight</td><td align="center" rowspan="1" colspan="1">12 (16.7%)</td><td align="center" rowspan="1" colspan="1">20 (31.3%)</td><td align="center" rowspan="1" colspan="1">6 (1.4%)</td><td align="center" rowspan="1" colspan="1">25 (3.2%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Overweight</td><td align="center" rowspan="1" colspan="1">9 (12.5%)</td><td align="center" rowspan="1" colspan="1">8 (12.5%)</td><td align="center" rowspan="1" colspan="1">167 (40.0%)</td><td align="center" rowspan="1" colspan="1">327 (41.3%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Obese</td><td align="center" rowspan="1" colspan="1">6 (8.3%)</td><td align="center" rowspan="1" colspan="1">1 (1.6%)</td><td align="center" rowspan="1" colspan="1">102 (24.5%)</td><td align="center" rowspan="1" colspan="1">176 (22.3%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">Education year<xref rid="note-0003" ref-type="table-fn">
+<sup>∗</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">0.9 ± 2.3</td><td align="center" rowspan="1" colspan="1">2.1 ± 3.8</td><td align="center" rowspan="1" colspan="1">3.3 ± 4.5</td><td align="center" rowspan="1" colspan="1">5.4 ± 5.3</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1"> Illiterate</td><td align="center" rowspan="1" colspan="1">60 (83.33%)</td><td align="center" rowspan="1" colspan="1">45 (70.31%)</td><td align="center" rowspan="1" colspan="1">223 (53.48%)</td><td align="center" rowspan="1" colspan="1">278 (35.15%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Primary school</td><td align="center" rowspan="1" colspan="1">10 (13.89%)</td><td align="center" rowspan="1" colspan="1">13 (20.31%)</td><td align="center" rowspan="1" colspan="1">136 (32.61%)</td><td align="center" rowspan="1" colspan="1">263 (33.25%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> High school</td><td align="center" rowspan="1" colspan="1">1 (1.39%)</td><td align="center" rowspan="1" colspan="1">2 (3.13%)</td><td align="center" rowspan="1" colspan="1">13 (3.12%)</td><td align="center" rowspan="1" colspan="1">59 (7.46%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Diploma</td><td align="center" rowspan="1" colspan="1">1 (1.39%)</td><td align="center" rowspan="1" colspan="1">1 (1.56%)</td><td align="center" rowspan="1" colspan="1">22 (5.28%)</td><td align="center" rowspan="1" colspan="1">109 (13.78%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Academic</td><td align="center" rowspan="1" colspan="1">0 (0%)</td><td align="center" rowspan="1" colspan="1">3 (4.69%)</td><td align="center" rowspan="1" colspan="1">23 (5.52%)</td><td align="center" rowspan="1" colspan="1">82 (10.37%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">Wealth</td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1"> First quintile</td><td align="center" rowspan="1" colspan="1">37 (51.39)</td><td align="center" rowspan="1" colspan="1">23 (35.94)</td><td align="center" rowspan="1" colspan="1">93 (22.30)</td><td align="center" rowspan="1" colspan="1">114 (14.41)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Second quintile</td><td align="center" rowspan="1" colspan="1">15 (20.83)</td><td align="center" rowspan="1" colspan="1">17 (26.56)</td><td align="center" rowspan="1" colspan="1">98 (23.50)</td><td align="center" rowspan="1" colspan="1">136 (17.19)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Third quintile</td><td align="center" rowspan="1" colspan="1">10 (13.89)</td><td align="center" rowspan="1" colspan="1">13 (20.31)</td><td align="center" rowspan="1" colspan="1">95 (22.78)</td><td align="center" rowspan="1" colspan="1">151 (19.09)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Fourth quintile</td><td align="center" rowspan="1" colspan="1">4 (5.56)</td><td align="center" rowspan="1" colspan="1">6 (9.38)</td><td align="center" rowspan="1" colspan="1">58 (13.91)</td><td align="center" rowspan="1" colspan="1">201 (25.41)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Fifth quintile</td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td></tr></tbody></table><table-wrap-foot><fn id="note-0002"><p>Abbreviations: BMI, body mass index; MNA, mini nutritional assessment.</p></fn><fn id="note-0003"><p>
+<sup>∗</sup>Continuous data presented in mean (SD).</p></fn></table-wrap-foot></table-wrap><p>Regarding physical activity, 54.17% of participants with Severe Sarcopenia (39 individuals) were inactive, while 55.44% of the Robust group (438 individuals) were active (<italic toggle="yes">p</italic>‐value = 0.002). Smoking status did not show significant differences across groups, with most participants in all groups being nonsmokers (90.28% in Severe Sarcopenia, 91.15% in Robust, <italic toggle="yes">p</italic>‐value = 0.255). Sleep quality was generally good across groups, with 76.39% of Severe Sarcopenia participants (55 individuals) reporting good sleep quality, like 76.11% of the Robust group (602 individuals, <italic toggle="yes">p</italic>‐value = 0.629). The prevalence of depressive symptoms, assessed using the PHQ‐9, was significantly higher in the Severe Sarcopenia group, with 34.72% of participants (25 individuals) reporting depressive symptoms, including 4.17% (3 individuals) with severe depressive symptoms. In the Robust group, 83.12% (655 individuals) had no depressive symptoms, and only 1.40% (11 individuals) had severe depressive symptoms (<italic toggle="yes">p</italic>‐value &lt; 0.001). Finally, the prevalence of diabetes was higher in the Probable Sarcopenia group (125 individuals, 29.98%) compared to the other groups. In the Severe Sarcopenia group, 15.28% (11 individuals) were diagnosed with diabetes, while 27.81% of Robust participants (220 individuals) had diabetes, with the majority (72.19%) being diabetes‐free (<italic toggle="yes">p</italic>‐value = 0.003). More information is presented in Table <xref rid="tbl-0002" ref-type="table">2</xref>.</p><table-wrap position="float" id="tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Comorbidities and lifestyle of participants.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Variables</th><th align="center" rowspan="1" colspan="1">Severe sarcopenia</th><th align="center" rowspan="1" colspan="1">Sarcopenia</th><th align="center" rowspan="1" colspan="1">Probable sarcopenia</th><th align="center" rowspan="1" colspan="1">Robust</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Physical activity</td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1">0.002</td></tr><tr><td align="left" rowspan="1" colspan="1"> Inactive</td><td align="center" rowspan="1" colspan="1">39 (54.17%)</td><td align="center" rowspan="1" colspan="1">34 (53.13%)</td><td align="center" rowspan="1" colspan="1">232 (55.64%)</td><td align="center" rowspan="1" colspan="1">352 (44.56%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Active</td><td align="center" rowspan="1" colspan="1">33 (45.83%)</td><td align="center" rowspan="1" colspan="1">30 (46.88%)</td><td align="center" rowspan="1" colspan="1">185 (44.36%)</td><td align="center" rowspan="1" colspan="1">438 (55.44%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">Current smoking</td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1">0.255</td></tr><tr><td align="left" rowspan="1" colspan="1"> Yes</td><td align="center" rowspan="1" colspan="1">7 (9.72%)</td><td align="center" rowspan="1" colspan="1">9 (14.06%)</td><td align="center" rowspan="1" colspan="1">29 (6.95%)</td><td align="center" rowspan="1" colspan="1">70 (8.85%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> No</td><td align="center" rowspan="1" colspan="1">65 (90.28%)</td><td align="center" rowspan="1" colspan="1">55 (85.94%)</td><td align="center" rowspan="1" colspan="1">388 (93.05%)</td><td align="center" rowspan="1" colspan="1">721 (91.15%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">Sleep quality<xref rid="note-0005" ref-type="table-fn">
+<sup>∗</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">1.2 ± 0.7</td><td align="center" rowspan="1" colspan="1">1.1 ± 0.5</td><td align="center" rowspan="1" colspan="1">1.2 ± 0.6</td><td align="center" rowspan="1" colspan="1">1.2 ± 0.6</td><td align="center" rowspan="1" colspan="1">0.629</td></tr><tr><td align="left" rowspan="1" colspan="1"> Good</td><td align="center" rowspan="1" colspan="1">55 (76.39%)</td><td align="center" rowspan="1" colspan="1">53 (82.81%)</td><td align="center" rowspan="1" colspan="1">314 (75.30%)</td><td align="center" rowspan="1" colspan="1">602 (76.11%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Bad</td><td align="center" rowspan="1" colspan="1">17 (23.61%)</td><td align="center" rowspan="1" colspan="1">11 (17.19%)</td><td align="center" rowspan="1" colspan="1">103 (24.70%)</td><td align="center" rowspan="1" colspan="1">189 (23.89%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">PHQ9<xref rid="note-0005" ref-type="table-fn">
+<sup>∗</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">7.3 ± 5.7</td><td align="center" rowspan="1" colspan="1">5.4 ± 4.7</td><td align="center" rowspan="1" colspan="1">6.1 ± 5.2</td><td align="center" rowspan="1" colspan="1">4.9 ± 5.0</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1"> Not depressed mood</td><td align="center" rowspan="1" colspan="1">47 (65.28%)</td><td align="center" rowspan="1" colspan="1">54 (84.38%)</td><td align="center" rowspan="1" colspan="1">317 (76.20%)</td><td align="center" rowspan="1" colspan="1">655 (83.12%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> Depressed mood</td><td align="center" rowspan="1" colspan="1">25 (34.72%)</td><td align="center" rowspan="1" colspan="1">10 (15.63%)</td><td align="center" rowspan="1" colspan="1">99 (23.80%)</td><td align="center" rowspan="1" colspan="1">133 (16.88%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">Pain severity score<xref rid="note-0005" ref-type="table-fn">
+<sup>∗</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">4.34 ± 2.15</td><td align="center" rowspan="1" colspan="1">3.64 ± 2.53</td><td align="center" rowspan="1" colspan="1">4.13 ± 2.32</td><td align="center" rowspan="1" colspan="1">3.60 ± 2.32</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Pain interference score (BPI‐9)<xref rid="note-0005" ref-type="table-fn">
+<sup>∗</sup>
+</xref>
+</td><td align="center" rowspan="1" colspan="1">4.41 ± 2.52</td><td align="center" rowspan="1" colspan="1">2.68 ± 2.05</td><td align="center" rowspan="1" colspan="1">3.05 ± 2.19</td><td align="center" rowspan="1" colspan="1">2.26 ± 1.71</td><td align="center" rowspan="1" colspan="1">&lt; 0.001</td></tr><tr><td align="left" rowspan="1" colspan="1">Diabetes</td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1"> </td><td align="center" rowspan="1" colspan="1">0.003</td></tr><tr><td align="left" rowspan="1" colspan="1"> Yes</td><td align="center" rowspan="1" colspan="1">11 (15.28%)</td><td align="center" rowspan="1" colspan="1">8 (12.50%)</td><td align="center" rowspan="1" colspan="1">125 (29.98%)</td><td align="center" rowspan="1" colspan="1">220 (27.81%)</td><td align="center" rowspan="1" colspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1"> No</td><td align="center" rowspan="1" colspan="1">61 (84.72%)</td><td align="center" rowspan="1" colspan="1">56 (87.50%)</td><td align="center" rowspan="1" colspan="1">292 (70.02%)</td><td align="center" rowspan="1" colspan="1">571 (72.19%)</td><td align="center" rowspan="1" colspan="1"> </td></tr></tbody></table><table-wrap-foot><fn id="note-0004"><p>
+<italic toggle="yes">Note:</italic> PHQ9, Patient Health Questionnaire.</p></fn><fn id="note-0005"><p>
+<sup>∗</sup>Continuous data presented in mean (SD).</p></fn></table-wrap-foot></table-wrap><sec id="sec-0016"><title>3.1. Logistic Regression Models</title><p>The final analytic sample for adjusted models comprised 1337 participants with complete data on sarcopenia, pain measures, and all covariates (Figure <xref rid="fig-0002" ref-type="fig">2</xref>). Pain severity score was not associated with sarcopenia in the unadjusted model (OR = 1.10, 95% CI: 1.05–1.15, <italic toggle="yes">p</italic> &lt; 0.001), and was still nonsignificant after further adjustment for socioeconomic status, sleep quality, depression, diabetes, smoking, and physical activity (final model) (OR = 0.94, 95% CI: 0.86–1.04, <italic toggle="yes">p</italic> = 0.227). Similarly, in the fully adjusted model (Model 4), pain severity score showed no significant association with sarcopenia (OR = 1.01, 95% CI: 0.91–1.11, <italic toggle="yes">p</italic> = 0.890).</p><fig position="float" fig-type="FIGURE" id="fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Participant flow diagram. From 1348 participants in the BLAS cohort baseline assessment, 4 persons were excluded due to missing sarcopenia data, 2 due to missing BPI pain assessment, and 5 due to missing covariate data, yielding a final analytic sample of 1337 participants for the adjusted models.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PRM-2026-7121728-g001.jpg"/></fig><p>In contrast, pain interference score was significantly associated with sarcopenia across all four models. In the unadjusted model, each unit increase in BPI‐9 was associated with a 24% increase in the odds of sarcopenia (OR = 1.24, 95% CI: 1.15–1.33, <italic toggle="yes">p</italic> &lt; 0.001). This association remained robust and statistically significant after sequential adjustment for age and sex (Model 2: OR = 1.10, 95% CI: 1.0.1–1.19, <italic toggle="yes">p</italic> = 0.033), additional lifestyle and health covariates (final model: OR = 1.12, 95% CI: 1.01–1.24, <italic toggle="yes">p</italic> = 0.033), and in the fully adjusted model (Model 4: OR = 1.24, 95% CI: 1.11–1.39, <italic toggle="yes">p</italic> &lt; 0.001). Detailed results are presented in Table <xref rid="tbl-0003" ref-type="table">3</xref>.</p><table-wrap position="float" id="tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Association between pain severity score (BPIS) and pain interference score (BPI‐9) and sarcopenia risk: Binary logistic regression models.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Model</th><th colspan="2" align="center" rowspan="1">Pain severity score (BPIS)</th><th colspan="2" align="center" rowspan="1">Pain interference score (BPI‐9)</th></tr><tr><th align="center" rowspan="1" colspan="1">Or (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th><th align="center" rowspan="1" colspan="1">Or (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Model 1</td><td align="center" rowspan="1" colspan="1">1.04 (0.97–1.13)</td><td align="center" rowspan="1" colspan="1">0.278</td><td align="center" rowspan="1" colspan="1">1.24 (1.15–1.33)</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Model 2</td><td align="center" rowspan="1" colspan="1">0.97 (0.89–1.05)</td><td align="center" rowspan="1" colspan="1">0.449</td><td align="center" rowspan="1" colspan="1">1.10 (1.01–1.19)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.033</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Model 3 (final model)</td><td align="center" rowspan="1" colspan="1">0.94 (0.86–1.04)</td><td align="center" rowspan="1" colspan="1">0.227</td><td align="center" rowspan="1" colspan="1">1.12 (1.01–1.24)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.033</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Model 4 (fully adjusted model)</td><td align="center" rowspan="1" colspan="1">1.01 (0.91–1.11)</td><td align="center" rowspan="1" colspan="1">0.890</td><td align="center" rowspan="1" colspan="1">1.24 (1.11–1.39)</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="note-0006"><p>
+<italic toggle="yes">Note:</italic> Model 1: Crude (unadjusted); parameters (df): 1; EPV: 136. Model 2: Adjusted for sex and age; parameters (df): 3; EPV: 45.3. Model 3: Adjusted for sex, age, wealth index, sleep quality, PHQ9, DM, smoking, and physical activity; parameters (df): 9; EPV: 15.1; all covariates in Model 3 had VIF values &lt; 1.3 (mean VIF = 1.13), indicating no concerning collinearity. Model 4: Adjusted for sex, age, BMI, education, wealth index, sleep quality, PHQ9, DM, smoking, and physical activity; parameters (df): 11; EPV: 12.4. PHQ = Patient Health Questionnaire (depression score). Bold values indicate statistical significance (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="note-0007"><p>Abbreviations: CI = confidence interval, DM = diabetes mellitus, OR = odds ratio, PA = physical activity.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0017"><title>3.2. Multinominal Logistic Regression Analysis</title><p>Pain severity score demonstrated significant associations with probable sarcopenia only in the minimally adjusted models. In the unadjusted model, each unit increase in BPIS was associated with an 11% increase in the relative risk of probable sarcopenia (Model 1: RRR = 1.11, 95% CI: 1.05–1.17, <italic toggle="yes">p</italic> &lt; 0.001), which attenuated slightly but remained significant after adjustment for age and sex (Model 2: RRR = 1.09, 95% CI: 1.03–1.15, <italic toggle="yes">p</italic> = 0.003). However, this association was no longer significant after further adjustment for socioeconomic, lifestyle, and clinical covariates (final model: RRR = 1.04, 95% CI: 0.97–1.10, <italic toggle="yes">p</italic> = 0.262; Model 4: RRR = 1.02, 95% CI: 0.96–1.09, <italic toggle="yes">p</italic> = 0.468). For severe sarcopenia, pain severity score was significantly associated only in the unadjusted model (Model 1: RRR = 1.15, 95% CI: 1.04–1.28, <italic toggle="yes">p</italic> = 0.009), with the association attenuating to the null after age and sex adjustment (Model 2: RRR = 1.03, 95% CI: 0.91–1.16, <italic toggle="yes">p</italic> = 0.641) and remaining nonsignificant in all subsequent models. Pain severity score was not significantly associated with confirmed sarcopenia in any model (Table <xref rid="tbl-0004" ref-type="table">4</xref>).</p><table-wrap position="float" id="tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Association between pain severity score and pain interference score with sarcopenia severity: Multinomial logistic regression models.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Model</th><th rowspan="2" align="center" colspan="1">Outcome</th><th colspan="2" align="center" rowspan="1">Pain severity score</th><th colspan="2" align="center" rowspan="1">Pain interference score (BPI‐9)</th></tr><tr><th align="center" rowspan="1" colspan="1">RRR (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th><th align="center" rowspan="1" colspan="1">RRR (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td rowspan="3" align="left" colspan="1">Model 1</td><td align="center" rowspan="1" colspan="1">Probable sarcopenia</td><td align="center" rowspan="1" colspan="1">
+<bold>1.11 (1.05–1.17)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>1.23 (1.16–1.31)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">Sarcopenia</td><td align="center" rowspan="1" colspan="1">1.01 (0.90–1.13)</td><td align="center" rowspan="1" colspan="1">0.896</td><td align="center" rowspan="1" colspan="1">1.13 (1.00–1.29)</td><td align="center" rowspan="1" colspan="1">0.059</td></tr><tr><td align="center" rowspan="1" colspan="1">Severe sarcopenia</td><td align="center" rowspan="1" colspan="1">
+<bold>1.15 (1.04–1.28)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.009</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>1.53 (1.39–1.70)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td rowspan="3" align="left" colspan="1">Model 2</td><td align="center" rowspan="1" colspan="1">Probable sarcopenia</td><td align="center" rowspan="1" colspan="1">
+<bold>1.09 (1.03–1.15)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.003</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>1.18 (1.11–1.26)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">Sarcopenia</td><td align="center" rowspan="1" colspan="1">0.98 (0.87–1.11)</td><td align="center" rowspan="1" colspan="1">0.768</td><td align="center" rowspan="1" colspan="1">1.06 (0.93–1.22)</td><td align="center" rowspan="1" colspan="1">0.380</td></tr><tr><td align="center" rowspan="1" colspan="1">Severe sarcopenia</td><td align="center" rowspan="1" colspan="1">1.03 (0.91–1.16)</td><td align="center" rowspan="1" colspan="1">0.641</td><td align="center" rowspan="1" colspan="1">
+<bold>1.31 (1.16–1.47)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td rowspan="3" align="left" colspan="1">Model 3 (final model)</td><td align="center" rowspan="1" colspan="1">Probable sarcopenia</td><td align="center" rowspan="1" colspan="1">1.04 (0.97–1.10)</td><td align="center" rowspan="1" colspan="1">0.262</td><td align="center" rowspan="1" colspan="1">
+<bold>1.13 (1.05–1.22)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.002</bold>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">Sarcopenia</td><td align="center" rowspan="1" colspan="1">0.94 (0.83–1.07)</td><td align="center" rowspan="1" colspan="1">0.386</td><td align="center" rowspan="1" colspan="1">1.05 (0.89–1.23)</td><td align="center" rowspan="1" colspan="1">0.567</td></tr><tr><td align="center" rowspan="1" colspan="1">Severe sarcopenia</td><td align="center" rowspan="1" colspan="1">0.98 (0.85–1.12)</td><td align="center" rowspan="1" colspan="1">0.748</td><td align="center" rowspan="1" colspan="1">
+<bold>1.32 (1.15–1.52)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td rowspan="3" align="left" colspan="1">Model 4 (fully adjusted model)</td><td align="center" rowspan="1" colspan="1">Probable sarcopenia</td><td align="center" rowspan="1" colspan="1">1.02 (0.96–1.09)</td><td align="center" rowspan="1" colspan="1">0.468</td><td align="center" rowspan="1" colspan="1">
+<bold>1.13 (1.04–1.22)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.003</bold>
+</td></tr><tr><td align="center" rowspan="1" colspan="1">Sarcopenia</td><td align="center" rowspan="1" colspan="1">1.01 (0.89–1.16)</td><td align="center" rowspan="1" colspan="1">0.832</td><td align="center" rowspan="1" colspan="1">1.15 (0.98–1.36)</td><td align="center" rowspan="1" colspan="1">0.091</td></tr><tr><td align="center" rowspan="1" colspan="1">Severe sarcopenia</td><td align="center" rowspan="1" colspan="1">1.02 (0.89–1.18)</td><td align="center" rowspan="1" colspan="1">0.732</td><td align="center" rowspan="1" colspan="1">
+<bold>1.46 (1.25–1.70)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="note-0008"><p>
+<italic toggle="yes">Note:</italic> Reference outcome category: Robust. Model 1: Crude (unadjusted). Model 2: Adjusted for sex and age. Model 3: Adjusted for sex, age, wealth index, and sleep quality, PHQ9, DM, smoking, and physical activity. Model 4: Adjusted for sex, age, BMI, education, wealth index, sleep quality, PHQ9, DM, smoking, and physical activity. PHQ = Patient Health Questionnaire (depression score). Bold values indicate statistical significance (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="note-0009"><p>Abbreviations: CI = confidence interval, DM = diabetes mellitus, PA = physical activity, RRR = relative risk ratio.</p></fn></table-wrap-foot></table-wrap><p>Pain interference score (BPI‐9) demonstrated a consistent, robust, and statistically significant association with both probable and severe sarcopenia across all four models. For probable sarcopenia, BPI‐9 was associated with a 23% increase in relative risk in the unadjusted model (Model 1: RRR = 1.23, 95% CI: 1.16–1.31, <italic toggle="yes">p</italic> &lt; 0.001), and this association persisted with little attenuation across all levels of adjustment, including the fully adjusted model (Model 4: RRR = 1.13, 95% CI: 1.04–1.22, <italic toggle="yes">p</italic> = 0.003). For severe sarcopenia, the association was notably stronger in magnitude: BPI‐9 was associated with a 53% increase in relative risk in the unadjusted model (Model 1: RRR = 1.53, 95% CI: 1.39–1.70, <italic toggle="yes">p</italic> &lt; 0.001) and a 32% increase in the final model (Model 3: RRR = 1.32, 95% CI: 1.15–1.52, <italic toggle="yes">p</italic> &lt; 0.001). For confirmed sarcopenia, BPI‐9 showed a borderline significant association in the unadjusted model (Model 1: RRR = 1.13, 95% CI: 1.00–1.29, <italic toggle="yes">p</italic> = 0.059), which did not reach statistical significance after covariate adjustment (Model 2: RRR = 1.06, 95% CI: 0.93–1.22, <italic toggle="yes">p</italic> = 0.380; Model 3: RRR = 1.05, 95% CI: 0.89–1.23, <italic toggle="yes">p</italic> = 0.567; Model 4: RRR = 1.15, 95% CI: 0.98–1.36, <italic toggle="yes">p</italic> = 0.091).</p></sec><sec id="sec-0018"><title>3.3. Sensitivity Analysis</title><p>In our logistic models, we initially grouped robust and probable sarcopenic patients as nonsarcopenic, and sarcopenic and severely sarcopenic patients as sarcopenic. However, for the sensitivity analysis, we redefined sarcopenia to encompass probable sarcopenia, sarcopenia, and severe sarcopenia to test the robustness of our findings across different definitional criteria. Table <xref rid="tbl-0005" ref-type="table">5</xref> represents the results of a sensitivity analysis examining the factors associated with sarcopenia across different models. Following the recategorization of probable sarcopenia as sarcopenia, the final logistic regression model indicated different relationships for pain severity score and BPI‐9 with sarcopenia. In the final model, pain severity score showed no significant association (OR = 1.02, 95% CI: 0.96–1.08, <italic toggle="yes">p</italic> = 0.546), while BPI‐9 was significantly and positively associated with sarcopenia (OR = 1.15, 95% CI: 1.06–1.23, <italic toggle="yes">p</italic> &lt; 0.001).</p><table-wrap position="float" id="tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Sensitivity analysis: Association between pain severity score (BPIS) and pain interference score (BPII) with sarcopenia; odds ratios from binary logistic regression models.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Model</th><th colspan="2" align="center" rowspan="1">Pain severity (BPIS)</th><th colspan="2" align="center" rowspan="1">Pain interference (BPI‐9)</th></tr><tr><th align="center" rowspan="1" colspan="1">OR (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th><th align="center" rowspan="1" colspan="1">OR (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Model 1</td><td align="center" rowspan="1" colspan="1">
+<bold>1.10 (1.05–1.15)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.000</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>1.26 (1.19–1.33)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Model 2</td><td align="center" rowspan="1" colspan="1">
+<bold>1.07 (1.02–1.13)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>0.011</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>1.18 (1.11–1.26)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Model 3 (final model)</td><td align="center" rowspan="1" colspan="1">1.02 (0.96–1.08)</td><td align="center" rowspan="1" colspan="1">0.546</td><td align="center" rowspan="1" colspan="1">
+<bold>1.15 (1.06–1.23)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Model 4</td><td align="center" rowspan="1" colspan="1">1.01 (0.96–1.08)</td><td align="center" rowspan="1" colspan="1">0.639</td><td align="center" rowspan="1" colspan="1">
+<bold>1.16 (1.07–1.24)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="note-0010"><p>
+<italic toggle="yes">Note:</italic> Model 1: Crude (unadjusted). Model 2: Adjusted for sex and age. Model 3: Adjusted for sex, age, wealth index, sleep quality, PHQ9, DM, smoking, and physical activity. Model 4: Adjusted for sex, age, BMI, education, wealth index, sleep quality, PHQ9, DM, smoking, and physical activity. BPIS = brief pain inventory – pain severity; BPII = brief pain inventory – pain interference; PHQ = Patient Health Questionnaire (depression score). Bold values indicate statistical significance (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="note-0011"><p>Abbreviations: CI = confidence interval, DM = diabetes mellitus, OR = odds ratio, PA = physical activity.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec id="sec-0019"><title>4. Discussion</title><p>This cross‐sectional analysis of older Iranian adults from the BLAS cohort revealed that chronic pain interference, measured by the BPI‐9, was associated with higher odds of sarcopenia in the crude binary analysis. A one‐point increase in the pain interference score in the final model corresponded to a 12% increase in the odds of sarcopenia, whereas pain severity was not associated with sarcopenia in the final model. Pain interference score, but not pain severity score, was progressively more strongly associated with more advanced stages of the condition, with the greatest risk observed for severe sarcopenia. Interestingly, although pain severity was not significantly associated with sarcopenia after full adjustment, the partially adjusted models demonstrated a modest inverse trend, suggesting that pain intensity alone may not reflect the functional and behavioral consequences of chronic pain that are more directly linked to muscle decline. This observation further supports the concept that pain‐related disability and activity limitation, rather than pain intensity itself, may be the more clinically relevant determinants of sarcopenia risk [<xref rid="bib-0025" ref-type="bibr">25</xref>, <xref rid="bib-0026" ref-type="bibr">26</xref>]. To our knowledge, this is one of the first studies to distinguish the functional impact of pain from pain severity in relation to sarcopenia risk.</p><p>Our results are consistent with a growing body of international evidence. A recent meta‐analysis found that chronic pain increases sarcopenia risk by 52%, with stronger associations observed in low‐income countries where access to pain management and rehabilitation is often limited [<xref rid="bib-0027" ref-type="bibr">27</xref>]. Another large study conducted in LMICs identified mobility impairment and sedentary behavior as key mediators in the relationship between chronic pain and sarcopenia [<xref rid="bib-0010" ref-type="bibr">10</xref>]. Similarly, in a Greek cohort, 44% of sarcopenic older adults reported chronic pain, and the presence of chronic pain was significantly associated with sarcopenia, alongside polypharmacy and depressive symptoms [<xref rid="bib-0028" ref-type="bibr">28</xref>]. Chronic pain can initiate a cycle of reduced physical activity, muscle disuse, and functional decline, which over time accelerates sarcopenia [<xref rid="bib-0025" ref-type="bibr">25</xref>]. Within the CHARLS longitudinal cohort, which encompassed 12,788 Chinese participants aged 45 or more, persistent pain was significantly associated with future declines in grip strength and physical performance, though not with muscle mass alone [<xref rid="bib-0026" ref-type="bibr">26</xref>]. This supports the recent EWGSOP2 emphasis on functional criteria rather than purely anatomical ones and validates our result that pain interference, rather than intensity, is the more clinically salient predictor [<xref rid="bib-0001" ref-type="bibr">1</xref>]. Clinically, this distinction carries important implications. While pain severity is often the focus of treatment, interference, such as difficulty walking, self‐caring, or engaging in activities, may be a more relevant therapeutic target in sarcopenia prevention. Strategies focusing on preserving mobility despite chronic pain, including timely analgesia, physical therapy, and the use of assistive devices, may help mitigate muscle loss and prevent functional decline [<xref rid="bib-0025" ref-type="bibr">25</xref>].</p><p>Depression also showed a notable pattern in our study. It was more prevalent among participants with severe sarcopenia. This reflects a complex relationship where depression, chronic pain, and physical inactivity intersect. A meta‐analysis reported that the prevalence of depression in sarcopenic individuals is approximately 28%, with an adjusted odds ratio of 1.57 between sarcopenia and depression [<xref rid="bib-0029" ref-type="bibr">29</xref>]. Similarly, Gao et al. identified late‐life depression as an independent factor associated with sarcopenia [<xref rid="bib-0030" ref-type="bibr">30</xref>]. One explanation is that chronic pain may partially mediate the relationship between sarcopenia and depression. Zhou et al. demonstrated that depressive symptoms explained part of the effect of persistent musculoskeletal pain on incident sarcopenia among older Chinese adults [<xref rid="bib-0026" ref-type="bibr">26</xref>]. In other words, chronic pain can lead to both depressed mood and muscle decline, making depression a downstream factor in some cases. Conversely, depression may also contribute to sarcopenia by reducing appetite, impairing nutrition, and lowering motivation for physical activity [<xref rid="bib-0025" ref-type="bibr">25</xref>]. However, unmeasured factors like social isolation or pain medication use might have confounded this relationship.</p><p>A recent Thai meta‐analysis reported that low BMI was the strongest predictor of sarcopenia, increasing the odds nearly 9‐fold [<xref rid="bib-0031" ref-type="bibr">31</xref>]. While some research suggests that obesity may offer protective effects on grip strength, particularly in men, the evidence is inconsistent [<xref rid="bib-0032" ref-type="bibr">32</xref>]. In our study, underweight status was clearly detrimental, whereas obesity conferred no apparent protective effect. This aligns with studies showing that BMI alone may be an inadequate surrogate for sarcopenia, and that sarcopenic obesity (coexisting low muscle mass with excess fat) poses unique risks [<xref rid="bib-0033" ref-type="bibr">33</xref>].</p><p>Older adults with lower levels of physical activity had significantly increased odds of sarcopenia in our study. Hämäläinen et al. similarly found that insufficient physical activity, measured both via self‐report and accelerometry, was associated with probable sarcopenia in a European cohort [<xref rid="bib-0034" ref-type="bibr">34</xref>]. A meta‐analysis of risk factors in community‐dwelling elders confirmed that physical inactivity is consistently associated with increased sarcopenia risk [<xref rid="bib-0030" ref-type="bibr">30</xref>]. These findings underscore the importance of promoting regular, safe movement in older adults as a preventive strategy, even in the presence of chronic pain.</p><p>Several sociodemographic variables also contributed to sarcopenia risk in our sample, highlighting broader determinants of health in later life. Unsurprisingly, advanced age was strongly associated with sarcopenia, a near‐universal finding given its degenerative nature. Interestingly, we observed higher sarcopenia prevalence among women, a result consistent with some LMIC studies but contrary to those from higher‐income settings, where men often show greater prevalence due to greater absolute muscle loss [<xref rid="bib-0031" ref-type="bibr">31</xref>]. A previous meta‐analysis found no definitive sex difference in sarcopenia risk, likely due to heterogeneity across studies [<xref rid="bib-0030" ref-type="bibr">30</xref>].</p><p>From a public health standpoint, our findings have clear implications. LMICs such as Iran are experiencing rapid population aging without corresponding expansion in geriatric care infrastructure. Sarcopenia remains underdiagnosed and is not widely prioritized in national health policies. Our findings suggest that simple, low‐cost tools—such as grip strength assessments and the BPI‐9 questionnaire—can help identify at‐risk individuals in primary care and community settings. Integrating sarcopenia screening into routine health services could enhance early detection and facilitate timely intervention.</p><p>Multidisciplinary, integrated approaches are increasingly advocated. Grosman and Kalichman have proposed comprehensive frameworks that integrate resistance training, nutritional counseling, and pain management to address the interconnected burdens of sarcopenia and chronic musculoskeletal pain [<xref rid="bib-0025" ref-type="bibr">25</xref>].</p></sec><sec id="sec-0020"><title>5. Limitations</title><p>First of all, the study’s cross‐sectional nature precludes causal inference and probability of reverse causation cannot be excluded. Second, data were drawn exclusively from the BLAS cohort, which may limit generalizability to other Iranian regions or LMIC settings with different sociocultural or healthcare infrastructures. Third, pain interference, physical activity, and wealth quintile rely on self‐report, introducing recall and social desirability biases. Fourth, unmeasured factors—such as inflammatory biomarkers, medication adherence, and psychosocial stress—may confound the observed associations. Fifth, exclusion of bedridden or severely cognitively impaired individuals may underestimate the true burden of sarcopenia and high‐impact pain in the most vulnerable subgroups. Lastly, our study did not assess the impact of pain management strategies (e.g., analgesics, physiotherapy) on sarcopenia risk. Exploring whether effective pain control mitigates sarcopenia could guide clinical interventions.</p></sec><sec id="sec-0021"><title>6. Conclusion</title><p>In conclusion, this study provides a detailed examination of factors associated with sarcopenia in older adults and highlights the critical distinction between pain severity and pain interference scores. We found that chronic pain that disrupts daily functioning is significantly associated with higher odds of sarcopenia, whereas pain severity alone, in the absence of functional limitations, is not. This insight underscores the importance of targeting pain‐related disability in efforts to preserve muscle strength and function in aging populations. In rapidly aging LMICs such as Iran, early detection and integrated, cost‐effective prevention strategies are essential to supporting independence and well‐being in later life. Future studies should incorporate serial assessments of both pain interference and muscle health to clarify temporal and causal relationships; evaluate the effects of targeted pain management interventions on muscle mass and function; and explore underlying neuro‐immune mechanisms by measuring inflammatory biomarkers alongside patient‐reported outcomes.</p></sec><sec id="sec-0023"><title>Funding</title><p>No funding was received for this manuscript.</p></sec><sec sec-type="COI-statement" id="sec-0024"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="sec-0022"><title>Acknowledgments</title><p>ChatGPT was used to improve grammar and clarity in parts of the manuscript. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication.</p></ack><sec sec-type="data-availability" id="sec-0026"><title>Data Availability Statement</title><p>The data that support the findings of this study are available upon request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Cruz-Jentoft</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bahat</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bauer</surname>
+<given-names>J.</given-names>
+</string-name> et al., <article-title>Sarcopenia: Revised European Consensus on Definition and Diagnosis</article-title>, <source>Age and Ageing</source>. (<year>2019</year>) <volume>48</volume>, no. 1, <fpage>16</fpage>–<lpage>31</lpage>, <pub-id pub-id-type="doi">10.1093/ageing/afy169</pub-id>.<pub-id pub-id-type="pmid">30312372</pub-id>
+<pub-id pub-id-type="pmcid">PMC6322506</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Keller</surname>
+<given-names>K.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Engelhardt</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Strength and Muscle Mass Loss With Aging Process. Age and Strength Loss</article-title>, <source>Muscles Ligaments Tendons Journal</source>. (<year>2013</year>) <volume>3</volume>, no. 4, <fpage>346</fpage>–<lpage>350</lpage>, <pub-id pub-id-type="doi">10.32098/mltj.04.2013.17</pub-id>.<pub-id pub-id-type="pmid">24596700</pub-id>
+<pub-id pub-id-type="pmcid">PMC3940510</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Shafiee</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Keshtkar</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Soltani</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahadi</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Larijani</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Heshmat</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Prevalence of Sarcopenia in the World: A Systematic Review and Meta-Analysis of General Population Studies</article-title>, <source>Journal of Diabetes and Metabolic Disorders</source>. (<year>2017</year>) <volume>16</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s40200-017-0302-x</pub-id>.<pub-id pub-id-type="pmcid">PMC5434551</pub-id><pub-id pub-id-type="pmid">28523252</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Veronese</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Demurtas</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Soysal</surname>
+<given-names>P.</given-names>
+</string-name> et al., <article-title>Sarcopenia and health-related Outcomes: An Umbrella Review of Observational Studies</article-title>, <source>European Geriatric Medicine</source>. (<year>2019</year>) <volume>10</volume>, no. 6, <fpage>853</fpage>–<lpage>862</lpage>, <pub-id pub-id-type="doi">10.1007/s41999-019-00233-w</pub-id>.<pub-id pub-id-type="pmid">34652767</pub-id>
+</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Darvishi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nikkhah</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shafiee</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Daroudi</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Heshmat</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Economic Burden of Sarcopenia-Related Disability in the Elderly Population: A Study in Iran</article-title>, <source>BMC Research Notes</source>. (<year>2024</year>) <volume>17</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13104-024-06975-6</pub-id>.<pub-id pub-id-type="pmcid">PMC11520130</pub-id><pub-id pub-id-type="pmid">39449070</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Sanchez-Rodriguez</surname>
+<given-names>D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Bruyère</surname>
+<given-names>O.</given-names>
+</string-name>, <article-title>The International Registry of Patients With Sarcopenia: Applying Research in Sarcopenia to Clinical Practice</article-title>, <source>Eur Geriatr Med</source>. (<year>2018</year>) <volume>9</volume>, no. 6, <fpage>735</fpage>–<lpage>738</lpage>, <pub-id pub-id-type="doi">10.1007/s41999-018-0108-5</pub-id>.<pub-id pub-id-type="pmid">34674472</pub-id>
+</mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Leung</surname>
+<given-names>K. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chow</surname>
+<given-names>S. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cheung</surname>
+<given-names>W. H.</given-names>
+</string-name>, <article-title>Inflammation and Age-Associated Skeletal Muscle Deterioration (Sarcopaenia)</article-title>, <source>Journal of Orthopaedic Translation</source>. (<year>2017</year>) <volume>10</volume>, <fpage>94</fpage>–<lpage>101</lpage>, <pub-id pub-id-type="doi">10.1016/j.jot.2017.05.006</pub-id>.<pub-id pub-id-type="pmid">29662761</pub-id>
+<pub-id pub-id-type="pmcid">PMC5822997</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>W. B. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Meng</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Does Low Grade Systemic Inflammation Have a Role in Chronic Pain?</article-title>, <source>Frontiers in Molecular Neuroscience</source>. (<year>2021</year>) <volume>14</volume>, <pub-id pub-id-type="doi">10.3389/fnmol.2021.785214</pub-id>.<pub-id pub-id-type="pmcid">PMC8631544</pub-id><pub-id pub-id-type="pmid">34858140</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Leeuw</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Goossens</surname>
+<given-names>M. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Linton</surname>
+<given-names>S. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Crombez</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boersma</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Vlaeyen</surname>
+<given-names>J. W.</given-names>
+</string-name>, <article-title>The Fear-Avoidance Model of Musculoskeletal Pain: Current State of Scientific Evidence</article-title>, <source>Journal of Behavioral Medicine</source>. (<year>2007</year>) <volume>30</volume>, no. 1, <fpage>77</fpage>–<lpage>94</lpage>, <pub-id pub-id-type="doi">10.1007/s10865-006-9085-0</pub-id>.<pub-id pub-id-type="pmid">17180640</pub-id>
+</mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>López Sánchez</surname>
+<given-names>G. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Veronese</surname>
+<given-names>N.</given-names>
+</string-name> et al., <article-title>Association Between Pain and Sarcopenia Among Adults Aged ≥ 65 Years From Low- and Middle-Income Countries</article-title>, <source>J Gerontol A Biol Sci Med Sci</source>. (<year>2023</year>) <volume>78</volume>, no. 6, <fpage>1020</fpage>–<lpage>1027</lpage>, <pub-id pub-id-type="doi">10.1093/gerona/glad002</pub-id>.<pub-id pub-id-type="pmid">36610801</pub-id>
+<pub-id pub-id-type="pmcid">PMC10465093</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Wernli</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>O’Sullivan</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Campbell</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kent</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Does Movement Change When Low Back Pain Changes? A Systematic Review</article-title>, <source>Journal of Orthopaedic &amp; Sports Physical Therapy</source>. (<year>2020</year>) <volume>50</volume>, no. 12, <fpage>664</fpage>–<lpage>670</lpage>, <pub-id pub-id-type="doi">10.2519/jospt.2020.9635</pub-id>.<pub-id pub-id-type="pmid">33115341</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Alexandre</surname>
+<given-names>T. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Duarte</surname>
+<given-names>Y. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Santos</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wong</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lebrão</surname>
+<given-names>M. L.</given-names>
+</string-name>, <article-title>Prevalence and Associated Factors of Sarcopenia Among Elderly in Brazil: Findings From the SABE Study</article-title>, <source>The Journal of Nutrition, Health &amp; Aging</source>. (<year>2014</year>) <volume>18</volume>, no. 3, <fpage>284</fpage>–<lpage>290</lpage>, <pub-id pub-id-type="doi">10.1007/s12603-013-0413-0</pub-id>.<pub-id pub-id-type="pmcid">PMC12880517</pub-id><pub-id pub-id-type="pmid">24626756</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Tamosauskaite</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Atkins</surname>
+<given-names>J. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pilling</surname>
+<given-names>L. C.</given-names>
+</string-name> et al., <article-title>Hereditary Hemochromatosis Associations With Frailty, Sarcopenia and Chronic Pain: Evidence From 200,975 Older UK Biobank Participants</article-title>, <source>J Gerontol A Biol Sci Med Sci</source>. (<year>2019</year>) <volume>74</volume>, no. 3, <fpage>337</fpage>–<lpage>342</lpage>, <pub-id pub-id-type="doi">10.1093/gerona/gly270</pub-id>.<pub-id pub-id-type="pmid">30657865</pub-id>
+<pub-id pub-id-type="pmcid">PMC6376086</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Veronese</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Koyanagi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Barbagallo</surname>
+<given-names>M.</given-names>
+</string-name> et al., <article-title>Pain Increases the Risk for Sarcopenia in Community-Dwelling Adults: Results From the English Longitudinal Study of Ageing</article-title>, <source>J Gerontol A Biol Sci Med Sci</source>. (<year>2023</year>) <volume>78</volume>, no. 6, <fpage>1013</fpage>–<lpage>1019</lpage>, <pub-id pub-id-type="doi">10.1093/gerona/glad062</pub-id>.<pub-id pub-id-type="pmid">36808253</pub-id>
+<pub-id pub-id-type="pmcid">PMC10235197</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Scott</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Blyth</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Naganathan</surname>
+<given-names>V.</given-names>
+</string-name> et al., <article-title>Prospective Associations of Chronic and Intrusive Pain With Sarcopenia and Physical Disability Amongst Older Australian Men: The Concord Health and Ageing in Men Project</article-title>, <source>Experimental Gerontology</source>. (<year>2021</year>) <volume>153</volume>, <pub-id pub-id-type="doi">10.1016/j.exger.2021.111501</pub-id>.<pub-id pub-id-type="pmid">34314842</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Tsuji</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shinmura</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nagai</surname>
+<given-names>K.</given-names>
+</string-name> et al., <article-title>Low Back Pain is Closely Associated With Frailty But Not With Sarcopenia: Cross-Sectional Study of Rural Japanese Community-Dwelling Older Adults</article-title>, <source>Geriatrics and Gerontology International</source>. (<year>2021</year>) <volume>21</volume>, no. 1, <fpage>54</fpage>–<lpage>59</lpage>, <pub-id pub-id-type="doi">10.1111/ggi.14100</pub-id>.<pub-id pub-id-type="pmid">33245209</pub-id>
+</mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Dahlhamer</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lucas</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zelaya</surname>
+<given-names>C.</given-names>
+</string-name> et al., <article-title>Prevalence of Chronic Pain and High-Impact Chronic Pain Among Adults-United States, 2016</article-title>, <source>MMWR Morb Mortal Wkly Rep</source>. (<year>2018</year>) <volume>67</volume>, no. 36, <fpage>1001</fpage>–<lpage>1006</lpage>, <pub-id pub-id-type="doi">10.15585/mmwr.mm6736a2</pub-id>.<pub-id pub-id-type="pmid">30212442</pub-id>
+<pub-id pub-id-type="pmcid">PMC6146950</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>GBD 2021 Forecasting Collaborators</surname>
+</string-name>, <article-title>Burden of Disease Scenarios for 204 Countries and Territories, 2022-2050: A Forecasting Analysis for the Global Burden of Disease Study 2021</article-title>, <source>Lancet</source>. (<year>2024</year>) <volume>403</volume>, no. 10440, <fpage>2204</fpage>–<lpage>2256</lpage>, <pub-id pub-id-type="doi">10.1016/s0140-6736(24)00685-8</pub-id>.<pub-id pub-id-type="pmid">38762325</pub-id>
+<pub-id pub-id-type="pmcid">PMC11121021</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Moodi</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Firoozabadi</surname>
+<given-names>M. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kazemi</surname>
+<given-names>T.</given-names>
+</string-name> et al., <article-title>Birjand Longitudinal Aging Study (BLAS): The Objectives, Study Protocol and Design (Wave I: Baseline Data Gathering)</article-title>, <source>Journal of Diabetes and Metabolic Disorders</source>. (<year>2020</year>) <volume>19</volume>, no. 1, <fpage>551</fpage>–<lpage>559</lpage>, <pub-id pub-id-type="doi">10.1007/s40200-020-00504-5</pub-id>.<pub-id pub-id-type="pmid">32550207</pub-id>
+<pub-id pub-id-type="pmcid">PMC7271344</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Majedi</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dehghani</surname>
+<given-names>S. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Soleyman-Jahi</surname>
+<given-names>S.</given-names>
+</string-name> et al., <article-title>Validation of the Persian Version of the Brief Pain Inventory (BPI-P) in Chronic Pain Patients</article-title>, <source>Journal of Pain and Symptom Management</source>. (<year>2017</year>) <volume>54</volume>, no. 1, <fpage>132</fpage>–<lpage>8.e2</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpainsymman.2017.02.017</pub-id>.<pub-id pub-id-type="pmid">28479416</pub-id>
+</mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Siebeling</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wiebers</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Beem</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Puhan</surname>
+<given-names>M. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ter Riet</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Validity and Reproducibility of a Physical Activity Questionnaire for Older Adults: Questionnaire Versus Accelerometer for Assessing Physical Activity in Older Adults</article-title>, <source>Clinical Epidemiology</source>. (<year>2012</year>) <volume>4</volume>, <fpage>171</fpage>–<lpage>180</lpage>, <pub-id pub-id-type="doi">10.2147/clep.s30848</pub-id>.<pub-id pub-id-type="pmid">22866018</pub-id>
+<pub-id pub-id-type="pmcid">PMC3410686</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Levis</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Benedetti</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Thombs</surname>
+<given-names>B. D.</given-names>
+</string-name>, <article-title>Accuracy of Patient Health Questionnaire-9 (PHQ-9) for Screening to Detect Major Depression: Individual Participant Data Meta-Analysis</article-title>, <source>BMJ (Clinical Research ed)</source>. (<year>2019</year>) <volume>365</volume>, <pub-id pub-id-type="doi">10.1136/bmj.l1476</pub-id>.<pub-id pub-id-type="pmcid">PMC6454318</pub-id><pub-id pub-id-type="pmid">30967483</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Textor</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>van der Zander</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gilthorpe</surname>
+<given-names>M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liskiewicz</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ellison</surname>
+<given-names>G. T.</given-names>
+</string-name>, <article-title>Robust Causal Inference Using Directed Acyclic Graphs: The R Package ’Dagitty’</article-title>, <source>International Journal of Epidemiology</source>. (<year>2016</year>) <volume>45</volume>, no. 6, <fpage>1887</fpage>–<lpage>1894</lpage>, <pub-id pub-id-type="doi">10.1093/ije/dyw341</pub-id>.<pub-id pub-id-type="pmid">28089956</pub-id>
+</mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Peduzzi</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Concato</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kemper</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Holford</surname>
+<given-names>T. R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Feinstein</surname>
+<given-names>A. R.</given-names>
+</string-name>, <article-title>A Simulation Study of the Number of Events per Variable in Logistic Regression Analysis</article-title>, <source>Journal of Clinical Epidemiology</source>. (<year>1996</year>) <volume>49</volume>, no. 12, <fpage>1373</fpage>–<lpage>1379</lpage>, <pub-id pub-id-type="doi">10.1016/s0895-4356(96)00236-3</pub-id>.<pub-id pub-id-type="pmid">8970487</pub-id>
+</mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Grosman</surname>
+<given-names>Y.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Kalichman</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>The Intersection of Sarcopenia and Musculoskeletal Pain: Addressing Interconnected Challenges in Aging Care</article-title>, <source>International Journal of Environmental Research and Public Health</source>. (<year>2025</year>) <volume>22</volume>, no. 4, <pub-id pub-id-type="doi">10.3390/ijerph22040547</pub-id>.<pub-id pub-id-type="pmcid">PMC12026820</pub-id><pub-id pub-id-type="pmid">40283772</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name> et al., <article-title>Association Between Persistent Musculoskeletal Pain and Incident Sarcopenia in China: The Mediating Effect of Depressive Symptoms</article-title>, <source>Frontiers in Public Health</source>. (<year>2024</year>) <volume>12</volume>, <pub-id pub-id-type="doi">10.3389/fpubh.2024.1416796</pub-id>.<pub-id pub-id-type="pmcid">PMC11408356</pub-id><pub-id pub-id-type="pmid">39296844</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Z.</given-names>
+</string-name>, <article-title>Sarcopenia and Chronic Pain in the Elderly: A Systematic Review and Meta-Analysis</article-title>, <source>Journal of Pain Research</source>. (<year>2023</year>) <volume>16</volume>, <fpage>3569</fpage>–<lpage>3581</lpage>, <pub-id pub-id-type="doi">10.2147/jpr.S435866</pub-id>.<pub-id pub-id-type="pmid">37908777</pub-id>
+<pub-id pub-id-type="pmcid">PMC10614663</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Tsekoura</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Billis</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Matzaroglou</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tsepis</surname>
+<given-names>E.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gliatis</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Association Between Chronic Pain and Sarcopenia in Greek Community-Dwelling Older Adults: A Cross-Sectional Study</article-title>, <source>Healthcare (Basel)</source>. (<year>2024</year>) <volume>12</volume>, no. 13, <pub-id pub-id-type="doi">10.3390/healthcare12131303</pub-id>.<pub-id pub-id-type="pmcid">PMC11241295</pub-id><pub-id pub-id-type="pmid">38998838</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tong</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bao</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yue</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Prevalence of Depression in Patients With Sarcopenia and Correlation Between the Two Diseases: Systematic Review and Meta-Analysis</article-title>, <source>Journal of Cachexia, Sarcopenia and Muscle</source>. (<year>2022</year>) <volume>13</volume>, no. 1, <fpage>128</fpage>–<lpage>144</lpage>, <pub-id pub-id-type="doi">10.1002/jcsm.12908</pub-id>.<pub-id pub-id-type="pmid">34997702</pub-id>
+<pub-id pub-id-type="pmcid">PMC8818614</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yan</surname>
+<given-names>C.</given-names>
+</string-name> et al., <article-title>Associated Factors of Sarcopenia in Community-Dwelling Older Adults: A Systematic Review and Meta-Analysis</article-title>, <source>Nutrients</source>. (<year>2021</year>) <volume>13</volume>, no. 12, <pub-id pub-id-type="doi">10.3390/nu13124291</pub-id>.<pub-id pub-id-type="pmcid">PMC8707132</pub-id><pub-id pub-id-type="pmid">34959843</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Whaikid</surname>
+<given-names>P.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Piaseu</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>The Prevalence and Factors Associated With Sarcopenia in Thai Older Adults: A Systematic Review and Meta-Analysis</article-title>, <source>International Journal of Nursing Science</source>. (<year>2024</year>) <volume>11</volume>, no. 1, <fpage>31</fpage>–<lpage>45</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijnss.2023.11.002</pub-id>.<pub-id pub-id-type="pmcid">PMC10859592</pub-id><pub-id pub-id-type="pmid">38352283</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Curtis</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Swan</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fox</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Warters</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>O’Sullivan</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Associations Between Body Mass Index and Probable Sarcopenia in Community-Dwelling Older Adults</article-title>, <source>Nutrients</source>. (<year>2023</year>) <volume>15</volume>, no. 6, <pub-id pub-id-type="doi">10.3390/nu15061505</pub-id>.<pub-id pub-id-type="pmcid">PMC10059806</pub-id><pub-id pub-id-type="pmid">36986233</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>T. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ryu</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gariani</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Sarcopenic Obesity: Epidemiology, Pathophysiology, Cardiovascular Disease, Mortality, and Management</article-title>, <source>Frontiers in Endocrinology</source>. (<year>2023</year>) <volume>14</volume>, <pub-id pub-id-type="doi">10.3389/fendo.2023.1185221</pub-id>.<pub-id pub-id-type="pmcid">PMC10344359</pub-id><pub-id pub-id-type="pmid">37455897</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Hämäläinen</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tirkkonen</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Savikangas</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alén</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sipilä</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hautala</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Low Physical Activity is a Risk Factor for Sarcopenia: A Cross-Sectional Analysis of Two Exercise Trials on Community-Dwelling Older Adults</article-title>, <source>BMC Geriatrics</source>. (<year>2024</year>) <volume>24</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12877-024-04764-1</pub-id>.<pub-id pub-id-type="pmcid">PMC10905947</pub-id><pub-id pub-id-type="pmid">38424514</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

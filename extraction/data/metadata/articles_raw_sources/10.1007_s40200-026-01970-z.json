@@ -1,0 +1,375 @@
+{
+  "doi": "10.1007/s40200-026-01970-z",
+  "fetched_at": "2026-12-19T10:50:00.350894+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W7163826701",
+    "openalex_url": "https://openalex.org/W7163826701",
+    "title": "Does chronic kidney disease associated with fall risk in community-dwelling older adults? Data from baseline phase of Birjand longitudinal aging study",
+    "authors": [
+      "Alireza Azarboo",
+      "Negar Zareshahi",
+      "Mitra Moodi",
+      "Akam Ramezani",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Hanieh‐Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "year": 2026,
+    "publication_date": "2026-06-03",
+    "type": "article",
+    "journal": "Journal of Diabetes & Metabolic Disorders",
+    "issn": "2251-6581",
+    "publisher": "Springer Nature",
+    "volume": "25",
+    "issue": "1",
+    "pages": "155-155",
+    "cited_by_count": 0,
+    "fwci": 0.0,
+    "referenced_works_count": 37,
+    "language": "en",
+    "abstract": "Background Falls represent a significant public health concern, particularly among the elderly. Chronic kidney disease (CKD) is a multifaceted condition associated with frailty, sarcopenia, and polypharmacy, all of which increase the risk of falls. This study aimed to evaluate the association between CKD severity and the risk of falls among elderly individuals in Birjand, Iran. Methods This prospective cohort study included 1,344 elderly participants from the Birjand Longitudinal Aging Study. CKD severity was classified based on estimated glomerular filtration rate (eGFR), and falls were self-reported at specified intervals. Logistic and Cox regression models were used to examine the association between CKD severity and fall risk. Results Fallers (n = 82) were older, predominantly female, and had a higher prevalence of comorbidities compared to non-fallers (n = 1,262). Mild CKD was significantly associated with increased odds (OR: 1.98, 95% CI: 1.23–3.18, p = 0.005) and hazard (HR: 2.22, 95% CI: 1.38–3.58, p = 0.001) of falls in crude models. However, after adjusting for confounders, these associations became weaker and even non-significant (OR: 1.39, 95% CI: 0.83–2.31, p = 0.209 and HR: 1.67, 95% CI: 1.01–2.77, p = 0.047). Severe CKD was not consistently associated with fall risk in any models. Conclusion Mild CKD is associated with an increased risk of falls in older adults; however, this relationship is influenced by confounders such as sex, comorbidities, and anthropometric factors. The findings underscore the importance of addressing fall risk through multifaceted interventions targeting comorbidity management in elderly CKD patients.",
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/pdf/40200_2026_Article_1970.pdf",
+    "any_repository_has_fulltext": true,
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/pdf/40200_2026_Article_1970.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/",
+    "license": null,
+    "pmid": "42273257",
+    "pmcid": "13247004",
+    "institutions": [
+      "Tehran University of Medical Sciences",
+      "Birjand University of Medical Sciences",
+      "Endocrinology and Metabolism Clinical Sciences Institute",
+      "Endocrinology and Metabolism Population Sciences Institute",
+      "Elderly Health Research Center",
+      "Obesity and Eating Habits Research Center"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Balance, Gait, and Falls Prevention",
+        "score": 0.9980000257492065,
+        "field": "Health Professions",
+        "subfield": "Physical Therapy, Sports Therapy and Rehabilitation",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Frailty in Older Adults",
+        "score": 0.0008999999845400453,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Pharmaceutical Practices and Patient Outcomes",
+        "score": 0.0003000000142492354,
+        "field": "Medicine",
+        "subfield": "Geriatrics and Gerontology",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "chronic kidney disease",
+      "fall risk",
+      "falls in older adults",
+      "community-dwelling older adults",
+      "CKD severity",
+      "estimated glomerular filtration rate",
+      "frailty",
+      "sarcopenia",
+      "polypharmacy",
+      "comorbidities"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.794,
+        "level": 0
+      },
+      {
+        "name": "Kidney disease",
+        "score": 0.639,
+        "level": 2
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.511,
+        "level": 1
+      },
+      {
+        "name": "Baseline (sea)",
+        "score": 0.459,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.404,
+        "level": 2
+      },
+      {
+        "name": "Disease",
+        "score": 0.346,
+        "level": 2
+      },
+      {
+        "name": "Cardiology",
+        "score": 0.342,
+        "level": 1
+      },
+      {
+        "name": "Renal function",
+        "score": 0.335,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.325,
+        "level": 2
+      },
+      {
+        "name": "Ageing",
+        "score": 0.325,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1007/s40200-026-01970-z",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Journal of Diabetes & Metabolic Disorders",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.researchsquare.com/article/rs-8810669/latest.pdf",
+        "landing_page_url": "https://doi.org/10.21203/rs.3.rs-8810669/v1",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "source_name": "Research Square",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.researchsquare.com/article/rs-5741483/latest.pdf",
+        "landing_page_url": "https://doi.org/10.21203/rs.3.rs-5741483/v1",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "source_name": "Research Square",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": true,
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/pdf/40200_2026_Article_1970.pdf",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed Central",
+        "host_type": "repository"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42273257",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "PubMed",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": []
+  },
+  "pubmed": {
+    "found": true,
+    "status": 200,
+    "pmid": "42273257",
+    "pmcid": "PMC13247004",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42273257/",
+    "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/",
+    "title": "Does chronic kidney disease associated with fall risk in community-dwelling older adults? Data from baseline phase of Birjand longitudinal aging study.",
+    "authors": [
+      "Alireza Azarboo",
+      "Negar Zareshahi",
+      "Mitra Moodi",
+      "Akam Ramezani",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "abstract": "BACKGROUND: Falls represent a significant public health concern, particularly among the elderly. Chronic kidney disease (CKD) is a multifaceted condition associated with frailty, sarcopenia, and polypharmacy, all of which increase the risk of falls. This study aimed to evaluate the association between CKD severity and the risk of falls among elderly individuals in Birjand, Iran.\nMETHODS: This prospective cohort study included 1,344 elderly participants from the Birjand Longitudinal Aging Study. CKD severity was classified based on estimated glomerular filtration rate (eGFR), and falls were self-reported at specified intervals. Logistic and Cox regression models were used to examine the association between CKD severity and fall risk.\nRESULTS: Fallers ( n = 82) were older, predominantly female, and had a higher prevalence of comorbidities compared to non-fallers ( n = 1,262). The absolute risk of falls was 4.16% in participants with normal GFR, 7.93% in those with mild CKD, and 13.33% in those with severe CKD. Mild CKD was significantly associated with increased odds (OR: 1.98, 95% CI: 1.23-3.18, p = 0.005) and hazard (HR: 2.22, 95% CI: 1.38-3.58, p = 0.001) of falls in crude models. However, after adjusting for confounders, these associations became weaker and even non-significant (OR: 1.39, 95% CI: 0.83-2.31, p = 0.209 and HR: 1.67, 95% CI: 1.01-2.77, p = 0.047). Severe CKD was not consistently associated with fall risk in any models.\nCONCLUSION: Mild CKD is associated with an increased risk of falls in older adults; however, this relationship is influenced by confounders such as sex, comorbidities, and anthropometric factors. The findings underscore the importance of addressing fall risk through multifaceted interventions targeting comorbidity management in elderly CKD patients.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2026,
+    "volume": "25",
+    "issue": "1",
+    "pages": "155",
+    "mesh_terms": [],
+    "keywords": [
+      "Aging",
+      "Chronic kidney disease",
+      "Falling",
+      "Geriatrics",
+      "Glomerular filtration rate"
+    ],
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  "europepmc": {
+    "found": true,
+    "status": 200,
+    "id": "42273257",
+    "source": "MED",
+    "pmid": "42273257",
+    "pmcid": null,
+    "title": "Does chronic kidney disease associated with fall risk in community-dwelling older adults? Data from baseline phase of Birjand longitudinal aging study.",
+    "abstract": "Background Falls represent a significant public health concern, particularly among the elderly. Chronic kidney disease (CKD) is a multifaceted condition associated with frailty, sarcopenia, and polypharmacy, all of which increase the risk of falls. This study aimed to evaluate the association between CKD severity and the risk of falls among elderly individuals in Birjand, Iran. Methods This prospective cohort study included 1,344 elderly participants from the Birjand Longitudinal Aging Study. CKD severity was classified based on estimated glomerular filtration rate (eGFR), and falls were self-reported at specified intervals. Logistic and Cox regression models were used to examine the association between CKD severity and fall risk. Results Fallers ( n = 82) were older, predominantly female, and had a higher prevalence of comorbidities compared to non-fallers ( n = 1,262). The absolute risk of falls was 4.16% in participants with normal GFR, 7.93% in those with mild CKD, and 13.33% in those with severe CKD. Mild CKD was significantly associated with increased odds (OR: 1.98, 95% CI: 1.23-3.18, p = 0.005) and hazard (HR: 2.22, 95% CI: 1.38-3.58, p = 0.001) of falls in crude models. However, after adjusting for confounders, these associations became weaker and even non-significant (OR: 1.39, 95% CI: 0.83-2.31, p = 0.209 and HR: 1.67, 95% CI: 1.01-2.77, p = 0.047). Severe CKD was not consistently associated with fall risk in any models. Conclusion Mild CKD is associated with an increased risk of falls in older adults; however, this relationship is influenced by confounders such as sex, comorbidities, and anthropometric factors. The findings underscore the importance of addressing fall risk through multifaceted interventions targeting comorbidity management in elderly CKD patients.",
+    "journal": "Journal of diabetes and metabolic disorders",
+    "year": 2026,
+    "cited_by_count": 0,
+    "is_oa": false,
+    "in_pmc": false,
+    "in_epmc": false,
+    "has_pdf": false,
+    "has_text_mined_terms": true,
+    "license": null,
+    "pub_types": [
+      "Journal Article"
+    ],
+    "keywords": [
+      "Aging",
+      "glomerular filtration rate",
+      "Geriatrics",
+      "Chronic Kidney Disease",
+      "Falling"
+    ],
+    "full_text_xml_url": null,
+    "europepmc_pdf_url": null,
+    "full_text_urls": [
+      {
+        "url": "https://doi.org/10.1007/s40200-026-01970-z",
+        "availability": "Subscription required",
+        "documentStyle": "doi",
+        "site": "DOI"
+      }
+    ],
+    "europepmc_url": "https://europepmc.org/article/MED/42273257"
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Does chronic kidney disease associated with fall risk in community-dwelling older adults? Data from baseline phase of Birjand longitudinal aging study",
+    "authors": [
+      "Alireza Azarboo",
+      "Negar Zareshahi",
+      "Mitra Moodi",
+      "Akam Ramezani",
+      "Hossein Fakhrzadeh",
+      "Masoumeh Khorashadizadeh",
+      "Hanieh-Sadat Ejtahed",
+      "Farshad Sharifi"
+    ],
+    "journal": "Journal of Diabetes &amp; Metabolic Disorders",
+    "publisher": "Springer Science and Business Media LLC",
+    "year": 2026,
+    "volume": "25",
+    "issue": "1",
+    "pages": null,
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 0,
+    "reference_count": 38,
+    "licenses": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ],
+    "links": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01970-z.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s40200-026-01970-z",
+        "content_type": "text/html",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40200-026-01970-z.pdf",
+        "content_type": "application/pdf",
+        "intended_application": "similarity-checking"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1007/s40200-026-01970-z"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "green",
+    "best_oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/pdf/40200_2026_Article_1970.pdf",
+    "best_oa_landing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/",
+    "license": null,
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://www.researchsquare.com/article/rs-8810669/latest.pdf",
+        "url_for_landing_page": "https://doi.org/10.21203/rs.3.rs-8810669/v1",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://www.researchsquare.com/article/rs-5741483/latest.pdf",
+        "url_for_landing_page": "https://doi.org/10.21203/rs.3.rs-5741483/v1",
+        "host_type": "repository",
+        "license": "cc-by",
+        "version": "submittedVersion",
+        "evidence": "deprecated"
+      },
+      {
+        "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/pdf/40200_2026_Article_1970.pdf",
+        "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/",
+        "host_type": "repository",
+        "license": null,
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "ba869c9eed7e3ca38327cc94dca9d28e25c32e8c",
+    "url": "https://www.semanticscholar.org/paper/ba869c9eed7e3ca38327cc94dca9d28e25c32e8c",
+    "title": "Does chronic kidney disease associated with fall risk in community-dwelling older adults? Data from baseline phase of Birjand longitudinal aging study",
+    "year": 2026,
+    "abstract": "",
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247004/pdf/40200_2026_Article_1970.pdf",
+    "oa_pdf_status": "GREEN",
+    "tldr": "Mild CKD is associated with an increased risk of falls in older adults; however, this relationship is influenced by confounders such as sex, comorbidities, and anthropometric factors.",
+    "fields_of_study": [
+      "Medicine"
+    ],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": "42273257",
+    "pmcid": "13247004"
+  }
+}

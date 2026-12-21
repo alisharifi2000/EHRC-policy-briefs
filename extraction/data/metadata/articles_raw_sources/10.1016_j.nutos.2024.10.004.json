@@ -1,0 +1,255 @@
+{
+  "doi": "10.1016/j.nutos.2024.10.004",
+  "fetched_at": "2026-12-19T10:52:47.352863+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4403330037",
+    "openalex_url": "https://openalex.org/W4403330037",
+    "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Fatemeh Alizadeh",
+      "Fatemeh Salmani",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Masomeh Khorashadizadeh",
+      "Zoya Tahergorabi"
+    ],
+    "year": 2024,
+    "publication_date": "2024-10-11",
+    "type": "article",
+    "journal": "Clinical Nutrition Open Science",
+    "issn": "2667-2685",
+    "publisher": "Elsevier BV",
+    "volume": "58",
+    "issue": null,
+    "pages": "155-162",
+    "cited_by_count": 1,
+    "fwci": 0.1928,
+    "referenced_works_count": 35,
+    "language": "en",
+    "abstract": "Background & Aims Nowadays, research on extraskeletal effects of Vitamin D on human health is growing This study aimed to Serum vitamin D levels measurement in older adults with and without dyslipidemia: a comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS). Methods This cross-sectional study included 420 elderly people over 60 years old divided into in two equal groups with and without dyslipidemia. Data were drawn from the first phase of Birjand Longitudinal Aging Study (BLAS). A questionnaire containing demographic information and Mini nutritional assessment (MNA) was completed through interviews. Body mass index (BMI) was calculated, and after 12 hours of fasting, 5 mL of venous blood was taken to measure the serum levels of 25(OH) D and lipid profile. Results Among the elderly, 37.3%, 33.3% and 29.3% had sufficient, insufficient and deficient Vitamin D levels, respectively. A significant difference in triglyceride levels was observed between the two groups of elderly individuals with insufficient and deficient Vitamin D levels ( P =0.011). Multiple logistic regression showed that an increase in the atherogenic index of plasma (AIP) ( P = 0.005, OR=18.46) and BMI ( P = 0.001, OR=18.46) significantly increased the odds of dyslipidemia. Conclusions Vitamin D deficiency or insufficient was common among the elderly and was associated with elevated serum triglyceride levels.",
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "best_oa_landing_url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "license": "cc-by-nc-nd",
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Birjand University of Medical Sciences",
+      "Elderly Health Research Center",
+      "Tehran University of Medical Sciences"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "topics": [
+      {
+        "name": "Vitamin D Research Studies",
+        "score": 1.0,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Nutrition and Health Studies",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Antioxidant Activity and Oxidative Stress",
+        "score": 0.0,
+        "field": "Medicine",
+        "subfield": "Biochemistry (medical)",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "vitamin D deficiency",
+      "vitamin D insufficiency",
+      "serum 25-hydroxyvitamin D",
+      "dyslipidemia",
+      "older adults",
+      "triglycerides",
+      "atherogenic index of plasma",
+      "body mass index",
+      "lipid profile"
+    ],
+    "concepts": [
+      {
+        "name": "Dyslipidemia",
+        "score": 0.691,
+        "level": 3
+      },
+      {
+        "name": "Baseline (sea)",
+        "score": 0.663,
+        "level": 2
+      },
+      {
+        "name": "Longitudinal study",
+        "score": 0.602,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.51,
+        "level": 0
+      },
+      {
+        "name": "Internal medicine",
+        "score": 0.282,
+        "level": 1
+      },
+      {
+        "name": "Geology",
+        "score": 0.089,
+        "level": 0
+      },
+      {
+        "name": "Pathology",
+        "score": 0.077,
+        "level": 1
+      },
+      {
+        "name": "Oceanography",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Obesity",
+        "score": 0.0,
+        "level": 2
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": true,
+        "pdf_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+        "landing_page_url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "source_name": "Clinical Nutrition Open Science",
+        "host_type": "journal"
+      },
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doaj.org/article/0576298ecdd94d4f8240feee9a50fd6e",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_type": "repository"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": true,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+    "authors": [
+      "Fatemeh Alizadeh",
+      "Fatemeh Salmani",
+      "Farshad Sharifi",
+      "Mitra Moodi",
+      "Masomeh Khorashadizadeh",
+      "Zoya Tahergorabi"
+    ],
+    "journal": "Clinical Nutrition Open Science",
+    "publisher": "Elsevier BV",
+    "year": 2024,
+    "volume": "58",
+    "issue": null,
+    "pages": "155-162",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 1,
+    "reference_count": 35,
+    "licenses": [
+      "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "https://www.elsevier.com/legal/tdmrep-license",
+      "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    ],
+    "links": [
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S2667268524000998?httpAccept=text/xml",
+        "content_type": "text/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S2667268524000998?httpAccept=text/plain",
+        "content_type": "text/plain",
+        "intended_application": "text-mining"
+      }
+    ],
+    "funders": [
+      {
+        "name": "Birjand University of Medical Sciences",
+        "award": "456614"
+      }
+    ],
+    "url": "https://doi.org/10.1016/j.nutos.2024.10.004"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": true,
+    "oa_status": "gold",
+    "best_oa_pdf_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "best_oa_landing_url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "license": "cc-by-nc-nd",
+    "oa_locations": [
+      {
+        "url_for_pdf": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+        "url_for_landing_page": "https://doi.org/10.1016/j.nutos.2024.10.004",
+        "host_type": "publisher",
+        "license": "cc-by-nc-nd",
+        "version": "publishedVersion",
+        "evidence": "deprecated"
+      }
+    ]
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "01782a726f930672c5e76f71000250a37da5048e",
+    "url": "https://www.semanticscholar.org/paper/01782a726f930672c5e76f71000250a37da5048e",
+    "title": "Serum vitamin D levels in older adults with and without dyslipidemia: a comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "abstract": "",
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "is_oa": true,
+    "oa_pdf_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "oa_pdf_status": "GOLD",
+    "tldr": null,
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local tooling / QA artifacts (not needed to run the project)
+.codegraph/
+graphify-out/
+screenshots/
+dashboard/dashboard.rar
+*.log
+.DS_Store
+Thumbs.db

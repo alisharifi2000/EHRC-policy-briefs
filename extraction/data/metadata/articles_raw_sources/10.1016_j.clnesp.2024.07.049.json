@@ -1,0 +1,240 @@
+{
+  "doi": "10.1016/j.clnesp.2024.07.049",
+  "fetched_at": "2026-12-19T10:50:50.952787+00:00",
+  "openalex": {
+    "found": true,
+    "status": 200,
+    "openalex_id": "W4402639953",
+    "openalex_url": "https://openalex.org/W4402639953",
+    "title": "Cognition and depression among the elderly might be associated with egg consumption",
+    "authors": [
+      "Farshad Sharifi",
+      "Hanieh‐Sadat Ejtahed",
+      "Zohreh Sajadi Hezaveh",
+      "Hossein Fakhrzadeh",
+      "Mitra Moodi",
+      "Seyed Masoud Arzaghi",
+      "A. Esmaeili",
+      "Huriye Khodabakhshi",
+      "Masoumeh Khorashadizadeh"
+    ],
+    "year": 2024,
+    "publication_date": "2024-09-19",
+    "type": "conference-abstract",
+    "journal": "Clinical Nutrition ESPEN",
+    "issn": "2405-4577",
+    "publisher": "Elsevier BV",
+    "volume": "63",
+    "issue": null,
+    "pages": "989",
+    "cited_by_count": 1,
+    "fwci": null,
+    "referenced_works_count": 0,
+    "language": "en",
+    "abstract": "",
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false,
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "pmid": null,
+    "pmcid": null,
+    "institutions": [
+      "Tehran University of Medical Sciences",
+      "The University of Sydney",
+      "Birjand University of Medical Sciences"
+    ],
+    "countries": [
+      "IR",
+      "AU"
+    ],
+    "topics": [
+      {
+        "name": "Nutritional Studies and Diet",
+        "score": 0.4839000105857849,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Dementia and Cognitive Impairment Research",
+        "score": 0.4643999934196472,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
+        "domain": "Health Sciences"
+      },
+      {
+        "name": "Fatty Acid Research and Health",
+        "score": 0.013299999758601189,
+        "field": "Nursing",
+        "subfield": "Nutrition and Dietetics",
+        "domain": "Health Sciences"
+      }
+    ],
+    "keywords": [
+      "egg consumption",
+      "depression",
+      "cognitive function",
+      "older adults",
+      "dietary factors",
+      "diet and mental health"
+    ],
+    "concepts": [
+      {
+        "name": "Medicine",
+        "score": 0.911,
+        "level": 0
+      },
+      {
+        "name": "Depression (economics)",
+        "score": 0.788,
+        "level": 2
+      },
+      {
+        "name": "Cognition",
+        "score": 0.718,
+        "level": 2
+      },
+      {
+        "name": "Consumption (sociology)",
+        "score": 0.644,
+        "level": 2
+      },
+      {
+        "name": "Gerontology",
+        "score": 0.475,
+        "level": 1
+      },
+      {
+        "name": "Clinical psychology",
+        "score": 0.365,
+        "level": 1
+      },
+      {
+        "name": "Psychiatry",
+        "score": 0.358,
+        "level": 1
+      },
+      {
+        "name": "Social science",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Economics",
+        "score": 0.0,
+        "level": 0
+      },
+      {
+        "name": "Macroeconomics",
+        "score": 0.0,
+        "level": 1
+      }
+    ],
+    "funders": [],
+    "locations": [
+      {
+        "is_oa": false,
+        "pdf_url": null,
+        "landing_page_url": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+        "license": null,
+        "version": "publishedVersion",
+        "source_name": "Clinical Nutrition ESPEN",
+        "host_type": "journal"
+      }
+    ],
+    "is_retracted": false,
+    "has_fulltext_in_openalex": false,
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      }
+    ]
+  },
+  "pubmed": {
+    "found": false,
+    "status": 200
+  },
+  "europepmc": {
+    "found": false,
+    "status": 200
+  },
+  "crossref": {
+    "found": true,
+    "status": 200,
+    "title": "Cognition and depression among the elderly might be associated with egg consumption",
+    "authors": [
+      "F. Sharifi",
+      "H.-S. Ejtahed",
+      "Z. Sajadi Hezaveh",
+      "H. Fakhrzadeh",
+      "M. Moodi",
+      "S.M. Arzaghi",
+      "A. Esmaeili",
+      "H. Khodabakhshi",
+      "M. Khorashadizadeh"
+    ],
+    "journal": "Clinical Nutrition ESPEN",
+    "publisher": "Elsevier BV",
+    "year": 2024,
+    "volume": "63",
+    "issue": null,
+    "pages": "989",
+    "type": "journal-article",
+    "abstract": "",
+    "cited_by_count": 1,
+    "reference_count": 0,
+    "licenses": [
+      "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "https://www.elsevier.com/legal/tdmrep-license"
+    ],
+    "links": [
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S2405457724002559?httpAccept=text/xml",
+        "content_type": "text/xml",
+        "intended_application": "text-mining"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S2405457724002559?httpAccept=text/plain",
+        "content_type": "text/plain",
+        "intended_application": "text-mining"
+      }
+    ],
+    "funders": [],
+    "url": "https://doi.org/10.1016/j.clnesp.2024.07.049"
+  },
+  "unpaywall": {
+    "found": true,
+    "status": 200,
+    "is_oa": false,
+    "oa_status": "closed",
+    "best_oa_pdf_url": null,
+    "best_oa_landing_url": null,
+    "license": null,
+    "oa_locations": []
+  },
+  "semanticscholar": {
+    "found": true,
+    "status": 200,
+    "paper_id": "f802d07f50e48831fd67bdf8a18db447d429b7d2",
+    "url": "https://www.semanticscholar.org/paper/f802d07f50e48831fd67bdf8a18db447d429b7d2",
+    "title": "Cognition and depression among the elderly might be associated with egg consumption",
+    "year": 2024,
+    "abstract": "",
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "is_oa": false,
+    "oa_pdf_url": "",
+    "oa_pdf_status": "CLOSED",
+    "tldr": null,
+    "fields_of_study": [],
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "pmid": null,
+    "pmcid": null
+  }
+}
