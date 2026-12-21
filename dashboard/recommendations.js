@@ -249,9 +249,9 @@ window.POLICY_RECOMMENDATIONS = [
     title_fa: "تعریف پژوهش اختصاصی چنددارویی (Polypharmacy) و بازنگری نسخ سالمندان",
     title_en: "Establish Polypharmacy Audits & Deprescribing Protocols (Beers/STOPP)",
     rec_fa:
-      "با توجه به هم‌زمانی بالای فشار خون، دیابت و بیماری‌های مزمن (۱۳ مقاله به چنددارویی اشاره داشته‌اند اما هیچ مطالعه اختصاصی وجود ندارد)، استقرار پایش سالانه داروها با معیارهای Beers/STOPP-START و پژوهش اختصاصی تداخلات دارویی ضروری است.",
+      "با توجه به هم‌زمانی بالای فشار خون، دیابت و بیماری‌های مزمن (۱۷ مطالعه به چنددارویی اشاره داشته‌اند اما هیچ مطالعه اختصاصی وجود ندارد)، استقرار پایش سالانه داروها با معیارهای Beers/STOPP-START و پژوهش اختصاصی تداخلات دارویی ضروری است.",
     rec_en:
-      "Despite high multimorbidity (13 texts mention polypharmacy, 0 dedicated studies), formal medication-safety evidence is lacking. Fund dedicated polypharmacy surveillance and annual deprescribing reviews using Beers / STOPP-START criteria.",
+      "Despite high multimorbidity (17 texts mention polypharmacy, 0 dedicated studies), formal medication-safety evidence is lacking. Fund dedicated polypharmacy surveillance and annual deprescribing reviews using Beers / STOPP-START criteria.",
     target_fa: "سالمندان با مصرف هم‌زمان ≥۵ دارو",
     target_en: "Older adults taking ≥5 concurrent medications",
     owner_fa: "معاونت غذا و دارو · پزشکان خانواده",

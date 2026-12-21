@@ -1,5 +1,880 @@
-OBJECTIVES: Sarcopenic obesity is a multifactorial disorder commonly found in elderly individuals. One contributing factor is gut microbiota dysbiosis. This study compared the abundance of certain bacteria in elderly individuals with obesity and sarcopenic obesity.
-METHODS: The study included 50 elderly individuals over 65 with a body mass index (BMI) of over 30 kg/m², both sexes. Participants were divided into two groups, each with 25 individuals, based on the diagnosis of sarcopenia using the EWGSOP2 criteria. Individuals with underlying diseases, those using antibiotics, and those with a history of gastrointestinal surgery were excluded. Stool samples were stored at -80 °C, and DNA was extracted using standard kits. Bacterial DNA sample quality was assessed using a Nanodrop device. Bacterial frequency was measured using qPCR. The log cfu for each bacteria was calculated and compared in both groups using an independent t-test. Spearman measured the correlation between bacterial genera and physical performance in SPSS 26.
-RESULTS: The case group had a significantly higher average age (70.96) than the control group (68.32). The average BMI was the same in both groups. The frequency of Escherichia (p-value = 0.046) and Bifidobacterium (p-value = 0.017) was significantly higher in the case group. There was no significant difference in the frequency of Lactobacillus and Akkermansia .
-CONCLUSION: The study uncovered substantial differences in gut microbiota composition between elderly individuals experiencing sarcopenic obesity and those with obesity alone. The findings suggest that dysbiosis, characterized by an excessive presence of Bifidobacterium , Escherichi a, and Akkermansia , may be associated with sarcopenic obesity.
-SUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-025-01584-x.
+J Diabetes Metab Disord
+. 2025 Mar 15;24(1):83. doi:
+10.1007/s40200-025-01584-x
+Assessment of gut microbiota in the elderly with sarcopenic obesity: a case-control study
+Fatemeh-Sadat Hosseini
+Fatemeh-Sadat Hosseini
+1
+Tehran Medical Science, Islamic Azad University , Tehran, Iran
+Find articles by
+Fatemeh-Sadat Hosseini
+1
+,
+Ava Behrouzi
+Ava Behrouzi
+2
+Department of Microbiology, Faculty of Advanced Science and Technology, Tehran Medical Science, Islamic Azad University, Tehran, Iran
+Find articles by
+Ava Behrouzi
+2,
+✉
+,
+Ebrahim Shafaie
+Ebrahim Shafaie
+3
+Infectious Diseases Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Ebrahim Shafaie
+3
+,
+Farshad Sharifi
+Farshad Sharifi
+4
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Farshad Sharifi
+4
+,
+Hanieh-Sadat Ejtahed
+Hanieh-Sadat Ejtahed
+5
+Obesity and Eating Habits Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+6
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Hanieh-Sadat Ejtahed
+5,
+6,
+✉
+Author information
+Article notes
+Copyright and License information
+1
+Tehran Medical Science, Islamic Azad University , Tehran, Iran
+2
+Department of Microbiology, Faculty of Advanced Science and Technology, Tehran Medical Science, Islamic Azad University, Tehran, Iran
+3
+Infectious Diseases Research Center, Birjand University of Medical Sciences, Birjand, Iran
+4
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+5
+Obesity and Eating Habits Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+6
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+✉
+Corresponding author.
+Received 2024 Dec 9; Accepted 2025 Feb 4; Collection date 2025 Jun.
+© The Author(s), under exclusive licence to Tehran University of Medical Sciences 2025. Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+PMC Copyright notice
+PMCID: PMC11909374  PMID:
+40093788
+Abstract
+Objectives
+Sarcopenic obesity is a multifactorial disorder commonly found in elderly individuals. One contributing factor is gut microbiota dysbiosis. This study compared the abundance of certain bacteria in elderly individuals with obesity and sarcopenic obesity.
+Methods
+The study included 50 elderly individuals over 65 with a body mass index (BMI) of over 30 kg/m², both sexes. Participants were divided into two groups, each with 25 individuals, based on the diagnosis of sarcopenia using the EWGSOP2 criteria. Individuals with underlying diseases, those using antibiotics, and those with a history of gastrointestinal surgery were excluded. Stool samples were stored at -80 °C, and DNA was extracted using standard kits. Bacterial DNA sample quality was assessed using a Nanodrop device. Bacterial frequency was measured using qPCR. The log cfu for each bacteria was calculated and compared in both groups using an independent t-test. Spearman measured the correlation between bacterial genera and physical performance in SPSS 26.
+Results
+The case group had a significantly higher average age (70.96) than the control group (68.32). The average BMI was the same in both groups. The frequency of
+Escherichia
+(p-value = 0.046) and
+Bifidobacterium
+(p-value = 0.017) was significantly higher in the case group. There was no significant difference in the frequency of
+Lactobacillus
+and
+Akkermansia
+.
+Conclusion
+The study uncovered substantial differences in gut microbiota composition between elderly individuals experiencing sarcopenic obesity and those with obesity alone. The findings suggest that dysbiosis, characterized by an excessive presence of
+Bifidobacterium
+,
+Escherichi
+a, and
+Akkermansia
+, may be associated with sarcopenic obesity.
+Supplementary Information
+The online version contains supplementary material available at 10.1007/s40200-025-01584-x.
+Keywords:
+Sarcopenia, Obesity, Elderly, Gut microbiota
+Introduction
+Sarcopenic obesity is an important geriatric syndrome characterized by the coexistence of two distinct conditions: sarcopenia and obesity. Sarcopenia is a skeletal muscle disorder marked by the loss of muscle mass and function, whereas obesity involves an abnormal increase in fat mass. This combination presents a unique challenge, as patients exhibit an obese phenotype despite having decreased skeletal muscle mass. Both sarcopenia and obesity are challenging conditions for elderly people and have a significant impact on health outcomes. It is estimated that sarcopenic obesity affects around 11% of adults aged 60 and above. Sarcopenic obesity is a major concerned condition that increases the risk of falling, bone fracture, disability, and even death [
+1
+–
+4
+].
+Obesity and sarcopenia have significant impacts on overall health. The prevalence of sarcopenic obesity tends to increase with age, leading to the accumulation of adipose tissue that triggers pro-inflammatory pathways, causing low-grade chronic inflammation. This state of inflammation is linked to the development of metabolic syndromes. At the same time, sarcopenia is an age-related condition influenced by multiple factors. Sarcopenia also has implications such as insulin resistance, metabolic syndrome, and cardiovascular diseases [
+1
+,
+5
+]. Despite its clinical importance, sarcopenic obesity is not fully understood, and its diagnosis and treatment are complex.
+As the body ages, it affects almost all systems, including skeletal muscles and adipose tissues. There is a constant balance between making and breaking down muscle proteins in skeletal muscles. When this balance is disrupted, it can lead to muscle atrophy. Sarcopenia is a complex condition involving the nervous, immune, and endocrine systems. Factors contributing to sarcopenia include decreased growth factor expression, increased oxidative stress, irregular autophagy, mitochondrial dysfunction in skeletal muscle, and gut microbiota dysbiosis [
+1
+,
+4
+,
+6
+,
+7
+].
+The gut microbiota, which includes bacteria, viruses, archaea, fungi, and protozoa, live in our bodies, carrying many genes and producing important substances like short-chain fatty acids (SCFAs) and bile salt hydrolase (BSH). The composition and variety of gut microbiota differ greatly between healthy and diseased individuals. Dysbiosis, characterized by a reduction in beneficial commensal bacteria and an increase in pathogenic bacteria, is associated with various diseases [
+1
+,
+6
+,
+8
+–
+16
+].
+The gut microbiota plays a crucial role in influencing the host’s metabolism and immune responses and is essential for maintaining energy balance and overall physiological functions. Recent studies have demonstrated a connection between gut microbiota and various diseases, including metabolic syndromes, cancers, cardiovascular diseases, and autoimmune disorders. Furthermore, the gut-muscle axis represents a two-way communication pathway between the gut and skeletal muscles. The metabolites produced by gut microbiota, as well as their cellular structures, have an impact on skeletal muscle mass and its quality. By interfering with appetite control, inflammation, and energy metabolism, gut microbiota also plays a significant part in obesity. Additionally, it makes the gut more permeable, which lets lipopolysaccharides (LPS) into the bloodstream. This causes chronic inflammation, interferes with insulin signaling, and encourages weight gain. Overeating and decreased energy expenditure result from dysbiosis’ detrimental effects on bile acid metabolism, appetite-regulating hormones, and short-chain fatty acid (SCFA) synthesis. Furthermore, it disrupts gut-brain connection, which leads to decreased thermogenesis and increased cravings—both of which are factors in obesity [
+3
+,
+5
+,
+6
+,
+8
+,
+9
+,
+17
+–
+23
+].
+In both sarcopenia and obesity, dysbiosis happens. During dysbiosis, increased gut permeability allows pathogens to enter the bloodstream. The cell walls of gram-negative bacteria contain lipopolysaccharide (LPS), which can activate our immune system, particularly through a receptor known as Toll-like receptor 4 (TLR4) [
+8
+,
+22
+,
+24
+]. This interaction can lead to endotoxemia, mitochondrial dysfunction, and impaired autophagy, which in turn can contribute to muscle atrophy. Understanding the interaction between gut microbiota, adipose tissue, and skeletal muscles is crucial, which leads to the development of the adverse health effects of sarcopenic obesity [
+3
+,
+7
+,
+20
+,
+21
+,
+23
+,
+25
+].
+The side effects of sarcopenic obesity can decrease the quality of life, resulting in high costs for both patients and the healthcare system. Additionally, considering the increasing global trend of aging, it is crucial to identify the underlying factors that contribute to sarcopenic obesity [
+1
+–
+4
+]. Up to now, there has been no study in Iran focusing on the gut microbiota of elderly individuals with sarcopenic obesity. Dysbiosis is a common condition in sarcopenia and obesity, so in this case-control study, we aim to evaluate the frequency of
+Bifidobacterium
+,
+Akkermansia
+,
+Lactobacillus
+, and
+Escherichia
+in the gut microbiota in elderly individuals with sarcopenic obesity and obesity.
+Methods
+Study population
+In this case-control study, the participants were divided into two groups of 25: the case group, obese with sarcopenia, and the control group, who were obese without sarcopenia. To be included in the study, participants had to be over 65 years old, have a body mass index (BMI) greater than 30, be from both sexes, and, for the case group, have a diagnosis of sarcopenia according to the European Working Group on Sarcopenia in Older People 2 (EWGSOP2) criteria. Exclusion criteria contain the administration of antibiotics, probiotics, multivitamins, and anti-inflammatory medications. Additionally, individuals with underlying diseases such as type 2 diabetes (T2D) and inflammatory bowel disease (IBD), a history of gastrointestinal surgery, or end-stage kidney or liver cancer.
+Sarcopenia diagnosis
+The case group was diagnosed with sarcopenia based on the EWGSOP2 criteria, which involved a thorough assessment of muscle strength, muscle quantity, and physical performance. The assessment included measuring handgrip strength using a dynamometer, determining gait speed over a set distance, and calculating the ratio of muscle mass to body weight using bioelectrical impedance analysis by bioelectrical Impedance Analysis (BIA). These measurements were used to accurately classify sarcopenia in the study population, taking into account all three phenotypes of sarcopenia: presarcopenia, sarcopenia, and severe sarcopenia.
+The time taken for a 4.57-meter distance walk at maximum speed was recorded three times. The handgrip force of both hands was measured three times while sitting with an arm-forearm angle of 90 degrees using an electronic hand dynamometer, SIHAN Seoul, Korea, that was calibrated before the measurements. A minimum interval of two minutes was maintained between the measurements for each hand. A chair without a handle was used to measure the timed get up and go in accordance with conventional protocols. The participants were told to get out of the chair, walk three meters, come back at their usual pace, and then sit down again. This procedure’s duration was regarded as a timed get-up-and-go [
+26
+].
+The anthropometric measurement and medical history
+Anthropometric measurements were accurately recorded for all participants, encompassing weight, height, BMI, waist circumference, and hip circumference, using the Anthropometric Manual. The individual’s height was measured with minimal clothing and without head covering, rounded to the nearest 0.1 cm, while ensuring that the back of the head, back of the shoulder, buttocks, and heel were in contact with the wall, and the head was in a neutral position (SECA, Germany). Weight was measured with minimal clothing using a calibrated SECA digital scale, accurate to the nearest 0.1 kg (SECA, Germany). Waist circumference was measured just above the iliac crest using a non-elastic tape at the level of the horizon according to ATP III criteria. Hip circumference was measured at the widest point near the greater trochanters at the horizon level, accurate to the nearest 0.1 cm using a non-elastic tape.
+Furthermore, detailed medical histories were obtained through structured interviews to document drug use, chronic diseases, and other underlying conditions that could impact the study outcome [
+26
+].
+Microbiota assessment
+We collected fecal samples from all participants to analyze their gut microbiota. The samples were immediately stored at -80 °C to preserve the integrity of microbial DNA until further analysis. We used standard kits to extract bacterial DNA, following the manufacturer’s protocols to ensure consistent and reliable DNA yield and purity. The quality of the extracted bacterial DNA was assessed using a Nanodrop spectrophotometer, which measures DNA concentration and purity. This ensured that only high-quality samples were used for downstream analysis.
+Four bacterial genera were selected to compare between case and control groups:
+Lactobacillus
+,
+Escherichia
+,
+Bifidobacterium
+, and
+Akkermansia
+. To comprehensively comprehend the microbial populations in fecal samples, it is essential to quantify the presence of specific bacterial genera. For this purpose, we employed quantitative PCR (qPCR) with genus-specific primers (Table
+S1
+) [
+27
+,
+28
+] and conducted duplicate assays to guarantee the precision and reproducibility of the results. The relative abundance of each bacterial genus was calculated using the comparative Ct method, which enabled accurate normalization of the total amount of bacterial DNA. In the absolute real-time PCR, we used the real-time light cycler 96. This method involved creating a standard curve using standard samples and a linear formula to determine the exact bacterial copy numbers based on the Cq obtained from the device. The temperature cycle included one cycle at 95 °C for 60 s, followed by 40 cycles at 95 °C for 5 s, 55 °C for 30 s, and 72 °C for 30 s. After each real-time round, we performed a melting curve analysis, consisting of a cycle at 95 °C for 5 s, 60 °C for 60 s, and 95 °C for 1 s. To conduct the test, we prepared 3 times the amount of water, 5 times the amount of Mastermix Real Time based on Cybergreen, and 0.5 times the amount of each primer. After aliquoting the prepared mixture into the strips, the samples were added to them. All experiments were conducted in duplicate. We used the ct-mean to calculate the amount of colony-forming units (cfu) of each bacterium compared to the standard chart and then calculated the logarithm of cfu of each bacterium.
+Statistical analysis
+Statistical analysis was performed using SPSS version 26. Descriptive statistics were employed to summarize the baseline characteristics of the study population. The normal distribution of all data was assessed. Subsequently, independent t-tests were executed to compare the relative abundance of bacterial genera between the case and control groups. Examination of the correlation between the physical state of participants and the frequency of each bacterial genus was conducted by Spearman. A significance level of
+p
+< 0.05 was adopted to indicate meaningful variations between the groups.
+Results
+Fifty elderly obese participants, comprising 35 women and 15 men, were divided into two groups: one with sarcopenia and the other without sarcopenia, each containing 25 individuals. The participants’ demographic and clinical characteristics are detailed in (Table
+1
+). The average age of the sarcopenia group was significantly higher than that of the non-sarcopenia group (
+p
+= 0.049). Other characteristics such as weight, height, hip circumference, and waist circumference did not show significant differences between the groups.
+Table 1.
+The characteristics of the participants
+Characteristic
+Case group:
+Sarcopenic obesity
+N
+= 25
+Control group: Obese without sarcopenia
+N
+= 25
+P
+-value
+Age (year)
+70/96 ± 5/08
+68/32 ± 4/09
+0.049
+Weight (kg)
+81/64 ± 10/2
+85/01 ± 11.85
+0.28
+Height (cm)
+155/81 ± 8/35
+159/41 ± 9/18
+0.15
+Hip circumference (cm)
+113/68 ± 8/59
+112/20 ± 8/17
+0.53
+Waist circumference (cm)
+116/68 ± 6/67
+116/28 ± 8/6
+0.85
+BMI (kg/m
+2
+)
+33/56 ± 2/66
+33/34 ± 2/54
+0.76
+Fat percent (%)
+37/75 ± 6/98
+36/12 ± 6/9
+0.41
+Fat mass (kg)
+29/47 ± 6/87
+29/58 ± 7/3
+0.95
+Muscle mass (kg)
+46/21 ± 8/14
+49/72 ± 9/1
+0.15
+Minimum gait time (s)
+8/42 ± 2/14
+6/7 ± 2/2
+0.008
+Gait speed (m/s)
+0/76 ± 0/19
+0/98 ± 0/29
+0.003
+Hand grip max (s)
+15/65 ± 5/17
+26/36 ± 8/2
+> 0.001
+Open in a new tab
+Data are presented as mean ± standard deviation
+There were no significant differences between the case and control groups in terms of BMI, fat percentage, and fat mass.
+The gait performance metrics showed significant differences. The case group had a notably longer minimum gait time (
+p
+= 0.008) and a significantly slower gait speed (
+p
+= 0.003) compared to the control group. Additionally, hand grip strength was significantly lower in the case group than in the control group (
+p
+< 0.001).
+The frequency of bacterial genera in fecal samples of both groups is shown in Fig.
+1
+). The case group had a significantly higher abundance of
+Bifidobacterium
+(
+p
+= 0.017) and
+Escherichia
+(
+p
+= 0.046) compared to the control group. There were no significant differences observed in the abundance of
+Lactobacillus
+and
+Akkermansia
+between the groups.
+Fig. 1.
+Open in a new tab
+Comparison of bacterial frequency between case and control groups. Blue: Sarcopenic obesity / Green: Obese without sarcopenia. Star: Statistically significant with a P value < 0.05. Data are presented as mean ± standard deviation.n
+The correlation between participant characteristics and the frequency of bacterial genera is illustrated in Fig.
+2
+.
+Bifidobacterium
+frequency showed a significant negative correlation with muscle mass (
+r
+= -0.33,
+p
+= 0.018) and hand grip strength (
+r
+= -0.34,
+p
+= 0.013).
+Fig. 2.
+Open in a new tab
+Correlation between the characteristics of participants and the frequency of bacterial genus. Red: Inverse relationship / Green: Direct relationship
+In the study, it was found that
+Akkermansia
+had a positive correlation with minimum gait time (
+r
+= 0.35,
+p
+= 0.012) and a negative correlation with gait speed (
+r
+= -0.35,
+p
+= 0.012). Additionally, a significant correlation was also found between the participants’ weight and two bacteria genera,
+Bifidobacterium
+(
+r
+= -0.31,
+p
+= 0.021) and
+Akkermansia
+(
+r
+= -0.3,
+p
+= 0.03). However, there were no significant correlations between
+Lactobacillus
+frequency and any of the participant characteristics.
+Discussion
+This study looked into the relationship between gut microbiota composition in elderly individuals with sarcopenic obesity. The findings highlighted significant differences in gut microbiota between elderly individuals with sarcopenic obesity and those who are obese. This emphasizes the important role of microbial imbalance in sarcopenic obesity.
+Our research supports the theory that aging significantly contributes to the disease [
+20
+,
+29
+].
+The study observed distinct differences in the gut microbiota, particularly noting higher levels of
+Bifidobacterium
+and
+Escherichia
+in the sarcopenic obesity group. While
+Bifidobacterium
+is generally considered beneficial, an excessive amount can disrupt the gut balance, leading to increased gut permeability and systemic inflammation.
+Escherichia
+, especially pathogenic strains, can exacerbate conditions by increasing the interaction between LPS and TLR-4, producing endotoxins, and disrupting autophagy to activate inflammatory responses. Different strains of
+Bifidobacterium
+and
+Escherichia
+can have varying effects on health due to differences in their genetics, metabolic functions, and interactions with the host. For instance, certain
+Bifidobacterium
+strains, such as
+B. longum
+and
+B. bifidum
+, offer probiotic benefits like reducing inflammation, while others may have little to no effect [
+29
+–
+33
+]. Similarly,
+Escherichia
+strains vary widely; beneficial strains like
+E. coli Nissle 1917
+support gut health, whereas harmful pathogenic strains can lead to infections. These differences highlight the importance of tailoring probiotics and therapies to specific strains for more effective health outcomes [
+34
+]. In this study, the prevalence of the
+Bifidobacterium
+genus was assessed, including both beneficial and potentially harmful strains. This thorough approach clarifies the observed correlation between participants’ weight and the abundance of this bacterial genus.
+In previous studies, researchers also noticed a rise in
+Bifidobacterium
+and
+Escherichia
+levels in groups displaying frailty. The study also found a higher presence of
+Akkermansia
+in the sarcopenic obesity group, known for its ability to degrade mucin, potentially compromising gut barrier integrity, especially in older adults with reduced dietary fiber intake. There was no difference between the case and control groups in the amount of
+Lactobacillus
+, although it may be caused by gut microbiota dysbiosis due to obesity. Previous studies have reported an increase in
+Lactobacillus
+in obese individuals [
+14
+,
+23
+–
+25
+].
+The correlation between bacterial frequencies and physical performance metrics sheds light on the gut-muscle axis. For example, the negative correlation between
+Bifidobacterium
+abundance and muscle mass, as well as hand grip strength, suggests that excessive levels of this genus may contribute to muscle degradation.
+Akkermansia
+abundance is also negatively correlated with muscle mass and walking speed, suggesting its potential role in worsening sarcopenic conditions. The correlation between
+Akkermansia
+and participants’ weight was also noted. It is a symbiotic genus that is closely associated with the intestinal mucosal layer, where it primarily relies on mucin as its source of carbon and nitrogen. In elderly individuals, dietary changes, often caused by dental issues, can lead to reduced fiber intake. This decrease in fiber availability in the intestinal lumen promotes the growth of mucin-degrading bacteria, resulting in increased activity of mucin-degrading enzymes. Over time, these changes can compromise the integrity of the intestinal mucosal barrier [
+35
+].
+The findings highlight the important role of gut microbiota in affecting systemic inflammation and muscle health. Additionally,
+Akkermansia
+, with its mucin-degrading activity, may contribute to the breakdown of the gut barrier, further promoting systemic inflammation [
+36
+–
+38
+]. This emphasizes a potential way in which gut dysbiosis contributes to sarcopenic obesity. A study reported an increase in
+Akkermansia
+in people with frailty. Gram-negative bacteria such as
+Escherichia
+contain lipopolysaccharides (LPS) in their cell walls, which can cause endotoxemia. This condition disrupts mitochondrial function and impairs autophagy in muscle cells, leading to increased muscle atrophy and sarcopenia [
+14
+,
+21
+,
+25
+,
+39
+–
+42
+].
+Addressing the composition of gut microbiota through dietary interventions, probiotics, or prebiotics shows promise as a therapy for managing sarcopenic obesity. Prebiotics, by providing more fibers in the lumen, would reduce the damage of
+Akkermansia
+in mucin. Strategies focused on reducing harmful bacteria and promoting beneficial strains could help reduce systemic inflammation and improve muscle health. Probiotic supplements, especially those containing specific beneficial strains of
+Bifidobacterium
+and
+Lactobacillus
+, could be effective. Prebiotic fibers that support the growth of these beneficial bacteria may also play a role. Further research is necessary to identify the most effective bacterial strains and assess the efficacy of these interventions [
+18
+,
+21
+,
+25
+].
+This study considered most of the criteria that affect the microbiota. However, an inherent limitation of cross-sectional studies is that they cannot establish causality, meaning the order of events and the exact sequence of causative factors remain unclear. For instance, it is uncertain whether an imbalance in gut microbiota leads to obesity and sarcopenia, or if the reverse is true. Therefore, we recommend conducting prospective studies to clarify this uncertainty.
+This study has several limitations. One limitation is the failure to assess participants’ physical activity and dietary intake. The study did not investigate non-alcoholic fatty liver disease. Additionally, the gut microbiota analysis was conducted only at the genus level by qPCR, which may not provide a comprehensive understanding of microbial diversity, and next-generation sequencing (NGS) was not performed.
+The relatively small sample size might limit the generalizability of the results. Additionally, the cross-sectional design does not allow for establishing causal relationships between gut microbiota and sarcopenic obesity. Longitudinal studies involving larger groups of people are necessary to validate these findings and to better understand the mechanisms behind the gut-muscle connection. The untargeted analysis would provide a comprehensive review of all genera and taxa. By modulating the gut microbiota, it may be possible to reduce inflammation and improve muscle health, thereby addressing a critical aspect of aging and enhancing the quality of life for the elderly population. It would also be beneficial to conduct intervention studies to test the effectiveness of microbiota-targeted therapies in preventing or treating sarcopenic obesity.
+Conclusion
+In conclusion, this study highlights significant differences in gut microbiota composition between elderly individuals with sarcopenic obesity and those with obesity alone. The findings suggest that dysbiosis, characterized by an overabundance of
+Bifidobacterium
+,
+Escherichia
+, and
+Akkermansia
+, could be related to sarcopenic obesity.
+Electronic supplementary material
+Below is the link to the electronic supplementary material.
+Supplementary Material 1
+(127.3KB, pdf)
+Acknowledgements
+I would like to express my deepest gratitude to all the Birjand Longitudinal Aging Study (BLAS) personnel, who provided me with invaluable resources and support throughout this work. Their assistance has been crucial to the completion of my research. I would also like to extend my sincere thanks to all the participants of the study, whose cooperation and involvement made this research possible.
+Funding
+This study was supported by the Tehran University of Medical Sciences.
+Data availability
+The authors confirm that the data supporting the findings of this study are available within the article and its supplementary materials.
+Declarations
+Ethics approval
+After reading or being briefed on its contents, each participant signed the informed consent form. Additionally, a close relative or legal guardian of the participants signed an additional informed consent form in cases of dementia (AMTS < 7). The biobanking of the sample and how the researchers will be able to use it for future research were described in the consent form. The research ethics committees of Birjand University of Medical Sciences (Ethical Code: IR.BUMS.Rec.1397.282) and Tehran University of Medical Sciences’ Endocrinology and Metabolism Research Institute (Ethical Code: IR.TUMS.EMRI.REC.1396.00158) concurrently authorized this work.
+Conflict of interest
+The authors declared that they have no conflict of interest.
+Footnotes
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Contributor Information
+Ava Behrouzi, Email: ava.behrouzi@gmail.com.
+Hanieh-Sadat Ejtahed, Email: haniejtahed@yahoo.com.
+References
+1.
+Bilski, J., et al., Multifactorial mechanism of sarcopenia and sarcopenic obesity. Role of physical exercise, microbiota and myokines. Cells, 2022. 11(01): p. 160.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+2.
+Cruz-Jentoft AJ, et al. Sarcopenia: revised European consensus on definition and diagnosis. Age Ageing. 2019;48(1):16–31.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+3.
+Li Cw, et al. Pathogenesis of Sarcopenia and the relationship with fat mass: descriptive review. J cachexia Sarcopenia Muscle. 2022;13(2):781–94.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+Alizadeh Pahlavani H. Exercise therapy for people with sarcopenic obesity: myokines and adipokines as effective actors. Front Endocrinol. 2022;13:811751.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Grosicki, G.J., R.A. Fielding, and M.S. Lustgarten, Gut microbiota contribute to age-related changes in skeletal muscle size, composition, and function: biological basis for a gut-muscle axis. Calcified tissue international, 2018. 102: p. 433–442.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+6.
+Wang, Z., et al., Bifidobacterium as a potential biomarker of sarcopenia in elderly women. Nutrients, 2023. 15(5): p. 1266.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+7.
+Strasser B, et al. The effects of lifestyle and diet on gut microbiota composition, inflammation and muscle performance in our aging society. Nutrients. 2021;13(6):2045.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+8.
+Spencer, S.P., G.K. Fragiadakis, and J.L. Sonnenburg, Pursuing human-relevant gut microbiota-immune interactions. Immunity, 2019. 51(2): p. 225–239.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+9.
+Qi X, et al. The impact of the gut microbiota on the reproductive and metabolic endocrine system. Gut Microbes. 2021;13(1):1894070.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Colombo AV, et al. Microbiota-derived short chain fatty acids modulate microglia and promote Aβ plaque deposition. Elife. 2021;10. e59826.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+11.
+Busnelli, M., S. Manzini, and G. Chiesa, The gut microbiota affects host pathophysiology as an endocrine organ: A focus on cardiovascular disease. Nutrients, 2019. 12(1): p. 79.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+12.
+He Y, et al. Metabolites of the gut microbiota may serve as precise diagnostic markers for Sarcopenia in the elderly. Front Microbiol. 2023;14:p1301805.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+13.
+Zheng, D., T. Liwinski, and E. Elinav, Interaction between microbiota and immunity in health and disease. Cell research, 2020. 30(6): p. 492–506.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+14.
+Li, G., B. Jin, and Z. Fan, Mechanisms involved in gut microbiota regulation of skeletal muscle. Oxidative Medicine and Cellular Longevity, 2022. 2022(1): p. 2151191.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+15.
+Oliphant, K. and E. Allen-Vercoe, Macronutrient metabolism by the human gut microbiome: major fermentation by-products and their impact on host health. Microbiome, 2019. 7: p. 1–15.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+16.
+Wu J, et al. The role of the gut microbiome and its metabolites in metabolic diseases. Protein Cell. 2021;12(5):360–73.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+Martin AM, et al. The influence of the gut microbiome on host metabolism through the regulation of gut hormone release. Front Physiol. 2019;10:428.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Afzaal M, et al. Human gut microbiota in health and disease: unveiling the relationship. Front Microbiol. 2022;13:p999001.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Jandhyala SM, et al. Role of the normal gut microbiota. World J Gastroenterology: WJG. 2015;21(29):8787.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Ryu JY, et al. Dysregulated autophagy mediates sarcopenic obesity and its complications via AMPK and PGC1α signaling pathways: potential involvement of gut dysbiosis as a pathological link. Int J Mol Sci. 2020;21(18):6887.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Ticinesi, A., et al., The gut-muscle axis in older subjects with low muscle mass and performance: a proof of concept study exploring fecal microbiota composition and function with shotgun metagenomics sequencing. International journal of molecular sciences, 2020. 21(23): p. 8946.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+22.
+Schippa, S. and M.P. Conte, Dysbiotic events in gut microbiota: impact on human health. Nutrients, 2014. 6(12): p. 5786–5805.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+23.
+Nikkhah A, et al. The critical role of gut microbiota dysbiosis in skeletal muscle wasting: a systematic review. J Appl Microbiol. 2023;134(1):lxac014.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+Ticinesi, A., et al., Aging gut microbiota at the cross-road between nutrition, physical frailty, and sarcopenia: is there a gut–muscle axis? Nutrients, 2017. 9(12): p. 1303.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+25.
+Xu Y, et al. Altered fecal microbiota composition in older adults with frailty. Front Cell Infect Microbiol. 2021;11:p696186.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+26.
+Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri MR, Sharifzadeh G, Fakhrzadeh H, Ebrahimpur M, Arzaghi SM, Zarban A, Mirimoghadam E, Sharifi A, Hosseini MS, Esmaeili A, Mohammadifard M, Ehsanbakhsh A, Ahmadi Z, Yaghoobi GH, Hosseinirad SA, Davari MH, Heydari B, Nikandish M, Norouzpour A, Naseri S, Khorashadizadeh M, Mohtashami S, Mehdizadeh K, Ahmadi G, Soltani H, Khodbakhshi H, Sharifi F, Larijan B. Birjand longitudinal aging study (BLAS): the objectives, study protocol, and design (wave I: baseline data gathering). J Diabetes Metab Disord. 2020;19(1):551–559. doi: 10.1007/s40200-020-00504-5. PMID: 32550207; PMCID: PMC7271344.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+27.
+Bartosch S, Fite A, Macfarlane GT, McMurdo ME. Characterization of bacterial communities in feces from healthy elderly volunteers and hospitalized elderly patients by using real-time PCR and effects of antibiotic treatment on the fecal microbiota. Appl Environ Microbiol. 2004;70(6):3575-81.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+28.
+Schneeberger M, Everard A, Gomez-Valades AG, Matamoros S, Ramirez 27. S, Delzenne NM, et al. Akkermansia muciniphila inversely correlates with the onset of inflammation, altered adipose tissue metabolism and metabolic disorders during obesity in mice. Sci Rep. 2015;5:16643.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+29.
+Taylor J. Marcell, ReviewArticle: Sarcopenia: Causes, Consequences, and Preventions, TheJournalsofGerontology:SeriesA, Volume 58, Issue 10, October 2003, Pages M911–M916,.
+[
+DOI
+] [
+PubMed
+]
+30.
+Hidalgo-Cantabrana C, Delgado S, Ruiz L, Ruas-Madiedo P, Sánchez B, Margolles A. Bifidobacteria and Their Health-Promoting Effects. Microbiol Spectr. 2017; 5(3): 10.1128/microbiolspec.bad-0010-2016. doi: 10.1128/microbiolspec.BAD-0010-2016. PMID: 28643627; PMCID: PMC11687494.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+31.
+Liu J, Li W, Yao C, Yu J, Zhang H. Comparative genomic analysis revealed genetic divergence between Bifidobacterium catenulatum subspecies present in infant versus adult guts. BMC Microbiol. 2022;22(1):158. doi: 10.1186/s12866-022-02573-3. PMID: 35710325; PMCID: PMC9202165.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+32.
+Lu W, Pei Z, Zang M, Lee YK, Zhao J, Chen W, Wang H, Zhang H. Comparative Genomic Analysis of Bifidobacterium bifidum Strains Isolated from Different Niches. Genes (Basel). 2021; 12(10):1504. doi: 10.3390/genes12101504. PMID: 34680899; PMCID: PMC8535415.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+33.
+Doron S, Snydman DR. Risk and safety of probiotics. Clin Infect Dis. 2015;60 Suppl 2(Suppl 2): S129-34. doi: 10.1093/cid/civ085. PMID: 25922398; PMCID: PMC4490230.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+34.
+Christofi T, Panayidou S, Dieronitou I, Michael C, Apidianakis Y. Metabolic output defines Escherichia coli as a health-promoting microbe against intestinal Pseudomonas aeruginosa. Sci Rep. 2019;9(1):14463. Doi: 10.1038/s41598-019-51058-3. PMID: 31595010; PMCID: PMC6783455.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+35.
+Desai MS, Seekatz AM, Koropatkin NM, Kamada N, Hickey CA, Wolter M, Pudlo NA, Kitamoto S, Terrapon N, Muller A, Young VB, Henrissat B, Wilmes P, Stappenbeck TS, Núñez G, Martens EC. A Dietary Fiber-Deprived Gut Microbiota Degrades the Colonic Mucus Barrier and Enhances Pathogen Susceptibility. Cell. 2016;167(5):1339–1353.e21. doi: 10.1016/j.cell.2016.10.043. PMID: 27863247; PMCID: PMC5131798.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+36.
+Sun Z, Zhang W, Guo C, Yang X, Liu W, Wu Y, Song Y, Kwok LY, Cui Y, Menghe B, Yang R, Hu L, Zhang H. Comparative genomic analysis of 45 type strains of the genus Bifidobacterium: a snapshot of its genetic diversity and evolution. PLoS One. 2015; 10(2): e0117912. doi: 10.1371/journal.pone.0117912. PMID: 25658111; PMCID: PMC4319941.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+37.
+Dao MC, Everard A, Aron-Wisnewsky J, Sokolovska N, Prifti E, Verger EO, Kayser BD, Levenez F, Chilloux J, Hoyles L; MICRO-Obes Consortium; Dumas ME, Rizkalla SW, Doré J, Cani PD, Clément K. Akkermansia muciniphila and improved metabolic health during a dietary intervention in obesity: relationship with gut microbiome richness and ecology. Gut. 2016;65(3):426– 36. doi: 10.1136/gutjnl-2014-308778. Epub 2015 Jun 22. PMID: 26100928.
+[
+DOI
+] [
+PubMed
+]
+38.
+Depommier C, Everard A, Druart C, Plovier H, Van Hul M, Vieira-Silva S, Falony G, Raes J, Maiter D, Delzenne NM, de Barsy M, Loumaye A, Hermans MP, Thissen JP, de Vos WM, Cani PD. Supplementation with Akkermansia muciniphila in overweight and obese human volunteers: a proof-of-concept exploratory study. Nat Med. 2019;25(7):1096–1103. doi: 10.1038/s41591-019-0495-2. Epub 2019 Jul 1. PMID: 31263284; PMCID: PMC6699990.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+39.
+Zhou Q, Zhang Y, Wang X, Yang R, Zhu X, Zhang Y, Chen C, Yuan H, Yang Z, Sun L. Gut bacteria Akkermansia is associated with reduced risk of obesity: evidence from the American Gut Project. Nutr Metab (Lond). 2020;17:90. doi: 10.1186/s12986-020-00516-1. PMID: 33110437; PMCID: PMC7583218.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+40.
+Shang J, Zhao F, Cao Y, Ping F, Wang W, Li Y. HMGB1 mediates lipopolysaccharide-induced macrophage autophagy and pyroptosis. BMC Mol Cell Biol. 2023;24(1):2. doi: 10.1186/s12860-023-00464-7. PMID: 36658496; PMCID: PMC9854035.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+41.
+Bermúdez V, Tenconi PE, Giusto NM, Mateos MV. Lipopolysaccharide-Induced Autophagy Mediates Retinal Pigment Epithelium Cells Survival. Modulation by the Phospholipase D Pathway. Front Cell Neurosci. 2019;13:154. Doi: 10.3389/fncel.2019.00154. PMID: 31327962; PMCID: PMC6497095.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+42.
+Yuan H, Perry CN, Huang C, Iwai-Kanai E, Carreira RS, Glembotski CC, Gottlieb RA. LPS-induced autophagy is mediated by oxidative signaling in cardiomyocytes and is associated with cytoprotection. Am J Physiol Heart Circ Physiol. 2009;296(2):H470-9. doi: 10.1152/ajpheart.01051.2008. Epub 2008 Dec 19. PMID: 19098111; PMCID: PMC2643899.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Supplementary Materials
+Supplementary Material 1
+(127.3KB, pdf)
+Data Availability Statement
+The authors confirm that the data supporting the findings of this study are available within the article and its supplementary materials.

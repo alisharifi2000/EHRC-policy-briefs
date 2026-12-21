@@ -104,7 +104,7 @@ Evidence-strength scale (one meaning everywhere): Strong = teal, Moderate = navy
 - Full-screen deep teal/pine gradient with a subtle dot grid; editorial title in IRANSans Black.
 - Exact institution name appears in the top pill and in the “Prepared by” block.
 - Generation date is rendered from `data.generated_at` in the Persian calendar (FA) or English date (EN).
-- Five summary cards: unique studies, full-text coverage (34/64 · 53.1%), prevalence benchmarks, 95% CI effects, evidence gaps.
+- Five summary cards: unique studies, full-text coverage (43/64 · 67.2%), prevalence benchmarks, 95% CI effects, evidence gaps.
 - One primary CTA (“Enter interactive dashboard”) plus three shortcut ghost buttons.
 
 ### 4.2 Header
@@ -156,13 +156,13 @@ Evidence-strength scale (one meaning everywhere): Strong = teal, Moderate = navy
 | Tier distribution (replaces funnel) | ECharts horizontal bars | 14 KPI pillars | Count per heuristic tier; labels outside bars; click lists pillar sources. |
 | KPI × design heatmap | ECharts heatmap | Dedicated unique studies | Sequential single-hue scale; count in each cell; legend states unit; top 5 designs; short design labels; click opens sources. |
 | Forest plot | D3 whiskers + HTML rows | Local-cohort OR/aOR/HR/RR with valid 95% CI, unique studies | Log scale; null line at 1.0; filled = full text, hollow = abstract; color = risk/protective/non-significant; text says association, not causation. |
-| Evidence table | HTML table + filters | 253 unique-study findings (243 local + 10 context) | Duplicate-preprint findings excluded; origin/level/metric/domain filters; verbatim quote + Persian summary; sortable headers with aria-sort. |
+| Evidence table | HTML table + filters | 299 unique-study findings (286 local + 13 context) | Duplicate-preprint findings excluded; origin/level/metric/domain filters; verbatim quote + Persian summary; sortable headers with aria-sort. |
 | Timeline | ECharts stacked bars + line | 64 unique studies | Three status stacks (full text / abstract only / metadata only) + citations line. |
 | Extraction status | ECharts donut | 64 unique studies | PDF/XML vs abstract-only vs metadata-only; record-level 68 view is on Methods. |
 | Tools / designs / databases / journals | ECharts bars | 64 unique studies | Direct labels; RTL-aware axis position; three status stacks for designs/journals. |
 | Network | D3 force graph | KPI pillars (default) or pillars + top 12 keywords | Default KPI-only to reduce clutter; keyword toggle; edges = co-mentioned/co-studied, not causal; click opens sources. |
 | Sample vs citations | D3 scatter | Unique studies with n ≥ 30 | Log sample-size axis; circle = full text, hollow diamond = abstract; click opens source. |
-| Metric distribution | ECharts bars | 253 unique-study findings | Counts by metric type; click opens source articles. |
+| Metric distribution | ECharts bars | 299 unique-study findings | Counts by metric type; click opens source articles. |
 
 Removed/replaced from the original dashboard:
 - Radar chart of mixed normalized axes → same-unit grouped bars.
@@ -170,7 +170,7 @@ Removed/replaced from the original dashboard:
 - Funnel with clipped small-stage labels → tier distribution bars.
 - Subjective “evidence score /100” → removed; action cards show evidence tier + dedicated/full-text counts.
 - Fabricated `burden_pct` values for osteoporosis (5.0) and polypharmacy (12.0) → `null`; chart only plots measured actions and states “Burden not measured”.
-- Hardcoded “13 articles mention polypharmacy” kept only where verified; the action card scopes the gap to polypharmacy specifically.
+- Hardcoded “17 studies mention polypharmacy” kept only where verified; the action card scopes the gap to polypharmacy specifically.
 - Intervention-type donut removed (low-information 9-action split); the burden chart now uses the full row.
 - 9 bilingual action cards converted to compact native `<details>` accordions: summary shows current-language title, phase, evidence-tier chip and a code; rationale, both language versions, target/owner/tool/impact and source button live in the expanded body. “Expand all / Collapse all” control included.
 - Methods reconciliation equations are rendered in an isolated `dir="ltr"` `.eq-block` so RTL does not reorder arithmetic.
@@ -184,12 +184,12 @@ Canonical definitions live in `policy_brief_data.json → definitions` and are r
 
 - **DOI record:** one unique valid DOI after exact-duplicate cleanup (N=68).
 - **Unique study:** DOI record after merging 4 duplicate preprint/published pairs (N=64). **Default analytical population for study-level charts.**
-- **Full text:** verified PDF or JATS XML extracted by the pipeline. Unique-study: 34/64 (53.1%); record-level: 38/68 (55.9%). Never mix denominators.
-- **Abstract only:** 24 unique studies / 24 records (37.5% / 35.3%).
-- **Metadata only:** 6 unique studies / 6 records (9.4% / 8.8%).
+- **Full text:** verified PDF or JATS XML extracted by the pipeline. Unique-study: 43/64 (67.2%); record-level: 47/68 (69.1%). Never mix denominators.
+- **Abstract only:** 19 unique studies / 19 records (29.7% / 27.9%).
+- **Metadata only:** 2 unique studies / 2 records (3.1% / 2.9%).
 - **Open access:** 51/64 studies (79.7%); record-level 55/68 (80.9%).
 - **PubMed:** 47/64 studies; record-level 50/68. **PMC:** 40/64; record-level 43/68.
-- **Findings:** 276 extracted across all records; 23 belong to duplicate preprints and are excluded from the evidence table/forest plot; 253 unique-study findings = 243 local cohort + 10 literature context.
+- **Findings:** 322 extracted across all records; 23 belong to duplicate preprints and are excluded from the evidence table/forest plot; 299 unique-study findings = 286 local cohort + 13 literature context.
 - **KPI “dedicated”:** title matches a KPI regex; **“any mention”:** title or body matches. Counts overlap across KPIs and can exceed 64.
 - **Evidence tier:** coverage heuristic only (rules on Methods). Not GRADE, not risk of bias, not a quality score.
 - **Prevalence headline:** first curated overall local-cohort benchmark for that KPI. Single-study estimate, not pooled.
@@ -269,7 +269,7 @@ Canonical definitions live in `policy_brief_data.json → definitions` and are r
 
 - Evidence tiers and KPI matching are automated heuristics; they can miss or misclassify studies.
 - Prevalence benchmarks are single-study estimates from different outcomes/definitions; the dashboard explicitly avoids ranking them as burden.
-- 30 of 68 records lack retrieved full text (24 abstract-only, 6 metadata-only). This is a retrieval limitation, not proof of unavailability.
+- 21 of 68 records lack retrieved full text (19 abstract-only, 2 metadata-only). This is a retrieval limitation, not proof of unavailability.
 - Recommendations and phasing are editorial judgement; the source studies are observational.
 - `fulltext` means the pipeline retrieved and validated a PDF/XML. It is not an independent quality appraisal.
 - Fonts and libraries are vendored; the dashboard has no runtime network dependency. Opening from `file://` works.

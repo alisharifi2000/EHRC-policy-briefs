@@ -1,4 +1,871 @@
-BACKGROUND: With increasing life expectancy and the aging population of most countries, attention to the diseases of old age has also increased. Due to the high prevalence of vitamin D deficiency in the elderly, the present study was designed and performed to investigate the relationship between serum vitamin D levels in Iranian elderly with the risk of metabolic syndrome (MetS).
-METHODS: This study was conducted on an elderly population of Birjand (60 and older) in the urban and rural areas of the city. In 1325 elderly men and women, with age range of 60 and older, serum 25-hydroxyvitamin D, anthropometric measurements and laboratory variables were measured.
-RESULTS: Twenty-eight percent of the elderly participants in the study had vitamin D deficiency. We found that participants with higher 25(OH)D had lower odds for elevated waist circumference (WC) (OR = 0.91, 95% CI 0.83-0.98), reduced HDL (OR = 0.96, 95% CI 0.86-0.97) and elevated fasting blood sugar (FBS) ( OR = 0.96, 95% CI 0.89-0.98). We not found any significant association between 25(OH)D levels and other MetS components.
-CONCLUSION: Higher 25(OH)D levels in the elderly are linked to a reduced prevalence of MetS and, specifically, higher levels of favorable HDL-C, WC and FBS. Further intervention studies are needed to substantiate the results of this study.
+J Diabetes Metab Disord
+. 2022 Feb 10;21(1):475–481. doi:
+10.1007/s40200-022-00998-1
+Prevalence of vitamin D deficiency and its association with metabolic syndrome among the elderly population of Birjand, Iran
+Fatemeh Hoseinzadeh-Chahkandak
+Fatemeh Hoseinzadeh-Chahkandak
+1
+Social Determinants of Health Research Center, Department of Public Health, School of Health, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Fatemeh Hoseinzadeh-Chahkandak
+1
+,
+Tayebeh Zeinali
+Tayebeh Zeinali
+2
+Infectious Diseases Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Tayebeh Zeinali
+2
+,
+Fatemeh Salmani
+Fatemeh Salmani
+3
+Cardiovascular Diseases Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Fatemeh Salmani
+3
+,
+Mitra Moodi
+Mitra Moodi
+4
+Social Determinants of Health Research Center, Department of Health Promotion and Education, School of Health, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Mitra Moodi
+4
+,
+Farshad Sharifi
+Farshad Sharifi
+5
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Farshad Sharifi
+5
+,
+Mehran Rahimlou
+Mehran Rahimlou
+6
+Department of Nutrition, School of Medicine, Zanjan University of Medical Sciences, Zanjan, Iran
+Find articles by
+Mehran Rahimlou
+6,
+✉
+,
+Elham Ansarifar
+Elham Ansarifar
+1
+Social Determinants of Health Research Center, Department of Public Health, School of Health, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Elham Ansarifar
+1,
+✉
+Author information
+Article notes
+Copyright and License information
+1
+Social Determinants of Health Research Center, Department of Public Health, School of Health, Birjand University of Medical Sciences, Birjand, Iran
+2
+Infectious Diseases Research Center, Birjand University of Medical Sciences, Birjand, Iran
+3
+Cardiovascular Diseases Research Center, Birjand University of Medical Sciences, Birjand, Iran
+4
+Social Determinants of Health Research Center, Department of Health Promotion and Education, School of Health, Birjand University of Medical Sciences, Birjand, Iran
+5
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+6
+Department of Nutrition, School of Medicine, Zanjan University of Medical Sciences, Zanjan, Iran
+✉
+Corresponding author.
+Received 2021 Sep 29; Accepted 2022 Jan 30; Collection date 2022 Jun.
+© Springer Nature Switzerland AG 2022
+PMC Copyright notice
+PMCID: PMC9167312  PMID:
+35673492
+Abstract
+Background
+With increasing life expectancy and the aging population of most countries, attention to the diseases of old age has also increased. Due to the high prevalence of vitamin D deficiency in the elderly, the present study was designed and performed to investigate the relationship between serum vitamin D levels in Iranian elderly with the risk of metabolic syndrome (MetS).
+Methods
+This study was conducted on an elderly population of Birjand (60 and older) in the urban and rural areas of the city. In 1325 elderly men and women, with age range of 60 and older, serum 25-hydroxyvitamin D, anthropometric measurements and laboratory variables were measured.
+Results
+Twenty-eight percent of the elderly participants in the study had vitamin D deficiency. We found that participants with higher 25(OH)D had lower odds for elevated waist circumference (WC) (OR = 0.91, 95% CI 0.83–0.98), reduced HDL (OR = 0.96, 95% CI 0.86–0.97) and elevated fasting blood sugar (FBS)
+(
+OR = 0.96, 95% CI 0.89–0.98). We not found any significant association between 25(OH)D levels and other MetS components.
+Conclusion
+Higher 25(OH)D levels in the elderly are linked to a reduced prevalence of MetS and, specifically, higher levels of favorable HDL-C, WC and FBS. Further intervention studies are needed to substantiate the results of this study.
+Keywords:
+Vitamin D, Elderly, Metabolic syndrome, Elevated waist circumference
+Introduction
+As the population ages, a higher part of resources should be devoted to elderly healthcare. The global population over the age of 65 is expected to double from 12% in 2010 to 22% in 2040 [
+1
+]. As the population ages, geriatric syndromes such as dementia, diabetes, and heart disease affect the health of seniors. Even though numerous studies have shown that lifestyle modifications and nutrition management are beneficial in preventing diabetes and metabolic syndrome [
+2
+].
+Metabolic syndrome is an emerging epidemic in East Asian countries. The risk of metabolic syndrome in Iran is estimated based on the definition ATPIII, IDF and WHO; 50.8, 41.9 and 41.8% respectively [
+3
+]. Metabolic syndrome is a major public health challenge globally, which increases the risk of diabetes type 2 and cardiovascular disease, many times over [
+4
+]. Metabolic syndrome is a diagnosis made when at least three of the following characteristics are present: obesity, high fasting blood sugar (FG), high systolic or diastolic blood pressure (SBP and DBP), high triglycerides (TG) and low HDL cholesterol [
+5
+,
+6
+]. These risk factors can be detected in serum concentrations of 25(OH) D, which have been associated with disturbances in glucose metabolism [
+7
+]. Moreover, vitamin D receptors are found on a wide range of cell types, suggesting that vitamin D metabolites probably regulate a large range of genes that are associated with health, particularly cardiovascular health [
+8
+].
+According to several studies, circulating vitamin D concentrations may be inversely related to diabetes [
+9
+,
+10
+], insulin resistance [
+11
+] and glucose concentrations [
+12
+]. The metabolic syndrome may also be influenced by vitamin D deficiency [
+13
+]. The prevalence of low 25(OH) D levels in older adults is higher because 7-dehydrocholesterol levels in the skin are diminished, and outdoor activity is decreased [
+14
+]. Therefore, it is necessary to increase understanding and information about the importance of vitamin D status as it relates to metabolic syndrome. The objective of this study was to determine whether low vitamin D with metabolic syndrome in all elderly people aged 60 years and above residents in Birjand.
+Methods
+Study design and population
+The information needed to conduct this research was obtained from Birjand cohort study with at least 10 months follow up of participants. This study was conducted on an elderly population of Birjand (60 and older) in the urban and rural areas of the city [
+1
+]. Among the 1720 initial subjects, after removing 395 people for reasons such as taking vitamin D supplements during the last year, unidentified metabolic syndrome, do not go for a blood test and etc., 1325 people were selected as the study population. The sociodemographic information was gathered using detailed questionnaires (e.g., sex, date of birth, phone number, academic year, and job). The required information concerning the diagnosis of previous illness was obtained from self-reported or informant-reported clinicians. People who were completely bedridden, serious cognitive diseases like Alzheimer's or Parkinson's or who were confined to a low standard of living were excluded from the study.
+Assessment of 25(OH) D
+Patients who had received vitamin D supplementation during the past year were excluded from the study. At the beginning of the study, blood samples were collected from all participants, and 25(OH) D levels were evaluated by blood tests and an ELISA kit manufactured by Beckman, USA. The following are the results achieved: A level that was less than 20 nmol/L was defined as vitamin D deficiency, 20 to 29 nmol/L was defined as vitamin D insufficiency and greater than 100 nmol/L was defined as vitamin D toxicity [
+15
+]. All serum samples were taken from patients in summer.
+Anthropometric measurements
+Anthropometric measurements included: weight, height, body mass (BMI) and Waist circumference. Participants’ weight and height were measured using seca measurement devices (GmbH, Germany). World Health Organization (WHO) guidelines were also used for the calculation of BMI. BMI was obtained by dividing weight (kg) by height (m2) and is also referred to as Quetelet's index. When the nonelastic tape was at horizon level, the waist circumference was measured just above the iliac crest process. Having rested for five minutes, the subject's arterial blood pressure was measured on the right arm at heart level with a mercury sphygmomanometer [
+1
+].
+Definition of MetS
+The presence of MetS was defined according to a previous joint interim statement for the definition of MetS [
+16
+]. We defined subjects with MetS as those who met three or more of the following criteria: 1) high blood pressure (BP), ≥ 130/85 mm Hg or use of anti-hypertensive agents; 2) hypertriglyceridemia, ≥ 150 mg/dL (1.693 mmol/L); 3) low high-density lipoprotein (HDL-C), < 50 mg/dL (1.293 mmol/L); 4) high fasting glucose, ≥ 100 mg/dL (5.6 mmol/L) or taking antidiabetic medication or diagnosis of DM; 5) waist circumference (WC) > 80 cm, according to the International Diabetes Federation criteria for Asian countries.
+Sampling and examination
+In order to determine the effects of blood variables, blood samples were collected from all subjects after 12 h of fasting. As soon as the blood samples were collected, they were taken to the central laboratory of Birjand University of Medical Sciences. The serum was extracted from the clot blood samples by centrifugation with a 6000 SM centrifuge. Two micro-tubes were filled with serum, one for long-term bio-banking and one for biochemical testing. Serum concentration of fasting blood sugar (FBS) was also evaluated by Enzymes (glucose oxidase) Colorimetry (Pars Azmoon, Tehran, Iran). Also, serum concentration of total cholesterol (TC), Low-density lipoprotein (LDL-C), High-density lipoprotein (HDL-C and Triglycerides (TG) was measured by Enzymatic (CHOD-PAP) colorimetric, Enzymatic (CHE& CHO) colorimetric and Triglycerides Enzymatic (GPO-PAP) colorimetric, respectively [
+1
+].
+Statistical analyses
+All continuous variables were reported as means ± standard deviation and dichotomous data were presented as percentage. We utilized logistic regression analysis to assess the relationship between vitamin D levels and the incidence of MetS (and each of its features). Firstly, we did the analysis in the crude form. Then, in two stages of multivariate model, the confounding variables were adjusted. We selected confounding variables based on those reported in previous studies. Confounding variables used in regression analysis include: age, sex, physical activity, educational status, history of familiar cardiometabolic disorders and BMI. To perform logistic regression, serum 25(OH)D levels were entered into the models in two continuous and categorized forms. The main findings are provided as odds ratios (ORs) and 95% confidence intervals (CIs) for MetS and MetS subgroups and a
+P
+value < 0.05 considered as a statistically significant. All of the analysis were performed by IBM SPSS Statistics version 20 (SPSS, Inc.).
+Results
+Table
+1
+shows the demographics features of our research population based on vitamin D levels. Fifty-one percent of the elderly participants in the study had adequate vitamin D status (serum 25(OH)D concentrations of 30 nmol/l and higher), 21% had vitamin D insufficiency (serum levels 25(OH)D between 21 to 29 nmol/l) and 28% had vitamin deficiency (serum levels lower than 20 nmol/l). The mean age of all of the participants were 69.5 ± 7.6, which not statistically significant between subjects in three groups according to the vitamin D concentrations. Also, it has been reported that participants in the vitamin deficiency group had higher rate of MetS than subjects with adequate levels of vitamin D (44.58% vs. 20.92%, P < 0.001). There wasn’t any significant between groups based on the anthropometric, blood pressure, lipid profile and blood sugar (
+P
+> 0.05). The mean BMI of participants was 26.32 ± 1.45 and there wasn’t any significant difference between the elderly with vitamin D deficiency, vitamin D insufficiency and adequate vitamin D level in terms of BMI (
+6
+= 0.11).
+Table 1.
+Baseline characteristics of the study population according to serum 25(OH)D
+Variables
+Deficiency (< 20 nmol/l)
+Insufficiency (21–29 nmol/l)
+Adequate (> 30 nmol/l)
+P
+-value
+Number of participants
+338
+362
+625
+< 0.001
+Serum 25(OH)D
+a
+(nmol/l)
+18.2 ± 7.35
+25.43 ± 6.9
+52.6 ± 12.15
+< 0.001
+Age (Year)
+69.12 ± 7.56
+69.41 ± 7.53
+70.29 ± 7.54
+0.054
+Family number (n)
+2.74 ± 1.32
+2.66 ± 1.12
+2.41 ± 1.10
+0.32
+BMI (kg/m
+2
+)
+26.07 ± 5.59
+26.89 ± 5.35
+26.37 ± 5.11
+0.11
+WC (cm)
+94.62 ± 12.56
+96.51 ± 11.40
+94.99 ± 11.69
+0.07
+TG (mg/dl)
+149.69 ± 65.54
+159.44 ± 69.76
+149.63 ± 59.28
+0.052
+Cholesterol (mg/dl)
+198.49 ± 41.31
+194.12 ± 41.90
+197.94 ± 40.46
+0.28
+FBS (mg/dl)
+112.59 ± 40.25
+112.27 ± 35.27
+108.61 ± 36.53
+0.179
+LDL-C(mg/dl)
+123.72 ± 36.26
+120.13 ± 36.07
+123.92 ± 35.59
+0.251
+HDL-C (mg/dl)
+44.26 ± 5.08
+43.34 ± 4.96
+43.69 ± 5.22
+0.059
+SBP
+134.49 ± 21.85
+134.01 ± 22.05
+131.89 ± 21.22
+0.136
+DBP
+79.53 ± 11.89
+78.70 ± 11.60
+78.60 ± 11.32
+0.462
+Open in a new tab
+Association between vitamin D levels and the prevalence of metabolic syndrome
+As shown in Table
+2
+, every 10 nmol/l increase in serum 25(OH)D was non-significantly associated with lower prevalence of MetS (OR = 0.97, 95% CI 0.944, 1.01 and OR = 0.997, 95% CI 0.987,1.008 for crude model and multivariate model respectively).
+Table 2.
+Vitamin D status and prevalence of metabolic syndrome. Crude model adjusted for age and sex only. Multivariate model is adjusted for vitamin D, age, education, family number, weight, waist circumference, baseline cardio-metabolic diseases
+Variables
+n
+Crude model OR (95% CI)
+Multivariate model OR (95% CI)
+P
+1
+P
+2
+Serum 25(OH)D continuous
+1325
+0.97 (0.944- 1.01)
+0.997 (0.987- 1.008)
+0.464
+0.617
+Serum 25(OH)D cut-offs (nmol/l)
+< 20
+338
+Reference
+Reference
+-
+-
+21–29
+362
+1.266 (0.93–1.71)
+1.29 (0.842–1.98)
+0.125
+0.239
+> 30
+625
+1.269(0.971–1.66)
+1.04 (0.706- 1.53)
+0.08
+0.841
+Open in a new tab
+P
+1
+:
+P
+value for crude model; P2:
+P
+value for adjusted model
+The association between serum concentration of vitamin D levels and individual components of the MetS was shown in Table
+3
+. As reported, higher vitamin D concentration was significantly correlated with decreased risk of elevated WC (multivariate adjusted OR = 0.91, 95% CI 0.83–0.98), reduced HDL (multivariate adjusted OR = 0.96, 95% CI 0.86–0.97) and elevated FBS (multivariate adjusted OR = 0.96, 95% CI 0.89–0.98). There wasn’t any significant association between vitamin D status and risk of elevated TG (multivariate adjusted OR = 0.95, 95% CI 0.89–1.004) and prevalence of elevated blood pressure (OR = 0.97 95% CI 0.95–1.002) (Table
+3
+).
+Table 3.
+Vitamin D status and individual components of metabolic syndrome. Multivariate model is adjusted for age, sex, physical activity and smoking
+Variables
+Number of participants
+Elevated waist circumference
+Elevated triglycerides
+Reduced HDL cholesterol
+Elevated glucose
+Elevated blood pressure
+Serum 25(OH)D continuous
+1885
+0.91 (0.83–0.98)
+*
+0.95(0.89–1.004)
+0.95(0.87–0.98)
+*
+0.96(0.89–0.98)
+*
+0.97(0.95–1.002)
+Serum 25(OH)D cut-offs (nmol/l)
+< 20
+338
+Reference
+Reference
+Reference
+Reference
+Reference
+20–29
+362
+0.73 (0.65- 0.96)
+*
+0.894(0.63–1.25)
+0.84(0.75–0.92)
+*
+0.919 (0.669–1.01)
+0.786(0.57–1.08)
+> 30
+625
+0.680 (0.56–0.89)
+*
+0.857(0.627–1.17)
+0.72(0.63–0.88)
+*
+0.74 (0.53–0.96) *
+0.773(0.578–1.03)
+Open in a new tab
+*
+P
+value < 0.001. OR, odds ratio (for continuous serum 25(OH)D per ten-unit serum 25(OH)D increase)
+After further adjustment for other components, we still showed a significant correlation between every 10 nmol/l increase in serum 25(OH)D and elevated WC, reduced HDL and elevated FBS. Participants with adequate concentration of 25(OH)D had lower risk of elevated WC (OR = 0.7, 95% CI 0.63–0.91), reduced HDL (OR = 0.8, 95% CI 0.68–0.93) and elevated FBS (OR = 0.82, 95% CI 0.67–0.94) (Table
+4
+).
+Table 4.
+Vitamin D status and individual components of metabolic syndrome after mutual adjustment of the other MetS components. Multivariate model is adjusted for age, sex, physical activity, educational status, history of familiar cardiometabolic disorders and BMI
+Variables
+Number of participants
+Elevated waist circumference
+Elevated triglycerides
+Reduced HDL cholesterol
+Elevated glucose
+Elevated blood pressure
+Serum 25(OH)D continuous
+1885
+0.93 (0.86–0.99) *
+0.98(0.91–1.007)
+0.96(0.86–0.97)
+*
+0.991(0.93–0.999)
+*
+0.99 (0.98–1.12)
+Serum 25(OH)D cut-offs (nmol/l)
+< 20
+338
+Reference
+Reference
+Reference
+Reference
+Reference
+20–29
+362
+0.76 (0.68- 0.95)
+0.92(0.64–1.3)
+0.89(0.78–1.12)
+0.95 (0.74–1.05)
+0.83(0.69–1.32)
+> 30
+625
+0.7 (0.63–0.91)
+0.89(0.67–1.23)
+0.8(0.68–0.93)
+*
+0.82(0.67–0.94)
+0.81(0.62–1.15)
+Open in a new tab
+*
+P
+value < 0.001. OR, odds ratio (for continuous serum 25(OH)D per ten-unit serum 25(OH)D increase)
+Discussion
+In this unique study, which was conducted in southeastern Iran, we found that 25(OH)D concentration had a reverse association with risk of elevated WC, reduced HDL and elevated FBS among the elderly living in rural areas. However, we not found any significant association between 25(OH)D and odds of elevated TG and elevated blood pressure.
+In recent years, due to the importance of vitamin D deficiency and the critical roles of this vitamin in the prevention and treatment of some diseases, various population-based studies have been conducted around the world and on different age groups [
+17
+,
+18
+]. According to the Heshmat et al. study, that is a multi-center study among different urban areas of Iran, the prevalence of vitamin D deficiency among the participants over the age of 60 was reported to be about 44% [
+19
+]. In our study, 21% subjects had vitamin D insufficiency and 28% had vitamin D deficiency which was in line with the results of some other studies [
+20
+]. Also, our finding was in line with other study among the normal adult population of Birjand, which reported that twenty-six percent of participants had vitamin D deficiency [
+21
+].
+Although aging is an established risk factor for vitamin D insufficiency [
+22
+], however, some risk factors such as physical activity, solar exposure, skin color, clothing, food, and dietary patterns may all have an effect on serum 25(OH)D levels [
+23
+,
+24
+]. The association between vitamin D status and MetS have evaluated in other studies. Wang et al. in a population based studies among the elderly participants were showed that subjects with higher prevalence of MetS features have lower serum 25(OH)D and osteocalcin [
+25
+]. Also, the results of the Rotterdam study which conducted among the 3240 elderly people revealed that there was a negatively association between serum levels of 25(OH)D and prevalence of MetS and risk of MetS components (elevated TG, reduced HDL, elevated WC and FBS) [
+4
+]. Moreover, Liu et al. among the elderly Chinese individuals we shown that among the 2943 elderly subjects, 890 (35.7%) of participants had insufficient levels of vitamin D and 1029 (41.3%) percent of the individuals were vitamin D deficient [
+13
+]. Similar findings have been shown in other studies [
+26
+,
+27
+].
+Various mechanisms have been proposed for the possible effects of vitamin D in improving MetS components. Insulin Resistance (IR) is the primary metabolic imbalance in MetS. The results of several studies have shown that vitamin D can modulate insulin resistance by affecting the expression of insulin receptors, which improve insulin responsiveness [
+28
+,
+29
+]. However, Obesity may confound the association between vitamin D and MetS. It has been shown that due to the fact that vitamin D is a fat-soluble vitamin and obese people have high reserves of adipose tissue, so vitamin D is trapped in adipose tissue and its serum level decreases [
+30
+,
+31
+]. Also, Vimaleswaran et al. in a genetical study reported that there is an inverse relationship between BMI and 25(OH)D levels [
+32
+]. The average BMI of the participants in our study was about 26.5, who were somehow overweight and obese. However, we added BMI as a confounding factor to analysis, the significant association between vitamin D status and MetS not changed. These results may indicate that in addition to the association between vitamin D and insulin resistance, other underlying mechanism are involved in these findings.
+In some studies, it has been reported that vitamin D deficiency increases the secretion of parathyroid hormone (PTH), which accelerates the fat storage process [
+33
+,
+34
+]. Vitamin D regulates the activity of the enzyme lipoprotein lipase, which plays an important role in the metabolism of lipoproteins [
+35
+]. Another mechanism that may be involved in the interpretation of the observed results is the role of vitamin D on inflammatory processes. Some researchers have suggested that vitamin D has inhibitory effects on gene expression as well as the production of inflammatory cytokines such as interleukin-2 and interferon-γ [
+36
+]. On the other hand, vitamin D affects the amount and differentiation of T-helper type 2 lymphocytes and reduces the production of matrix metalloproteinase and plays an inhibitory role on the progression of atherosclerotic plaques [
+37
+]. Given that uncontrolled inflammation plays an important role in the etiology of MetS, therefore, any intervention that can inhibit inflammatory pathways can also play a preventive role in the development of MetS [
+38
+].
+Seasonal changes in vitamin D levels as well as the duration of sun exposure were among the factors of concern about the accuracy of the study results. However, considering that the city of Birjand, where the study was sampled, is one of the cities in southeastern Iran with adequate sunlight in all seasons, we do not seem to see significant seasonal changes in vitamin D levels [
+21
+]. Participants in the study were also selected from rural areas of the city, which were mostly engaged in agriculture and were often exposed to adequate sunlight. Also in our study, the prevalence of vitamin D deficiency was higher among women than men, one of the main reasons being women's clothing in in the Middle Eastern and Islamic countries [
+39
+].
+The present study has several strengths. The present study was the first population-based study among people in southeastern Iran that evaluated the relationship between vitamin D levels and indicators associated with MetS. Also, the study was well designed and sampled from different rural areas. However, our study has some limitations. First, this is a cross-sectional study, which cannot disclose causal relationships but only correlations. Second, insulin levels and indices related to insulin sensitivity such as HOMA-IR were not measured. Finally, our participants were elderly subjects from Birjan city, Iran, living in a rural village, so that extrapolating our findings to the general population or to other ethnicities has to be made with caution.
+Conclusion
+The results of the present study were shown that in elderly participants with vitamin D deficiency, there was a reverse association between 25(OH)D levels and some MetS components. Subsequent studies could focus on the effect of vitamin D supplementation in the elderly with MetS.
+Acknowledgements
+We sincerely thank the participants of the study, and the field team who worked on the Birjand Cohort Study.
+Abbreviations
+IR
+Insulin Resistance
+FBS
+Fasting blood sugar (FBS)
+MetS
+Metabolic syndrome
+HDL-C
+High-density lipoprotein
+LDL-C
+Low-density lipoprotein
+WHO
+World Health Organization
+TG
+Triglyceride
+PTH
+Parathyroid hormone
+WC
+Waist circumference
+Authors’ contributions
+All authors have read and approved the final manuscript. Overall Fatemeh Hoseinzadeh-Chahkandak and Mehran Rahimlou supervised the project and approved the final version of the manuscript to be submitted. Tayebeh Zeinali and Elham Ansarifar designed the research; Fatemeh Salmani and Mitra Moodi analyzed and interpreted the data; Farshad Sharifi critically reviewed the manuscript; and Mehran Rahimlou and Elham Ansarifar drafted the initial manuscript.
+Funding
+This study was supported by Birjand University of Medical sciences.
+Data availability
+All data generated or analyzed during this study are included in this published article.
+Declarations
+Ethics approval and consent to participate
+The design of this study was approved by the ethics committee of the Birjand University of Medical Sciences, and written informed consent was obtained from all study participants.
+Consent for publication
+Not applicable.
+Competing interests
+The authors declare that they have no competing interests.
+Footnotes
+Publisher's note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Contributor Information
+Mehran Rahimlou, Email: Rahimlum@gmail.com.
+Elham Ansarifar, Email: ansarifar.elham@gmail.com.
+References
+1.
+Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri MR, Sharifzadeh G, Fakhrzadeh H, Ebrahimpur M, Arzaghi SM. Birjand longitudinal aging study (BLAS): the objectives, study protocol and design (wave I: baseline data gathering) J Diabetes Metab Disord. 2020;19:551–559. doi: 10.1007/s40200-020-00504-5.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+2.
+Agarwal S, Tooze JA, Bauer DC, Cauley JA, Harris TB, Koster A, Womack CR, Kritchevsky SB, Houston DK. Association between 25-hydroxyvitamin D and metabolic syndrome in older adults: the health, aging and body composition study. Int J Endocrinol. 2021;2021.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+3.
+Maghbooli Z, Hossein-nezhad A, Karimi F, Shafaei AR, Larijani B. Correlation between vitamin D3 deficiency and insulin resistance in pregnancy. Diabetes Metab Res Rev. 2008;24:27–32. doi: 10.1002/dmrr.737.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+Vitezova A, Zillikens M, Van Herpt T, Sijbrands E, Hofman A, Uitterlinden A, Franco O, Kiefte-de Jong J. Vitamin D status and metabolic syndrome in the elderly: the Rotterdam Study. Eur J Endocrinol. 2015;172:327–335. doi: 10.1530/EJE-14-0580.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Leite M, Nicolosi A, Firmo J, Lima-Costa M. Features of metabolic syndrome in non-diabetic Italians and Brazilians: a discriminant analysis. Int J Clin Pract. 2007;61:32–38. doi: 10.1111/j.1742-1241.2006.01139.x.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+6.
+Saklayen MG. The global epidemic of the metabolic syndrome. Curr Hypertens Rep. 2018;20:1–8. doi: 10.1007/s11906-018-0812-z.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+7.
+Hossein-Nezhad A, Khoshniat N, Maghbooli M, Karimi Z, Mirzaei F, Hosseini A, Larijani B. Relationship between serum vitamin D concentration and metabolic syndrome among Iranian adults population. DARU J Pharm Sci. 2015;1–5.
+8.
+Kwon HN, Lim H. Relationship between serum vitamin D status and metabolic risk factors among Korean adults with prediabetes. PLoS One. 2016;11:e0165324. doi: 10.1371/journal.pone.0165324.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Lee SH, Heng D, Ng WK, Chan H-K, Tan RB. Nano spray drying: a novel method for preparing protein nanoparticles for protein therapy. Int J Pharm. 2011;403:192–200. doi: 10.1016/j.ijpharm.2010.10.012.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Shankar A, Sabanayagam C, Kalidindi S. Serum 25-hydroxyvitamin D levels and prediabetes among subjects free of diabetes. Diabetes Care. 2011;34:1114–1119. doi: 10.2337/dc10-1203.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+Sung C-C, Liao M-T, Lu K-C, Wu C-C. Role of vitamin D in insulin resistance. J Biomed Biotechnol. 2012;2012.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+12.
+Tai K, Need AG, Horowitz M, Chapman IM. Glucose tolerance and vitamin D: effects of treating vitamin D deficiency. Nutrition. 2008;24:950–956. doi: 10.1016/j.nut.2008.04.009.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+13.
+Liu L, Cao Z, Lu F, Liu Y, Lv Y, Qu Y, Gu H, Li C, Cai J, Ji S. Vitamin D deficiency and metabolic syndrome in elderly Chinese individuals: evidence from CLHLS. Nutr Metab. 2020;17:1–11. doi: 10.1186/s12986-019-0425-9.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+14.
+Scragg R, Sowers M, Bell C. Serum 25-hydroxyvitamin D, diabetes, and ethnicity in the Third National Health and Nutrition Examination Survey. Diabetes Care. 2004;27:2813–2818. doi: 10.2337/diacare.27.12.2813.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+15.
+Kahwati LC, LeBlanc E, Weber RP, Giger K, Clark R, Suvada K, Guisinger A, Viswanathan M. Screening for vitamin D deficiency in adults: updated evidence report and systematic review for the US Preventive Services Task Force. JAMA. 2021;325:1443–1463. doi: 10.1001/jama.2020.26498.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+16.
+Alberti KG, Eckel RH, Grundy SM, Zimmet PZ, Cleeman JI, Donato KA, Fruchart J-C, James WPT, Loria CM, Smith SC., Jr Harmonizing the metabolic syndrome: a joint interim statement of the international diabetes federation task force on epidemiology and prevention; national heart, lung, and blood institute; American heart association; world heart federation; international atherosclerosis society; and international association for the study of obesity. Circulation. 2009;120:1640–1645. doi: 10.1161/CIRCULATIONAHA.109.192644.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+Kramer J, Diehl A, Lehnert H. Epidemiological study on the dimension of vitamin D deficiency in North Germany. Dtsch Med Wochenschr. 1946;2014(139):470–475. doi: 10.1055/s-0033-1360073.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Mosekilde L. Vitamin D and the elderly. Clin Endocrinol. 2005;62:265–281. doi: 10.1111/j.1365-2265.2005.02226.x.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Heshmat R, Mohammad K, Majdzadeh S, Forouzanfar M, Bahrami A, Ranjbar Omrani G, Nabipour I, Rajabian R, Hossein-Nezhad A, Rezaei Hemami M. Vitamin D deficiency in Iran: a multi-center study among different urban areas. Iran J Public Health. 2008;37:72–78.
+[
+Google Scholar
+]
+20.
+Neo JJ, Kong KH. Prevalence of vitamin D deficiency in elderly patients admitted to an inpatient rehabilitation unit in tropical Singapore. Rehabil Res Pract. 2016;2016.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+21.
+Nakhaee S, Yaghoubi MA, Zarban A, Amirabadizadeh A, Faghihi V, Javadmoosavi SY, Ataei H, Mehrpour O. Vitamin D deficiency and its associated risk factors in normal adult population of Birjand, Iran. Clin Nutr ESPEN. 2019;32:113–117. doi: 10.1016/j.clnesp.2019.04.002.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Gallagher JC. Vitamin D and aging. Endocrinol Metab Clin. 2013;42:319–332. doi: 10.1016/j.ecl.2013.02.004.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+23.
+Mithal A, Wahl DA, Bonjour J-P, Burckhardt P, Dawson-Hughes B, Eisman JA, Fuleihan GE-H, Josse RG, Lips P, Morales-Torres J. Global vitamin D status and determinants of hypovitaminosis D. Osteoporos Int. 2009;20:1807–1820. doi: 10.1007/s00198-009-0954-6.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+Brock K, Huang W-Y, Fraser D, Ke L, Tseng M, Stolzenberg-Solomon R, Peters U, Ahn J, Purdue M, Mason R. Low vitamin D status is associated with physical inactivity, obesity and low vitamin D intake in a large US sample of healthy middle-aged men and women. J Steroid Biochem Mol Biol. 2010;121:462–466. doi: 10.1016/j.jsbmb.2010.03.091.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+25.
+Wang C-M, Chang C-S, Chang Y-F, Wu S-J, Chiu C-J, Hou M-T, Chen C-Y, Liu P-Y, Wu C-H. Inverse relationship between metabolic syndrome and 25-hydroxyvitamin D concentration in elderly people without vitamin D deficiency. Sci Rep. 2018;8:1–10. doi: 10.1038/s41598-018-35229-2.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+26.
+Al-Dabhani K, Tsilidis K, Murphy N, Ward H, Elliott P, Riboli E, Gunter M, Tzoulaki I. Prevalence of vitamin D deficiency and association with metabolic syndrome in a Qatari population. Nutr Diabetes. 2017;7:e263–e263. doi: 10.1038/nutd.2017.14.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+27.
+Lu L, Yu Z, Pan A, Hu FB, Franco OH, Li H, Li X, Yang X, Chen Y, Lin X. Plasma 25-hydroxyvitamin D concentration and metabolic syndrome among middle-aged and elderly Chinese individuals. Diabetes Care. 2009;32:1278–1283. doi: 10.2337/dc09-0209.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Pittas AG, Lau J, Hu FB, Dawson-Hughes B. The role of vitamin D and calcium in type 2 diabetes. A systematic review and meta-analysis. J Clin Endocrinol Metab. 2007;92:2017–2029. doi: 10.1210/jc.2007-0298.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+29.
+Al-Shoumer KA, Al-Essa TM. Is there a relationship between vitamin D with insulin resistance and diabetes mellitus? World J Diabetes. 2015;6:1057. doi: 10.4239/wjd.v6.i8.1057.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Cheng S, Massaro JM, Fox CS, Larson MG, Keyes MJ, McCabe EL, Robins SJ, O'Donnell CJ, Hoffmann U, Jacques PF. Adiposity, cardiometabolic risk, and vitamin D status: the Framingham Heart Study. Diabetes. 2010;59:242–248. doi: 10.2337/db09-1011.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+31.
+Konradsen S, Ag H, Lindberg F, Hexeberg S, Jorde R. Serum 1, 25-dihydroxy vitamin D is inversely associated with body mass index. Eur J Nutr. 2008;47:87–91. doi: 10.1007/s00394-008-0700-4.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+32.
+Vimaleswaran KS, Berry DJ, Lu C, Tikkanen E, Pilz S, Hiraki LT, Cooper JD, Dastani Z, Li R, Houston DK. Causal relationship between obesity and vitamin D status: bi-directional Mendelian randomization analysis of multiple cohorts. PLoS Med. 2013;10:e1001383. doi: 10.1371/journal.pmed.1001383.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+33.
+Zemel MB. Role of dietary calcium and dairy products in modulating adiposity. Lipids. 2003;38:139–146. doi: 10.1007/s11745-003-1044-6.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+34.
+Young KA, Engelman CD, Langefeld CD, Hairston KG, Haffner SM, Bryer-Ash M, Norris JM. Association of plasma vitamin D levels with adiposity in Hispanic and African Americans. J Clin Endocrinol Metab. 2009;94:3306–3313. doi: 10.1210/jc.2009-0079.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+35.
+Querfeld U, Hoffmann MM, Klaus G, Eifinger F, Ackerschott M, Michalk D, Kern PA. Antagonistic effects of vitamin D and parathyroid hormone on lipoprotein lipase in cultured adipocytes. J Am Soc Nephrol. 1999;10:2158–2164. doi: 10.1681/ASN.V10102158.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+36.
+Prietl B, Treiber G, Pieber TR, Amrein K. Vitamin D and immune function. Nutrients. 2013;5:2502–2521. doi: 10.3390/nu5072502.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+37.
+Andress D. Vitamin D in chronic kidney disease: a systemic role for selective vitamin D receptor activation. Kidney Int. 2006;69:33–43. doi: 10.1038/sj.ki.5000045.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+38.
+Welty FK, Alfaddagh A, Elajami TK. Targeting inflammation in metabolic syndrome. Transl Res. 2016;167:257–280. doi: 10.1016/j.trsl.2015.06.017.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+39.
+Gannage-Yared M-H, Maalouf G, Khalife S, Challita S, Yaghi Y, Ziade N, Chalfoun A, Norquist J, Chandler J. Prevalence and predictors of vitamin D inadequacy amongst Lebanese osteoporotic women. Br J Nutr. 2008;101:487–491. doi: 10.1017/S0007114508023404.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+All data generated or analyzed during this study are included in this published article.

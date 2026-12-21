@@ -1,2 +1,1394 @@
-## ABSTRACT
-PurposeOur study investigated the association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus (DM) among the elderly population, representing the first study of its kind in Iran.MethodsThis was a cross-sectional community-based study as a part of the second wave of the Birjand longitudinal aging study (BLAS, 2021–2022) for people older than 60. We used the Comprehensive Geriatric Oral Health Assessment Tool (CGOHAT) for the oral health evaluation. Participants were initially categorized into diabetic and non-diabetic groups. Those patients with DM were further categorised into uncontrolled and controlled diabetes based on their HbA1c level. The association between periodontitis, gingivitis, and edentulism with type II diabetes mellitus and uncontrolled diabetes was assessed using logistic regression.ResultsAmong the 1,011 participants, 324 (32.04%) had DM. The mean ± SD DMFT was 27.06 ± 7.71 and 27.07 ± 7.72 among those with and without DM, respectively (p = 0.976). The M index comprised 85.46% of the total DMFT among those without DM and 84.51% among those with DM. The prevalence of periodontitis was higher among those without DM (110, 32.84%, p = 0.390). The prevalence of gingivitis was higher among those with DM (73, 45.06%, p = 0.617). Among the diabetic group, 137 (42.28%) had controlled DM. Based on the adjusted matched multivariate logistic model, decayed teeth (1.24, 95%CI: 1.06 – 1.46, p-value = 0.006), periodontitis (2.78, 95%CI: 1.02 – 7.56, p-value = 0.044), and moderate tooth loss (5.73, 95%CI: 1.13 – 28.88, p-value = 0.034) were significantly associated with increased odds of uncontrolled DM.ConclusionsBased on the findings of this study, tooth loss was highly prevalent among the elderly Iranians regardless of their diabetes status. Also, periodontitis, tooth loss, and decayed teeth were significantly associated with increased odds of poor glycemic control among those with DM. Thus, it can be concluded that improving the oral health of the geriatric population may be a crucial part of improving the glycemic control among those with diabetes which has been frequently neglected.Supplementary InformationThe online version contains supplementary material available at 10.1007/s40200-024-01434-2.
+J Diabetes Metab Disord
+. 2024 May 4;23(1):1371–1380. doi:
+10.1007/s40200-024-01434-2
+The association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus among the elderly population
+Mohammad-Hossein Heydari
+Mohammad-Hossein Heydari
+1
+Community Oral Health Department, School of Dentistry, Shahid Beheshti University of Medical Sciences, Tehran, Iran
+2
+Dental Research Center, Research Institute of Dental Sciences, Shahid Beheshti University of Medical Sciences, Evin City, Student Blvd. School of Dentistry, Tehran, Iran
+3
+Non-Communicable Diseases Research Center, Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences, Tehran, Iran
+4
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Mohammad-Hossein Heydari
+1,
+2,
+3,
+4
+,
+Farshad Sharifi
+Farshad Sharifi
+4
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Farshad Sharifi
+4
+,
+Shayan Sobhaninejad
+Shayan Sobhaninejad
+3
+Non-Communicable Diseases Research Center, Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences, Tehran, Iran
+4
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Shayan Sobhaninejad
+3,
+4
+,
+Ali Sharifi
+Ali Sharifi
+4
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Ali Sharifi
+4
+,
+Leili Alizadeh
+Leili Alizadeh
+5
+Department of Oral and Maxillofacial Pathology, Faculty of Dentistry, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Leili Alizadeh
+5
+,
+Soheila Darmiani
+Soheila Darmiani
+6
+Department of Endodontics, Faculty of Dentistry, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Soheila Darmiani
+6
+,
+Shima Bijari
+Shima Bijari
+6
+Department of Endodontics, Faculty of Dentistry, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Shima Bijari
+6
+,
+Parvin Parvaie
+Parvin Parvaie
+7
+Department of Oral and Maxillofacial Disease, School of Dentistry, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Parvin Parvaie
+7
+,
+Soheila Bakhshandeh
+Soheila Bakhshandeh
+1
+Community Oral Health Department, School of Dentistry, Shahid Beheshti University of Medical Sciences, Tehran, Iran
+Find articles by
+Soheila Bakhshandeh
+1
+,
+Shervan Shoaee
+Shervan Shoaee
+8
+Research Centre for Caries Prevention, Dentistry Research Institute, Tehran University of Medical Sciences, No. 10, Al-E-Ahmad and Chamran Highway Intersection, Tehran, 1411713136 Iran
+Find articles by
+Shervan Shoaee
+8,
+✉
+,
+Mohammad-Hossein Khoshnevisan
+Mohammad-Hossein Khoshnevisan
+1
+Community Oral Health Department, School of Dentistry, Shahid Beheshti University of Medical Sciences, Tehran, Iran
+2
+Dental Research Center, Research Institute of Dental Sciences, Shahid Beheshti University of Medical Sciences, Evin City, Student Blvd. School of Dentistry, Tehran, Iran
+Find articles by
+Mohammad-Hossein Khoshnevisan
+1,
+2,
+✉
+Author information
+Article notes
+Copyright and License information
+1
+Community Oral Health Department, School of Dentistry, Shahid Beheshti University of Medical Sciences, Tehran, Iran
+2
+Dental Research Center, Research Institute of Dental Sciences, Shahid Beheshti University of Medical Sciences, Evin City, Student Blvd. School of Dentistry, Tehran, Iran
+3
+Non-Communicable Diseases Research Center, Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences, Tehran, Iran
+4
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+5
+Department of Oral and Maxillofacial Pathology, Faculty of Dentistry, Birjand University of Medical Sciences, Birjand, Iran
+6
+Department of Endodontics, Faculty of Dentistry, Birjand University of Medical Sciences, Birjand, Iran
+7
+Department of Oral and Maxillofacial Disease, School of Dentistry, Birjand University of Medical Sciences, Birjand, Iran
+8
+Research Centre for Caries Prevention, Dentistry Research Institute, Tehran University of Medical Sciences, No. 10, Al-E-Ahmad and Chamran Highway Intersection, Tehran, 1411713136 Iran
+✉
+Corresponding author.
+Received 2024 Jan 16; Accepted 2024 Apr 10; Collection date 2024 Jun.
+© The Author(s), under exclusive licence to Tehran University of Medical Sciences 2024. Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+PMC Copyright notice
+PMCID: PMC11196431  PMID:
+38932804
+Abstract
+Purpose
+Our study investigated the association between dental caries, periodontal diseases, and tooth loss with diabetes mellitus (DM) among the elderly population, representing the first study of its kind in Iran.
+Methods
+This was a cross-sectional community-based study as a part of the second wave of the Birjand longitudinal aging study (BLAS, 2021–2022) for people older than 60. We used the Comprehensive Geriatric Oral Health Assessment Tool (CGOHAT) for the oral health evaluation. Participants were initially categorized into diabetic and non-diabetic groups. Those patients with DM were further categorised into uncontrolled and controlled diabetes based on their HbA1c level. The association between periodontitis, gingivitis, and edentulism with type II diabetes mellitus and uncontrolled diabetes was assessed using logistic regression.
+Results
+Among the 1,011 participants, 324 (32.04%) had DM. The mean ± SD DMFT was 27.06 ± 7.71 and 27.07 ± 7.72 among those with and without DM, respectively (
+p
+=
+0.976
+). The M index comprised 85.46% of the total DMFT among those without DM and 84.51% among those with DM. The prevalence of periodontitis was higher among those without DM (110, 32.84%,
+p
+=
+0.390
+). The prevalence of gingivitis was higher among those with DM (73, 45.06%,
+p
+=
+0.617
+). Among the diabetic group, 137 (42.28%) had controlled DM. Based on the adjusted matched multivariate logistic model, decayed teeth (1.24, 95%CI: 1.06 – 1.46,
+p-value
+=
+0.006
+), periodontitis (2.78, 95%CI: 1.02 – 7.56,
+p-value
+=
+0.044
+), and moderate tooth loss (5.73, 95%CI: 1.13 – 28.88,
+p-value
+=
+0.034
+) were significantly associated with increased odds of uncontrolled DM.
+Conclusions
+Based on the findings of this study, tooth loss was highly prevalent among the elderly Iranians regardless of their diabetes status. Also, periodontitis, tooth loss, and decayed teeth were significantly associated with increased odds of poor glycemic control among those with DM. Thus, it can be concluded that improving the oral health of the geriatric population may be a crucial part of improving the glycemic control among those with diabetes which has been frequently neglected.
+Supplementary Information
+The online version contains supplementary material available at 10.1007/s40200-024-01434-2.
+Keywords:
+Geriatrics, DMFT, Periodontitis, Diabetes mellitus, Gingivitis, Tooth loss
+Introduction
+The rising number of elderly individuals in both developed and developing countries is one of the significant demographic shifts in global population of the twenty-first century [
+1
+]. Based on the 2019 World Health Organization’s report, there were approximately 1 billion individuals aged 60 and above [
+2
+]. This figure is projected to double by 2050. According to recent statistics in Iran, 10% of the population is over 60 years old, accounting for 8 million elderly citizens. This number is anticipated to increase to 20 million over the next two decades [
+3
+,
+4
+]. Rapid population aging resulting from medical advances, decreasing mortality rates, and increasing life expectancy poses significant health challenges globally. Although the biological changes associated with aging are not categorized as diseases, they may lead to limitations in daily functions [
+5
+,
+6
+]. Despite reports from developed nations indicating a reduction in tooth loss rates among adults, however, edentulism and using dentures continue to be prominent issues for the elderly population [
+7
+–
+10
+]. The mean DMFT (Decayed, Missing, Filled Teeth Index) among the elderly in Iran was reported to be 26.10 in 1979 and 25.72 in 1992 [
+11
+–
+15
+]. Notably, approximately 90% of this index comprises missing teeth, whether attributed to tooth caries or other causes. Numerous studies affirm that the decrease in the number of teeth correlates with diminished chewing capacity and dietary preferences among the elderly population [
+16
+–
+20
+].
+A recent global study on worldwide mortality reported that non-communicable diseases (NCDs) are the leading annual causes of death. Also, according to recent studies, oral health is closely associated with systemic health and NCDs such as diabetes, hypertension, coronary artery disease, cancers, and respiratory disorders [
+21
+,
+22
+]. Oral disorders such as periodontitis are the sixth most prevalent complications among patients who suffer from diabetes [
+23
+–
+30
+]. Diabetes mellitus has been more extensively studied among younger and middle-aged adults. Poor oral health can increase the odds of having diabetes and diabetes can increase the risk of chronic oral health conditions such as periodontitis which is among the first causes of tooth loss [
+25
+,
+31
+–
+33
+]. Improving the oral health of individuals can help us in controlling the burden of NCDs. Fortunately, oral disorders are highly preventable and with targeted policies, their burden and prevalence can be lowered. It should be added that these studies have mostly been conducted in middle-aged populations, and there is an evidence gap regarding this association among the elderly population. Given the limited evidence on the oral health of the elderly in Iran and the association between poor oral health, oral disorders, and diabetes mellitus within this demographic, our study was designed to investigate such an association among this population. It should be noted that this is the first study in Iran that was designed to answer this question.
+Methods and materials
+Study design and population
+This was a cross-sectional community-based study that was part of the second wave of the Birjand longitudinal aging study (BLAS). In the first wave of BLAS, we included elderly residents of urban (
+n
+= 1,420) and rural (
+n
+= 400) regions of the Birjand county. Full details regarding the study population and sampling can be found in the study protocol of the first wave of BLAS [
+34
+]. In this current study, we included all eligible urban participants of the first wave (
+n
+= 1,420) who were willing to participate in an oral examination (
+n
+= 1,025) followed by answering the self-assessment questionnaire. Overall, 309 urban participants did not take part in this study (Fig.
+1
+).
+Fig. 1.
+Open in a new tab
+Flow diagram of study population
+The inclusion criteria of our study were (1) age ≥ 60 years, and (2) the ability to participate. Those who were completely bedridden, had very severe cognitive impairment, had Alzheimer’s, were unable to communicate, or had a very short life expectancy (less than 6 months) were not included in our study [
+34
+].
+Data collection
+We used the Comprehensive Geriatric Oral Health Assessment Tool (CGOHAT) [
+35
+] for the oral health evaluation. The CGOHAT is specifically designed for the elderly population that encompasses both clinical and self-assessment. The reliability and validity of this tool was evaluated in another study [
+35
+,
+36
+]. Further information regarding the CGOHAT and its domains are available elsewhere [
+35
+].
+The oral examination was performed by one oral and maxillofacial pathologist, two endodontics specialists, and one oral medicine specialist, who were all faculty members of dentistry department in Birjand University of Medical Sciences. First, an interviewer asked the self-assessment questions from the elder person and the answers were completed. Then, the elder person was examined and the clinical form of the CGOHAT was completed. Other data such as demographics, comorbidities, body mass index (BMI), history of medication, and smoking were gathered during the second wave. Data was collected using the Digit software and online saving on a server in Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences, Tehran, Iran.
+Outcomes of interest
+Type II diabetes mellitus was defined if either of the following criteria were met:
+Fasting Blood Sugar ≥ 126
+HbA1c level ≥ 6.5
+History of anti-diabetic medication during the last 6 months
+These criteria were defined based on the previously published study protocol [
+34
+].
+Those patients with diabetes mellitus type II were further categorised into uncontrolled and controlled based on their glycaemic control (serum HbA1c level). Those with HbA1c higher than 6.5 were categorised as having uncontrolled diabetes and those with HbA1c below or equal to 6.5 were categorised as having controlled diabetes. The oral disorders related outcomes and measures were: Decayed Missing Filled Teeth (DMFT) index, periodontitis, gingivitis, tooth loss (moderate or severe), gingival recession, dental calculus, lobulated tongue, buccal mirror test, xerostomia, red and white lesions, exophytic lesions, oral ulcers, and symptoms and signs related to the temporomandibular joint. Based on the CGOHAT clinical assessment, moderate periodontitis was defined as having at least on tooth with shallow pocket (3.5 – 5.5 mm) and severe periodontitis was defined as having at least one tooth with deep pocket (≥ 5.5 mm). Also, gingivitis was defined as having at least one tooth with bleeding on probing. It should be noted that those with complete edentulism and DMFT of 32 were excluded from periodontal evaluation as zero teeth were present in their mouth [
+35
+]. The population of our study were categorised into three groups based on the number of remaining teeth in their mouth: (1) dentate or mild tooth loss – having more than 20 teeth present in their mouth, (2) moderate tooth loss – having 11 to 20 teeth present in their mouth, and (3) severe tooth loss – having less than 11 teeth present in their mouth [
+37
+–
+39
+].
+Statistical analysis
+Descriptive statistics (mean, standard deviation, confidence interval, n, and percentage) was used to report the outcomes. The association between periodontitis, gingivitis, and edentulism with type II diabetes mellitus and uncontrolled diabetes were assessed using logistic regression. Two models were used for this purpose. The first model was an unadjusted univariate logistic regression model. The second was an adjusted multivariate logistic regression model adjusted for age, sex, years of schooling, BMI, smoking, and oral hygiene. The second model was selected from a pool of models with the highest AIC (Akaike information criterion). For sensitivity analysis, we used the
+MatchIt
+package in R programming language [
+40
+]. This package matches cases with controls (in our study those with diabetes and without diabetes or those with controlled or uncontrolled diabetes) based on the density of certain covariates that you feed to the model. We used the following covariates to match the cases and controls: (1) age, (2) marital status, (3) sex, (4) years of schooling, and (5) smoking. The distribution of the propensity score and density plots are demonstrated in Appendix
+1
+–
+3
+. From the total of 1,011 participants, 324 cases and 324 controls were matched. Overall, 363 unmatched records were excluded from the final model. After matching, a logistic model was performed. We used STATA V.17.0 (StataCorp, LLC), R (R Foundation for Statistical Computing, Vienna, Austria), and RStudio (RStudio, Inc., Boston, MA) for data cleaning, data analysis, and creating the figures.
+Results
+Based on our inclusion criteria, we included 1,011 participants in our study, among which 324 (32.04%) had type II diabetes mellitus while 687 (67.96%) did not (Fig.
+1
+). Overall, 466 (67.83%) of those without DM and 217 (66.98%) of those with DM were completely edentulous (Fig.
+2
+). The mean (± SD) age was 71.97 (± 6.26) and 72.66 (± 6.68) among those with and without DM, respectively (
+p
+-value = 0.119). Smoking was higher among those without DM (56, 8.19%) compared to those with DM (12, 3.72%,
+p
+-value = 0.008).
+Fig. 2.
+Open in a new tab
+Stacked bar plot of DMFT and its components among the different groups
+The mean (± SD) DMFT was 27.06 (± 7.71) and 27.07 (± 7.72) among those with and without DM, respectively (
+p
+-value = 0.976). Also, the mean of decayed teeth was higher among those with DM (2.61 ± 4.20) compared to those without DM (2.15 ± 3.50,
+p
+-value = 0.068). The mean (± SD) M was 23.64 (± 9.96) and 23.96 (± 9.90) among those with and without DM, respectively (
+p
+-value = 0.632). The prevalence of periodontitis was higher among those without DM (110, 32.84%) compared to those with DM (47, 29.01%,
+p
+-value = 0.390). However, the prevalence of gingivitis was higher among those with DM (73, 45.06%) compared to those without DM (143, 42.69%,
+p
+-value = 0.617). Further information is summarized in Table
+1
+. Additionally, there was no significant difference between DMFT and its components among males and females.
+Table 1.
+Oral disorders related outcomes among those with and without type II diabetes mellitus
+Variable (mean, SD, n, %)
+without DM
+*
+(
+n
+= 687)
+with DM
+(
+n
+= 324)
+p-value
+Age
+72.66 ± 6.68
+71.97 ± 6.26
+0.119
+DMFT
+**
+27.07 ± 7.72
+27.06 ± 7.71
+0.976
+D
+2.15 ± 3.50
+2.61 ± 4.20
+0.068
+M
+23.96 ± 9.90
+23.64 ± 9.96
+0.632
+F
+0.96 ± 0.74
+0.80 ± 0.37
+0.382
+Sex
+Female
+316 (46.00%)
+190 (58.64%)
+<
+0.001
+Male
+371 (54.00%)
+134 (41.36%)
+Marital Status
+Married
+551 (80.20%)
+253 (78.09%)
+0.436
+Not Married
+136 (19.80%)
+71 (21.91%)
+Smoking
+No
+628 (91.81%)
+311 (96.28%)
+0.008
+Yes
+56 (8.19%)
+12 (3.72%)
+Periodontitis
+†
+No
+225 (67.16%)
+115 (70.99%)
+0.390
+Yes
+110 (32.84%)
+47 (29.01%)
+Gingivitis
+†
+No
+192 (57.31%)
+89 (54.94%)
+0.617
+Yes
+143 (42.69%)
+73 (45.06%)
+Edentulism
+No
+82 (11.94%)
+40 (12.35%)
+0.963
+Partial
+139 (20.23%)
+67 (20.68%)
+Complete
+466 (67.83%)
+217 (66.98%)
+Gingival Recession
+No
+58 (17.37%)
+29 (18.13%)
+0.836
+Yes
+276 (82.63%)
+131 (81.88%)
+Calculus
+No
+138 (41.32%)
+63 (39.13%)
+0.419
+Yes
+196 (58.68%)
+98 (60.87%)
+Lobulated Tongue
+No
+636 (95.35%)
+301 (95.86%)
+0.720
+Yes
+31 (4.65%)
+13 (4.14%)
+Buccal Mirror Test
+No
+621 (92.83%)
+278 (88.54%)
+0.025
+Yes
+48 (7.17%)
+36 (11.46%)
+Xerostomia
+No
+604 (90.55%)
+276 (87.90%)
+0.407
+Mild to Moderate
+47 (7.05%)
+27 (8.60%)
+Severe
+16 (2.40%)
+11 (3.50%)
+Red & White Lesions
+No
+552 (82.63%)
+248 (79.23%)
+0.200
+Yes
+116 (17.37%)
+65 (20.77%)
+Exophytic Lesions
+No
+591 (88.34%)
+279 (89.14%)
+0.714
+Yes
+78 (11.66%)
+34 (10.86%)
+Oral Ulcer
+No
+625 (93.28%)
+298 (95.21%)
+0.240
+Yes
+45 (6.72%)
+15 (4.73%)
+TMJ Signs
+No
+646 (96.27%)
+302 (95.87%)
+0.760
+Yes
+25 (3.73%)
+13 (4.13%)
+TMJ Symptoms
+No
+565 (84.20%)
+268 (85.20%)
+0.723
+Yes
+106 (15.80%)
+47 (14.92%)
+Open in a new tab
+*
+Diabetes Mellitus type II, **Decayed Missing Filled Teeth, †Periodontitis and Gingivitis were only reported among dentate participants
+Mild to moderate xerostomia was defined as positive buccal mirror test or presence of lobulated tongue while severe xerostomia was defined as positive findings for both of the aforementioned tests
+Among those with DM, 137 (42.28%) had controlled DM and 287 (57.72%) had uncontrolled DM (Table
+2
+). The mean (± SD) DMFT was 27.54 (± 7.39) and 26.70 (± 7.94) among those with controlled and uncontrolled DM, respectively (
+p
+-value = 0.333). The mean (± SD) M was 24.59 (± 9.64) and 22.95 (± 10.15) among those with controlled and uncontrolled DM, respectively (
+p
+-value = 0.143). Further information regarding the oral disorders outcomes among both groups is summarized in Table
+2
+and Fig.
+3
+.
+Table 2.
+Oral disorders related outcomes among those with controlled and uncontrolled type II diabetes mellitus
+Variable (mean, SD, n, %)
+Controlled DM
+*
+(
+n
+= 137)
+Uncontrolled DM
+(
+n
+= 187)
+p-value
+Age
+72.24 ± 6.61
+71.78 ± 6.01
+0.514
+DMFT
+**
+27.54 ± 7.39
+26.70 ± 7.94
+0.333
+D
+1.97 ± 3.25
+3.07 ± 4.73
+0.020
+M
+24.59 ± 9.64
+22.95 ± 10.15
+0.143
+F
+0.97 ± 2.71
+0.67 ± 2.09
+0.264
+Sex
+Male
+79 (57.66%)
+111 (59.36%)
+0.760
+Female
+58 (42.34%)
+76 (40.64%)
+Marital Status
+Married
+109 (79.56%)
+144 (77.01%)
+0.583
+Not Married
+28 (20.44%)
+43 (22.99%)
+Smoking
+No
+129 (94.16%)
+182 (97.85%)
+0.083
+Yes
+8 (5.84%)
+4 (2.15%)
+Periodontitis
+†
+No
+52 (80.00%)
+63 (64.95%)
+0.039
+Yes
+13 (20.00%)
+34 (35.03%)
+Gingivitis
+†
+No
+36 (55.38%)
+53 (54.64%)
+0.926
+Yes
+29 (44.62%)
+44 (45.36%)
+Edentulism
+No
+17 (12.41%)
+23 (12.30%)
+0.118
+Partial
+21 (15.33%)
+46 (24.60%)
+Complete
+99 (72.26%)
+118 (63.10%)
+Gingival Recession
+No
+14 (21.88%)
+15 (15.63%)
+0.315
+Yes
+50 (78.13%)
+81 (84.38%)
+Calculus
+No
+29 (44.62%)
+34 (35.42%)
+0.241
+Yes
+36 (55.38%)
+62 (64.58%)
+Lobulated Tongue
+No
+127 (94.78%)
+174 (96.67%)
+0.406
+Yes
+7 (5.22%)
+6 (3.33%)
+Buccal Mirror Test
+No
+120 (90.23%)
+158 (87.29%)
+0.420
+Yes
+13 (9.77%)
+23 (12.71%)
+Xerostomia
+No
+118 (88.72%)
+158 (87.29%)
+0.829
+Mild to Moderate
+10 (7.52%)
+17 (9.39%)
+Severe
+5 (3.76%)
+6 (3.31%)
+Red & White Lesions
+No
+103 (77.44%)
+145 (80.56%)
+0.502
+Yes
+30 (22.56%)
+35 (19.44%)
+Exophytic Lesions
+No
+118 (88.72%)
+161 (89.44%)
+0.839
+Yes
+15 (11.28%)
+19 (10.56%)
+Oral Ulcer
+No
+123 (92.48%)
+175 (97.22%)
+0.052
+Yes
+10 (7.52%)
+5 (2.78%)
+TMJ Signs
+No
+129 (96.27%)
+173 (95.58%)
+0.761
+Yes
+5 (3.73%)
+8 (4.42%)
+TMJ Symptoms
+No
+113 (84.33%)
+155 (85.64%)
+0.748
+Yes
+21 (15.67%)
+26 (14.36%)
+Open in a new tab
+*
+Diabetes Mellitus type II, **Decayed Missing Filled Teeth, †Periodontitis and Gingivitis were only reported among dentate participants
+Mild to moderate xerostomia was defined as positive buccal mirror test or presence of lobulated tongue while severe xerostomia was defined as positive findings for both of the aforementioned tests
+Fig. 3.
+Open in a new tab
+Bar plot of oral disorders outcomes among different groups
+Based on the multivariate logistic model (Tables
+3
+and
+4
+), only decayed teeth (1.12, 95%CI: 1.03 – 1.21,
+p
+-value = 0.014) was significantly associated with increased odds of having DM. Also, decayed teeth (1.17, 95%CI: 1.03 – 1.34,
+p
+-value = 0.016) and periodontitis (2.46, 95%CI: 1.04 – 5.85,
+p
+-value = 0.040) were significantly associated with increased odds of uncontrolled DM. Based on the adjusted matched multivariate logistic model, decayed teeth (1.24, 95%CI: 1.06 – 1.46,
+p
+-value = 0.006), periodontitis (2.78, 95%CI: 1.02 – 7.56,
+p
+-value = 0.044), and moderate tooth loss (5.73, 95%CI: 1.13 – 28.88,
+p
+-value = 0.034) were significantly associated with increased odds of uncontrolled DM.
+Table 3.
+The odds ratio of type II diabetes mellitus based on oral disorder measures
+Variables
+crude OR
+DM group
+p-value
+adjusted
+*
+OR
+DM group
+p-value
+DMFT
+0.99 (0.98 – 1.01)
+0.976
+0.94 (0.87 – 1.02)
+0.191
+D
+1.03 (0.99 – 1.06)
+0.070
+1.12 (1.03 – 1.21)
+0.014
+M
+0.99 (0.98 – 1.01)
+0.632
+1.02 (0.93 – 1.12)
+0.594
+F
+**
+0.97 (0.95 – 1.03)
+0.383
+-
+-
+Periodontitis
+No
+(ref)
+-
+1.0 (ref)
+-
+Yes
+0.83 (0.55 – 1.25)
+0.390
+0.76 (0.48 – 1.22)
+0.273
+Gingivitis
+No
+(ref)
+-
+1.0 (ref)
+-
+Yes
+1.10 (0.75 – 1.60)
+0.617
+1.24 (0.80 – 1.91)
+0.322
+Edentulism
+No
+(ref)
+-
+1.0 (ref)
+-
+Partial
+0.98 (0.61 – 1.59)
+0.961
+1.01 (0.46 – 2.25)
+0.962
+Complete
+0.95 (0.63 – 1.43)
+0.825
+1.41 (0.34 – 5.73)
+0.631
+Open in a new tab
+*
+Adjusted by age, sex, years of schooling, BMI, smoking, and oral hygiene; **F was omitted from the model due to collinearity; DM, Diabetes mellitus
+Table 4.
+The odds ratio for uncontrolled type II diabetes mellitus based on oral disorder measures
+Variables
+crude OR
+UDM Group
+p-value
+adjusted
+*
+OR
+UDM Group
+p-value
+DMFT
+0.98 (0.95 – 1.01)
+0.196
+0.91 (0.80 – 1.03)
+0.170
+D
+1.07 (1.01 – 1.13)
+0.020
+1.17 (1.03 – 1.34)
+0.016
+M
+0.97 (0.95 – 1.00)
+0.082
+1.12 (0.97 – 1.30)
+0.110
+F
+**
+0.95 (0.86 – 1.04)
+0.279
+-
+-
+Periodontitis
+No
+(ref)
+-
+1.0 (ref)
+-
+Yes
+2.11 (1.01 – 4.42)
+0.046
+2.46 (1.04 – 5.85)
+0.040
+Gingivitis
+No
+1.0 (ref)
+-
+1.0 (ref)
+-
+Yes
+1.06 (0.56 – 2.01)
+0.841
+0.69 (0.32 – 1.46)
+0.335
+Edentulism
+No
+1.0 (ref)
+-
+1.0 (ref)
+-
+Partial
+0.91 (0.38 – 2.15)
+0.836
+0.76 (0.23 – 2.46)
+0.648
+Complete
+0.61 (0.29 – 1.30)
+0.208
+0.38 (0.05 – 2.64)
+0.333
+Open in a new tab
+*
+Adjusted by age, sex, years of schooling, BMI, smoking, and oral hygiene; **F was omitted from the model due to collinearity; UDM = Uncontrolled Diabetes mellitus
+Discussion
+Based on our cross-sectional community-based study among elderly residents of Birjand city, the mean DMFT was more than 27 in every group of our study population. About two thirds of the population were completely edentulous, with no teeth present in their mouth. Also, based on our analysis, decayed teeth, moderate tooth loss, and periodontitis were significantly associated with increased odds of having uncontrolled type II diabetes mellitus among this elderly population. Additionally, only having decayed teeth was significantly associated with increased odds of having type II diabetes.
+Based on the current literature, the association between poor oral health, periodontitis, and tooth loss with diabetes among adults and middle-aged adults has been extensively studied. Also, it should be noted that there is a bidirectional association between oral health status and diabetes mellitus. Several studies have shown that that uncontrolled diabetes increase the risk of periodontitis and high levels of HbA1c increases the failure rate of conventional periodontal treatments such as scaling and root planning along with increasing the risk of tooth loss, peri-implantitis, implant failure, and primary failure of implant during osteointegration stage [
+41
+,
+42
+]. Based on a recent systematic review and meta-analysis study, having diabetes mellitus increases the odds of tooth loss by 63% [
+28
+]. Another recent Cochrane review and meta-analysis, reports that periodontal treatments such as supra- and subgingival scaling and root planning, significantly improvs glycemic control among patients with diabetes compared to the controlled groups. As periodontal diseases are themselves risk factors for tooth loss, improving the periodontal health of diabetic patients can have a two-fold advantage, as it both lesser the chance of tooth loss, as well as improving the glycemic control among these patients [
+30
+]. The same results have been obtained from our study. Based on matched adjusted model, patients with periodontitis had higher risk for poor glycemic control. Another recent nationwide study in South Korea, reports that people with diabetes have increased odds for tooth loss. Also, the authors found a dose–response relationship between severity of diabetes mellitus and tooth loss [
+33
+]. Such evidence however is mostly limited to adults and middle-aged adults. Few studies have been conducted on such an association among the elderlies and the geriatric population [
+24
+,
+43
+].
+To the best of our knowledge this is the first study in Iran that investigated the association between oral disorders, periodontal diseases, and tooth loss with diabetes mellitus and glycemic control among the Iranian geriatric population. Most of the previous studies conducted in Iran have focused on the relationship between oral health related quality of life and diabetes or the knowledge and attitude of the elderly population regarding such relationship [
+13
+,
+44
+–
+50
+]. Ayoobi et al. have conducted a study to investigate the risk factors of periodontitis and included Iranian adults aging between 35 to 70. Based on their results, high total cholesterol level, high total low-density lipoprotein (LDL) cholesterol level, and diabetes were significant risk factors for presence of periodontal disease [
+50
+].
+Based on the matched adjusted model in Table
+5
+, it is evident that moderate tooth loss is significantly associated with increased odds for uncontrolled diabetes mellitus. However, the confidence interval is relatively too high. This is due to low number of patients in the reference group -people without moderate or severe tooth loss. Hence, as we can conclude that moderate tooth loss is significantly associated with increased odds of uncontrolled diabetes, however, these results should be read with caution due to possible overestimation of logistic model. Further studies with higher number of dentate participants can be conducted to investigate this association more precisely.
+Table 5.
+The odds ratio of type II diabetes mellitus and uncontrolled type II diabetes mellitus based on oral disorder measures
+Variables
+amOR
+*
+DM Group
+p-value
+amOR
+UDM Group
+p-value
+DMFT
+0.97 (0.84 – 1.12)
+0.740
+0.82 (0.73 – 1.01)
+0.082
+D
+1.09 (0.94 – 1.27)
+0.212
+1.24 (1.06 – 1.46)
+0.006
+M
+1.09 (0.91 – 1.30)
+0.309
+1.06 (0.89 – 1.28)
+0.826
+Periodontitis
+No
+1.0 (ref)
+-
+1.0 (ref)
+-
+Yes
+0.96 (0.41 – 2.27)
+0.940
+2.78 (1.02 – 7.56)
+0.044
+Gingivitis
+No
+1.0 (ref)
+-
+Yes
+1.23 (0.55 – 2.74)
+0.607
+0.52 (0.21 – 1.27)
+0.154
+Edentulism
+No
+1.0 (ref)
+-
+1.0 (ref)
+-
+Partial
+0.53 (0.11 – 2.58)
+0.440
+5.73 (1.13 – 28.88)
+0.034
+Complete
+0.45 (0.03 – 6.09)
+0.549
+5.79 (0.35 – 94.81)
+0.218
+Open in a new tab
+*Matched and adjusted by age, sex, years of schooling, BMI, smoking, and oral hygiene; **F was omitted from the model due to collinearity; UDM = Uncontrolled Diabetes mellitus; DM, Diabetes mellitus
+Our study was faced with certain limitations. First, more than two thirds of the population in both diabetic and non-diabetic groups were completely edentulous. This may have affected our results as we could not investigate possible association between periodontitis and having diabetes mellitus because periodontitis was only diagnosed in patients with at least one tooth present in their mouth. Although these patients may have lost their teeth due to severe periodontitis and tooth mobility, however, the cause of missing dentition could not be assessed. Also, the two groups had significant differences regarding sex. To mitigate this problem, we used a matching method to lower the confounding factors that may have hindered our results. This matching can be considered also as a sensitivity analysis. We matched the cases in our study based on demographic covariates such as age, sex, marital status, years of schooling, and smoking. As it is evident in Table
+5
+, the matched adjusted model has similar results compared to the two unmatched adjusted model, which validates our primary hypothesis. Finally, it should be mentioned that although our examiners were properly calibrated, however, the inter- and intra-reliability was not assessed.
+Conclusions
+From our community-based cross-sectional study involving elderly residents of Birjand city, it was observed that the mean DMFT exceeded 26 across all groups in our study sample. Significantly, over two-thirds of the population were fully edentulous, meaning they had no remaining teeth in their mouths. Our analysis indicated that gingivitis raised the odds of individuals having type II diabetes mellitus within this elderly demographic. Furthermore, periodontitis, tooth loss edentulism, and having decayed teeth were associated with increased odds of uncontrolled type II diabetes mellitus.
+Supplementary Information
+Below is the link to the electronic supplementary material.
+Supplementary file1 (DOCX 309 KB)
+(308.6KB, docx)
+Data Availability
+Data is available upon request from the corresponding authors.
+Declarations
+Ethical consideration
+This study was approved by the ethical committee of Shahid Beheshti University of Medical Sciences and Tehran University of Medical Sciences (IR.SBMU.DRC.REC.1420.060). Informed consent was obtained from all the participants in BLAS prior to any examination.
+Conflict of interest
+The authors declare that they have no conflict of interest.
+Footnotes
+Publisher's Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Contributor Information
+Shervan Shoaee, Email: shervanoo@yahoo.com.
+Mohammad-Hossein Khoshnevisan, Email: khoshmh@gmail.com.
+References
+1.
+Cheng X, et al.  Population ageing and mortality during 1990–2017: A global decomposition analysis. PLoS Med. 2020;17(6):e1003138. doi: 10.1371/journal.pmed.1003138.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+2.
+World Health Organization, WHO. Ageing and Health. 2022 [cited 2024 March 16]; Available from: World Health Oragnization, URL:
+https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
+3.
+Noroozian M. The elderly population in iran: an ever growing concern in the health system. Iran J Psychiatry Behav Sci. 2012;6(2):1–6.
+[
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+Safarkhanlou H, RezaeiGhahroodi Z. Changes in the elderly population in Iran and worldwide. srtc-amar. 2017;5(3):8–16.
+[
+Google Scholar
+]
+5.
+Dziechciaż M, Filip R. Biological psychological and social determinants of old age: bio-psycho-social aspects of human aging. Ann Agric Environ Med. 2014;21(4):835–838. doi: 10.5604/12321966.1129943.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+6.
+Fajemiroye JO, et al.  Aging-induced biological changes and cardiovascular diseases. Biomed Res Int. 2018;2018:7156435. doi: 10.1155/2018/7156435.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+7.
+Persson GR. Dental geriatrics and periodontitis. Periodontol 2000. 2017;74(1):102–115. doi: 10.1111/prd.12192.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+8.
+Liljestrand JM, et al.  missing teeth predict incident cardiovascular events, diabetes, and death. J Dent Res. 2015;94(8):1055–1062. doi: 10.1177/0022034515586352.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+NeshandarAsli H, et al.  At what age do people in iran use complete denture for the first time? A cross-sectional study within a 10-year period. Gums-dent. 2018;7(4):167–172.
+[
+Google Scholar
+]
+10.
+Rabiei M, et al.  Dental status of the Iranian elderly: A systematic review and meta-analysis. J Investig Clin Dent. 2019;10(4):e12459. doi: 10.1111/jicd.12459.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+Soltani MR, et al.  Dental caries status and its related factors in Iran: a meta-analysis. J Dent (Shiraz) 2020;21(3):158–176. doi: 10.30476/DENTJODS.2020.82596.1024.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+Shoaee S, et al.  Trends in dental caries of deciduous teeth in Iran: a systematic analysis of the national and sub-national data from 1990 to 2017. BMC Oral Health. 2022;22(1):634. doi: 10.1186/s12903-022-02634-z.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+13.
+Khoshnevisan M, Ghasemianpour M, Samadzadeh H, Baez R. Oral health status and healthcare system in IR Iran. J Contemp Med Sci. 2018;4(3):107–8.
+14.
+Shoaee S, Masinaei M, Moghaddam SS, Sofi-Mahmudi A, Hessari H, Shamsoddin E, Heydari MH, Larijani B, Fakhrzadeh H, Farzadfar F. National and subnational trend of dental caries of permanent teeth in Iran, 1990–2017. Int Dent J. 2024;74(1):129–37.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+15.
+Shoaee S, et al.  Dental caries among the elderly in Iran: a meta-analysis. MJIRI. 2024;38(1):57–67. doi: 10.47176/mjiri.38.11.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+16.
+Takeda M, et al.  Combined association of oral and skeletal muscle health with type 2 diabetes mellitus among community-dwelling older adults in Japan: a cross-sectional study. J Rural Med. 2022;17(2):67–72. doi: 10.2185/jrm.2021-042.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+Kim YR, Son M, Nam SH. Association between depressive mood and chronic periodontitis among senior residents using the National Health Insurance Service‐Senior Cohort Database. J Periodontol. 2023;94(6):742–50.
+[
+DOI
+] [
+PubMed
+]
+18.
+Kim SR, Son M, Kim YR. The risk of stroke according to statin medication compliance in older people with chronic periodontitis: an analysis using the Korea National Health Insurance Service-Senior Cohort Database. Epidemiol Health. 2022;44:e2022055. doi: 10.4178/epih.e2022055.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Kim HS, et al.  Association between the severity of periodontitis and osteoarthritis in middle-aged and older patients with type 2 diabetes mellitus: a nationwide population-based study. Arthritis Care Res (Hoboken) 2022;74(3):403–409. doi: 10.1002/acr.24484.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Heydari M-H, et al.  Prevalence, trend, and associated risk factors for cleft lip with/without cleft palate: a national study on live births from 2016 to 2021. BMC Oral Health. 2024;24(1):36. doi: 10.1186/s12903-023-03797-z.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Kapila YL. Oral health’s inextricable connection to systemic health: Special populations bring to bear multimodal relationships and factors connecting periodontal disease to systemic diseases and conditions. Periodontol 2000. 2021;87(1):11–16. doi: 10.1111/prd.12398.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Botelho J, et al.  An umbrella review of the evidence linking oral health and systemic noncommunicable diseases. Nat Commun. 2022;13(1):7614. doi: 10.1038/s41467-022-35337-8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+23.
+Leung WK, et al.  Health behaviour, metabolic control and periodontal status in medically treated Chinese with type 2 diabetes mellitus. Ann R Australas Coll Dent Surg. 2008;19:102–110.
+[
+PubMed
+] [
+Google Scholar
+]
+24.
+Nasution DLI, et al.  Longitudinal association between periodontal condition and glycaemic status in middle-aged adults: A cross-lagged panel analysis. J Clin Periodontol. 2023;50(8):1042–1050. doi: 10.1111/jcpe.13809.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+25.
+Jafer M. The periodontal status and associated systemic health problems among an elderly population attending the outpatient clinics of a dental school. J Contemp Dent Pract. 2015;16(12):950–956. doi: 10.5005/jp-journals-10024-1787.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+26.
+Li J, et al.  Periodontitis in elderly patients with type 2 diabetes mellitus: impact on gut microbiota and systemic inflammation. Aging (Albany NY) 2020;12(24):25956–25980. doi: 10.18632/aging.202174.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+27.
+Portes J, et al.  Prevalence of undiagnosed diabetes and prediabetes related to periodontitis and its risk factors in elderly individuals. J Dent. 2023;132:104480. doi: 10.1016/j.jdent.2023.104480.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Weijdijk LPM, et al.  The risk of tooth loss in patients with diabetes: A systematic review and meta-analysis. Int J Dent Hyg. 2022;20(1):145–166. doi: 10.1111/idh.12512.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+29.
+Kim OS, et al.  The severity of periodontitis and metabolic syndrome in Korean population: The Dong-gu study. J Periodontal Res. 2018;53(3):362–368. doi: 10.1111/jre.12521.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Simpson TC, et al.  Treatment of periodontitis for glycaemic control in people with diabetes mellitus. Cochrane Database Syst Rev. 2022;4(4):Cd004714. doi: 10.1002/14651858.CD004714.pub4.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+31.
+Schroeder SM, Adamsen C, Besse R. The relationship between diabetes and oral health status, and dental visits among American Indian, Alaska Native, and Native Hawaiian elders. J Am Dent Assoc. 2021;152(4):293–301. doi: 10.1016/j.adaj.2020.12.008.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+32.
+Abe T, et al.  Number of teeth and masticatory function are associated with sarcopenia and diabetes mellitus status among community-dwelling older adults: A Shimane CoHRE study. PLoS ONE. 2021;16(6):e0252625. doi: 10.1371/journal.pone.0252625.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+33.
+Yoo JJ, et al.  The effect of diabetes on tooth loss caused by periodontal disease: A nationwide population-based cohort study in South Korea. J Periodontol. 2019;90(6):576–583. doi: 10.1002/JPER.18-0480.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+34.
+Moodi M, et al.  Birjand longitudinal aging study (BLAS): the objectives, study protocol and design (wave I: baseline data gathering) J Diabetes Metab Disord. 2020;19(1):551–559. doi: 10.1007/s40200-020-00504-5.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+35.
+Shoaee S, Heydari MH, Hessari H, Mehrdad N, Khalilazar L, Hatami B, Sharifi F. Development and initial validation of the comprehensive geriatric Oral health assessment tool. Clin Exp Dent Res. 2023;9(5):879–86.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+36.
+Shoaee S, et al.  Experiences from the management of COVID-19 pandemic in a nursing home in Iran (March–April, 2020) J Diabetes Metab Disord. 2022;21(1):1195–1199. doi: 10.1007/s40200-022-01005-3.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+37.
+Salomon JA, et al.  Common values in assessing health outcomes from disease and injury: disability weights measurement study for the Global Burden of Disease Study 2010. The Lancet. 2012;380(9859):2129–2143. doi: 10.1016/S0140-6736(12)61680-8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+38.
+Locker D, Slade G.  Measuring oral health and quality of life. Chapel Hill: University of North Carolina; 1997.
+[
+Google Scholar
+]
+39.
+Kimmie-Dhansay F, Pontes CC, Chikte UM, Chinhenzva A, Erasmus RT, Kengne AP, Matsha TE. Impacts of tooth loss on OHRQoL in an adult population in Cape Town, South Africa. Int J Environ Res Public Health. 2021;18(9):4989.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+40.
+Stuart EA, King G, Imai K, Ho D. MatchIt: nonparametric preprocessing for parametric causal inference. J Stat Softw. 2011.
+41.
+Moscowchi A, Moradian-Lotfi S, Koohi H, Sarrafan Sadeghi T. Levels of smoking and outcome measures of root coverage procedures: a systematic review and meta-analysis. Oral Maxillofac Surg. 2023;(2):1–3.
+[
+DOI
+] [
+PubMed
+]
+42.
+Wagner J, et al.  Systematic review on diabetes mellitus and dental implants: an update. Int J Impl Dent. 2022;8(1):1. doi: 10.1186/s40729-021-00399-8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+43.
+Zhu Z, et al.  Age differences in the effects of multi-component periodontal treatments on oral and metabolic health among people with diabetes mellitus: A meta-epidemiological study. J Dent. 2023;135:104594. doi: 10.1016/j.jdent.2023.104594.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+44.
+Nikbin A, et al.  Oral health-related quality of life in diabetic patients: comparison of the Persian version of Geriatric Oral Health Assessment Index and Oral Health Impact Profile: A descriptive-analytic study. J Diabetes Metab Disord. 2014;13(1):32. doi: 10.1186/2251-6581-13-32.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+45.
+MohseniHomagarani Y, et al.  The effect of diabetes mellitus on oral health-related quality of life: A systematic review and meta-analysis study. Front Public Health. 2023;11:1112008. doi: 10.3389/fpubh.2023.1112008.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+46.
+Azami-Aghdash S, et al.  Oral health and related quality of life in older people: a systematic review and meta-analysis. Iran J Public Health. 2021;50(4):689. doi: 10.18502/ijph.v50i4.5993.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+47.
+Kakooei S, et al.  The knowledge and attitude of diabetic patients regarding oral and dental disorders in Kerman diabetes clinics. J Dent. 2020;21(3):195. doi: 10.30476/DENTJODS.2020.77878.0.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+48.
+Poursadeqiyan M, Arefi MF, Pouya AB, Jafari M. Quality of life in health Iranian elderly population approach in health promotion: a systematic review. J Educ Health Promot. 2021;10(1).
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+49.
+Tolou AF, Jadidfard MP, Ghasemi H, Boroumand F, Namdari M, Khoshnevisan MH. Influential factors on oral health status of the elderly iranians: a path analysis. J Contemp Med Sci 2022;8(3).
+50.
+Ayoobi F, et al. Dyslipidemia, diabetes and periodontal disease, a cross-sectional study in Rafsanjan, a region in southeast Iran. BMC Oral Health. 2023;23(1):549.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Supplementary Materials
+Supplementary file1 (DOCX 309 KB)
+(308.6KB, docx)
+Data Availability Statement
+Data is available upon request from the corresponding authors.

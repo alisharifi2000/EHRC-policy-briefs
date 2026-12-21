@@ -33,7 +33,8 @@ Do not run Steps 1/2 casually: they make external API calls and can overwrite ca
 - Metadata: `extraction/data/metadata/articles_metadata.json`, raw cache in `extraction/data/metadata/articles_raw_sources/`
 - Full text: `extraction/data/fulltext/` (pdfs/xml/html/text), `extraction/data/fulltext/fulltext_manifest.json`, `extraction/data/fulltext/step2_fulltext_manifest.xlsx`
 - Synthesis: `extraction/data/analysis/policy_brief_data.json` (canonical numbers), `policy_brief_materials.xlsx`, `policy_brief_summary.md`, **`articles_without_fulltext.xlsx`**
-- Source audit: `extraction/data/analysis/source_crosscheck_report.md` and `openalex_crosscheck.json` / `crossref_crosscheck_missing.json`; **ART-062** was enriched with PubMed PMID/PMCID (`43216046` / `PMC13888625`) and **ART-050** citation refreshed to 10 from OpenAlex on 2026-12-21. Current totals: PubMed 50/68 records and 47/64 studies; PMC 43/68 and 40/64; citations 324.
+- Source audit: `extraction/data/analysis/source_crosscheck_report.md`, `retrieval_upgrade_report.md` and raw `openalex_crosscheck.json` / `crossref_crosscheck_missing.json`; **ART-062** was enriched with PubMed PMID/PMCID (`43216046` / `PMC13888625`) and **ART-050** citation refreshed to 10 from OpenAlex on 2026-12-21. Current totals: PubMed 50/68 records and 47/64 studies; PMC 43/68 and 40/64; citations 324.
+- Retrieval round 2 (2026-12-21): reclassified **4 XML records without `<body>`** (ART-004, ART-006, ART-009, ART-026) from FULLTEXT_XML to ABSTRACT_ONLY; imported **10 PMC HTML full texts** via Playwright browser (`pmc_browser`); imported **3 local-journal PDFs** (ART-040, ART-063, ART-068 via `journal_bums_https`); captured **4 Springer abstracts** (ART-007, ART-020, ART-029, ART-030). New totals: fulltext 47/68 records, 43/64 studies; missing 21 (19 abstract-only + 2 metadata-only); findings 322 raw → 299 unique (286 local + 13 context); forest points 82; takeaways 87.
 - Dashboard data: `dashboard/data.js` — **generated; never edit by hand**. Edit `extraction/src/step3_synthesize.py` / `extraction/src/step4_build_dashboard.py` and rerun.
 
 ## 4. Statistical contract (do not break)
@@ -44,20 +45,20 @@ Audited snapshot (schema 2.0, 2026-12-21):
 
 | Metric | DOI records (N=68) | Unique studies (N=64) |
 |---|---:|---:|
-| Full text | 38 (55.9%) | 34 (53.1%) |
-| Abstract only | 24 (35.3%) | 24 (37.5%) |
-| Metadata only | 6 (8.8%) | 6 (9.4%) |
+| Full text | 47 (69.1%) | 43 (67.2%) |
+| Abstract only | 19 (27.9%) | 19 (29.7%) |
+| Metadata only | 2 (2.9%) | 2 (3.1%) |
 | Open access | 55 (80.9%) | 51 (79.7%) |
 | PubMed | 50 (73.5%) | 47 (73.4%) |
 | PMC | 43 (63.2%) | 40 (62.5%) |
-| Words extracted | 263,999 | 232,430 |
+| Words extracted | 356,291 | 324,722 |
 | Citations | — | 324 across unique studies |
 
 - **Default analytical population for study-level charts: unique studies (N=64).** Record-level figures use all 68 DOI records and must be labelled as such.
 - 4 duplicate preprint pairs are merged (`ART-043→ART-022`, `ART-053→ART-032`, `ART-059→ART-014`, `ART-060→ART-033`). `preprint_dup_count=4`.
-- Findings: `all_record_findings=276`, `duplicate_preprint_findings=23`, `unique_study_findings=253`, `local_cohort=243`, `literature_context=10`. The evidence table and forest plot exclude duplicate-preprint findings.
+- Findings: `all_record_findings=322`, `duplicate_preprint_findings=23`, `unique_study_findings=299`, `local_cohort=286`, `literature_context=13`. The evidence table and forest plot exclude duplicate-preprint findings.
 - Summary keys: legacy keys (`fulltext_count`, `abstract_only_count`, `oa_count`, etc.) are **record-level** for compatibility. Prefer `summary.record_counts`, `summary.study_counts`, `summary.finding_counts`, `summary.study_article_ids`.
-- `study_counts.total = 64`, `record_counts.total = 68`, `finding_counts.unique_study_findings = 253`.
+- `study_counts.total = 64`, `record_counts.total = 68`, `finding_counts.unique_study_findings = 299`.
 - KPI `unique_studies_dedicated` = title-regex match; `unique_studies_any` = title or body match. Counts overlap across KPIs and can exceed 64.
 - Evidence tiers are a **heuristic**: 0 dedicated → Evidence Gap; ≥6 dedicated and ≥3 full text → Strong; ≥4 dedicated or (≥2 with longitudinal/review and ≥1 full text) → Moderate; ≥2 → Emerging; else Limited. **Not GRADE, not risk of bias, not a quality score.** Label it wherever shown.
 - Prevalence benchmarks are single-study local-cohort estimates, not pooled. Never rank across outcome definitions as “burden”.
@@ -101,7 +102,7 @@ If you add a statistic: add the explicit numerator/denominator to the Step 3 con
 - Use “associated with / reported in / co-mentioned” — **not** “causes / drives / leads to” for observational findings. Chart subtitles for prevalence/forest and the network legend state this.
 - Evidence tier must be called “heuristic / پوشش شواهد” and explicitly “not GRADE”.
 - Recommendations are “proposed policy action (expert judgement) / پیشنهاد سیاستی (قضاوت کارشناسی)”.
-- Do not claim “most studies are cross-sectional” (the data show 46/64 longitudinal/cohort). Do not claim a polypharmacy-specific zero dedicated study without verifying; the combined immunization/polypharmacy KPI has 2 dedicated tetanus studies. Phrase polypharmacy gap specifically.
+- Do not claim “most studies are cross-sectional” (the data show 49/64 longitudinal/cohort). Do not claim a polypharmacy-specific zero dedicated study without verifying; the combined immunization/polypharmacy KPI has 2 dedicated tetanus studies. Phrase polypharmacy gap specifically.
 - `radar` copy was removed; the chart is now same-unit bars. `quadrant` copy was removed; it is now a coverage table. Keep `i18n-additions.js` aligned with the actual chart.
 - Persian digits: `faNum()` only for UI metrics/labels, never DOIs/URLs/English quotes. Use `fmtPctNum()` for percentages (it already includes `%`/`٪`; do not append another).
 - Date: `fmtDate(iso)` renders Persian calendar for FA and English date for EN; landing/header/footer use `DATA.generated_at`.
@@ -114,7 +115,7 @@ It must appear in: landing top pill, landing “Prepared by”, header brand-org
 
 ## 8. Missing-fulltext workbook
 
-`extraction/src/step3_synthesize.py → export_missing_fulltext_excel()` writes `extraction/data/analysis/articles_without_fulltext.xlsx` from records with `is_fulltext == False` (30 records: 24 ABSTRACT_ONLY + 6 METADATA_ONLY; all are unique studies). Columns include `Name (Article Title)`, `DOI`, `DOI Link`, access status, links, last-attempt summary, suggested next step; a Summary sheet states the definition: **“not retrieved by the automated pipeline” is not a claim that the article is unavailable elsewhere.** The same rows are appended as a “Missing Full Text” sheet in `policy_brief_materials.xlsx`. Do not silently drop blank names/DOIs; report them.
+`extraction/src/step3_synthesize.py → export_missing_fulltext_excel()` writes `extraction/data/analysis/articles_without_fulltext.xlsx` from records with `is_fulltext == False` (21 records: 19 ABSTRACT_ONLY + 2 METADATA_ONLY; all are unique studies). Columns include `Name (Article Title)`, `DOI`, `DOI Link`, access status, links, last-attempt summary, suggested next step; a Summary sheet states the definition: **“not retrieved by the automated pipeline” is not a claim that the article is unavailable elsewhere.** The same rows are appended as a “Missing Full Text” sheet in `policy_brief_materials.xlsx`. Do not silently drop blank names/DOIs; report them.
 
 ## 9. Verification before claiming done
 
@@ -124,7 +125,7 @@ It must appear in: landing top pill, landing “Prepared by”, header brand-org
 4. Start a local static server (not a replacement for the DSH GUI) and check `http://127.0.0.1:8765/dashboard/index.html` in Playwright at **1440×900 desktop**:
    - landing → overview; all seven groups and every sub-tab render;
    - no console errors; every visible canvas has non-zero width/height;
-   - domain filters return rows (e.g. `q-domain` choose a KPI), status filter `METADATA_ONLY` returns 6, `UNIQUE_ONLY` returns 64;
+   - domain filters return rows (e.g. `q-domain` choose a KPI), status filter `METADATA_ONLY` returns 2, `UNIQUE_ONLY` returns 64;
    - drawer opens, focus is trapped, Escape/backdrop closes, focus returns;
    - language switch updates `lang`/`dir`, notice/hero, charts, drawer copy; no double `%%`;
    - CSV export uses filtered rows;

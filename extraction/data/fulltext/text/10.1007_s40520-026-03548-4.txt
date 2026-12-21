@@ -1,1 +1,1256 @@
-Ultra-processed foods (UPFs) are industrially formulated products containing various additives, and their potential relationship with cognitive health has raised increasing concern, particularly among older adults. This study examined the association between dietary processing levels and major neurocognitive disorder (MNCD) among older adults. This cross-sectional study utilized data from the second phase of the Birjand Longitudinal Aging Study (BLAS), conducted between November 2021 and May 2022. Dietary intake was assessed using a validated semi-quantitative Food Frequency Questionnaire (FFQ) and categorized according to the NOVA classification. Cognitive status was assessed by a neurologist using DSM-5 criteria, neuropsychological tests, interviews, and magnetic resonance imaging (MRI) when indicated. Logistic regression analyses were performed. A total of 1,017 older adults were included, with a mean age of 72.4 years, and 50.2% were female; 13.8% had MNCD. Participants with MNCD were more often female, had lower educational attainment, and consumed fewer unprocessed foods. Higher intake of unprocessed foods was consistently associated with lower odds of MNCD across the sequential models, including the principal analytical model (OR: 0.55; 95% CI: 0.32–0.92). No statistically conclusive evidence of an association was observed between processed or ultra-processed food intake and MNCD. Higher unprocessed food intake was associated with lower odds of MNCD in older adults, although associations with ultra-processed foods remained inconclusive. Given that the NOVA classification does not fully capture dietary quality, longitudinal research is essential to establish the causal relationships between food processing, nutrient composition, and cognitive health.
+Aging Clin Exp Res
+. 2026 Oct 23;38(1):273. doi:
+10.1007/s40520-026-03548-4
+Unprocessed vs. ultra-processed food intake and major neurocognitive disorder (MNCD) among older adults: insights from the second phase of the Birjand longitudinal aging study
+Armita Pak
+Armita Pak
+1
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Armita Pak
+1
+,
+Akam Ramezani
+Akam Ramezani
+2
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Akam Ramezani
+2
+,
+Mitra Moodi
+Mitra Moodi
+3
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+4
+School of Health, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Mitra Moodi
+3,
+4
+,
+Huriye Khodabakhshi
+Huriye Khodabakhshi
+3
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Huriye Khodabakhshi
+3
+,
+Hadi Monji
+Hadi Monji
+1
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Hadi Monji
+1
+,
+Hossein Fakhrzadeh
+Hossein Fakhrzadeh
+1
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Hossein Fakhrzadeh
+1
+,
+Hanieh-Sadat Ejtahed
+Hanieh-Sadat Ejtahed
+5
+Obesity and Eating Habits Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Hanieh-Sadat Ejtahed
+5,
+✉
+,
+Farshad Sharifi
+Farshad Sharifi
+1
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+6
+Department of Gerontology, School of Rehabilitation, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Farshad Sharifi
+1,
+6,
+✉
+Author information
+Article notes
+Copyright and License information
+1
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+2
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+3
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+4
+School of Health, Birjand University of Medical Sciences, Birjand, Iran
+5
+Obesity and Eating Habits Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+6
+Department of Gerontology, School of Rehabilitation, Tehran University of Medical Sciences, Tehran, Iran
+✉
+Corresponding author.
+Received 2026 Jun 27; Accepted 2026 Oct 9; Issue date 2026.
+© The Author(s) 2026
+Open Access
+This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit
+http://creativecommons.org/licenses/by-nc-nd/4.0/
+.
+PMC Copyright notice
+PMCID: PMC13888625  PMID:
+43216046
+Abstract
+Background
+Ultra-processed foods (UPFs) are industrially formulated products containing various additives, and their potential relationship with cognitive health has raised increasing concern, particularly among older adults. This study examined the association between dietary processing levels and major neurocognitive disorder (MNCD) among older adults.
+Methods
+This cross-sectional study utilized data from the second phase of the Birjand Longitudinal Aging Study (BLAS), conducted between November 2021 and May 2022. Dietary intake was assessed using a validated semi-quantitative Food Frequency Questionnaire (FFQ) and categorized according to the NOVA classification. Cognitive status was assessed by a neurologist using DSM-5 criteria, neuropsychological tests, interviews, and magnetic resonance imaging (MRI) when indicated. Logistic regression analyses were performed.
+Results
+A total of 1,017 older adults were included, with a mean age of 72.4 years, and 50.2% were female; 13.8% had MNCD. Participants with MNCD were more often female, had lower educational attainment, and consumed fewer unprocessed foods. Higher intake of unprocessed foods was consistently associated with lower odds of MNCD across the sequential models, including the principal analytical model (OR: 0.55; 95% CI: 0.32–0.92). No statistically conclusive evidence of an association was observed between processed or ultra-processed food intake and MNCD.
+Conclusion
+Higher unprocessed food intake was associated with lower odds of MNCD in older adults, although associations with ultra-processed foods remained inconclusive. Given that the NOVA classification does not fully capture dietary quality, longitudinal research is essential to establish the causal relationships between food processing, nutrient composition, and cognitive health.
+Keywords:
+MNCD, Ultra-processed food, NOVA classification, Unprocessed food, Older adults
+Introduction
+Mental disorders are becoming a great concern among the contributors to the global burden of disabilities, with a particular impact on the elderly population [
+1
+]. According to the recent report of the World Health Organization (WHO), approximately 14% of adults aged ≥ 60 years live with a mental disorder, which accounts for about 10.6% of total years lived with disability worldwide [
+2
+]. Meanwhile, with the increase in life expectancy and the aging population globally, issues related to the health of the elderly have become a major challenge for healthcare systems [
+3
+]. The elderly population (over 65 years old) is projected to steadily increase, constituting approximately 25% of the global population by 2050 [
+3
+]. This trend varies across regions and countries, with nations like Iran as a developing country, experiencing a faster rate of population aging. It is expected that by 2050, the elderly will make up nearly 30% of Iran’s population [
+4
+].
+Among mental health conditions, major neurocognitive disorder (MNCD), particularly in late life, is an underestimated condition that may be modifiable. As a result, recognizing modifiable risk factors of MNCD is vital [
+5
+]. Cognitive decline, often considered a stage between normal aging and dementia, involves impairments in memory, attention, and executive function [
+6
+]. Modifiable risk factors including cardiovascular and metabolic disorders, physical inactivity, psychosocial stress and; notably, dietary patterns are involved in forming these disorders. Dietary processing level has increasingly been investigated as a characteristic of the food environment and dietary patterns that may be relevant to health outcomes [
+5
+]. The NOVA classification categorizes foods into four groups according to the nature, extent, and purpose of processing: unprocessed or minimally processed foods, processed culinary ingredients, processed foods, and ultra-processed foods (UPFs) [
+7
+]. UPFs are products manufactured through multiple industrial processes and are primarily composed of refined ingredients along with various additives, including emulsifiers, artificial colorings, and flavor enhancers [
+8
+].These products are generally characterized by elevated amounts of added sugars, saturated fats, and sodium, while providing limited dietary fiber, essential vitamins, and minerals which are present in unprocessed foods [
+9
+,
+10
+]. Owing to their low cost, appealing taste, convenience, and widespread availability, the consumption of UPFs has risen markedly in many parts of the world in recent years [
+11
+,
+12
+].
+Recent studies have demonstrated the role of the nutritional and chemical composition of UPFs in MNCD patterns [
+13
+–
+15
+]. The nutritional composition and additives commonly found in UPFs have been proposed as potential contributors to pathways relevant to cognitive health, including inflammation, oxidative stress, mitochondrial dysfunction, and alterations in the gut microbiota, which may in turn affect neuronal function and synaptic plasticity [
+16
+]. Although several biological mechanisms have been proposed to explain a potential relationship between UPF consumption and MNCD, the available epidemiological evidence remains heterogeneous, and causal relationships have not yet been established [
+17
+]. Considering the existing conflicting evidence, which is largely based on Western populations, and the increasing proportion of older adults in Iran, further investigation of the relationship between dietary processing levels and cognitive health in this population is warranted. Therefore, this study investigated the associations between the consumption of foods across the four NOVA processing groups and MNCD among older adults participating in the second phase of the Birjand Longitudinal Aging Study. We hypothesized that higher consumption of unprocessed or minimally processed foods would be associated with lower odds of MNCD, whereas higher consumption of ultra-processed foods would be associated with higher odds of MNCD.
+Methods
+Study design and population
+The present cross-sectional study utilized data from the second phase of the Birjand Longitudinal Aging Study (BLAS), from November 2021 to May 2022. BLAS is an ongoing population-based cohort initiated to investigate aging-related health outcomes among older adults in Birjand, Iran [
+18
+]. Study participants of the first phase of the BLAS were selected using a multistage stratified cluster sampling. The sampling framework was based on postal code divisions of the city, with recruitment stratified by age and sex. Equal numbers of men and women were selected within predefined age groups. The present study utilized data collected during the second phase of BLAS, in which participants were re-invited for follow-up evaluations, including dietary assessments and mental health screening. Older adults were bedridden or unable to communicate or had a life expectancy of less than six months were not eligible for participation in wave I BLAS. Individuals with missing data on dietary intake, depressive symptoms, or key covariates were also excluded. The first phase of the Birjand Longitudinal Aging Study (BLAS) included 1,420 participants, all of whom were invited to participate in the second phase of the study. Before the second-phase assessment, 131 participants had died. Among the remaining participants, 199 could not be contacted or located, or were unable or unwilling to participate in the second phase. An additional 73 participants were excluded because their required study information was incomplete. Following these exclusions, 1,017 participants were included in the final analytical sample. The participant selection process is illustrated in Fig.
+1
+. Ethical approval for BLAS was obtained from the Ethics Committee of the Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences (Ethical Code: IR.TUMS.EMRI.REC.1399.071), and Birjand University of Medical Sciences (IR.BUMS.REC.1397.054). All participants or their legal guardians provided written informed consent.
+Fig. 1.
+Open in a new tab
+Participant flow diagram of the study. The diagram illustrates the selection process of participants from the initial BLAS cohort to the final analytical sample, including the application of eligibility and exclusion criteria
+Data collection procedures in BLAS
+Data collection in the BLAS was conducted using a standardized procedure at the central research clinic [
+18
+]. Following household-based recruitment, eligible participants were invited and transported to the study center, where trained multidisciplinary teams conducted data collection using a digital data-entry system designed to minimize missing or invalid entries. Information on Sociodemographic characteristics and other health-related factors - including age, sex, marital status, education, occupation, income, history of chronic diseases, medications, and smoking status- was obtained through structured interviews with participants or, when required, their close informants. Anthropometric measurements were performed by trained staff using standardized equipment. Standing height was measured with a stadiometer (Seca GmbH & Co. KG., Hamburg, Germany), and body weight was assessed using a calibrated digital scale from the same manufacturer. Body mass index (BMI) was calculated as weight in kilograms divided by height in meters squared (kg/m²) and classified into underweight (< 18.5 kg/m²), normal weight (18.5–24.9 kg/m²), overweight (25–29.9 kg/m²), and obesity (≥ 30 kg/m²) [
+19
+].
+Dietary assessment and exposure measurement
+All reported food items from the FFQ were classified into the four NOVA processing categories using standard definitions and criteria from the NOVA system [
+20
+], adapted for the Iranian population. The classification was performed at the individual food-item level based on the nature and degree of processing and the ingredients typically used in the Iranian dietary context. For composite or mixed dishes, classification was based on their main ingredients and preparation characteristics. When the classification of a food item was unclear, the item was reviewed according to the NOVA definitions and the most appropriate category was assigned. The four categories were: [
+1
+] unprocessed or minimally processed foods, such as fresh fruits, vegetables, milk, and plain meats; [
+2
+] processed culinary ingredients, including oils, sugar, and salt; [
+3
+] processed foods, such as canned vegetables, cheese, and breads made with few added ingredients; and [
+4
+] ultra-processed foods (UPFs), which are industrial formulations typically containing additives, flavor enhancers, colorants, emulsifiers, and other substances not used in home cooking [
+21
+]. For each participant, the percentage of total calorie intake derived from each NOVA group was calculated. UPFs intake and the other NOVA groups were categorized into tertiles based on their distribution in the study population.
+Outcome: MNCD
+In this cross-sectional analysis, we assessed MNCD among participants in the second wave of the Birjand Longitudinal Aging Study (BLAS). All surviving individuals from the initial wave who agreed to participate were included in the current assessment. Participants presenting with delirium or active psychiatric conditions—such as major depressive disorder, bipolar disorder, schizophrenia, anxiety disorders, or obsessive-compulsive disorder—were excluded from the diagnostic classification. Cognitive status was assessed in accordance with the
+Diagnostic and Statistical Manual of Mental Disorders
+,
+Fifth Edition
+(DSM-5) criteria. Evaluations were carried out by a dedicated multidisciplinary team consisting of two laboratory technicians, two cognitive evaluators, one mood and quality-of-life assessor, two anthropometric evaluators, one gait speed examiner, and two clinical assessors. Initial health records and medical histories gathered by the team were reviewed alongside neurocognitive testing and clinical interviews. When clinically indicated, brain MRI was performed to support diagnostic accuracy, and all final cognitive assessments were confirmed by a board-certified neurologist.
+Cognitive function was systematically evaluated across key DSM-5 domains using a standardized battery of tests:
+Language
+was examined through object naming [
+22
+], sentence repetition, comprehension of three-step spoken instructions, reading and writing sentences [
+23
+], and the Category Fluency Test (CFT; animal naming in one minute) [
+24
+].
+Learning and memory
+were tested via immediate registration and delayed recall of three objects [
+23
+], recall of a five-component address, and retrieval of birth date and age.
+Social cognition and orientation
+included recognizing professional roles (a doctor and a nurse) [
+25
+], naming the national leader, and identifying the test setting [
+26
+].
+Complex attention
+was determined by orientation to time and place [
+27
+], counting backward from 20, and naming the months in reverse order.
+Executive functioning
+was assessed using multi-step command execution, reverse-order month recitation [
+23
+], and visual reproduction tasks [
+28
+], while perceptual-motor function was appraised by asking participants to draw intersecting polygons [
+23
+].
+To account for functional independence, instrumental activities of daily living (IADLs) were evaluated using culturally tailored domains: housekeeping, meal preparation, and medication management for women, and financial management, shopping, and medication management for men. We calculated standardized Z-scores for each cognitive domain, defining impairment as a score falling at least two standard deviations (≥ 2 SD) below the normative population mean. MNCD was defined based on documented impairment (≥ 2 SD) in at least two cognitive domains alongside substantial loss of independence in corresponding IADLs, with other psychiatric etiologies ruled out [
+29
+].
+Statistical analysis
+Participant characteristics were summarized by cognitive status and compared using the chi-square test for categorical variables and the Mann–Whitney U test for continuous variables, as the continuous data were not normally distributed. Dietary intake variables, expressed as the percentage of total daily energy contributed by each NOVA food category, were categorized into tertiles for analysis.
+The association between each NOVA food category and MNCD was examined using logistic regression across four sequentially nested models for each NOVA food category. Model 1 was unadjusted. Model 2 adjusted for sex and age. Model 3, designated as the principal analytical model based on a directed acyclic graph constructed using DAGitty software, adjusted for sex, age, education level, physical activity, smoking, depression, and total daily caloric intake (Fig.
+2
+). Covariates included in this model constituted a minimally sufficient adjustment set to estimate the total association between dietary intake and cognition. Variables that conceptually overlapped with the dietary exposure or lay on the causal pathway were excluded to avoid overadjustment. Model 4 was fully adjusted, additionally including BMI and diabetes mellitus, and was considered a sensitivity analysis rather than the primary model because these variables may lie on the pathway linking dietary intake to cognitive health and their adjustment could attenuate part of the observed association. Model calibration was assessed using the Hosmer-Lemeshow goodness-of-fit test, with
+p
+> 0.05 indicating adequate fit. Multicollinearity was evaluated using variance inflation factors (VIF), with values > 10 considered indicative of problematic collinearity. Model discrimination was assessed using the area under the receiver operating characteristic curve (AUC-ROC). To assess the robustness of the tertile-based findings, sensitivity analyses were performed using continuous dietary exposure variables. Dietary intake was modeled per 10%-point increase in the proportion of total daily energy contributed by each NOVA food category. All continuous analyses were adjusted for the same covariates as the principal model (Model 3): sex, age, education, physical activity, smoking, depression, and total daily caloric intake.
+Fig. 2.
+Open in a new tab
+Directed acyclic graph (DAG) identifying the minimal sufficient adjustment set for estimating the total effect of dietary intake on Cognition. The DAG was constructed using DAGitty software. Arrows indicate assumed causal directions
+Results presented in this study are reported as odds ratios (OR) with 95% confidence intervals (CI) and exact p-values. Multicollinearity among covariates in the final model was assessed using variance inflation factors; all values were below 1.3, indicating no concerning collinearity. The final binary logistic regression model included 9 covariates with 140 outcome events, yielding an events-per-variable ratio of approximately 15, exceeding the commonly recommended minimum threshold of 10.
+All analyses were conducted using Stata software. Statistical significance was set at a two-tailed p-value of less than 0.05.
+Results
+Baseline characteristics
+The final analytic sample comprised 1,017 participants with a median age of 71 years (IQR: 10 years), of whom just over half were female. A total of 140 participants, representing 13.8% of the population, had MNCD. Table
+1
+presents the baseline characteristics stratified by cognitive status. Participants with MNCD were significantly older (median age: 75 [IQR: 12] vs. 70 [IQR: 9] years;
+p
+< 0.001), disproportionately female (65.0% vs. 47.9%;
+p
+< 0.001), and markedly less educated (
+p
+< 0.001). The MNCD group also exhibited a higher burden of depressive symptoms (65.0% vs. 36.9%;
+p
+< 0.001) and were more likely to be physically inactive (29.5% vs. 15.8%;
+p
+< 0.001). Median BMI was lower among those with MNCD (24.35 [IQR: 5.61] vs. 25.47 [IQR: 6.13] kg/m²;
+p
+= 0.004). With respect to dietary intake, participants with MNCD consumed significantly fewer unprocessed foods (median: 670.16 [IQR: 342.40] vs. 760.27 [IQR: 353.53] kcal/day;
+p
+< 0.001).
+Table 1.
+Baseline Characteristics of Study Participants by Neurologist-Diagnosed Cognitive Status
+Characteristic
+Normal cognition (
+n
+= 877)
+MNCD (
+n
+= 140)
+p
+-value
+Sex
+Female
+420 (47.9%)
+91 (65.0%)
+< 0.001
+Male
+457 (52.1%)
+49 (35.0%)
+Age
+Median (IQR)
+70 (9)
+75 (12)
+< 0.001
+60–69 years
+377 (43.0%)
+32 (23.0%)
+< 0.001
+70–79 years
+388 (44.2%)
+64 (46.0%)
+80 + years
+112 (12.8%)
+43 (30.9%)
+BMI
+Median (IQR)
+25.47 (6.13)
+24.35 (5.61)
+0.004
+Underweight (< 18.5)
+42 (4.8%)
+11 (8.0%)
+0.085
+Normal (18.5–24.9)
+348 (40.0%)
+66 (47.8%)
+Overweight (25.0–29.9)
+328 (37.7%)
+42 (30.4%)
+Obese (≥ 30.0)
+151 (17.4%)
+19 (13.8%)
+Education level
+Uneducated
+256 (29.2%)
+95 (68.3%)
+< 0.001
+Elementary
+361 (41.2%)
+39 (28.1%)
+High school
+56 (6.4%)
+2 (1.4%)
+Diploma
+114 (13.0%)
+1 (0.7%)
+Academic
+90 (10.3%)
+2 (1.4%)
+Smoking
+No
+824 (94.0%)
+130 (93.5%)
+0.84
+Yes
+53 (6.0%)
+9 (6.5%)
+Physical activity (LAPAQ)
+Inactive
+138 (15.8%)
+41 (29.5%)
+< 0.001
+Active
+738 (84.2%)
+98 (70.5%)
+Diabetes mellitus
+No
+658 (75.0%)
+112 (80.0%)
+0.20
+Yes
+219 (25.0%)
+28 (20.0%)
+Depression symptoms (PHQ-9)
+No depression
+553 (63.1%)
+49 (35.0%)
+< 0.001
+Depressed
+324 (36.9%)
+91 (65.0%)
+Dietary Intake (Kcal/day)
+,
+Median (IQR)
+Unprocessed foods
+Median (IQR)
+760.27 (353.53)
+670.16 (342.40)
+< 0.001
+Processed culinary
+Median (IQR)
+212.98 (159.65)
+199.12 (165.05)
+0.046
+Processed foods
+Median (IQR)
+392.78 (524.38)
+364.98 (665.75)
+0.438
+Ultra-processed foods
+Median (IQR)
+128.99 (185.37)
+135.92 (208.82)
+0.369
+Total daily calorie intake
+Median (IQR)
+1649.51 (931.58)
+1527.19 (1018.55)
+0.055
+Open in a new tab
+BMI = Body Mass Index; LAPAQ = LASA Physical Activity Questionnaire; PHQ = Patient Health Questionnaire; SD = Standard Deviation
+Data are presented as n (%) for categorical variables and Median (IQR) for continuous variables. Normality was assessed using skewness-kurtosis tests; all continuous variables violated the normality assumption (
+p
+< 0.05). Accordingly, categorical variables were compared using the chi-square test, and continuous variables were compared using the Mann-Whitney U test. Statistically significant values (
+p
+< 0.05) are shown in
+bold
+Unprocessed foods and MNCD
+Higher intake of unprocessed foods was consistently associated with lower odds of MNCD across all four nested models (Table
+2
+). In the crude model, participants in the highest tertile of unprocessed food consumption had 54% lower odds of MNCD compared to those in the lowest tertile (OR: 0.46; 95% CI: 0.29–0.72;
+p
+= 0.001). This protective association remained robust in the final model, which additionally adjusted for sex, age, education, physical activity, smoking, depression, and total daily caloric intake (OR: 0.52; 95% CI: 0.31–0.89;
+p
+= 0.017). The test for linear trend across tertiles was also significant (p for trend = 0.015), indicating a statistically significant trend across increasing tertiles of unprocessed food intake. In the sensitivity model, the association remained statistically significant for both the second tertile (OR: 0.59; 95% CI: 0.37–0.96;
+p
+= 0.035) and the third tertile (OR: 0.55; 95% CI: 0.32–0.92;
+p
+= 0.022). Logistic regression diagnostics confirmed the robustness of all models. Sensitivity analyses using continuous dietary exposure variables supported the robustness of the tertile-based findings (Supplementary Table S2). A 10%-point increase in the proportion of total energy from unprocessed/minimally processed foods was associated with a 9% reduction in the odds of MNCD (OR: 0.91; 95% CI: 0.84–0.98;
+p
+= 0.016), consistent with the inverse association observed in the primary analysis.
+Table 2.
+Association Between Unprocessed Food Intake and MNCD: Odds Ratios from Four Nested Logistic Regression Models
+Model
+Unprocessed food tertiles
+OR (95% CI)
+p
+-value
+Model 1
+2nd
+0.67 (0.44–1.02)
+0.060
+3rd
+0.46 (0.29–0.72)
+0.001
+Model 2
+2nd
+0.67 (0.43–1.02)
+0.067
+3rd
+0.44 (0.28–0.73)
+0.001
+Model 3
+2nd
+0.64 (0.39–1.04)
+0.072
+3rd
+0.52 (0.31–0.89)
+0.017
+Model 4
+2nd
+0.59 (0.37–0.96)
+0.035
+3rd
+0.55 (0.32–0.92)
+0.022
+Open in a new tab
+OR = Odds Ratio; CI = Confidence Interval; PHQ = Patient Health Questionnaire (depression); PA = Physical Activity; Kcal = Total Daily Caloric Intake; DM = Diabetes Mellitus. Tertile 1 (lowest intake) served as the reference category
+Model 1: Crude (Unadjusted)
+Model 2: Adjusted for Sex, and Age
+Model 3 (Final Model): Adjusted for Sex, Age, Education, Physical Activity, Smoking, Depression, and Total daily Kcal; This adjustment set was identified by the DAG as the minimal sufficient set for estimating the
+total effect
+of dietary intake on MNCD. BMI and diabetes were excluded from this model because they were considered potential mediators on the causal pathway between long-term dietary intake and cognitive function
+p for trend: 0.015
+Model 4 (Sensitivity Model): Adjusted for Sex, Age, BMI, Education, Physical Activity, Smoking, Depression, DM, and Total daily Kcal; Fully adjusted, additionally including BMI and diabetes mellitus. This model was performed as a sensitivity analysis to assess the robustness of the observed associations after accounting for metabolic factors. As these variables may lie on the causal pathway between diet and cognition, this model likely estimates a
+direct effect
+and was not considered the primary inferential model
+Processed culinary foods and MNCD
+A similar inverse pattern emerged for processed culinary foods (Table
+3
+). In the crude model, participants in the second tertile of processed culinary food intake had 47% lower odds of MNCD relative to the lowest tertile (OR: 0.53; 95% CI: 0.33–0.84;
+p
+= 0.007). This association remained stable in the final model (OR: 0.48; 95% CI: 0.29–0.81;
+p
+= 0.006). In the sensitivity model, the second tertile retained its significant inverse association (OR: 0.51; 95% CI: 0.30–0.85;
+p
+= 0.009). However, the highest tertile of processed culinary food intake showed no significant association with MNCD in any model.
+Table 3.
+Association Between Processed Culinary Food Intake and MNCD: Odds Ratios from Four Nested Logistic Regression Models
+Model
+Processed culinary food tertiles
+OR (95% CI)
+p
+-value
+Model 1
+2nd
+0.53 (0.33–0.84)
+0.007
+3rd
+0.92 (0.61–1.38)
+0.675
+Model 2
+2nd
+0.48 (0.30–0.78)
+0.003
+3rd
+0.85 (0.55–1.30)
+0.450
+Model 3
+2nd
+0.48 (0.29–0.81)
+0.006
+3rd
+0.83 (0.51–1.33)
+0.432
+Model 4
+2nd
+0.51 (0.30–0.85)
+0.009
+3rd
+0.77 (0.48–1.24)
+0.282
+Open in a new tab
+OR = Odds Ratio; CI = Confidence Interval; PHQ = Patient Health Questionnaire (depression); PA = Physical Activity; Kcal = Total Daily Caloric Intake; DM = Diabetes Mellitus. Tertile 1 (lowest intake) served as the reference category
+Model 1: Crude (Unadjusted)
+Model 2: Adjusted for Sex, and Age
+Model 3 (Final Model): Adjusted for Sex, Age, Education, Physical Activity, Smoking, Depression, and Total daily Kcal
+P for trend: 0.420
+Model 4 (Sensitivity Model): Adjusted for Sex, Age, BMI, Education, Physical Activity, Smoking, Depression, DM, and Total daily Kcal
+Processed foods and MNCD
+No statistically significant association was observed between processed food intake and MNCD in any of the four models (Table
+4
+). Adjustment for demographic, lifestyle, and clinical covariates did not materially alter these findings.
+Table 4.
+Association Between Processed Food Intake and MNCD: Odds Ratios from Four Nested Logistic Regression Models
+Model
+Processed food tertiles
+OR (95% CI)
+p
+-value
+Model 1
+2nd
+1.26 (0.81–1.98)
+0.307
+3rd
+1.32 (0.85–2.06)
+0.216
+Model 2
+2nd
+1.43 (0.89–2.29)
+0.132
+3rd
+1.35 (0.85–2.15)
+0.198
+Model 3
+2nd
+1.37 (0.83–2.27)
+0.223
+3rd
+1.26 (0.76–2.10)
+0.372
+Model 4
+2nd
+1.34 (0.81–2.21)
+0.250
+3rd
+1.26 (0.76–2.07)
+0.370
+Open in a new tab
+OR = Odds Ratio; CI = Confidence Interval; PHQ = Patient Health Questionnaire (depression); PA = Physical Activity; Kcal = Total Daily Caloric Intake; DM = Diabetes Mellitus. Tertile 1 (lowest intake) served as the reference category
+Model 1: Crude (Unadjusted)
+Model 2: Adjusted for Sex, and Age
+Model 3 (Final Model): Adjusted for Sex, Age, Education, Physical Activity, Smoking, Depression, and Total daily Kcal
+P for trend: 0.368
+Model 4 (Sensitivity Model): Adjusted for Sex, Age, BMI, Education, Physical Activity, Smoking, Depression, DM, and Total daily Kcal
+Ultra-processed foods and MNCD
+Similarly, ultra-processed food intake showed no statistically significant association with MNCD across any of the four models (Table
+5
+). In the final model, neither the second tertile (OR: 1.34; 95% CI: 0.81–2.22;
+p
+= 0.260) nor the highest tertile (OR: 1.30; 95% CI: 0.79–2.14;
+p
+= 0.296) was significantly associated with MNCD. The Sensitivity model yielded comparable findings (tertile 2, OR: 1.45; 95% CI: 0.87–2.41;
+p
+= 0.152; tertile 3, OR: 1.40; 95% CI: 0.86–2.30;
+p
+= 0.180).
+Table 5.
+Association Between Ultra-Processed Food Intake and MNCD: Odds Ratios from Four Nested Logistic Regression Models
+Model
+Ultra-processed food tertiles
+OR (95% CI)
+p
+-value
+Model 1
+2nd
+1.31 (0.83–2.06)
+0.249
+3rd
+1.50 (0.96–2.34)
+0.074
+Model 2
+2nd
+1.39 (0.86–2.23)
+0.172
+3rd
+1.58 (0.99–2.51)
+0.052
+Model 3
+2nd
+1.34 (0.81–2.22)
+0.260
+3rd
+1.30 (0.79–2.14)
+0.296
+Model 4
+2nd
+1.45 (0.87–2.41)
+0.152
+3rd
+1.40 (0.86–2.30)
+0.180
+Open in a new tab
+OR = Odds Ratio; CI = Confidence Interval; PHQ = Patient Health Questionnaire (depression); PA = Physical Activity; Kcal = Total Daily Caloric Intake; DM = Diabetes Mellitus. Tertile 1 (lowest intake) served as the reference category
+Model 1: Crude (Unadjusted)
+Model 2: Adjusted for Sex, and Age
+Model 3 (Final Model): Adjusted for Sex, Age, Education, Physical Activity, Smoking, Depression, and Total daily Kcal
+P for trend: 0.314
+Model 4 (Sensitivity Model): Adjusted for Sex, Age, BMI, Education, Physical Activity, Smoking, Depression, DM, and Total daily Kcal
+The Hosmer-Lemeshow goodness-of-fit test indicated adequate model calibration for the unprocessed foods model (χ² = 6.18, df = 8,
+p
+= 0.627), processed culinary model (χ² = 8.77, df = 8,
+p
+= 0.362), processed foods model (χ² = 6.60, df = 8,
+p
+= 0.580), and ultra-processed foods model (χ² = 12.29, df = 8,
+p
+= 0.139). Variance inflation factors were all below 1.3 (mean VIF range: 1.22–1.25), indicating no multicollinearity. The models demonstrated good discrimination with AUC values ranging from 0.815 to 0.821, and correctly classified 86.1% to 86.4% of cases (Table S1).
+Discussion
+The findings indicate a significant inverse association between unprocessed or minimally processed food intake and MNCD, with higher consumption consistently associated with lower odds of MNCD. Additionally, moderate intake of processed culinary ingredients was inversely associated with MNCD. Conversely, no statistically conclusive evidence of an association was observed between the consumption of processed foods or ultra-processed foods and MNCD. These findings provide further evidence that dietary processing patterns may be relevant to cognitive health among older adults, while also highlighting differences in the observed associations across the four NOVA food groups.
+Previous studies support the inverse effects of unprocessed foods. For example, adherence to the Mediterranean diet in older Italian adults was significantly associated with lower cognitive impairment [
+30
+]. Meanwhile, similar studies indicate the role of nutrition patterns in related musculoskeletal diseases besides MNCDs, higher quality diet with more unprocessed foods enrichments resulted in better cognitive performance [
+31
+]. On the other hand, the association between UPF intake and MNCD remains debated. A prospective cohort study on Australian population reported significant association between lower intake of UPFs and lower risk of cognitive decline in elderly [
+32
+]. Additionally, other cohort studies reported significant relation between higher intake of UPFs in older adults’ diet and MNCDs [
+33
+–
+35
+]. Also conflicting evidence was indicated in Longitudinal Aging Study Amsterdam (LASA), with no significant association observation between UPFs and cognitive decline [
+36
+]. Similarly, other related reviews and studies showed conflicting evidences among negative effects of UPFs intake, however the positive consequences of healthy and high-quality diet stand robust [
+37
+–
+40
+]. Besides cognitive decline, analysis from different cohort studies indicate other adverse events such as tooth loss, hearing impairments and cardiovascular diseases as a result of unhealthy and UPF enriched diet [
+41
+–
+43
+].
+Our findings highlight a distinct difference in food consumption based on processing levels with respect to cognitive status: although the intake of ultra-processed foods did not differ significantly between groups, the consumption of unprocessed foods was significantly higher in individuals without MNCD than in those with MNCD. This finding may indicate that greater consumption of unprocessed or minimally processed foods is associated with better cognitive outcomes in this population. Although we found no statistically conclusive evidence of an association between UPF intake and MNCD, the confidence intervals were compatible with both modestly increased and null associations. Therefore, the absence of statistical significance should not be interpreted as evidence of no association [
+44
+]. The relationship between dietary processing and cognitive health may also be embedded within a broader social and behavioral context. Educational attainment, household composition, economic resources, food literacy, smoking, food-preparation practices, and access to healthier foods may influence both dietary choices and cognitive health. Although several demographic and behavioral factors were considered in the present analysis, residual confounding by unmeasured aspects of socioeconomic circumstances and lifestyle cannot be excluded. Thus, the observed association between unprocessed food intake and MNCD should be interpreted within the broader context of healthy lifestyle and the social determinants of diet. Several biological mechanisms have been proposed that could potentially link higher UPF consumption with adverse cognitive outcomes. Several biological mechanisms have been proposed that could potentially link higher UPF consumption with adverse cognitive outcomes. UPFs are often characterized by lower nutrient density and higher levels of sugars, refined fats, and various additives, which may potentially contribute to MNCD through pathways involving inflammation, oxidative stress, impaired glucose regulation, and alterations in the gut microbiota [
+45
+,
+46
+]. Non-nutritive components such as emulsifiers and artificial sweeteners, as well as potential exposure to substances from food packaging such as bisphenol A, have also been investigated in relation to metabolic and endocrine disturbances that could affect brain health [
+47
+,
+48
+]. However, these mechanisms remain potential explanations and should not be interpreted as causal pathways established by the present study. Additionally, psychological stress and cravings for highly processed foods may influence dietary choices and have been proposed as behavioral factors potentially relevant to cognitive health [
+49
+,
+50
+]. The absence of a strong association in this particular sample could be influenced by cultural dietary habits, overall diet quality, or unmeasured confounding factors.
+On the other hand, unprocessed and minimally processed foods, particularly fruits and vegetables, appear to exert a neuroprotective effect. These foods serve as vital sources of fiber, micronutrients, and phytochemicals that support neurological health. The antioxidant properties of vitamin C and carotenoids are especially significant, as they help neutralize oxidative stress and inflammation [
+51
+,
+52
+], processes known to contribute to MNCD [
+53
+]. Moreover, the essential micronutrients abundant in these foods, including zinc and various B vitamins, are crucial for maintaining the neurotransmitter balance required for optimal cognitive performance [
+54
+,
+55
+]. This is supported by growing epidemiological evidence linking high plant-based food intake to better cognitive longevity and a lower risk of MNCD [
+56
+–
+58
+].
+Importantly, the inverse association observed between unprocessed or minimally processed food intake and MNCD should be interpreted within the broader context of dietary quality and composition rather than being attributed solely to food processing [
+59
+]. Higher consumption of these foods may reflect a healthier dietary pattern characterized by greater intake of fruits, vegetables, legumes, and whole grains. Such dietary patterns may support cognitive and mental health through reduced inflammation and oxidative stress, improved metabolic regulation, and interactions with the gut–brain axis [
+59
+]. Therefore, the observed association may reflect the combined contribution of food processing, nutrient composition, and overall dietary pattern. Dietary choices are also influenced by broader socio-demographic and behavioral factors. Education, household composition, smoking, food preparation habits, and reliance on convenience-oriented food options may shape adherence to healthier dietary patterns. Recent evidence has linked Mediterranean diet adherence with several socio-demographic and behavioral characteristics, including education, cohabitation, smoking, and use of convenience-oriented food services [
+60
+]. Although several relevant factors were included in our models, unmeasured factors such as income, marital or cohabitation status, food literacy, and access to healthy foods may have contributed to residual confounding.
+Strengths and limitations
+This study benefits from a relatively large and diverse sample size, which enhances the reliability and generalizability of the findings regarding dietary patterns and cognitive health. The use of a validated semi-quantitative Food Frequency Questionnaire, together with standardized classification of reported foods according to the NOVA framework, allowed dietary intake to be characterized according to processing level. Additionally, focusing on regional dietary habits provides context-specific insights, making the results potentially relevant for local dietary guidelines. The cross-sectional design provides a comprehensive snapshot of the associations between dietary processing levels and MNCD, laying important groundwork for future longitudinal research on diet and cognitive function.
+Some limitations should also be acknowledged. The cross-sectional design precludes causal inferences between food processing levels and MNCD. Additionally, the relatively low consumption of UPFs in this older population may have limited exposure contrast, reducing the likelihood of detecting statistically significant associations. Dietary intake was assessed through a self-reported food frequency questionnaire, which is subject to recall bias and measurement error, particularly among older adults. Despite adjustment for multiple potential confounders, residual confounding from unmeasured factors such as lifetime dietary habits, social support, psychological stress, and other socioeconomic or lifestyle characteristics cannot be entirely ruled out. Furthermore, the analytic sample may represent a relatively healthier subset of the original BLAS cohort because individuals who died, were lost to follow-up, or were unable to participate in the second-wave assessment were not included. This potential selection and survivor bias may have influenced the observed associations and may limit the generalizability of the findings to older adults with more severe health or cognitive conditions.
+Future research should prioritize longitudinal and intervention-based studies to better clarify the temporal and causal relationships between dietary processing levels, overall dietary quality, and MNCD. Studies incorporating more detailed assessments of dietary patterns, socioeconomic and lifestyle factors, biomarkers, neuroimaging, and microbiome profiles may help disentangle the potential effects of food processing from those of overall diet quality and nutrient composition. Expanding this research to diverse populations and dietary contexts will also be important for determining the generalizability of these findings and informing evidence-based nutritional recommendations for healthy cognitive aging.
+Conclusion
+Overall, our finding supports a significant association between unprocessed foods intake and lower odds of MNCD. However, there was no statistically significant relation between processed foods and diets high in UPFs and MNCDs among older adults participating in BLAS. These results highlight the need to account for cultural context and prevailing dietary patterns when interpreting the relationship between food processing and mental health outcomes. Further prospective research is needed to clarify the underlying biological and behavioral mechanisms and to assess whether particular types or components of processed foods have differential effects on mental health over time.
+Supplementary Material
+Below is the link to the electronic supplementary material.
+Supplementary Material 1
+(16.2KB, docx)
+Acknowledgements
+The authors gratefully acknowledge the participants of the Birjand Longitudinal Aging Study (BLAS) for their valuable contribution to this research. We also thank the research staff at Birjand University of Medical Sciences and Tehran University of Medical Sciences for their support in data collection and management.
+Author contributions
+Armita Pak: Writing – original draft, Formal analysis, Investigation. Akam Ramezani: Methodology, Software, Formal analysis. Mitra Moodi: Conceptualization, Methodology, Project administration, Resources. Huriye Khodabakhshi: Project administration, Methodology, Investigation, Data curation. Hadi Monji: Investigation, Data curation. Hossein Fakhrzadeh: Methodology, Investigation, Supervision. Hanieh-Sadat Ejtahed: Conceptualization, Writing – original draft, Supervision, Validation. Farshad Sharifi: Conceptualization, Methodology, Supervision, Writing – review & editing, Funding acquisition.
+Funding
+This study was funded by Tehran University of Medical Sciences, Tehran, Iran.
+Data availability
+The data supporting the findings of this study are not publicly available due to ethical and legal restrictions, including the presence of sensitive participant information and the terms of informed consent which did not include provisions for public data sharing. Access may be considered upon reasonable request to the corresponding authors, subject to approval by the relevant ethics committees and a signed data access agreement.
+Declarations
+Competing interests
+The authors declare no competing interests.
+Ethical approval and consent to participate
+Ethical approval for BLAS was obtained from the Ethics Committee of the Endocrinology and Metabolism Research Institute, Tehran University of Medical Sciences (Ethical Code: IR.TUMS.EMRI.REC.1399.071) and the Research Ethics Committee of Birjand University of Medical Sciences (Ethical Code: IR.BUMS.REC.1397.054). All participants or their legal guardians provided written informed consent prior to enrollment. The study was conducted in accordance with the ethical standards of the Declaration of Helsinki and relevant national guidelines.
+Supplementary Information
+The online version contains supplementary material available at
+https://doi.org/10.1007/s40520-026-03548-4
+.
+Footnotes
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Contributor Information
+Hanieh-Sadat Ejtahed, Email: haniejtahed@yahoo.com.
+Farshad Sharifi, Email: farshad.sharifi@gmail.com.
+References
+1.
+Global regional (2022) and national burden of 12 mental disorders in 204 countries and territories, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019. Lancet Psychiatry 9(2):137–50
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+2.
+Organization WH (2025) Mental health of older adults 2025. Available from:
+https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults
+3.
+Mitchell E, Walker R Global ageing: successes, challenges and opportunities, pp 1759–7390
+[
+DOI
+] [
+PubMed
+]
+4.
+Fathi E (2020) The Phenomenon of Population Aging in Iran. Iran J Official Stat Stud 30(2):387–413
+[
+Google Scholar
+]
+5.
+Coon DW, Gómez-Morales A Modifiable Risk Factors for Brain Health and Dementia and Opportunities for Intervention: A Brief Review, pp 1545–2301
+[
+DOI
+] [
+PubMed
+]
+6.
+Taylor-Rowan M, Alharthi AA, Noel-Storr AH, Myint PK, Stewart C, McCleery J et al Anticholinergic deprescribing interventions for reducing risk of cognitive decline or dementia in older adults with and without prior MNCD, pp 1469-493X
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+7.
+Monteiro CA, Levy RB, Claro RM, Castro IR, Cannon G (2010) A new classification of foods based on the extent and purpose of their processing. Cad Saude Publica 26(11):2039–2049
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+8.
+Moubarac JC, Parra DC, Cannon G, Monteiro CA (2014) Food Classification Systems Based on Food Processing: Significance and Implications for Policies and Actions: A Systematic Literature Review and Assessment. Curr Obes Rep 3(2):256–272
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Martínez Steele E, Popkin BM, Swinburn B, Monteiro CA (2017) The share of ultra-processed foods and the overall nutritional quality of diets in the US: evidence from a nationally representative cross-sectional study. Popul Health Metr 15(1):6
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Monteiro CA, Cannon G, Levy RB, Moubarac JC, Louzada ML, Rauber F et al (2019) Ultra-processed foods: what they are and how to identify them. Public Health Nutr 22(5):936–941
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+Baker P, Machado P, Santos T, Sievert K, Backholer K, Hadjikakou M et al (2020) Ultra-processed foods and the nutrition transition: Global, regional and national trends, food systems transformations and political economy drivers. Obes Rev 21(12):e13126
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+Monteiro CA, Moubarac JC, Cannon G, Ng SW, Popkin B (2013) Ultra-processed products are becoming dominant in the global food system. Obes Rev 14(Suppl 2):21–28
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+13.
+Juul F, Parekh N, Martinez-Steele E, Monteiro CA, Chang VW (2022) Ultra-processed food consumption among US adults from 2001 to 2018. Am J Clin Nutr 115(1):211–221
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+14.
+Wang L, Martínez Steele E, Du M, Pomeranz JL, O’Connor LE, Herrick KA et al (2021) Trends in Consumption of Ultraprocessed Foods Among US Youths Aged 2–19 Years, 1999–2018. JAMA 326(6):519–530
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+15.
+Pinho MGM, Lakerveld J, Harbers MC, Sluijs I, Vermeulen R, Huss A et al (2021) Ultra-processed food consumption patterns among older adults in the Netherlands and the role of the food environment. Eur J Nutr 60(5):2567–2580
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+16.
+Boulangé CL, Neves AL, Chilloux J, Nicholson JK, Dumas ME (2016) Impact of the gut microbiota on inflammation, obesity, and metabolic disease. Genome Med 8(1):42
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+Lane MM, Gamage E, Travica N, Dissanayaka T, Ashtree DN, Gauci S et al (2022) Ultra-Processed Food Consumption and Mental Health: A Systematic Review and Meta-Analysis of Observational Studies. Nutrients, 14(13)
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+18.
+Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri MR et al (2020) Birjand longitudinal aging study (BLAS): the objectives, study protocol and design (wave I: baseline data gathering). J Diabetes Metab Disord 19(1):551–559
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+A healthy lifestyle - WHO recommendations World Health Organization Europe Fact Sheets: World Health Organization (2010) Available from:
+https://www.who.int/europe/news-room/fact-sheets/item/everyday-actions-for-better-health-who-recommendations
+20.
+Rezazadeh A, Omidvar N, Tucker KL (2020) Food frequency questionnaires developed and validated in Iran: a systematic review. Epidemiol Health 42:e2020015
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Monteiro CA, Cannon G, Moubarac JC, Levy RB, Louzada MLC, Jaime PC (2018) The UN Decade of Nutrition, the NOVA food classification and the trouble with ultra-processing. Public Health Nutr 21(1):5–17
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Georgiou EE, Prapiadou S, Thomopoulos V, Skondra M, Charalampopoulou M, Pachi A et al (2022) Naming ability assessment in neurocognitive disorders: a clinician’s perspective, 22(1):837
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+23.
+De Looze C, Feeney J, Seeher KM, Amuthavalli Thiyagarajan J, Diaz T, Kenny RA (2023) Assessing cognitive function in longitudinal studies of ageing worldwide: some practical considerations. Age Ageing 52(Suppl 4):iv13–iv25
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+De Marco M, Wright LM, Makovac E (2025) Item-Level Analysis of Category Fluency Test Performance: A Systematic Review and Meta-Analysis of Studies of Normal and Neurologically Abnormal Ageing. Neuropsychol Rev
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+25.
+Barton JJS, Corrow SL (2016) Recognizing and identifying people: A neuropsychological review. Cortex; a journal devoted to the study of the nervous system and behavior. 75:132–150
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+26.
+Arioli M, Crespi C, Canessa N (2018) Social Cognition through the Lens of Cognitive and Clinical Neuroscience. 2018:4283427
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+27.
+Capizzi M, Chica AB, Lupiáñez J, Charras P (2023) Attention to space and time: Independent or interactive systems? A narrative review. Psychon Bull Rev 30(6):2030–2048
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Canet-Juric L, Gelpi-Trudo R, Zamora E, Galli JI, Abusamra V, Tabullo A Executive functions contributions to copying and text production in elementary school children. Appl Neuropsychology: Child, pp 1–13
+[
+DOI
+] [
+PubMed
+]
+29.
+Association AP (2013) Diagnostic and statistical manual of mental disorders: DSM-5™, 5th edn. American Psychiatric Publishing, Inc., Arlington, VA, US, pp 947–xliv
+[
+Google Scholar
+]
+30.
+Grasso M, L’Episcopo F, Fidilio A, Olvera-Moreira MA, Toscano G, Muratore S et al Adherence to the Mediterranean diet, inflammatory biomarkers and cognitive status in older Italian adults, pp 2296-861X
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+31.
+Ren Y, Liu Q, He X, Ma L, Song Y, Chen N Sarcopenia modifies the association between diet quality and cognitive function in community-dwelling older people: a cross-sectional study. LID – 395, pp 1471–2318. 10.1186/s12877-026-07176-5
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+32.
+Gauci SA-O, Mengist B, Lotfaliany M, Forbes M, Asoudeh F, Zhang DJ et al The association between ultra-processed food exposure and cognition in older adults, pp 2509–2723. 10.1007/s11357-026-02269-w
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+33.
+Cardoso BR, Steele EM, Brayner B, Yuan X, Bransby L, Cummins H et al Ultra-processed food intake, cognitive function, and dementia risk: A cross-sectional study of middle-aged and older Australian adults, pp 2352–8729
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+34.
+Lee H, Ludwig-Borycz E, McEvoy CT, Martínez-Steele E, Khandpur N, Heeringa SG et al Ultra-processed food intake and impairment across multiple cognitive domains in nationally representative older U.S. adults, pp 2296–2565
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+35.
+Zhang K, Wu F, Clendenen TV, Afanasyeva Y, Gu Y, Koenig KL et al Association between midlife intake of ultra-processed foods and later-life subjective cognitive complaints: Evidence from the new York University women’s health study, pp 1096 – 0260
+[
+DOI
+] [
+PubMed
+]
+36.
+Buis C, Nicolaou M, Visser M, Olthof MR, Wijnhoven HA-O Ultra-processed food intake and cognitive decline in older adults, pp 1436–6215
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+37.
+Lehoczki A, Csípő T, Lipécz Á, Major DA-O, Fazekas-Pongor VA-O, Csík B et al Western Diet and Cognitive Decline: A Hungarian Perspective-Implications for the Design of the Semmelweis Study. LID – 2446, pp 2072–6643. 10.3390/nu17152446
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+38.
+Gu J, Chen L, Bao Y, Yang X, Chen X, Han Z et al Ultra-processed food intake and brain health in middle-aged and older adults, pp 1760–4788
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+39.
+Chen XA-O, Wang P, Luo W, Wang JA-OX, Sun L, Li Y et al Association of ultra-processed food consumption with prodromal, incident Parkinson’s disease and mortality, pp 1468-330X
+[
+DOI
+] [
+PubMed
+]
+40.
+Arikawa AY, Waterman A, Mishra SP, Labyak C, Williams C, Chaudhari DS et al (2025) MNCD Is Associated with Alterations in Diet Quality and Inflammatory Biomarkers in Older Adults: A Cross-Sectional Analysis of Data Collected from the Microbiome in Aging Gut and Brain (MiaGB) Consortium Cohort. LID - S0022-3166(25)00415-8 [pii], pp 1541–6100. 10.1016/j.tjnut.06.026
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+41.
+Winning L, Logan D, McEvoy CT, Farsi D, McKay GJ, Patterson CC et al Tooth loss, diet quality, and cognitive decline: A 15-year longitudinal study, pp 1760–4788
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+42.
+Vahid FA-O, Wilk PA-O, Bohn TA-O Longitudinal effects of diet quality on healthy aging - Focus on cardiometabolic health: findings from the Canadian longitudinal study on aging (CLSA), pp 1720–8319
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+43.
+Liu X, Akhtar US, Beck T, Dennis K, Evans DA, Rajan KB Hearing loss, diet, and cognitive decline: interconnections for dementia prevention, pp 2426 – 0266
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+44.
+B RC, Machado P, Steele EM (2022) Association between ultra-processed food consumption and cognitive performance in US older adults: a cross-sectional analysis of the NHANES 2011–2014. Eur J Nutr 61(8):3975–3985
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+45.
+Bian X, Chi L, Gao B, Tu P, Ru H, Lu K (2017) Gut microbiome response to sucralose and its potential role in inducing liver inflammation in mice. Front Physiol 8:272733
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+46.
+Bian X, Tu P, Chi L, Gao B, Ru H, Lu K (2017) Saccharin induced liver inflammation in mice by altering the gut microbiota and its metabolic functions. Food Chem Toxicol 107:530–539
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+47.
+Swidsinski A, Ung V, Sydora BC, Loening-Baucke V, Doerffel Y, Verstraelen H et al (2009) Bacterial overgrowth and inflammation of small intestine after carboxymethylcellulose ingestion in genetically susceptible mice. Inflamm Bowel Dis 15(3):359–364
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+48.
+Chassaing B, Koren O, Goodrich JK, Poole AC, Srinivasan S, Ley RE et al (2015) Dietary emulsifiers impact the mouse gut microbiota promoting colitis and metabolic syndrome. Nature 519(7541):92–96
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+49.
+Dunk MM, Dove A, Wang J, Sakakibara S, Carballo-Casla A, Xu W Plant-Based Diet Quality, Healthy Lifestyle, and Dementia Risk in Older Adults With Cardiometabolic Diseases, pp 2772-963X
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+50.
+Heidari Z, Mohammadipour A, Haeri P, Ebrahimzadeh-Bideskan A (2019) The effect of titanium dioxide nanoparticles on mice midbrain substantia nigra. Iran J Basic Med Sci 22(7):745–751
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+51.
+Byers T, Perry G (1992) Dietary carotenes, vitamin C, and vitamin E as protective antioxidants in human cancers. Annu Rev Nutr 12:139–159
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+52.
+Godos JA-O, Giampieri FA-O, Frias-Toral EA-O, Zambrano-Villacres RA-O, Vistorte AA-O, Yélamos Torres VA-O et al Nut Consumption Is Associated with Cognitive Status in Southern Italian Adults. LID – 521, pp 2072–6643. 10.3390/nu17030521
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+53.
+O’Reilly SA-O, Gouldson A, Wirth J, Cherbuin N, Eramudugolla R, Anstey KJ Onset of MNCD, diet quality and adherence to dietary guidelines over 12 years: the Personality and Total Health Cohort Study, pp 1475–2662
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+54.
+Huskisson E, Maggini S, Ruf M (2007) The role of vitamins and minerals in energy metabolism and well-being. J Int Med Res 35(3):277–289
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+55.
+Kaplan BJ, Crawford SG, Field CJ, Simpson JS (2007) Vitamins, minerals, and mood. Psychol Bull 133(5):747–760
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+56.
+Trichopoulou A, Naska A, Antoniou A, Friel S, Trygg K, Turrini A (2003) Vegetable and fruit: the evidence in their favour and the public health perspective. Int J Vitam Nutr Res 73(2):63–69
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+57.
+Jacka FN, Pasco JA, Mykletun A, Williams LJ, Hodge AM, O’Reilly SL et al (2010) Association of Western and traditional diets with depression and anxiety in women. Am J Psychiatry 167(3):305–311
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+58.
+Grasso M, L’Episcopo F, Fidilio A, Olvera-Moreira MA, Toscano G, Muratore S et al (2026) Adherence to the Mediterranean diet, inflammatory biomarkers and cognitive status in older Italian adults. Front Nutr 13:1809163
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+59.
+Pennisi F, Nucci D, Pinto A, Stacchini L, Veronese N, Maggi S, Signorelli C, Baldo V, Gianfredi V (2026) Adherence to the Mediterranean diet and depressive symptoms. A cross-sectional study among Italian university students: The UniFoodWaste study. Nutrition 144:113070. 10.1016/j.nut.2025.113070 Epub 2025 Dec 19. PMID: 41539167
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+60.
+Pinto A, Nucci D, Pennisi F, Stacchini L, Veronese N, Maggi S, Signorelli C, Baldo V, Gianfredi V (2025) The Relationship Between Socio-Demographic and Behavioral Characteristics and Adherence to the Mediterranean Diet: The UniFoodWaste Study Among University Students in Italy. Epidemiologia (Basel) 6(3):53. 10.3390/epidemiologia6030053 PMID: 40981084; PMCID: PMC12452464
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Supplementary Materials
+Supplementary Material 1
+(16.2KB, docx)
+Data Availability Statement
+The data supporting the findings of this study are not publicly available due to ethical and legal restrictions, including the presence of sensitive participant information and the terms of informed consent which did not include provisions for public data sharing. Access may be considered upon reasonable request to the corresponding authors, subject to approval by the relevant ethics committees and a signed data access agreement.

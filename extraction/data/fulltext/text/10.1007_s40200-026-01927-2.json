@@ -7,11 +7,11 @@
   "journal": "Journal of Diabetes & Metabolic Disorders",
   "is_oa": true,
   "oa_status": "green",
-  "extraction_status": "FULLTEXT_XML",
-  "is_fulltext": true,
+  "extraction_status": "ABSTRACT_ONLY",
+  "is_fulltext": false,
   "source_used": "ncbi_pmc_efetch",
   "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12957666&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
-  "binary_file": "data\\fulltext\\xml\\10.1007_s40200-026-01927-2.xml",
+  "binary_file": "",
   "text_file": "data\\fulltext\\text\\10.1007_s40200-026-01927-2.txt",
   "word_count": 353,
   "page_count": null,
@@ -29,6 +29,12 @@
       "source": "ncbi_pmc_efetch",
       "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12957666&retmode=xml&tool=policy_brief_pipeline&email=policybrief.pipeline@example.org",
       "result": "OK_XML"
+    },
+    {
+      "kind": "requalification",
+      "source": "accuracy-audit",
+      "url": "",
+      "result": "XML_BODY_ABSENT_ABSTRACT_ONLY"
     }
   ],
   "extracted_at": "2026-12-19T10:58:26.241368+00:00"

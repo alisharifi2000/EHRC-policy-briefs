@@ -1,5 +1,7 @@
 # Source cross-check & accuracy audit — 2026-12-21
 
+> **Update — retrieval round 2 (2026-12-21):** the counts below describe the first cross-check snapshot. After reclassifying 4 body-less XML records, importing 10 PMC HTML full texts, 3 local-journal PDFs and 4 Springer abstracts, the final snapshot is **47/68 records and 43/64 studies with full text**, 19 abstract-only and 2 metadata-only, missing full text **21 records**, findings **322 raw → 299 unique (286 local + 13 context)**. See `retrieval_upgrade_report.md` for the full retrieval log and final numbers. The historical first-pass numbers below remain for audit traceability.
+
 Scope: the 68 valid DOI records / 64 unique studies in `policy_brief_data.json`, the BLAS cohort page, and the numeric claims shown in the dashboard.
 
 ## 1. OpenAlex cross-check (60/68 DOIs returned)

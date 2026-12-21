@@ -1,2 +1,1427 @@
-## ABSTRACT
-BackgroundAbdominal obesity and low muscle strength, known separately as risk factors for mortality, might have a synergistic effect when they co-occur. Dynapenic abdominal obesity (DAO) is a condition defined by the presence of both. However, DAO’s independent and combined impact on mortality remains under investigation.ObjectiveThe objective of the present study was to evaluate the association of dynapenia, abdominal obesity, and dynapenic abdominal obesity with all-cause mortality among community-dwelling older adults.MethodsThis is a longitudinal study with a 5-year follow-up conducted involving 1,354 community-dwelling older adults (≥ 65 years) of the Birjand Longitudinal Aging Study (BLAS). Abdominal obesity and dynapenia were respectively defined based on waist circumference (> 102 cm for men and > 88 cm for women) and grip strength (< 26 kg for men and < 16 kg for women). The sample was divided into four groups: non-dynapenic/non-abdominal obesity (ND/NAO), dynapenic/non-abdominal obesity (D/NAO), non-dynapenic/abdominal obesity (ND/AO), and dynapenic/abdominal obesity (D/AO). The outcome was all-cause mortality registered through four methods: 1- telephone interview with the family of the participants during September 2018 and February 2024, 2- hospital information systems, 3- death registry of the deputy of the Health of Birjand University of Medical Sciences 4- in a subject who died at home or out of hospital death registry was verified by a verbal autopsy performed by a clinician. Univariate and multiple Logistic regression models were used to estimate the risk of all-cause mortality as a function of dynapenia and abdominal obesity in competing events controlled by age, sex, multi-morbidity, and frailty.ResultsThe mean age of the study participants was 69.77 ± 7.55 years, and about 703 (51.71%) were female. There was a statistical difference between the alive and the deceased groups in terms of sex, age, multimorbidity, and frailty. Mortality was statistically higher among dynapenic participants (P < 0.001). Unadjusted logistic regression analysis explored the relationship between D/NAO and mortality (OR = 2.18; CI 95% 1.25–3.78). In the adjusted models, no significant relationships were observed. Age and frailty had significant associations with mortality.ConclusionWhile our study found an association between dynapenia without abdominal obesity and increased mortality risk, factors like age and frailty might play a stronger role. These require further investigation to understand the independent effect of dynapenia on mortality fully.Graphical abstract Supplementary InformationThe online version contains supplementary material available at 10.1007/s40200-024-01501-8.
+J Diabetes Metab Disord
+. 2024 Oct 21;23(2):2343–2353. doi:
+10.1007/s40200-024-01501-8
+Dynapenia-abdominal obesity and mortality risk, is independent effect obscured by age and frailty?:Birjand Longitudinal Aging Study (BLAS)
+Marjan Rahimi Farahani
+Marjan Rahimi Farahani
+1
+Non-communicable Disease Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Marjan Rahimi Farahani
+1
+,
+Farshad Sharifi
+Farshad Sharifi
+2
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Farshad Sharifi
+2
+,
+Moloud Payab
+Moloud Payab
+1
+Non-communicable Disease Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Moloud Payab
+1
+,
+Zhaleh Shadman
+Zhaleh Shadman
+2
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Zhaleh Shadman
+2
+,
+Hossein Fakhrzadeh
+Hossein Fakhrzadeh
+2
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Hossein Fakhrzadeh
+2
+,
+Mitra Moodi
+Mitra Moodi
+3
+Social Determinants of Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Mitra Moodi
+3
+,
+Masoumeh Khorashadizadeh
+Masoumeh Khorashadizadeh
+3
+Social Determinants of Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Masoumeh Khorashadizadeh
+3
+,
+Mahbube Ebrahimpur
+Mahbube Ebrahimpur
+2
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Mahbube Ebrahimpur
+2,
+✉
+,
+Maryam Taheri
+Maryam Taheri
+4
+Faculty of Medicine, Cardiology Research Center, Hamadan University of Medical Sciences, Tehran, Iran
+Find articles by
+Maryam Taheri
+4
+,
+Pouya Ebrahimi
+Pouya Ebrahimi
+5
+Tehran Heart Center, Cardiovascular Disease Research Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Pouya Ebrahimi
+5
+,
+Bagher Larijani
+Bagher Larijani
+6
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Bagher Larijani
+6,
+✉
+Author information
+Article notes
+Copyright and License information
+1
+Non-communicable Disease Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+2
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+3
+Social Determinants of Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+4
+Faculty of Medicine, Cardiology Research Center, Hamadan University of Medical Sciences, Tehran, Iran
+5
+Tehran Heart Center, Cardiovascular Disease Research Institute, Tehran University of Medical Sciences, Tehran, Iran
+6
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+✉
+Corresponding author.
+Received 2024 Sep 1; Accepted 2024 Sep 4; Collection date 2024 Dec.
+© The Author(s), under exclusive licence to Tehran University of Medical Sciences 2024. Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+PMC Copyright notice
+PMCID: PMC11599648  PMID:
+39610561
+Abstract
+Background
+Abdominal obesity and low muscle strength, known separately as risk factors for mortality, might have a synergistic effect when they co-occur. Dynapenic abdominal obesity (DAO) is a condition defined by the presence of both. However, DAO’s independent and combined impact on mortality remains under investigation.
+Objective
+The objective of the present study was to evaluate the association of dynapenia, abdominal obesity, and dynapenic abdominal obesity with all-cause mortality among community-dwelling older adults.
+Methods
+This is a longitudinal study with a 5-year follow-up conducted involving 1,354 community-dwelling older adults (≥ 65 years) of the Birjand Longitudinal Aging Study (BLAS). Abdominal obesity and dynapenia were respectively defined based on waist circumference (> 102 cm for men and > 88 cm for women) and grip strength (< 26 kg for men and < 16 kg for women). The sample was divided into four groups: non-dynapenic/non-abdominal obesity (ND/NAO), dynapenic/non-abdominal obesity (D/NAO), non-dynapenic/abdominal obesity (ND/AO), and dynapenic/abdominal obesity (D/AO). The outcome was all-cause mortality registered through four methods: 1- telephone interview with the family of the participants during September 2018 and February 2024, 2- hospital information systems, 3- death registry of the deputy of the Health of Birjand University of Medical Sciences 4- in a subject who died at home or out of hospital death registry was verified by a verbal autopsy performed by a clinician. Univariate and multiple Logistic regression models were used to estimate the risk of all-cause mortality as a function of dynapenia and abdominal obesity in competing events controlled by age, sex, multi-morbidity, and frailty.
+Results
+The mean age of the study participants was 69.77 ± 7.55 years, and about 703 (51.71%) were female. There was a statistical difference between the alive and the deceased groups in terms of sex, age, multimorbidity, and frailty. Mortality was statistically higher among dynapenic participants (
+P
+< 0.001). Unadjusted logistic regression analysis explored the relationship between D/NAO and mortality (OR = 2.18; CI 95% 1.25–3.78). In the adjusted models, no significant relationships were observed. Age and frailty had significant associations with mortality.
+Conclusion
+While our study found an association between dynapenia without abdominal obesity and increased mortality risk, factors like age and frailty might play a stronger role. These require further investigation to understand the independent effect of dynapenia on mortality fully.
+Graphical abstract
+Supplementary Information
+The online version contains supplementary material available at 10.1007/s40200-024-01501-8.
+Keywords:
+Dynapenia, Abdominal obesity, Mortality, Aged, Frailty
+Introduction
+The global population is aging at an unprecedented rate, with the number of individuals aged 60 years and older projected to reach 2 billion by 2050 [
+1
+]. Aging leads to muscle loss, specifically sarcopenia, which is characterized by a decline in muscle mass and strength [
+2
+].
+Obesity is a significant risk factor for a variety of health disorders, including cardiovascular diseases, and is independently associated with an increased incidence of heart failure and mortality [
+3
+]. Several studies assessed the association of dynapenia and abdominal obesity with the mortality of older adults, and both dynapenia and abdominal obesity, on their own, have shown a variety of adverse health outcomes. In most studies conducted, low handgrip strength in older adults is associated with a range of adverse health outcomes, including increased disability and mortality, while higher handgrip strength is linked to reduced odds of these negative outcomes [
+4
+–
+9
+]. On the other hand, some studies suggest that abdominal obesity is associated with increased mortality in older adults, particularly related to certain conditions like ischemic heart disease, while other studies indicate that this association may weaken with age or even become inverse, especially in very elderly populations or certain ethnic groups [
+10
+–
+13
+].
+Dynapenic abdominal obesity (DAO), a complex health condition characterized by the coexistence of low muscle strength and excessive abdominal fat deposition, represents a significant health concern with implications for mortality outcomes [
+14
+] or may have a synergistic effect, leading to a greater risk of morbidity and mortality compared to either condition alone. The combination of dynapenia and abdominal obesity creates a metabolic milieu that predisposes individuals to an elevated risk of chronic diseases and functional decline [
+15
+]. Recent epidemiological studies have highlighted the detrimental impact of dynapenic abdominal obesity on mortality rates, demonstrating a strong association between this phenotype and an increased risk of premature death [
+16
+–
+18
+]. However, In a subsequent study, the association between dynapenic abdominal obesity and mortality was non-significant [
+19
+]. Overall, studies showed that dynapenic abdominal obesity in older adults is generally associated with a higher risk of disability, hospitalization, mortality, metabolic disorders, and cardiovascular diseases, but it may also be linked to a lower risk of certain metabolic syndrome criteria and lower all-cause and cardiovascular mortality in those aged 80 and over [
+16
+–
+22
+].
+Understanding the interplay between muscle quality, adiposity distribution, and mortality risk is essential for developing targeted interventions that address the multifaceted nature of dynapenic abdominal obesity. Therefore, the study aimed to investigate whether dynapenic abdominal obesity is associated with all-cause mortality among Iranian community-dwelling older adults in the Birjand Longitudinal Aging Study (BLAS).
+Materials and methods
+Subjects
+This 5-year prospective cohort study is based on the Birjand Longitudinal Aging Study (BLAS). The BLAS is an ongoing study that started in 2018/10 and was carried out in 1420 older adults, a representative sample of community-dwelling older adults ≥ 60 years living in urban and rural regions of Birjand County. This city is a provincial capital city located in the east of Iran. The study participants were selected using random cluster sampling based on multistage stratified cluster sampling. The details about the study design of Birjand Longitudinal Aging Study (BLAS) were discussed elsewhere [
+23
+].
+The baseline inclusion criterion was age ≥ 60 and participation ability. Those who were completely bedridden, very severely cognitively impaired, had Alzheimer’s disease, were unable to communicate, or had a very short life expectancy (less than six months) were excluded. Those not interested in participating in the study were also excluded (Fig.
+1
+).
+Fig. 1.
+Open in a new tab
+Flowchart of the study design
+BLAS interviews occur every year with the administration of questionnaires. They are asked about the occurrence of health problems and death. Furthermore, every 12 months, the participants are tested to evaluate their cognitive status, functional status, and depression. Health examinations, blood collection to determine biochemical measures, and performance tests occur five years after baseline assessment. The present analysis included 1,354 urban data for individuals aged 60 and older who participated in phase 1 (2018/10-2019/3). We examined all deaths that occurred during the 5-year follow-up (2024/2).
+Ethics approval and informed consent
+All BLAS participants gave written informed consent. Both the research ethical committee of Endocrinology and Metabolism Research Institute of Tehran University of Medical Sciences (Ethical Code: IR.TUMS.EMRI.REC.1396.00158) and the ethical committee of Birjand University of Medical Sciences (Ethical Code: IR.BUMS.Rec.1397.282) approved the Birjand longitudinal aging study (BLAS).
+Anthropometric measurements and classification of groups
+Abdominal obesity
+Baseline data for height was with the least dress and without any head cover nearest to 0.1 cm (SECA, Germany), weight measured with the least dress by calibrated SECA digital scale at nearest to 0.1 kg (SECA, Germany), and waist circumference measured just upper to iliac crest process when the non-elastic tape was at horizon level based ATP III criteria. Body mass index (BMI) was calculated by dividing weight in kilograms by height in meters squared (kg/m2). BMI classification was done according to the World Health Organization instructions: underweight (BMI < 18.5 kg/m2), normal weight (BMI ≥ 18.5 kg/m2 and < 25 kg/m2), overweight (BMI ≥ 25 kg/m2 and < 30 kg/m2) and obesity (BMI ≥ 30 kg/m2) [
+24
+]. Abdominal obesity was determined based on waist circumference > 102 cm for men and > 88 cm for women [
+25
+].
+Grip strength
+Muscle strength was measured using a hand-held dynamometer (Seahan digital hand dynameter, Seul, Korea). Participants were asked to sit with their elbows by their sides fixed at a 90-degree angle with their wrists in a neutral position and to perform the task three times, with each hand sitting and the hand scale on the table. The maximum strength attained during the three trials was used for the present analyses. Dynapenia was defined as grip strength < 26 kg for men and < 16 kg for women [
+26
+].
+Dynapenic-abdominal obesity
+BLAS participants were divided into four groups based on their dynapenia and abdominal obesity status: non-dynapenic/non-abdominal obesity (ND/NAO), non-dynapenic/abdominal obesity (ND/AO), dynapenic/non-abdominal obesity (D/NAO) and dynapenic/abdominal obesity (D/AO) [
+17
+].
+All-cause mortality
+All-cause mortality data were collected through four methods: 1- telephone interviews with the families of the participants during September 2018 and February 2024, 2- hospital information systems, 3- the death registry of the deputy of the health of Birjand University of Medical Sciences 4- in a subject who died at home or out of hospital death registry was verified by a verbal autopsy performed by a clinician.
+Covariates
+The covariates included in the present analysis constitute a broad spectrum of factors associated with mortality [
+27
+–
+29
+], such as sex, age, multimorbidity, and frailty. Socio-demographic variables (age, gender, and education) were assessed through survey questions. The baseline prevalence of specific medical conditions was established using standardized criteria that combined information from self-reported history, medical records, and a clinical medical examination and classified to less than two morbidity and multimorbidity.
+Frailty index (FI) was defined based on a cumulative approach to impairments and illnesses collectively known as deficits, including disability, diseases, physical and cognitive disorders, psychosocial risk factors, and geriatric syndromes (e.g., falls, delirium, and urinary incontinence). The presence of each condition was coded as one, and the absence of each one was coded as zero. The FI was constructed using a standardized procedure, and 30 age-related health deficits were included in calculating the FI. The FI score was the ratio between the existing deficits and the total number of evaluated deficits. Thus, the FI ranged from zero to one (zero indicating no deficits and one indicating the presence of all deficits). To detect the severity of frailty and the agreement between classifications, FI, which is a continuous score, was categorized as no-frail (0 to 0.25) and frail (> 0.25) [
+30
+].
+Statistical analysis
+Descriptive data were presented as mean, standard deviation, and ratio. Differences in baseline characteristics of individuals were evaluated using the chi-square test, t-test, and ANOVA. For all analyses, a significance level of less than 0.05 was considered. Univariate and multiple logistic regression analysis and 95% confidence intervals were used to examine the association of obesity and dynapenia with mortality. Unadjusted and adjusted hazard ratios (HR) and 95% confidence intervals (CI) for mortality risk with abdominal obesity, dynapenia, and dynapenic abdominal obesity were calculated using Cox proportional hazard models.
+Results
+Out of 1418 total planned study participants, the data of 1354 participants were followed. The mean follow-up time was 1779.96 days (standard deviation = 361.05), and the median follow-up was 1886 days with an interquartile range of 1865 to 1909. Finally, 1346 people were considered for analysis. The overall response rate of the study was 94.9%. In this study, all of the respondents were living in urban areas. Among the study participants, about 703 (51.71%) were female, and 651 (48.29%) were male, making the sex ratio 0.93. The mean age of the study participants at baseline was 69.77 years ± 7.55 SD (min 60, max 96), and about 757 (56.16), 422 (31.31), and 169 (12.54) of the study participants fell in the age groups between 60 and 69, 70–79 and ≥ 80 years, respectively.
+The majority of the participants were overweight and obese. Of the study participants, 202 (16.20%) were frail, and 566 (44.29%) had multimorbidity. Dynapenia, abdominal obesity, and dynapenic abdominal obesity were detected in 535 (39.51%), 717 (52.95%), and 286 (21.25%) participants, respectively (Tables
+1
+and
+2
+).
+Table 1.
+Baseline characteristics of BLAS (2018/2019) participants by dynapenia and abdominal obesity status (
+N
+=1,354)
+Variables
+Dynapenia
+Abdominal obesity
+Total (
+n
+=1354)
+D (
+n
+=535)
+ND (
+n
+=819)
+P
+-value
+AO (
+n
+=717)
+NAO (
+n
+=637)
+P
+value
+Sex n (%)
+Female
+703 (51.71)
+305 (57.01)
+398 ( 48.60)
+0.002
+570 (79.50)
+133 (20.88)
+Male
+651 (48.29)
+230 (42.99)
+421 (51.40)
+147 (20.50)
+504 (79.12)
+<0.001
+Age (years)
+Mean (SD)
+69.77 (7.55)
+72.50 (8.39)
+67.99 (6.34)
+<0.001
+68.57 (6.70)
+71.02 (8.16)
+<0.001
+Age group n (%)
+60-69
+757 (56.16)
+230 (42.99)
+527 (64.82)
+447 (62.87)
+310 (48.67)
+70-79
+422 (31.31)
+176 (32.90)
+246 (30.26)
+212 (29.82)
+210 (32.97)
+≥80
+169 (12.54)
+129 (24.11)
+40 (4.92)
+<0.001
+52 (7.31)
+117 (18.37)
+<0.001
+BMI n (%)
+Underweight
+63 (4.67)
+37 (6.92)
+26 (3.20)
+2 (0.28)
+61 (9.58)
+Normal weight
+485 (35.98)
+213 (39.81)
+272 (33.46)
+<0.001
+108 (15.19)
+377 (59.18)
+Overweight
+515 (38.20)
+176 (32.90)
+339 (41.70)
+324 (45.57)
+191 (29.98)
+<0.001
+Obese
+285 (21.14)
+109 (20.37)
+176 (21.65)
+277 (38.96)
+8 (1.26)
+Morbidity n (%)
+<2 Morbidity
+712 (55.71)
+288 (56.47)
+424 (55.21)
+0.656
+312 (46.29)
+400 ( 66.23)
+Multimorbidity
+566 (44.29)
+222 (43.53)
+344 (44.79)
+362 (53.71)
+204 (33.77)
+<0.001
+Frailty index n (%)
+Non-frail
+1,045 (83.80)
+364 (73.09)
+681 (90.92)
+540 (82.32)
+505 (85.45)
+Frail
+202 (16.20)
+134 (26.91)
+68 (9.08)
+<0.001
+116 (17.68)
+86 (14.55)
+0.134
+Open in a new tab
+Data are presented as proportions, means, and standard deviation. D: dynapenic, ND: nondynapenic, AO: abdominal obesity, NAO: nonabdominal obesity, BMI: body mass index
+Table 2.
+Baseline characteristics of BLAS (2018/2019) participants by dynapenic abdominal obesity status (
+N
+=1,354)
+Variables
+Subgroups
+ND/NAO
+(
+n
+=380)
+D/NAO
+(
+n
+=257)
+ND/AO
+(
+n
+=433)
+D/AO
+(
+n
+=278)
+P
+value
+Sex n (%)
+Female
+66 (17.37)
+67 (26.07)
+326 (75.29)
+238 (85.61)
+<0.001
+Male
+314 (82.63)
+190 (73.93)
+107 (24.71)
+40 (14.39)
+Age (years)
+Mean(SD)
+68.19(6.48)
+75.21 (8.59)
+67.65 (6.07)
+70.00 (7.37)
+<0.001
+Age group n (%)
+60-69
+237 (62.37)
+73 (28.40)
+290 (66.97)
+157 (56.47)
+70-79
+117 (30.79)
+93 (36.19)
+129 (29.79)
+83 (29.86)
+<0.001
+≥80
+26 (6.84)
+91 (35.41)
+14 (3.23)
+38 (13.67)
+Educational status n (%)
+Illiterate
+103 (27.11)
+153 (59.53)
+178 (41.11)
+172 (61.87)
+Lower than diploma
+162 (42.63)
+86 (33.46)
+173 (39.95)
+80 (28.78)
+Diploma
+60 (15.79)
+9 (3.50)
+50 (11.55)
+14 (5.04)
+<0.001
+Academic
+55 (14.47)
+9 (3.50)
+32 (7.39)
+12 (4.32)
+Marriage status
+Married (%)
+351 (92.37)
+201 (78.52)
+355 (81.99)
+195 (70.14)
+<0.001
+Living status
+Living alone n (%)
+20 (5.26)
+23 (8.95)
+64 (14.78)
+54 (19.42)
+<0.001
+Smoking
+Smoking n (%)
+54 (14.21)
+34 (13.23)
+19 (4.39)
+9 (3.24)
+<0.001
+BMI n (%)
+Underweight
+24 (6.32)
+37 (14.40)
+2 (0.46)
+0
+Normal weight
+215 (56.58)
+162 (63.04)
+57 (13.16)
+51 (18.35)
+Overweight
+138 (36.32)
+53 (20.62)
+201 (46.42)
+123 (44.24)
+Obese
+3 (0.79)
+5 (1.95)
+173 (39.95)
+104 (37.41)
+<0.001
+Morbidity n (%)
+<2 morbidity
+233 (64.36)
+167 (69.01)
+191 (47.04)
+121 (45.15)
+Multimorbidity
+129 (35.64)
+75 (30.99)
+215 (52.96)
+147 (54.85)
+<0.001
+Frailty n (%)
+Non-frail
+350 (92.35)
+182 (71.37)
+395 (91.44)
+216 (78.26)
+Frail
+29 (7.65)
+73 (28.63)
+37 (8.56)
+60 (21.74)
+<0.001
+Serum 25(OH) Vit D
+Low vitamin D n (%)
+227 (63.06)
+124 (51.67)
+224 (54.24)
+141 (53.21)
+0.015
+Open in a new tab
+Data are presented as proportions, means, and standard deviation. ND/NAO- nondynapenia/nonabdominal obesity, D/NAO- dynapenia/nonabdominal obesity, ND/AO- nondynapenia/ abdominal obesity, D/AO- dynapenia/ abdominal obesity, BMI-body mass index
+The individuals in the ND/AO and D/AO groups were predominantly women (75.29% and 85.61% women vs. 24.71% and 14.39% men, respectively), and the individuals in the ND/NAO and D/NAO groups were predominantly men (82.63% and 73.93% men vs. 17.37% and 26.07% women, respectively). In comparison with the ND/NAO and ND/AO groups, most of the individuals in the D/AO and D/NAO groups were frail, and individuals in D/NAO were older. Lastly, individuals in the ND/NAO group had the lowest serum vitamin D levels (
+P
+= 0.015).
+The mean follow-up was 1779.95 days (standard deviation 361.048 days), and the median follow-up was 1886 days (Interquartile 1865–1909 days). During the follow-up, 142 participants died, and the cumulative incidence of death of older adults in 5 years was 10.48%. Death proportion was statistically higher among men (
+P
+= 0.006) and older participants (aged ≥ 80 years;
+P
+< 0.001), with multimorbidity (
+P
+= 0.025) and frailty (
+P
+< 0.001). Regarding BMI and WC, normal values were observed in the group with higher mortality (
+P
+= 0.012 and 0.001, respectively), while the death proportion was statistically higher among dynapenic participants (
+P
+< 0.001) (Table
+3
+).
+Table 3.
+Baseline characteristics of BLAS (2018/2019) participants by 5-year mortality status (alive/deceased) (
+N
+=1,354)
+Variables
+Alive (
+n
+=1,210)
+Deceased (
+n
+=142)
+P
+value
+Sex n (%)
+Female
+643 (53.14)
+58 (40.85)
+0.006
+Male
+567 (46.86)
+84 (59.15)
+Age (years)
+Mean (SD)
+68.89 (6.93)
+77.21 (8.43)
+<0.001
+Age groups n (%)
+60-69
+728 (60.17)
+28 (20.59)
+<0.001
+70-79
+366 (30.25)
+56 (41.18)
+≥80
+116 (9.59)
+52 (38.24)
+BMI n (%)
+Underweight
+54 (4.46)
+9 (6.62)
+Normal weight
+421 (34.79)
+64 (47.06)
+Overweight
+476 (39.34)
+38 (27.49)
+0.012
+Obese
+259 (21.40)
+25 (18.38)
+Morbidity n (%)
+<2 morbidity
+652 (56.84)
+60 (46.51)
+Multimorbidity
+495 (43.16)
+69 (53.49)
+0.025
+Frailty n (%)
+Non-frail
+972 (86.79)
+72 (57.60)
+Frail
+148 (13.21)
+53 (42.40)
+<0.001
+Abdominal obesity n (%)
+NAO
+551 (45.54)
+85 (59.86)
+AO
+659 (54.46)
+57 (40.14)
+0.001
+Dynapenia n (%)
+ND
+761 (62.89)
+57 (40.14)
+D
+449 (37.11)
+85 (59.86)
+<0.001
+Dynapenic-obesity n (%)
+ND/NAO
+479 (39.59)
+64 (47.06)
+D/NAO
+72 (5.95)
+21 (15.44)
+ND/AO
+398 (32.89)
+26 (19.12)
+<0.001
+D/AO
+261 (21.57)
+25 (18.38)
+Open in a new tab
+Data are presented as proportions, means, and standard deviation. BMI: Body mass index, D- dynapenia, ND- non dynapenia, AO- abdominal obesity, NAO- non abdominal obesity, ND/NAO- non dynapenia/non abdominal obesity, D/NAO- dynapenia/ non abdominal obesity, ND/AO- non dynapenia/ abdominal obesity, D/AO- dynapenia/ abdominal obesity
+In univariate models, dynapenia was associated positively, and abdominal obesity was associated negatively with mortality (OR = 2.52; CI 95% 1.77–3.60,
+P
+< 0.001 and OR = 0.56; CI 95% 0.39–0.79,
+P
+= 0.001). After adjusting for associated confounders, including age, sex, BMI, multimorbidity, and frailty in multivariate models, the significant associations of dynapenia and abdominal obesity with death were lost. However, age, sex, and frailty were associated with mortality in all models (Table
+4
+).
+Table 4.
+Univariate and multivariate analyses of dynapenia-abdominal obesity combination on mortality risk (
+N
+=1,354)
+Model 1
+Unadjusted
+OR (95%CI)
+Model 2
+Adjusted
+OR (95%CI)
+Model 3
+Adjusted
+OR (95%CI)
+Model 4
+Adjusted
+OR (95%CI)
+Model 5
+Adjusted
+OR (95%CI)
+Model 6
+Adjusted
+OR (95%CI)
+Final adjusted model
+OR (95%CI)
+ND/NAO
+D/NAO
+1
+3.19 (1.98–5.14)
+1
+1.40 (0.82–2.38)
+1
+1.45 (0.85–2.48)
+1
+1.46 (0.85–2.50)
+1
+1.61 (0.92–2.83)
+1
+1.34 (0.74–2.40)
+1
+1.20 (0.67–2.12)
+ND/AO
+0.59 (0.33–1.05)
+0.63 (0.35–1.15)
+0.78 (0.41–1.51)
+0.66 (0.32–1.38)
+0.74 (0.43–1.58)
+0.76 (0.35–1.66)
+0.84 (0.42–1.64)
+D/AO
+Age (each year)
+Sex(male/female)
+BMI
+underweight
+Overweight
+Obese
+Multimorbidity
+Frailty index
+1.41 (0.82–2.40)
+-
+1.10 (0.62–1.92)
+1.12 (1.09–1.15)
+-
+1.43 (0.74–2.73)
+1.12 (1.09–1.15)
+1.46 (0.90–2.35)
+-
+1.22 (0.59–2.52)
+1.12 (1.09–1.15)
+1.45 (0.89–2.36)
+0.76 (0.33–1.74)
+0.90 (0.55–1.47)
+1.49 (0.77–2.88)
+-
+1.44 (0.68–3.04)
+1.12 (1.09–1.15)
+1.69 (1.02–2.79)
+0.76 (0.31–1.87)
+0.80 (0.47–1.34)
+1.33 (0.67–2.63)
+1.69 (1.12–2.57)
+1.17 (0.53–2.55)
+1.11 (1.08–1.14)
+1.73 (1.03–2.91)
+0.56 (0.21–1.46)
+0.83 (0.49–1.43)
+1.24 (0.61–2.52)
+1.29 (0.82–2.00)
+2.62 (1.62–4.24)
+1.25 (0.62–2.49)
+1.11 (1.08–1.14)
+1.74 (1.04–2.90)
+3.01 (1.91–4.75)
+Open in a new tab
+ND/NAO- nondynapenia/nonabdominal obesity, D/NAO- dynapenia/nonabdominal obesity, ND/AO- nondynapenia/ abdominal obesity, D/AO- dynapenia/ abdominal obesity, OR- Odds Ratio, CI- Confidence Interval
+In unadjusted logistic regression models considering four groups (ND/NAO, D/NAO, ND/AO, and D/AO) with ND/NAO as the reference category, the risk of mortality was significantly higher in D/NAO (OR = 2.18; CI 95% 1.25–3.78). No significant relationships were observed between these four groups and mortality in the adjusted models. Age and frailty had significant associations with mortality (Supplementary Table
+1
+). The combination of grip strength as quartiles and abdominal obesity with mortality showed similar results, with the difference that a significant negative relationship was also seen in the ND/AO group in an unadjusted model (Supplementary Table
+2
+). Table
+5
+presented a time-to-event analysis of the dynapenia-abdominal obesity combination on mortality risk.
+Table 5.
+Time to event analysis of dynapenia-abdominal obesity combination on mortality risk (
+N
+=1,354)
+HR (SE)
+95%CI
+P
+-value
+ND/NAO
+1
+1
+D/NAO
+1.45 (0.46)
+0.78-2.70
+0.237
+ND/AO
+0.96 (0.26)
+0.56-1.64
+0.883
+D/AO
+1.35 (0.49)
+0.66-2.77
+0.399
+Age
+1.09 (0.012)
+1.07-1.12
+<0.001
+Sex (male/female)
+1.92 (0.54)
+1.10-3.34
+0.020
+Frailty (fraiil/non-frail)
+2.54 (0.51)
+1.71-3.77
+<0.001
+Open in a new tab
+ND/NAO-non dynapenia/nonabdominal obesity, D/NAO-dynapenia/nonabdominal obesity, ND/AO- nondynapenia/ abdominal obesity, D/AO-dynapenia/ abdominal obesity, HR- Hazard Ratio, CI: Confidence Interval
+Discussion
+Our key finding showed that there is no direct association between dynapenia, abdominal obesity, or the combination of these two conditions and the risk of all-cause mortality among community-dwelling older adults. Individuals in certain categories, including dynapenic, abdominally obese, and D/NAO group in this study, might be at a greater risk of mortality due to other accompanying conditions, including age, sex, and frailty. Mortality risks during the five years of follow-up were higher for dynapenic people compared to non-dynapenic, abdominally obese, and D/NAO compared ND/NAO participants. Still, these associations were no longer statistically significant after adjustment for potential confounders. From this point of view, these results seem to partially contrast with four epidemiological studies, which reported an increased mortality risk in D/AO and D/ [
+16
+–
+18
+] or only D/NAO [
+19
+] people.
+Rossi, Andrea P et al., with a 10-year follow-up in 262 Italian men and women with an average of 71.8 ± 2.2 years, showed that DAO subjects are at higher risk of all-cause mortality than subjects with dynapenia or central fat distribution only. Mortality risk was 2.46 fold for D/AO and 1.57 fold for ND/AO [
+16
+]. Reported hazard ratios for all-cause mortality over a ten-year follow-up by da Silva Alexandre Tiago et al., for data came from 4,683 individuals from the English Longitudinal Study of Ageing (ELSA), and 1,490 from the Brazilian Health, Well-being and Aging Study (SABE) with a mean age of 71.1 ± 7.8 showed a higher risk in D/AO. Mortality risk was 1.37 fold for D/AO and 1.23 fold for ND/AO [
+17
+]. These two studies concluded that dynapenia is an important risk factor for mortality, but dynapenic abdominal obesity has the highest mortality risk among English and Brazilian older adults [
+16
+,
+17
+]. Also, regarding cardiovascular mortality, in a longitudinal study with an 8-year follow-up involving 7,030 participants of the English Longitudinal Study of Ageing study, the risk of cardiovascular mortality was 1.85 fold higher in individuals with D/AO and 1.62 fold higher in D/NAO [
+18
+]. But in two other studies, mortality risk was higher in participants with dynapenia without central fat distribution compared with the reference group. In other words, dynapenia showed a direct effect on mortality but not combined with central obesity [
+19
+,
+31
+]. One of them was the Rossi, Andrea P et al. 11-year follow-up study on 846 Italian men and women with an average of 74.5 ± 6.9 years (In the CHIANTI study) that the relative risk of death was 1.47 for D/NAO compared to with the ND/NAO group [
+19
+]. Another was Tiemy R Komatsu’s “Frailty in Brazilian Older People” study on 610 older adults with an average of 72.1 ± 5.2 years in which central obesity was not positively associated with higher mortality unless it was associated with chronic diseases.
+Direct paths showed a positive association with mortality for those who presented the combination of more diseases, male sex, low handgrip strength, and no central obesity. When indirect paths were concerned, variables such as “central obesity,” the presence of “more diseases,” and dynapenia had a mediator role [
+31
+].
+Some differences must be considered concerning possible reasons for the discrepancy between our study’s results and other studies. First of all, our population was about 2–5 years younger than the participants of the studies mentioned above. In our study, the mean age of deceased people was higher than living participants (77.21 vs. 68.89). Also, individuals in D/NAO and D/AO were older than ND/NAO and ND/NAO (75.21 and 70.00 vs. 68.19 and 67.65, respectively). There’s a strong and well-documented association between age and mortality. This means that as people get older, their risk of death increases. The rise in mortality is likely due to the accumulation of cellular damage and the decreased ability of the body to repair itself, making individuals more susceptible to diseases [
+32
+]. But this association isn’t perfectly linear. There’s some evidence that very old individuals (over 85) might have a slightly lower mortality rate compared to those just a decade younger [
+33
+]. So, differences in the mean age and age distribution across study groups may strongly affect the results. Also, while the general trend is a strong positive association between age and mortality, there’s significant variation across different populations.
+These factors contribute to this variation: socioeconomic status, race and ethnicity, lifestyle choices, healthcare access, and quality and cultural practices [
+34
+]. Biological age is also pivotal in non-cardiovascular mortality in old age [
+35
+]. Moreover, older age is associated with mortality, as mortality-related decline in life satisfaction has steeper average rates and more variance in interindividual differences [
+36
+]. Another important point is that genetic variations play a significant role in human longevity, accounting for up to a third of the variance in lifespan, particularly after age 60, with specific genes and pathways, such as APOE and FOXO3A, being associated with longer life and healthy aging [
+37
+]. Secondly, our study showed a higher prevalence of women, and the sex distribution across study groups differed. The individuals in the ND/AO and D/AO groups were predominantly women, and those in the ND/NAO and D/NAO groups were predominantly men. In none of the mentioned studies, there was no such difference in sex ratio in different groups. It is noteworthy that sex is associated with mortality rate, with males generally having higher mortality rates due to a combination of genetic, environmental, and lifestyle factors and specific vulnerabilities at different life stages [
+38
+]. Therefore, this difference can have a significant effect on the result of our study and can justify part of the contradiction between the results of our study and previous studies. Thirdly, the follow-up period in our study was shorter than previous studies, while in previous studies where significant relationships were observed, it was between 8 and 11 years. Long-term follow-up is important in epidemiologic studies to evaluate any medical condition [
+39
+].
+Fourth, similar to previous reports [
+17
+,
+18
+], we chose to categorize the study population into the ND/NAO, D/NAO, ND/AO, and D/AO groups based on suggested cutoffs for grip strength and WC (handgrip strength < 26 kg for men and < 16 kg for women; waist circumference > 102 cm for men and > 88 cm for women). The other two studies were classified based on leg isometric strength and WC tertiles [
+16
+] and handgrip strength and WC tertiles [
+19
+]. In our study, significant relationships were observed in some adjusted models in the analysis based on hand strength quartiles. Still, in the final model (adjusted for age, sex, and frailty), the association was no longer important. Also, the obtained cutoff for abdominal obesity in men and women was higher and more conservative in two study populations, 99 and 95 cm [
+19
+] and 100 cm and 87 in men and women, respectively [
+16
+]. Furthermore, in the Rossi et al. study [
+19
+] Individuals in the lowest tertile of handgrip strength (< 33 kg in men and < 19 kg in women, respectively) were considered dynapenic. These could also partially account for the differences in association with mortality observed in the studies. Fifth, it must be noted that only after adjustment for confounding variables was the association between mortality and dynapenia no longer significant. Because the D/NAO and D/AO groups had a smaller sample size than ND/NAO and ND/AO, a reduced statistical power might also explain the lack of statistical association in the more complex multivariate model.
+It is important to note that the association between dynapenia and abdominal obesity with adverse health outcomes is not necessarily causal. Other factors, such as age, sex, and lifestyle factors, may confound the relationship. In our study population, dynapenic participants had higher ages and a higher prevalence of frailty. In the multivariate analysis, age and frailty were associated with mortality and caused the significant disappearance of the association between dynapenia and death. It is suggested that muscle strength is a significant marker of mortality risk in old age, with stronger muscle strength being associated with lower mortality risk across various age groups, BMI categories, and regardless of muscle mass or physical activity levels [
+4
+–
+9
+] and Several studies suggest that in older adults, low muscle strength and mass are associated with higher mortality, influenced by factors such as diseases, inflammation, nutritional deficiency, physical inactivity, smoking, depression, and biomechanical mechanisms and that strength training may decrease mortality risk [
+40
+,
+41
+]. Also, several studies suggest that increased waist circumference is generally associated with higher mortality risk across various age groups, with some studies indicating a stronger association in middle-aged adults and others showing significant risks in older people. In contrast, one study found no association in those aged 75 [
+10
+–
+13
+,
+42
+]. Also, a high BMI may have a protective effect on mortality in older adults up to a certain point [
+43
+]. The underlying mechanisms suggested linking abdominal obesity to mortality are complex and multifaceted. One possible explanation is that abdominal obesity is a marker of metabolic dysfunction characterized by insulin resistance, chronic inflammation, and dyslipidemia [
+44
+]. These metabolic abnormalities can lead to the development of atherosclerosis, atherothrombosis, and other cardiovascular complications, which can ultimately increase the risk of mortality. However, a few studies suggest that a subset of obese individuals, including those with abdominal obesity, can be metabolically normal [
+45
+,
+46
+]. In our study population, dynapenic participants had higher ages and a higher prevalence of frailty. In the multivariate analysis, age and frailty were associated with mortality and caused the disappearance of the significant association between dynapenia and death. Therefore, frailty confounds in the relationship between dynapenia and mortality risk. Frailty is consistently associated with an increased risk of mortality in older adults, regardless of socioeconomic status, cognitive status, or specific health conditions [
+47
+,
+48
+]. The association between frailty and mortality in older people is a significant and well-established phenomenon, as evidenced by several studies [
+47
+–
+49
+]. Frailty is a complex clinical syndrome characterized by a loss of resources in various domains, leading to an increased vulnerability to stressors and a higher risk of adverse outcomes, including falls, hospitalization, dependence, morbidity, and mortality [
+49
+,
+50
+]. The underlying reasons for the increased mortality risk in frail older adults are complex and multifactorial, involving biological, clinical, and social factors [
+50
+–
+52
+]. Biologically, frailty results from decreased reserves in multiple physiological systems, leading to a loss of homeostatic capability to cope with stressors [
+52
+]. Clinically, frailty is associated with increased risks of physical and psychological burden among family caregivers and social support institutions, as well as a financial burden on health care systems [
+52
+]. So, from a public health perspective, the association between frailty and mortality has significant implications for aging societies, particularly in developing nations where population aging has occurred faster. Therefore, early identification and managing frailty in older adults are crucial to prevent adverse outcomes and improve quality of life [
+49
+,
+52
+].
+Strengths and limitations
+Our study has strengths and potential limitations that need to be considered. First, the study was conducted on a large sample of community-dwelling older adults. Second, our analysis adjusted for frailty as an important confounding variable associated with mortality. Limitations could be due to the lack of information about the age of onset of dynapenia, obesity, and years of being dynapenic and overweight. Also, we aimed to estimate all-cause mortality, and we did not consider the causes of death, type of disease, and number of years suffering from it. However, according to the World Health Organization (WHO), accidents are the fourth leading cause of death in adults aged 60 years and older, after cardiovascular diseases, cancer, and respiratory diseases, and falls are a leading cause of accidental death in older adults [
+53
+]. That is, there may have been deaths unrelated to our independent variables. As previously highlighted, the mortality of the D/NAO and D/AO subgroups was relatively small, and therefore, a reduced statistical power might have at least partially influenced our findings. Thus, the obtained results must be considered with caution.
+So, investigating the link between a variable and mortality requires acknowledging the interplay of various factors. Socioeconomic background, race/ethnicity, lifestyle choices, and access to healthcare can significantly influence observed variations in mortality risk. Addressing these complexities is crucial for a nuanced understanding.
+In conclusion, our findings suggest an association between dynapenia and mortality risk, independent of abdominal obesity. However, factors like age and frailty might have a stronger effect, potentially masking the independent impact of dynapenia on mortality. Further research is necessary to disentangle these factors and understand the true impact of dynapenia. Simple and affordable tools for assessing low muscle strength and frailty in older adults could aid in identifying high-risk populations. This could facilitate early intervention and support to prevent functional decline and ensure independence.
+Electronic supplementary material
+Below is the link to the electronic supplementary material.
+Supplementary Material 1
+(21.7KB, docx)
+Acknowledgements
+We thank all the staff working on BLAS and all participants in projects and EMRI.
+Author contributions
+MR, FS, MP, and ZS contributed to conceptualization, data curation, and analysis, as well as writing the initial draft, reviewing the final draft, and funding acquisition. HF, MM, MT, and MK contributed to Resources, Software Supervision, Validation, Writing – original draft and review, and editing. BL contributed to the Conceptualization and data curation. Funding acquisition, Investigation, Methodology, Project administration, Visualization, Writing – review & editing. All authors have read and approved the final draft.
+Funding
+EMRI supported this study.
+Data availability
+Data will be made available at a reasonable request.
+Declarations
+Ethical approval
+BLAS received ethical approval from Tehran University of Medical Sciences (IR.TUMS.EMRI.REC.1396.00158) and Birjand University of Medical Sciences (IR.BUMS.Rec.1397.282). Written informed consent was obtained from all participants.
+Conflict of interest
+The authors declare no conflict of interest.
+Footnotes
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Contributor Information
+Mahbube Ebrahimpur, Email: m-ebrahimpur@tums.ac.ir.
+Bagher Larijani, Email: emrc@tums.ac.ir.
+References
+1.
+Nations U. World Population Prospects 2019—Volume II: Demographic Profiles. World Population Prospects 2019—Volume II: Demographic Profiles. 2019.
+2.
+Wilkinson DJ, Piasecki M, Atherton P. The age-related loss of skeletal muscle mass and function: measurement and physiology of muscle fibre atrophy and muscle fibre loss in humans. Ageing Res Rev. 2018;47:123–32.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+3.
+Esparham A, Mehri A, Hadian H, Taheri M, Anari Moghadam H, Kalantari A, et al. The effect of bariatric surgery on patients with heart failure: a systematic review and Meta-analysis. Obes Surg. 2023;33(12):4125–36.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+McGrath RP, Kraemer WJ, Snih SA, Peterson MD. Handgrip strength and health in aging adults. Sports Med. 2018;48:1993–2000.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Bae E-J, Park N-J, Sohn H-S, Kim Y-H. Handgrip strength and all-cause mortality in middle-aged and older koreans. Int J Environ Res Public Health. 2019;16(5):740.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+6.
+Jeong W, Moon JY, Kim J-H. Association of absolute and relative hand grip strength with all-cause mortality among middle-aged and old-aged people. BMC Geriatr. 2023;23(1):321.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+7.
+López-Bueno R, Andersen LL, Calatayud J, Casaña J, Grabovac I, Oberndorfer M, et al. Associations of handgrip strength with all-cause and cancer mortality in older adults: a prospective cohort study in 28 countries. Age Ageing. 2022;51(5):afac117.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+8.
+Malhotra R, Tareque MI, Tan NC, Ma S. Association of baseline hand grip strength and annual change in hand grip strength with mortality among older people. Arch Gerontol Geriatr. 2020;86:103961.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Lopez-Bueno R, Andersen LL, Koyanagi A, Nunez-Cortes R, Calatayud J, Casana J, et al. Thresholds of handgrip strength for all-cause, cancer, and cardiovascular mortality: a systematic review with dose-response meta-analysis. Ageing Res Rev. 2022;82:101778.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Moura LdANe, Pagotto V, Camargo Pereira C, de Oliveira C, Silveira EA. Does abdominal obesity increase all-cause, cardiovascular disease, and cancer mortality risks in older adults? A 10-year follow-up analysis. Nutrients. 2022;14(20):4315.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+Alharbi TA, Ryan J, Freak-Poli R, Gasevic D, Scali J, Ritchie K, et al. The association of weight loss, weight status, and abdominal obesity with all-cause mortality in older adults. Gerontology. 2022;68(12):1366–74.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+David C, de Mello RB, Bruscato N, Moriguchi E. Overweight and abdominal obesity association with all-cause and cardiovascular mortality in the elderly aged 80 and over: a cohort study. J Nutr Health Aging. 2017;21(5):597–603.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+13.
+de Hollander EL, Bemelmans WJ, Boshuizen HC, Friedrich N, Wallaschofski H, Guallar-Castillón P, et al. The association between waist circumference and risk of mortality considering body mass index in 65-to 74-year-olds: a meta-analysis of 29 cohorts involving more than 58 000 elderly persons. Int J Epidemiol. 2012;41(3):805–17.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+14.
+Stenholm S, Harris TB, Rantanen T, Visser M, Kritchevsky SB, Ferrucci L. Sarcopenic obesity: definition, cause and consequences. Curr Opin Clin Nutr Metabolic Care. 2008;11(6):693–700.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+15.
+Srikanthan P, Karlamangla AS. Muscle mass index as a predictor of longevity in older adults. Am J Med. 2014;127(6):547–53.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+16.
+Rossi AP, Fantin F, Caliari C, Zoico E, Mazzali G, Zanardo M, et al. Dynapenic abdominal obesity as predictor of mortality and disability worsening in older adults: a 10-year prospective study. Clin Nutr. 2016;35(1):199–204.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+da Silva Alexandre T, Scholes S, Santos JF, de Oliveira Duarte YA, de Oliveira C. Dynapenic abdominal obesity increases mortality risk among English and Brazilian older adults: a 10-year follow-up of the ELSA and SABE studies. J Nutr Health Aging. 2018;22(1):138–44.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Ramírez PC, de Oliveira DC, de Oliveira Máximo R, de Souza AF, Luiz MM, Delinocente MLB, et al. Is dynapenic abdominal obesity a risk factor for cardiovascular mortality? A competing risk analysis. Age Ageing. 2023;52(1):afac301.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Rossi AP, Bianchi L, Volpato S, Bandinelli S, Guralnik J, Zamboni M, et al. Dynapenic abdominal obesity as a predictor of worsening disability, hospitalization, and mortality in older adults: results from the InCHIANTI study. Journals Gerontol Ser A: Biomedical Sci Med Sci. 2017;72(8):1098–104.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+da Silva Alexandre T, Aubertin-Leheudre M, Carvalho LP, de Oliveira Máximo R, Corona LP, de Brito TRP, et al. Dynapenic obesity as an associated factor to lipid and glucose metabolism disorders and metabolic syndrome in older adults–findings from SABE study. Clin Nutr. 2018;37(4):1360–6.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Sénéchal M, Dionne IJ, Brochu M. Dynapenic abdominal obesity and metabolic risk factors in adults 50 years of age and older. J Aging Health. 2012;24(5):812–26.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Lv D, Shen S, Chen X. Association between dynapenic abdominal obesity and fall risk in older adults. Clin Interv Aging. 2022:439–45.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+23.
+Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri MR, et al. Birjand longitudinal aging study (BLAS): the objectives, study protocol and design (wave I: baseline data gathering). J Diabetes Metabolic Disorders. 2020;19:551–9.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+Organization WH. Obesity: preventing and managing the global epidemic: report of a WHO consultation. 2000.
+[
+PubMed
+]
+25.
+Initiative NOE, Heart N, Lung, Institute B, Obesity NAAftSo I, EPot, et al. The practical guide: identification, evaluation, and treatment of overweight and obesity in adults. The Institute; 2002.
+26.
+Alley DE, Shardell MD, Peters KW, McLean RR, Dam T-TL, Kenny AM, et al. Grip strength cutpoints for the identification of clinically relevant weakness. Journals Gerontol Ser A: Biomedical Sci Med Sci. 2014;69(5):559–66.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+27.
+Ekram AS, Woods R, Britt C, Espinoza S, Ernst ME, Ryan J. The association between frailty and all-cause mortality in community-dwelling older individuals: an umbrella review. J Frailty Aging. 2021;10:320–6.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Nunes BP, Flores TR, Mielke GI, Thume E, Facchini LA. Multimorbidity and mortality in older adults: a systematic review and meta-analysis. Arch Gerontol Geriatr. 2016;67:130–8.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+29.
+Cooper H, Wells S, Mehta S. Are competing-risk models superior to standard Cox models for predicting cardiovascular risk in older adults? Analysis of a whole-of-country primary prevention cohort aged ≥ 65 years. Int J Epidemiol. 2022;51(2):604–14.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Sobhani A, Sharifi F, Fadayevatan R, Kamrani AAA, Moodi M, Khorashadizadeh M, et al. Low physical activity is the strongest factor associated with frailty phenotype and frailty index: data from baseline phase of Birjand Longitudinal Aging Study (BLAS). BMC Geriatr. 2022;22(1):498.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+31.
+Komatsu TR, Borim FS, Neri AL, Corona LP. Association of Dynapenia, obesity and chronic diseases with all-cause mortality of community‐dwelling older adults: a path analysis. Geriatr Gerontol Int. 2019;19(2):108–12.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+32.
+Kinzina ED, Podolskiy DI, Dmitriev SE, Gladyshev VN. Patterns of aging biomarkers, mortality, and damaging mutations illuminate the beginning of aging and causes of early-life mortality. Cell Rep. 2019;29(13):4276–84. e3.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+33.
+Rehnberg J, Fritzell J. The shape of the association between income and mortality in old age: a longitudinal Swedish national register study. SSM-Population Health. 2016;2:750–6.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+34.
+Dwyer-Lindgren L, Kendrick P, Kelly YO, Baumann MM, Compton K, Blacker BF, et al. Cause-specific mortality by county, race, and ethnicity in the USA, 2000–19: a systematic analysis of health disparities. Lancet. 2023;402(10407):1065–82.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+35.
+Liang Y, Fratiglioni L, Wang R, Santoni G, Welmer A-K, Qiu C. Effects of biological age on the associations of blood pressure with cardiovascular and non-cardiovascular mortality in old age: a population-based study. Int J Cardiol. 2016;220:508–13.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+36.
+Gerstorf D, Ram N, Röcke C, Lindenberger U, Smith J. Decline in life satisfaction in old age: longitudinal evidence for links to distance-to-death. Psychol Aging. 2008;23(1):154.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+37.
+Caruso C, Ligotti ME, Accardi G, Aiello A, Duro G, Galimberti D, et al. How important are genes to achieve longevity? Int J Mol Sci. 2022;23(10):5635.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+38.
+Kruger DJ, Nesse RM. An evolutionary life-history framework for understanding sex differences in human mortality rates. Hum Nat. 2006;17:74–97.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+39.
+Cuzick J. The importance of long-term follow up of participants in clinical trials. Br J Cancer. 2023;128(3):432–8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+40.
+Tanigava NY, de Santana FM, Premaor MO, Pereira RMR. Low muscle mass in older adults and mortality: a systematic review and meta-analysis. Revista De Med. 2021;100(esp):8.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+41.
+Jones G, Trajanoska K, Santanasto AJ, Stringa N, Kuo C-L, Atkins JL, et al. Genome-wide meta-analysis of muscle weakness identifies 15 susceptibility loci in older men and women. Nat Commun. 2021;12(1):654.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+42.
+Price GM, Uauy R, Breeze E, Bulpitt CJ, Fletcher AE. Weight, shape, and mortality risk in older persons: elevated waist-hip ratio, not high body mass index, is associated with a greater risk of death. Am J Clin Nutr. 2006;84(2):449–60.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+43.
+Javed AA, Aljied R, Allison DJ, Anderson LN, Ma J, Raina P. Body mass index and all-cause mortality in older adults: a scoping review of observational studies. Obes Rev. 2020;21(8):e13035.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+44.
+Blüher M. Adipose tissue dysfunction contributes to obesity related metabolic diseases. Best Pract Res Clin Endocrinol Metab. 2013;27(2):163–77.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+45.
+Li Z, Deng ML, Tseng C-H, Heber D. Hypertriglyceridemia is a practical biomarker of metabolic syndrome in individuals with abdominal obesity. Metab Syndr Relat Disord. 2013;11(2):87–91.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+46.
+van der A DL, Nooyens AC, van Duijnhoven FJ, Verschuren MM, Boer JM. All-cause mortality risk of metabolically healthy abdominal obese individuals: the EPIC‐MORGEN study. Obesity. 2014;22(2):557–64.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+47.
+Khandelwal D, Goel A, Kumar U, Gulati V, Narang R, Dey A. Frailty is associated with longer hospital stay and increased mortality in hospitalized older patients. J Nutr Health Aging. 2012;16:732–5.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+48.
+Chang S-F, Lin P-L. Frail phenotype and mortality prediction: a systematic review and meta-analysis of prospective cohort studies. Int J Nurs Stud. 2015;52(8):1362–74.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+49.
+Salminen M, Viljanen A, Eloranta S, Viikari P, Wuorela M, Vahlberg T, et al. Frailty and mortality: an 18-year follow-up study among Finnish community-dwelling older people. Aging Clin Exp Res. 2020;32:2013–9.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+50.
+Cano-Escalera G, Graña M, Irazusta J, Labayen I, Gonzalez-Pinto A, Besga A. Mortality risks after two years in Frail and Pre-frail older adults admitted to Hospital. J Clin Med. 2023;12(9):3103.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+51.
+Goto T, Kishimoto T, Fujiwara S, Shirayama Y, Ichikawa T. Social Frailty as a predictor of all-cause mortality and functional disability: a systematic review and meta-analysis. Sci Rep. 2024;14(1):3410.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+52.
+Santamaría-Ulloa C, Lehning AJ, Cortés-Ortiz MV, Méndez-Chacón E. Frailty as a predictor of mortality: a comparative cohort study of older adults in Costa Rica and the United States. BMC Public Health. 2023;23(1):1960.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+53.
+Burns E. Deaths from falls among persons aged ≥ 65 years—United States, 2007–2016. MMWR Morbidity and mortality weekly report. 2018;67.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Supplementary Materials
+Supplementary Material 1
+(21.7KB, docx)
+Data Availability Statement
+Data will be made available at a reasonable request.

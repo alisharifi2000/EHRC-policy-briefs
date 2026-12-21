@@ -1,0 +1,5 @@
+# Keep extracted source artifacts byte-exact (no CRLF normalization).
+extraction/data/** -text
+dashboard/downloads/** -text
+*.pdf binary
+*.xlsx binary

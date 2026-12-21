@@ -2,7 +2,7 @@
 
 **مرکز تحقیقات سلامت سالمندان دانشگاه علوم پزشکی تهران** · Elderly Health Research Center, Tehran University of Medical Sciences
 
-*Generated: 2026-12-21 | DOI records: **68** | Unique studies: **64** (after merging 4 duplicate preprint pairs) | Full text: **34/64 unique studies (53.1%)** — record level 38/68 (55.9%) | Quantitative findings: **253** from unique studies (243 local cohort + 10 literature context; 23 findings from duplicate records excluded)*
+*Generated: 2026-12-21 | DOI records: **68** | Unique studies: **64** (after merging 4 duplicate preprint pairs) | Full text: **43/64 unique studies (67.2%)** — record level 47/68 (69.1%) | Quantitative findings: **299** from unique studies (286 local cohort + 13 literature context; 23 findings from duplicate records excluded)*
 
 > **Population rule:** study-level figures use the 64 unique studies. Record-level figures use all 68 DOI records. The two denominators are shown explicitly and are not interchangeable.
 
@@ -10,20 +10,20 @@
 
 | KPI Pillar | Evidence Tier (heuristic) | Dedicated Studies | Any Mention | Full-Text / Dedicated | Citations | Headline Local Prevalence | Screening Tools |
 | :--- | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| **Sarcopenia, Dynapenia & Muscle Health** | Strong | 12 | 15 | 8 / 12 | 67 | 31.02% (ART-046) | AWGS, BIA, EWGSOP, EWGSOP2 |
-| **Frailty (Physical, Cognitive, Psych & Social)** | Strong | 6 | 8 | 3 / 6 | 84 | 62.27% (ART-002) | Fried, frailty index, frailty phenotype |
+| **Sarcopenia, Dynapenia & Muscle Health** | Strong | 12 | 15 | 10 / 12 | 67 | 31.02% (ART-046) | AWGS, BIA, EWGSOP, EWGSOP2 |
+| **Frailty (Physical, Cognitive, Psych & Social)** | Strong | 6 | 8 | 4 / 6 | 84 | 62.27% (ART-002) | Fried, frailty index, frailty phenotype |
 | **Osteoporosis, Bone Health & Fractures** | Evidence Gap | 0 | 0 | 0 / 0 | 0 | — | — |
-| **Cognitive Impairment, MCI & Dementia (MNCD)** | Strong | 15 | 20 | 5 / 15 | 77 | 64.20% (ART-014) | 6-CIT, AMT, MMSE, mini-mental |
-| **Falls, Balance & Mobility Risk** | Moderate | 5 | 13 | 4 / 5 | 40 | — | TUG, gait speed |
-| **Depression & Psychological Wellbeing** | Strong | 12 | 19 | 5 / 12 | 68 | 19.94% (ART-066) | PHQ-9 |
-| **Loneliness, Social Isolation & Health Equity** | Moderate | 6 | 15 | 1 / 6 | 33 | 44.96% (ART-011) | — |
-| **Type 2 Diabetes, Prediabetes & Metabolic Syndrome** | Strong | 10 | 19 | 4 / 10 | 51 | 32.04% (ART-026) | ATP III, HOMA-IR, HbA1c, NCEP |
-| **Hypertension, Lipids & Cardiovascular Risk** | Strong | 8 | 26 | 6 / 8 | 13 | 56.53% (ART-011) | ABSI, BRI, Framingham, TG/HDL |
-| **Malnutrition, Diet Adequacy & Ultra-Processed Foods** | Strong | 14 | 22 | 5 / 14 | 25 | 25.80% (ART-052) | FFQ, MNA |
-| **Vitamin D Deficiency, Trace Elements & Anemia** | Strong | 10 | 15 | 3 / 10 | 65 | 30.28% (ART-003) | 25(OH)D, hemoglobin |
+| **Cognitive Impairment, MCI & Dementia (MNCD)** | Strong | 15 | 20 | 6 / 15 | 77 | 64.20% (ART-014) | 6-CIT, AMT, MMSE, mini-mental |
+| **Falls, Balance & Mobility Risk** | Moderate | 5 | 14 | 4 / 5 | 40 | — | TUG, gait speed |
+| **Depression & Psychological Wellbeing** | Strong | 12 | 21 | 5 / 12 | 68 | 19.94% (ART-066) | PHQ-9 |
+| **Loneliness, Social Isolation & Health Equity** | Moderate | 6 | 15 | 2 / 6 | 33 | 44.96% (ART-011) | — |
+| **Type 2 Diabetes, Prediabetes & Metabolic Syndrome** | Strong | 10 | 21 | 7 / 10 | 51 | 32.04% (ART-026) | ATP III, HOMA-IR, HbA1c, NCEP |
+| **Hypertension, Lipids & Cardiovascular Risk** | Strong | 8 | 27 | 6 / 8 | 13 | 56.53% (ART-011) | ABSI, BRI, Framingham, TG/HDL |
+| **Malnutrition, Diet Adequacy & Ultra-Processed Foods** | Strong | 14 | 22 | 6 / 14 | 25 | 25.80% (ART-052) | FFQ, MNA |
+| **Vitamin D Deficiency, Trace Elements & Anemia** | Strong | 10 | 15 | 5 / 10 | 65 | 30.28% (ART-003) | 25(OH)D, hemoglobin |
 | **Oral Health, Tooth Loss & Periodontal Disease** | Moderate | 2 | 2 | 2 / 2 | 15 | 32.84% (ART-026) | DMFT |
-| **CKD, Chronic Pain, Sleep & Biomarkers** | Strong | 11 | 14 | 9 / 11 | 44 | — | PSQI, eGFR |
-| **Immunization, Infectious Disease & Polypharmacy** | Emerging | 2 | 7 | 0 / 2 | 1 | 70% (ART-063) | — |
+| **CKD, Chronic Pain, Sleep & Biomarkers** | Strong | 11 | 14 | 10 / 11 | 44 | — | PSQI, eGFR |
+| **Immunization, Infectious Disease & Polypharmacy** | Emerging | 2 | 7 | 1 / 2 | 1 | 70% (ART-063) | — |
 
 *Evidence tier is an evidence-coverage heuristic based on dedicated-study count and full-text availability — not GRADE or a formal quality assessment.*
 
@@ -33,7 +33,7 @@
 
 ## 3. Headline Local-Cohort Prevalence Benchmarks
 
-- **Lack of Tetanus Immunity**: **70%** — *[ART-063|ABSTRACT]* "In this study, more than 70% of the elderly lacked immunity against tetanus, indicating the need for more attention in providing more health services to the elderly."
+- **Lack of Tetanus Immunity**: **70%** — *[ART-063|FULL_TEXT]* "In this study, more than 70% of the elderly lacked immunity against tetanus, indicating the need for more attention in providing more health services to the elderly."
 - **Cognitive Impairment (6-CIT)**: **64.20%** — *[ART-014|FULL_TEXT]* "Results: According to the MMSE test, 58.3% of participants had cognitive impairment while this frequency was 64.2% based on 6-CIT test."
 - **Any Frailty (Multi-domain)**: **62.27%** — *[ART-002|ABSTRACT]* "Some type of frailty had been experienced by 62.27 % of the older adults."
 - **Cognitive Impairment (MMSE)**: **58.30%** — *[ART-014|FULL_TEXT]* "RESULTS: According to the MMSE test, 58.3% of participants had cognitive impairment, while this frequency was 64.2% based on the 6-CIT test."
@@ -42,7 +42,7 @@
 - **Periodontitis (Oral Health)**: **32.84%** — *[ART-026|FULL_TEXT]* "The prevalence of periodontitis was higher among those without DM (110, 32.84%, p = 0.390 )."
 - **Diabetes Mellitus (Wave 2)**: **32.04%** — *[ART-026|FULL_TEXT]* "RESULTS: Among the 1,011 participants, 324 (32.04%) had DM."
 - **Probable Sarcopenia**: **31.02%** — *[ART-046|FULL_TEXT]* "Results Data from 1344 elderly participants revealed that 136 individuals (10.11%) had sarcopenia, while 417 participants (31.02%) were identified with probable sarcopenia."
-- **Vitamin D Insufficiency**: **30.28%** — *[ART-003|ABSTRACT]* "RESULTS: Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels."
+- **Vitamin D Insufficiency**: **30.28%** — *[ART-003|FULL_TEXT]* "RESULTS: Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels."
 - **Type 2 Diabetes (Wave 1)**: **27.15%** — *[ART-011|FULL_TEXT]* "Results Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%."
 - **At Risk of Malnutrition (MNA)**: **25.80%** — *[ART-052|FULL_TEXT]* "Malnourished (MNA score &lt; 17) and at high risk of malnutrition (MNA score: 17- 23.5) were constituted 0.9 % and 25.8 % of the participants, respectively."
 - **Frailty (Frailty Index)**: **23.97%** — *[ART-051|FULL_TEXT]* "Results The prevalence of frailty was 21.69% according to the frailty phenotype and 23.97% according to the frailty index."
@@ -57,15 +57,15 @@
 
 | Status | DOI records (N=68) | Unique studies (N=64) |
 | :--- | ---: | ---: |
-| Full text (PDF or XML) | 38 (55.9%) | 34 (53.1%) |
-| Abstract only | 24 (35.3%) | 24 (37.5%) |
-| Metadata only | 6 (8.8%) | 6 (9.4%) |
+| Full text (PDF or XML) | 47 (69.1%) | 43 (67.2%) |
+| Abstract only | 19 (27.9%) | 19 (29.7%) |
+| Metadata only | 2 (2.9%) | 2 (3.1%) |
 
 - Open access: 55/68 records (80.9%) · 51/64 unique studies (79.7%).
 - PubMed: 50/68 records · 47/64 unique studies.
 - PMC: 43/68 records · 40/64 unique studies.
-- Extracted words: 263,999 across all records · 232,430 across unique studies.
-- Missing-fulltext workbook: `articles_without_fulltext.xlsx` — 30 records (ABSTRACT_ONLY + METADATA_ONLY).
+- Extracted words: 356,291 across all records · 324,722 across unique studies.
+- Missing-fulltext workbook: `articles_without_fulltext.xlsx` — 21 records (ABSTRACT_ONLY + METADATA_ONLY).
 
 ## 5. Evidence Gaps & Caveats
 

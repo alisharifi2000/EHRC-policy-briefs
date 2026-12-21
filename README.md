@@ -21,7 +21,7 @@ Interactive, bilingual (Persian RTL / English) healthy-aging policy-brief dashbo
 │   │   ├── step4_build_dashboard.py# embeds data + copies dashboard downloads
 │   │   └── run_pipeline.py         # one-command CLI
 │   ├── scripts/
-│   │   └── verify_policy_brief.py  # 159-check data/exports/dashboard contract verification
+│   │   └── verify_policy_brief.py  # 164-check data/exports/dashboard contract verification
 │   ├── data/
 │   │   ├── metadata/               # OpenAlex/PubMed/etc. metadata + raw cached responses
 │   │   ├── fulltext/               # PDFs, JATS XML, HTML, extracted text, full-text manifest
@@ -93,7 +93,7 @@ From the repository root:
 python extraction/scripts/verify_policy_brief.py
 ```
 
-Expected: `PASS: 159 contract checks succeeded`.
+Expected: `PASS: 164 contract checks succeeded`.
 
 ---
 
@@ -126,17 +126,17 @@ The artifact root is `dashboard/`; no file inside the dashboard reaches outside 
 
 | Metric | DOI records (N=68) | Unique studies (N=64) |
 |---|---:|---:|
-| Full text | 38 (55.9%) | 34 (53.1%) |
-| Abstract only | 24 | 24 |
-| Metadata only | 6 | 6 |
+| Full text | 47 (69.1%) | 43 (67.2%) |
+| Abstract only | 19 | 19 |
+| Metadata only | 2 | 2 |
 | Open access | 55 (80.9%) | 51 (79.7%) |
 | PubMed | 50 (73.5%) | 47 (73.4%) |
 | PMC | 43 (63.2%) | 40 (62.5%) |
 | Citations | — | 324 |
 
-- Findings: 276 raw → 23 duplicate-preprint findings excluded → 253 unique-study findings (243 local cohort + 10 literature context).
-- Missing full text: **30 records** (24 abstract-only + 6 metadata-only) — [articles_without_fulltext.xlsx](extraction/data/analysis/articles_without_fulltext.xlsx).
-- Source audit: [source_crosscheck_report.md](extraction/data/analysis/source_crosscheck_report.md) — OpenAlex/Crossref/PubMed cross-check.
+- Findings: 322 raw → 23 duplicate-preprint findings excluded → 299 unique-study findings (286 local cohort + 13 literature context).
+- Missing full text: **21 records** (19 abstract-only + 2 metadata-only) — [articles_without_fulltext.xlsx](extraction/data/analysis/articles_without_fulltext.xlsx).
+- Source audit: [source_crosscheck_report.md](extraction/data/analysis/source_crosscheck_report.md) — OpenAlex/Crossref/PubMed cross-check; [retrieval_upgrade_report.md](extraction/data/analysis/retrieval_upgrade_report.md) — round-2 PMC/local-journal/Springer retrieval log.
 - Evidence tiers are a coverage heuristic, **not GRADE**; prevalence benchmarks are single-study estimates, **not pooled**; associations are observational, **not causal**.
 
 ---

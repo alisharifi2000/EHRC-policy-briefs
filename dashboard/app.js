@@ -1802,7 +1802,7 @@
     const cMet = initChart("chart-metrics");
     if (cMet) {
       const ms = [...DATA.metric_stats].reverse();
-      setCardCopy("chart-metrics", T("metricsChartTitle", { n: fmtInt(FC.unique_study_findings) }), T("metricsChartSub"));
+      setCardCopy("chart-metrics", T("metricsChartTitle", { n: fmtInt(FC.unique_study_findings) }), T("metricsChartSub", { local: fmtInt(FC.local_cohort), context: fmtInt(FC.literature_context), dups: fmtInt(FC.duplicate_preprint_findings) }));
       setOpt(cMet, {
         textStyle: { fontFamily: fontFam() },
         tooltip: { trigger: "axis", axisPointer: { type: "shadow" } },
@@ -2061,10 +2061,10 @@
         </table>
         <div class="method-note">
           <p style="margin:0 0 4px;">${esc(isFa ? "تطبیق جمعیت‌ها (اعداد داخل کادر از چپ به راست خوانده می‌شوند):" : "Population reconciliation (numbers inside the box read left-to-right):")}</p>
-          <pre class="eq-block" dir="ltr">38 + 24 + 6 = 68 DOI records
-34 + 24 + 6 = 64 unique studies
-276 raw findings - 23 duplicate-preprint findings = 253 unique-study findings
-243 local cohort + 10 literature context = 253</pre>
+          <pre class="eq-block" dir="ltr">${RC.fulltext} + ${RC.abstract_only} + ${RC.metadata_only} = ${RC.total} DOI records
+${SC.fulltext} + ${SC.abstract_only} + ${SC.metadata_only} = ${SC.total} unique studies
+${FC.all_record_findings} raw findings - ${FC.duplicate_preprint_findings} duplicate-preprint findings = ${FC.unique_study_findings} unique-study findings
+${FC.local_cohort} local cohort + ${FC.literature_context} literature context = ${FC.unique_study_findings}</pre>
         </div>
       </article>
       <article class="method-card">

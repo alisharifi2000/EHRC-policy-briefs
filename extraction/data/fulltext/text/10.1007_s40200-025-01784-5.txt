@@ -1,4 +1,1571 @@
-INTRODUCTION: Obesity has become a global health issue, straining healthcare systems. This study investigates the correlation between vitamin D status and general and abdominal obesity in the older population of Iran.
-METHODS: This cross-sectional study uses data from the initial phase of the Birjand Longitudinal Aging Study (BLAS). We assessed the association of vitamin D levels and general and abdominal obesity while adjusting for various sociodemographic factors and lifestyle behaviours like frequency of physical activity and certain food consumption. Blood samples were taken after at least 12 h of fasting to measure serum 25(OH)D levels. The significance level was set at &lt; 0.1.
-RESULTS: Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels. Analysis revealed that individuals in the highest quartile of vitamin D had a 31% lower likelihood of abdominal obesity (OR=0.69, CI=0.46-1.03, p=0.074). Conversely, participants with vitamin D insufficiency or deficiency showed a 34% and 42% higher likelihood of abdominal obesity, respectively, based on ATP III criteria (insufficiency: OR=1.34, CI=0.96-1.87, p=0.086; deficiency: OR=1.42, CI=0.99-2.02, p=0.055). Additionally, those with vitamin D insufficiency had a 51% greater odds of general obesity according to ATP III standards (OR=1.51, CI=1.08-2.10, p=0.015). Moreover, vitamin D-insufficient individuals had a 37% and 31% higher odds of abdominal obesity based on IDF and Azizi criteria, respectively (IDF: OR=1.37, CI=0.96-1.97, p=0.081; Azizi: OR=1.31, CI=0.98-1.74, p=0.063).
-CONCLUSION: Vitamin D deficiency appears to be related to abdominal obesity, while insufficiency is connected to both general and abdominal obesity in older adults from Birjand.
+J Diabetes Metab Disord
+. 2025 Nov 17;24(2):271. doi:
+10.1007/s40200-025-01784-5
+Association between vitamin D deficiency and general and abdominal obesity in older adults: insights from baseline data of the Birjand Longitudinal Aging Study (BLAS)
+Mehdi Varmaghani
+Mehdi Varmaghani
+1
+Social Determinants of Health Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+2
+Department of Management Sciences and Health Economy, Faculty of Health, Mashhad University of Medical Sciences, Mashhad, Iran
+Find articles by
+Mehdi Varmaghani
+1,
+2
+,
+Amirmohammad Tajik
+Amirmohammad Tajik
+3
+School of Pharmacy, Mashhad University of Medical Sciences, Mashhad, Iran
+4
+Health Policy Research Center, Institute of Health, Shiraz University of Medical Sciences, Shiraz, Iran
+Find articles by
+Amirmohammad Tajik
+3,
+4
+,
+Mehraneh Movahedi Aliabadi
+Mehraneh Movahedi Aliabadi
+5
+Allergy Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+6
+Orthopedics Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+Find articles by
+Mehraneh Movahedi Aliabadi
+5,
+6
+,
+Maryam Mohammadi
+Maryam Mohammadi
+1
+Social Determinants of Health Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+7
+Department of Health Education and Health Promotion, School of Health, Mashhad University of Medical Sciences, Mashhad, Iran
+Find articles by
+Maryam Mohammadi
+1,
+7
+,
+Nikta Shobeiri
+Nikta Shobeiri
+8
+Department of Pharmaceutical Control, School of Pharmacy, Mashhad University of Medical Sciences. Sciences, Mashhad, Iran
+Find articles by
+Nikta Shobeiri
+8
+,
+Mahsa Soleimanzadeh
+Mahsa Soleimanzadeh
+1
+Social Determinants of Health Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+Find articles by
+Mahsa Soleimanzadeh
+1
+,
+Hossein Fakhrzadeh
+Hossein Fakhrzadeh
+9
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Hossein Fakhrzadeh
+9
+,
+Moloud Payab
+Moloud Payab
+10
+Non-communicable Disease Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Moloud Payab
+10
+,
+Mahboubeh Ebrahimpour
+Mahboubeh Ebrahimpour
+11
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Mahboubeh Ebrahimpour
+11
+,
+Mitra Moudi
+Mitra Moudi
+12
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+13
+School of Public Health, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Mitra Moudi
+12,
+13
+,
+Masoumeh Khorashadizadeh
+Masoumeh Khorashadizadeh
+12
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Masoumeh Khorashadizadeh
+12
+,
+Farshad Sharifi
+Farshad Sharifi
+9
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+14
+Department of Gerontology, School of Rehabilitation, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Farshad Sharifi
+9,
+14,
+✉
+Author information
+Article notes
+Copyright and License information
+1
+Social Determinants of Health Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+2
+Department of Management Sciences and Health Economy, Faculty of Health, Mashhad University of Medical Sciences, Mashhad, Iran
+3
+School of Pharmacy, Mashhad University of Medical Sciences, Mashhad, Iran
+4
+Health Policy Research Center, Institute of Health, Shiraz University of Medical Sciences, Shiraz, Iran
+5
+Allergy Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+6
+Orthopedics Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+7
+Department of Health Education and Health Promotion, School of Health, Mashhad University of Medical Sciences, Mashhad, Iran
+8
+Department of Pharmaceutical Control, School of Pharmacy, Mashhad University of Medical Sciences. Sciences, Mashhad, Iran
+9
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+10
+Non-communicable Disease Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+11
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+12
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+13
+School of Public Health, Birjand University of Medical Sciences, Birjand, Iran
+14
+Department of Gerontology, School of Rehabilitation, Tehran University of Medical Sciences, Tehran, Iran
+✉
+Corresponding author.
+Received 2025 Sep 15; Accepted 2025 Oct 27; Collection date 2025 Dec.
+© The Author(s), under exclusive licence to Tehran University of Medical Sciences 2025. Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+PMC Copyright notice
+PMCID: PMC12623526  PMID:
+41262624
+Abstract
+Introduction
+Obesity has become a global health issue, straining healthcare systems. This study investigates the correlation between vitamin D status and general and abdominal obesity in the older population of Iran.
+Methods
+This cross-sectional study uses data from the initial phase of the Birjand Longitudinal Aging Study (BLAS). We assessed the association of vitamin D levels and general and abdominal obesity while adjusting for various sociodemographic factors and lifestyle behaviours like frequency of physical activity and certain food consumption. Blood samples were taken after at least 12 h of fasting to measure serum 25(OH)D levels. The significance level was set at < 0.1.
+Results
+Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels. Analysis revealed that individuals in the highest quartile of vitamin D had a 31% lower likelihood of abdominal obesity (OR=0.69, CI=0.46–1.03, p=0.074). Conversely, participants with vitamin D insufficiency or deficiency showed a 34% and 42% higher likelihood of abdominal obesity, respectively, based on ATP III criteria (insufficiency: OR=1.34, CI=0.96–1.87, p=0.086; deficiency: OR=1.42, CI=0.99–2.02, p=0.055). Additionally, those with vitamin D insufficiency had a 51% greater odds of general obesity according to ATP III standards (OR=1.51, CI=1.08–2.10, p=0.015). Moreover, vitamin D–insufficient individuals had a 37% and 31% higher odds of abdominal obesity based on IDF and Azizi criteria, respectively (IDF: OR=1.37, CI=0.96–1.97, p=0.081; Azizi: OR=1.31, CI=0.98–1.74, p=0.063).
+Conclusion
+Vitamin D deficiency appears to be related to abdominal obesity, while insufficiency is connected to both general and abdominal obesity in older adults from Birjand.
+Keywords:
+Vitamin D, Obesity, Abdominal obesity, Aging, Older adults
+Highlights
+Vitamin D insufficiency and deficiency affected 56% of the older adults.
+Vitamin D deficiency was linked to 42% higher abdominal obesity risk.
+Age, gender, and smoking predicted obesity.
+Addressing Vitamin D deficiency may reduce obesity risks.
+Introduction
+Obesity has become a widespread global health problem over the last few decades, placing a significant strain on healthcare systems [
+1
+]. Research studies have linked elevated body mass index (BMI) to various chronic illnesses, including diabetes, hypertension, osteoarthritis, coronary heart disease, and certain types of cancer [
+2
+]. The global rate of obesity has almost tripled since 1975, primarily as a result of an increasingly inactive way of life and the consumption of unhealthy diets [
+3
+]. Presently, approximately 1 in 5 individuals over the age of 60 in Europe are obese, with 42% categorized as overweight. Findings from the SHARE project show an increase in overweight cases among men over 60 and women over 80 in Europe between 2005 and 2013, as well as a rise in obesity prevalence among both men and women aged 60 and older [
+4
+]. The overall prevalence of obesity among elderly individuals in Iran was 21.4%, with a 95% confidence interval (CI) of 16.9% to 26.6% [
+5
+].
+Vitamin D insufficiency and deficiency are now recognized as a significant global health issue, impacting populations worldwide [
+6
+]. One significant factor contributing to vitamin D deficiency is the contemporary way of living, characterized by limited outdoor physical activity and decreased exposure to sunlight. In today’s world, where sedentary jobs and indoor-focused leisure pursuits are prevalent, individuals spend less time outside, reducing their skin’s ability to produce vitamin D when exposed to sunlight. Additionally, dietary choices play a vital role in the development of vitamin D deficiency, as many individuals do not consume enough vitamin D-rich foods, such as fatty fish, fortified dairy products, and fortified cereals [
+7
+]. However, these mechanisms become less efficient with age. Limited mobility or living in care facilities often reduces exposure to sunlight. Additionally, decreased appetite and financial constraints can further complicate the situation [
+8
+]. In the skin, 7-dehydrocholesterol is converted into pre-vitamin D3 when exposed to ultraviolet B (UV-B) radiation. Studies on skin samples have shown that 7-dehydrocholesterol levels drop by over 50% between 20 and 80 during the day, regardless of weather conditions. Furthermore, aged skin produces approximately 40% less vitamin D than younger skin [
+9
+]. A recent study estimated a 13% decline in vitamin D production per decade, suggesting that by age 70, production is reduced to half of that at age 20 [
+10
+]. Additional factors contributing to the increased risk of vitamin D deficiency in older adults include reduced sensitivity to vitamin D’s role in promoting calcium absorption in the gastrointestinal tract and declining kidney function with age. The aging kidney becomes less efficient at converting 25-hydroxyvitamin D into its active form, 1,25-dihydroxyvitamin D [
+11
+]. As a result, vitamin D deficiency is more common in the older population [
+12
+].
+Getting older reduces the production of vitamin D in the skin, a precursor hormone crucial for endocrine and metabolic functions. Around 75% of older individuals worldwide are affected by vitamin D deficiency [
+13
+]. Lower serum vitamin D levels, measured as 25-hydroxyvitamin D (25(OH)D), have been reported in obese individuals compared with lean individuals [
+14
+]. Observational data suggest a link between vitamin D deficiency and a higher risk of obesity. Additionally, studies have shown that obesity is associated with lower plasma 25(OH)D levels in both observational and interventional studies [
+15
+].
+Although many studies have examined the link between vitamin D levels and obesity [
+16
+–
+18
+], few have explored the connection between abdominal obesity and vitamin D deficiency in the elderly population. Additionally, most existing research originates in Western countries, with limited data from Asian regions, particularly the Middle East, on individuals aged 60 and older. Meanwhile, Iran is becoming an aging nation, with a significant rise in its older adult population [
+19
+–
+21
+]. As a result, the health of this demographic will become increasingly important [
+22
+]. Given the limited understanding and awareness in this area, the current study aims to investigate the correlation between vitamin D status and both general and abdominal obesity in the older population of Iran using a cross-sectional approach.
+Method
+Study setting
+Birjand, the capital of South Khorasan Province in eastern Iran, had a population of approximately 261,324 in 2021. In Birjand, summers are characterized by long, hot, extremely windy conditions and arid, clear weather, while winters are freezing, dry, and predominantly clear. Throughout the year, temperatures typically range from 27 °F to 96 °F, rarely dropping below 17 °F or exceeding 102 °F [
+23
+,
+24
+].
+Participants
+This study is a cross-sectional analysis of data from the initial phase of the Birjand Longitudinal Aging Study (BLAS). The BLAS is a prospective cohort of older adults aged 60 years and above living in the community. The BLAS received approval from both the research ethical committee of the Endocrinology and Metabolism Research Institute at Tehran University of Medical Sciences (Approval ID: IR.TUMS.EMRI.REC.1396.00158) and the ethical committee at Birjand University of Medical Sciences (Approval ID: IR.BUMS.REC.1397.282). Data for the first phase of the BLAS, involving 1420 participants, were collected between October 2018 and April 2019. Furthermore, a fasting blood sample was collected to evaluate the participants’ vitamin D levels. Our study included participants aged 60 and older who were able to participate. Individuals were not eligible if they had chronic conditions that affected their diet, adhered to a specific dietary plan, such as a weight-loss regimen, or were nursing within the past year. Individuals with incomplete data were also excluded from the study. A detailed explanation of the research methodology and several papers based on this dataset have been published previously [
+25
+,
+26
+].
+Dietary evaluation
+We used a series of questions to evaluate how often certain food items were consumed, which may have affected the relationship between vitamin D levels and obesity. These inquiries considered the frequency of consumption for various food categories, including fruits (≤ 2 serves/week, 3–6 serves/week, >6 serves/week), vegetables ((≤ 2 serves/week, 3–6 serves/week, >6 serves/week)), dairy products (rarely, < 2 servings/day, 2–3 servings/day, >3 servings/day), and meat (≤ 1 time per week, 2–4 times per week, >4 times per week).
+Biochemical assessment
+To measure serum 25(OH)D levels, blood samples were taken after at least 12 h of overnight fasting. The citrated blood samples were promptly divided into two samples at the central laboratory of Birjand University of Medical Sciences. The serum was separated from the clot by centrifugation at 6000 rpm as soon as possible after collection. Then, the serum samples were stored at temperatures below − 70 °C. Biochemical parameters were measured using calorimetry methods with an auto-analyzer (Prestige 241, Tokyo, Japan). Vitamin D was measured by the ELISA method [kit of 25‑OH vitamin D, Padtan Gostar Isar (PGI Co.), using an Ap22 Speedy auto‑analyzer (Rome, Italy)], and the intra‑assay coefficient was 5.97 [
+27
+]. Serum vitamin D levels were categorized into quartiles and, according to the Institute of Medicine (IOM) criteria, defined as deficient below 30 nmol/L, inadequate to 50 nmol/L, and adequate above 50 nmol/L [
+28
+].
+Baseline characteristics assessments
+Anthropometric indices, such as height, weight, waist circumference, and hip circumference, were measured according to the National Health and Nutrition Examination Survey Anthropometry Procedures Manual, version III [
+29
+]. Height was measured to the nearest 0.1 cm with minimal clothing and no head cover, using a SECA stadiometer (Germany). The participant’s back of the head, shoulders, buttocks, and heels were aligned with the wall, and the head was in a neutral position. Weight was measured with the least clothing using a calibrated SECA digital scale to the nearest 0.1 kg. Waist circumference was measured just above the iliac crest process with a non-elastic tape at the horizon level based on the ATP III criteria. Hip circumference was measured at the greatest circumference near the greater trochanters at the horizon level with a non-elastic tape to the nearest 0.1 cm. Body mass index (BMI) was calculated by dividing of second power of weight (in kilograms) by height (in meters), and then categorized as underweight (< 18.5 kg/m2), normal weight (18.5–24.9 kg/m2), overweight (25–29.9 kg/m2), or obese (≥ 30 kg/m2) [
+30
+]. Abdominal obesity was defined as waist circumference ≥ 102 cm in males and ≥ 88 cm in females [
+31
+].
+Statistical analysis
+We used the mean and standard deviation (SD) to describe continuous variables and frequency (count, percentage) to describe categorical or nominal variables. Chi-squared tests were employed to assess the association between vitamin D status categories and other categorical variables among participants. We compared continuous variables, such as BMI and waist circumference, across vitamin D categories using analysis of variance (ANOVA). To examine the relationship between vitamin D and general and abdominal obesity, we conducted univariable and multiple logistic regression analyses by categorizing waist circumference into the dummy variable (according to the ATP III definition of high waist circumference for men and women), presenting the results as odds ratios (OR) with 95% confidence intervals (CI). Additionally, multiple linear regression analysis was utilized to determine the factors associated with vitamin D levels. The covariates included in the regression models were age, sex, marital status, BMI, waist circumference, current smoking status, and physical activity, based on previous studies. All these covariates were included in the “full models,” and the results are presented in Tables
+3
+,
+4
+and
+5
+. Furthermore, we used backward stepwise selection to retain the most relevant variables (
+p
+< 0.1) in the final regression models.
+Table 3.
+Adjusted odds ratios and 95% confidence intervals for general and abdominal obesity by serum 25(OH)D categories
+Quartiles of serum 25(OH)D
+Abdominal obesity
+General obesity
+OR (95% CI)
+P-value
+OR (95% CI)
+P-value
+Crude
+First (Ref.)
+1
+1
+Second
+0.96(0.71–1.31)
+0.810
+1.17(0.81–1.70)
+0.398
+Third
+1.08(0.79–1.48)
+0.607
+0.97(0.66–1.43)
+0.893
+Fourth
+1.21(0.89–1.66)
+0.219
+0.94(0.64–1.38)
+0.739
+Model 1
+First (Ref.)
+1
+1
+Second
+1.06(0.71–1.57)
+0.765
+1.24(0.84–1.83)
+0.272
+Third
+0.85(0.57–1.25)
+0.409
+0.90(0.60–1.33)
+0.596
+Fourth
+0.73(0.49–1.09)
+0.125
+0.80(0.54–1.20)
+0.287
+Model 2
+First (Ref.)
+1
+1
+Second
+1.04(0.71–1.55)
+0.814
+1.23(0.87–1.81)
+0.291
+Third
+0.85(0.57–1.26)
+0.423
+0.90(0.60–1.33)
+0.595
+Fourth
+0.71(0.47–1.07)
+0.105
+0.79(0.52–1.18)
+0.254
+Model 3
+First (Ref.)
+1
+1
+Second
+1.05(0.71–1.56)
+0.808
+1.24(0.84–1.83)
+0.282
+Third
+0.83(0.56–1.24)
+0.372
+0.89(0.60–1.32)
+0.563
+Fourth
+0.70(0.47–1.05)
+0.086
+0.77(0.51–1.16)
+0.209
+Final model
+First (Ref.)
+1
+1
+Second
+1.01(0.68–1.51)
+0.940
+1.25(0.84–1.84)
+0.269
+Third
+0.80(0.54–1.20)
+0.288
+0.89(0.60–1.33)
+0.580
+Fourth
+0.69(0.46–1.03)
+0.074
+0.78(0.52–1.17)
+0.237
+Open in a new tab
+Model 1: controlled for demographic variables (age, gender), Model 2: controlled for extra physical characteristics (age, gender, education year, marital status, sleep duration), Model 3: controlled for additional chronic conditions (age, gender, education year, marital status, sleep duration, current smoking, Fruit consume time), Model 4: controlled for additional lifestyle factors (age, gender, current smoking, fruit consume time, vegetable consume time, meat consume time, dairy consumption)
+Table 4.
+Adjusted odds ratios and 95% confidence intervals for abdominal obesity by serum vitamin D status
+Abdominal obesity
+Abdominal obesity (based on ATP III) by vitamin D status *
+Abdominal obesity (based on IDF) by vitamin D status **
+Abdominal obesity (based on Azizi et al’s study) in Iran by vitamin D status ***
+Sufficiency
+(> 50 nmol/L)
+Insufficiency
+(30–50 nmol/L)
+Deficiency
+(< 30 nmol/L)
+Sufficiency
+(> 50 nmol/L)
+Insufficiency
+(30–50 nmol/L)
+Deficiency
+(< 30 nmol/L)
+Sufficiency
+(> 50 nmol/L)
+Insufficiency
+(30–50 nmol/L)
+Deficiency
+(< 30 nmol/L)
+Crude
+OR
+1
+0.81(0.62–1.05)
+0.87(0.66–1.14)
+1
+0.87(0.65–1.17)
+0.71(0.52–0.96)
+1
+1.04(0.81–1.35)
+1.00(0.76–1.31)
+P-value
+0.107
+0.308
+0.372
+0.029
+0.743
+0.994
+Model 1
+OR
+1
+1.34(0.96–1.88)
+1.34(0.94–1.90)
+1
+1.34(0.95–1.90)
+0.94(0.65–1.35)
+1
+1.28(0.97–1.70)
+1.17(0.87–1.57)
+P-value
+0.086
+0.102
+0.096
+0.740
+0.080
+0.295
+Model 2
+OR
+1
+1.34(0.96–1.87)
+1.36(0.95–1.93)
+1
+1.35(0.95–1.92)
+0.95(0.66–1.38)
+1
+1.28(0.96–1.69)
+1.17(0.87–1.57)
+P-value
+0.089
+0.090
+0.098
+0.809
+0.086
+0.292
+Model 3
+OR
+1
+1.36(0.97–1.91)
+1.39(0.97–1.98)
+1
+1.39(0.97–1.98)
+1.02(0.70–1.49)
+1
+1.31(0.99–1.74)
+1.21(0.90–1.63)
+P-value
+0.074
+0.071
+0.074
+0.902
+0.059
+0.211
+Final model
+OR
+1
+1.34(0.96–1.87)
+1.42(0.99–2.02)
+1
+1.37(0.96–1.97)
+1.05(0.72–1.53)
+1
+1.31(0.98–1.74)
+1.23(0.91–1.66)
+P-value
+0.086
+0.055
+0.081
+0.785
+0.063
+0.172
+Open in a new tab
+Model 1: controlled for demographic variables (age, gender), Model 2: controlled for extra physical characteristics (age, gender, education year, marital status, sleep duration), Model 3: controlled for additional chronic conditions (age, gender, education year, marital status, sleep duration, current smoking, Fruit consumption time),
+Model 4*: controlled for additional lifestyle factors (age, gender, current smoking, fruit consume time, vegetable consume time, meat consume time, dairy consumption)
+Model 4**: controlled for additional lifestyle factors (age, gender, Education year, current smoking, fruit consume time, vegetable consume time, meat consume time)
+Model 4***: controlled for additional lifestyle factors (age, gender, marital status, sleep duration, current smoking, fruit consume time, vegetable consume time, meat consume time, dairy consumption)
+Table 5.
+Adjusted odds ratios and 95% confidence intervals for general obesity by serum vitamin D status
+General obesity (based on ATP III) by vitamin D status *
+Sufficiency
+(> 50 nmol/L)
+Insufficiency
+(30–50 nmol/L)
+Deficiency
+(< 30 nmol/L)
+Crude
+OR
+1
+1.23(0.90–1.68)
+1.08(0.77–1.51)
+P-value
+0.194
+0.661
+Model 1
+OR
+1
+1.49(1.06–2.07)
+1.24(0.87–1.76)
+P-value
+0.019
+0.234
+Model 2
+OR
+1
+1.49(1.07–2.07)
+1.25(0.88–1.78)
+P-value
+0.018
+0.213
+Model 3
+OR
+1
+1.52(1.09–2.12)
+1.28(0.89–1.82)
+P-value
+0.014
+0.177
+Final model
+OR
+1
+1.51(1.08–2.10)
+1.26(0.88–1.80)
+P-value
+0.015
+0.198
+Open in a new tab
+Model 1: controlled for demographic variables (age, gender), Model 2: controlled for extra physical characteristics (age, gender, education year, marital status, sleep duration), Model 3: controlled for additional chronic conditions (age, gender, education year, marital status, sleep duration, current smoking, Fruit consume time), Model 4: controlled for additional lifestyle factors (age, gender, current smoking, fruit consume time, vegetable consume time, meat consume time, dairy consumption)
+For sensitivity analysis, we conducted multiple logistic analyses using different cutoffs for abdominal obesity according to the International Diabetes Federation (IDF) (≥ 94 cm for men and ≥ 80 cm for women) and the Azizi et al. study in Iran (>95 cm for both genders) [
+32
+,
+33
+]. Statistical analyses were conducted using Stata version 12 (StataCorp, College Station, TX, USA).
+Results
+Population characteristics
+A total of 1420 individuals participated in the initial stage of the BLAS. After excluding subjects with incomplete data, 1278 participants (mean age 69.77 ± 7.54 years, 52.11% female) were included in the current study for analysis (Fig.
+1
+).
+Fig. 1.
+Open in a new tab
+Study participant flow and vitamin D status classification
+The demographic and clinical characteristics of the participants are presented in Table
+1
+. Among the 1278 participants, 387 (30.28%) had insufficient vitamin D levels, while 329 (25.74%) were deficient. The remaining 562 participants (43.97%) had adequate serum 25(OH)D levels. Furthermore, the distribution of sex, marital status, and smoking status varied across the different serum 25(OH)D quartiles.
+Table 1.
+Comparison of general characteristics and dietary intakes by serum 25(OH)D categories
+Variables
+Serum 25(OH)D
+Categories based on quartiles
+Categories based on IOM
+Q 1
+Q 2
+Q 3
+Q 4
+P
+-value
+Sufficiency
+(>50 nmol/L)
+Insufficiency
+(30–50 nmol/L)
+Deficiency
+(< 30 nmol/L)
+P
+-value
+N
+322
+318
+319
+319
+562(43.97)
+387(30.28)
+329(25.74)
+Age, years (Mean ± SD)
+68.99 ± 7.47
+69.31 ± 7.45
+69.65 ± 7.43
+71.16 ± 7.65
+0.94
+70.51 ± 7.61
+69.29 ± 7.39
+69.08 ± 7.51
+0.83
+Sex (N, %)
+Male
+173(28.27)
+180(29.41)
+145(23.69)
+114(18.63)
+< 0.001
+218(35.62)
+218(35.62)
+176(28.76)
+< 0.001
+Female
+149(22.37)
+138(20.72)
+174(26.13)
+205(30.78)
+344(51.65)
+169(25.38)
+153(22.97)
+Marital status (N, %)
+Single
+49(21.12)
+46(19.83)
+64(27.59)
+73(31.47)
+0.02
+127(54.74)
+52(22.41)
+53(22.84)
+0.001
+Married
+272(26.03)
+272(26.03)
+255(24.40)
+246(23.54)
+435(41.63)
+335(32.06)
+275(26.32)
+Education years (Mean ± SD)
+4.46(4.95)
+4.95(5.34)
+4.22(5.00)
+3.93(4.96)
+0.47
+4.05 ± 4.96
+4.89 ± 5.31
+4.39 ± 4.94
+0.27
+Education level (N, %)
+Illiterate
+134(23.47)
+128(22.42)
+150(26.27)
+159(27.85)
+0.20
+271(47.46)
+160(28.02)
+140(24.52)
+0.17
+Lower than a diploma
+130(27.37)
+119(25.05)
+119(25.05)
+107(22.53)
+201(42.32)
+143(30.11)
+131(27.58)
+Diploma
+35(27.78)
+37(29.37)
+27(21.43)
+27(21.43)
+47(37.30)
+44(34.92)
+35(27.78)
+Academic
+23(21.70)
+34(32.08)
+23(21.70)
+26(24.53)
+43(40.57)
+40(37.74)
+23(21.70)
+Current smoking status (N, %)
+Non-smoker
+282(24.19)
+287(24.61)
+295(25.30)
+302(25.90)
+0.01
+528(45.28)
+350(30.02)
+288(24.70)
+0.004
+Smoker
+40(35.71)
+31(27.68)
+24(21.43)
+17(15.18)
+34(30.36)
+37(33.04)
+41 (36.61)
+BMI, kg/m2 (Mean ± SD)
+26.11 ± 5.65
+26.94 ± 5.44
+26.59 ± 5.13
+26.15 ± 5.08
+0.18
+26.32 ± 5.12
+26.94 ± 5.34
+26.08 ± 5.63
+0.15
+BMI, Cat (N, %)
+Normal*
+22(37.29)
+11(18.64)
+12(20.34)
+14(23.73)
+0.33
+216(47.37)
+123(26.97)
+117(25.66)
+0.14
+Underweight **
+113(24.78)
+102(22.37)
+114(25.00)
+127(27.85)
+23(38.98)
+14(23.73)
+22(37.29)
+Overweight ***
+120(24.34)
+130(26.37)
+128(25.96)
+115(23.33)
+212(43.00)
+160(32.45)
+121(24.54)
+Obese ****
+67(24.81)
+75(27.78)
+65(24.07)
+63(23.33)
+111(41.11)
+90(33.33)
+69(25.56)
+Waist circumference, cm (Mean ± SD)
+94.52 ± 12.65
+96.68 ± 11.35
+95.44 ± 11.76
+94.52 ± 11.63
+0.24
+94.90 ± 11.56
+96.45 ± 11.61
+94.59 ± 12.66
+0.13
+Waist circumference, Cat (N, %)
+Normal*****
+163(25.96)
+164(26.11)
+155(24.68)
+146(23.25)
+0.47
+262(41.72)
+201(32.01)
+165(26.27)
+0.25
+Increased******
+159(24.46)
+154(23.69)
+164(25.23)
+173(26.62)
+300(46.15)
+186(28.62)
+164(25.23)
+Hip circumference, cm (Mean ± SD)
+98.73 ± 11.01
+100.08 ± 10.76
+100.69 ± 11.27
+99.45 ± 10.70
+0.78
+100.00 ± 10.82
+100.23 ± 11.08
+98.70 ± 10.98
+0.87
+Sleep duration
+< 6 h
+128(23.49)
+131(24.04)
+148(27.16)
+138(25.32)
+0.54
+249(45.69)
+165(30.28)
+131(24.04)
+0.38
+6–8 h
+175(26.00)
+170(25.26)
+159(23.63)
+169(25.11)
+293(43.54)
+202(30.01)
+178(26.45)
+>8 h
+19(31.67)
+17(28.33)
+319(24.96)
+319(24.96)
+20(33.33)
+20(33.33)
+20(33.33)
+Fruit consumption unit
+≤ 2 serve/week (%)
+121(26.71)
+108(23.84)
+106(23.40)
+118(26.05)
+0.54
+202(44.59)
+125(27.59)
+126(27.81)
+0.21
+3–6 serve/week (%)
+147(23.44)
+168(26.79)
+160(25.52)
+152(24.24)
+271(43.22)
+208(33.17)
+148(23.60)
+>6 serve/week (%)
+52(27.08)
+40(20.83)
+52(27.08)
+48(25.00)
+87(45.31)
+52(27.08)
+53(27.60)
+Vegetable consumption unit
+≤ 2 serve/week (%)
+168(27.63)
+134(22.04)
+153(25.16)
+153(25.16)
+0.20
+265(43.59)
+172(28.29)
+171(28.13)
+0.16
+3–6 serve/week (%)
+120(23.39)
+145(28.27)
+127(24.76)
+121(23.59)
+219(42.69)
+170(33.14)
+124(24.17)
+>serve/week (%)
+34(21.66)
+39(24.84)
+39(24.84)
+45()28.66
+78(49.68)
+45(28.66)
+34(21.66)
+Meat consumption unit
+≤ 1 time per week (%)
+133(24.86)
+126(23.55)
+143(26.73)
+133(24.86)
+0.85
+245(45.79)
+152(28.41)
+138(25.79)
+0.45
+2–4 time per week (%)
+184(25.48)
+185(25.62)
+171(23.68)
+182(25.21)
+311(43.07)
+226(31.30)
+185(25.62)
+>4 time per week (%)
+5(23.81)
+7(33.33)
+5(23.81)
+4(19.05)
+6(28.57)
+9(42.86)
+6(28.57)
+Physical activity
+Not at all
+143(22.70)
+160(25.40)
+161(25.56)
+166(26.35)
+0.52
+286(45.40)
+198(31.43)
+146(23.17)
+0.25
+1 time per week
+20(27.40)
+18(24.66)
+15(20.55)
+20(27.40)
+32(43.84)
+21(28.77)
+20(27.40)
+2 times per week
+35(24.31)
+36(25.00)
+38(26.39)
+35(24.31)
+66(44.44)
+44(30.56)
+36(25.00)
+3 times per week
+49(23.90)
+54(26.34)
+51(24.88)
+51(24.88)
+91(44.39)
+64(31.22)
+50(24.39)
+4 times or more
+89(39.56)
+60(26.67)
+76(33.78)
+SBP, mmHg (Mean ± SD)
+133.54 ± 20.58
+132.44 ± 20.92
+131.24 ± 20.99
+129.95 ± 20.25
+0.91
+130.70 ± 20.58
+132.07 ± 20.87
+133.35 ± 20.67
+0.96
+DBP, mmHg (Mean ± SD)
+79.33 ± 11.71
+77.62 ± 11.19
+78.87 ± 11.20
+77.07 ± 10.98
+0.69
+77.77 ± 10.94
+78.09 ± 11.44
+79.16 ± 11.71
+0.34
+Open in a new tab
+SD
+Standard Deviation,
+P
+-value differences between groups
+* (18.5–24.9), ** (≤ 18.5), *** (25–30), **** (≥ 30)
+***** (≤ 94 cm (M), ≤ 80 cm (F)), *** **(94–102 cm (M), 80–88 cm (F))
+Determinants of abdominal obesity
+In our analysis, the factors correlated with abdominal obesity, are detailed in Table
+2
+. Vitamin D, age, sex, years of education, current smoking status, timing of fruit consumption, and timing of vegetable consumption were considered independent variables for abdominal obesity (dependent variables).
+Table 2.
+Adjusted linear regression model using Stepwise and backward selection methods with 95% confidence intervals for abdominal obesity
+Variable
+Standardized β
+95% CI
+P
+-value*
+Lower limit
+Upper limit
+Serum 25(OH)D (nmol/L)
+−0.056
+−0.096
+−0.016
+0.006
+Sex
+−5.031
+−6.422
+−3.641
+< 0.001
+Age
+−0.172
+−0.261
+− 0.0827
+< 0.001
+Education years
+0.130
+−0.011
+0.271
+0.071
+Sleep duration (hours)
+0.130
+−0.044
+0.304
+0.143
+Current smoker
+−4.257
+−6.567
+−1.947
+< 0.001
+Fruit consumption time (serve/week)
+0.266
+−0.045
+0.579
+0.094
+Vegetable consumption time (serve/week)
+0.258
+−0.0232
+0.541
+0.072
+Meat consumption time (serve/week)
+−0.114
+−0.700
+0.470
+0.700
+Open in a new tab
+*
+P-value = differences between groups
+Association of vitamin D deficiency and obesity
+The initial analysis found no significant association between vitamin D deficiency and general and abdominal obesity across all quartiles. Even after adjusting for demographic, anthropometric, and lifestyle factors, this lack of significance persisted in all models of general obesity. While the analysis of models examining the relationship between abdominal obesity and serum 25(OH)D categories showed no significant association in the second and third quartiles, a significant association was observed in the fourth quartile of both model three and model four, respectively corresponding to a 30% and 31% lower likelihood of having abdominal obesity (model three: OR = 0.70, 95% CI = 0.47–1.05,
+p
+= 0.086; final model: OR = 0.69, 95% CI = 0.46–1.03,
+p
+= 0.074) (Table
+3
+).
+Adjusted odds ratios and 95% confidence intervals for general and abdominal obesity across different categories of serum vitamin D levels are presented in Tables
+4
+and
+5
+. While the initial crude analysis did not find a significant link between vitamin D status (sufficient, insufficient, or deficient) and general and abdominal obesity, further examination after adjusting for potential confounders revealed that participants with vitamin D insufficiency and deficiency had a 34% and 42% higher likelihood of developing abdominal obesity (based on ATP III) compared to those with normal vitamin D levels (respectively, OR = 1.34, 95% CI = 0.96-18.7,
+p
+= 0.086; OR = 1.42, 95% CI = 0.99–2.02,
+p
+= 0.055). For sensitivity analysis, we conducted multiple logistic regression analyses, both with adjustments for sex, age, and other variables based on the definition of waist circumference according to IDF guidelines and the Azizi et al. study in Iran. We did not find an association between vitamin D deficiency and general or abdominal obesity. However, a significant correlation was observed between insufficient vitamin D levels and general (based on ATP III; OR = 1.51, 95% CI = 1.08-2.10,
+p
+= 0.015) and abdominal obesity (based on IDF and Azizi; respectively OR = 1.37, 95 % CI = 0.96-1.97,
+p
+= 0.081 and OR = 1.31, 95% CI = 0.98-1.74,
+p
+= 0.063).
+Discussion
+The study found that around a quarter (25.74%) of the subjects had vitamin D deficiency (25(OH)D levels < 30 nmol/L), a figure similar to prevalence rates in Europe (13%) [
+34
+]. In Asia, vitamin D deficiency is reported to be approximately 23% [
+35
+], while rates in the Middle East and North Africa range from 31% to 67% [
+36
+]. The Indian population also shows a high prevalence of vitamin D deficiency, with estimates ranging from 50% to 90% [
+37
+]. This variation in the prevalence of vitamin D deficiency may be attributed to cultural and religious practices involving the wearing of concealing clothing, as well as limited direct sun exposure due to high summer temperatures. In regions like Birjand city in the Middle East, where people wear full-body coverings and spend time outdoors in the evening or after sunset, the risk of vitamin D deficiency is increased due to limited exposure to sunlight [
+38
+]. In their study, Holick MF and colleagues stated that personal, social, and cultural elements play a crucial role in influencing the availability of vitamin D. This is achieved through their impact on exposure to ultraviolet B (UV-B) radiation from the sun and ensuring sufficient intake from dietary sources or supplements to preserve optimal vitamin D levels [
+39
+]. Research suggests that fortified foods offer a more sustainable and cost-efficient approach, with lower costs and higher adherence rates [
+40
+,
+41
+]. Early trials involving milk, orange juice, and yogurt drinks as vehicles for customized fortification led to the market-driven inclusion of vitamin D in these products [
+42
+,
+43
+]. However, food fortification can lead to adverse effects from excessive vitamin D intake, underscoring the need to determine optimal fortification levels [
+44
+]. Since 2014, a nationwide supplementation program in Iran has provided high school students, particularly in regions with severe vitamin D deficiency, with a monthly high-dose vitamin D supplement (50,000 IU). Similar guidelines extend to adolescents, adults, and older adults attending health clinics, who also receive 50,000 IU of vitamin D monthly. Pregnant women are advised to take 1,000 IU daily. In addition to the supplementation efforts, nutrition education programs are delivered to various target groups [
+43
+,
+44
+].
+Our research found a notable inverse association between serum 25(OH) vitamin D levels and general and abdominal obesity. This discovery remained significant even after accounting for other influencing factors. Moreover, individuals with vitamin D deficiency were at a higher risk of abdominal obesity than those with adequate vitamin D levels, even after controlling for potential confounders. The findings of this study align with those of Mansouri et al.‘s study, which investigated the relationship between vitamin D deficiency and general and abdominal obesity among university professors [
+15
+].
+Numerous epidemiological studies have explored the potential link between vitamin D levels and both general and abdominal obesity in humans. Several studies have found a correlation between low serum 25(OH)D levels and obesity in both cross-sectional and longitudinal analyses [
+45
+–
+47
+]. On the other hand, several studies have failed to establish a significant association between vitamin D status and obesity [
+48
+–
+50
+]. The lack of significant findings in these studies may be due to smaller sample sizes and insufficient adjustment for confounding variables.
+Age was found to be a strong indicator of abdominal obesity in individuals within the community. Our results align with various observational, cross-sectional, community-based studies that have identified a significant correlation among age, vitamin D levels, and abdominal obesity [
+51
+–
+53
+]. The impact of age on vitamin D deficiency may stem from cultural, social, and economic factors. For instance, the prevalence of vitamin D supplementation among older adults, particularly among women accustomed to multivitamin use, could contribute to this deficiency. Additionally, differences in lifestyle between older adults and younger individuals may play a role. As modern lifestyles shift, younger people tend to live in apartments with limited outdoor activity, whereas older individuals often live in villas and engage in more physical activity [
+54
+,
+55
+].
+The strength of the current research lies in its adjustment for several key potential confounders, including age, gender, smoking status, marital status, sleep duration, and the timing of fruit, vegetable, meat, and dairy consumption. However, it is essential to note that a single measurement of serum 25(OH)D concentration may not accurately reflect long-term vitamin D status, and residual confounders may remain. Vitamin D measurement is highly sensitive, and the methods used may limit the generalizability of our study. Another limitation is that, due to the cross-sectional design, causality cannot be inferred, and temporal sequences may remain unclear. The study will continue for at least 10 years, with longitudinal analyses of the associations. Subsequent phases may provide more detailed results.
+Conclusion
+In conclusion, our study suggests that vitamin D deficiency is associated with abdominal obesity, while vitamin D insufficiency is linked to both general and abdominal obesity among older adults in Birjand. Unfortunately, there is limited research on the correlation between vitamin D insufficiency and obesity, as well as the impact of vitamin D deficiency on public health, particularly among vulnerable groups such as older adults in the Middle East, with a focus on Iran. It is essential to understand these interrelationships better to develop initiatives to reduce the prevalence of vitamin D deficiency in Iran. Immediate actions are needed to address severe vitamin D insufficiency and to raise public awareness about the importance of calcium intake and sunlight exposure for optimal bone health.
+Acknowledgements
+We sincerely thank all older adults who participated in this study and the colleagues who contributed to data collection.
+Author contributions
+The authors’ responsibilities were as follows: Sharifi F: Study Conception and Design, data acquisition, Data analysis, and Interpretation of Data. **Varmaghani M: ** Writing Original Draft, Data analysis, and Interpretation of Data **. Tajik A: ** Writing, Revising, and Editing. **Movahedi Aliabadi M: ** Writing, Revising, and Editing, Data analysis, and Interpretation of Data. **Mohammadi M: ** Acquisition of data, Writing Original Draft. **Shobeiri N: ** Acquisition of data, Writing Original Draft. **Soleimanzadeh M: ** Acquisition of data, Writing Original Draft. **Fakhrzadeh H: ** Acquisition of data. **Payab M: ** Study Conception and Design, Acquisition of data. **Ebrahimpour M: ** Study Conception and Design, Acquisition of data. **Moudi M: ** Study Conception and Design, Acquisition of data, Data analysis, and Interpretation of Data; **Khorashadizadeh M: ** Acquisition of data. All authors have reviewed and approved the manuscript.
+Funding
+The authors reported no funding received for this study.
+Data availability
+Data are available upon reasonable request. The datasets used and analysed during the current study are available from the corresponding author on reasonable request.
+Declarations
+Competing interests
+The authors declare no competing interests.
+Footnotes
+Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+References
+1.
+World Health Organization. Population-based prevention strategies for childhood obesity: report of a WHO forum and technical meeting, Geneva, 15–17 December 2009. In Population-based prevention strategies for childhood obesity: report of a WHO forum and technical meeting, Geneva, 15–17 December 2009. 2010.
+2.
+Mansouri M, Sharifi F, Yaghubi H, Varmaghani M, Tabrizi YM, Nasiri M, et al. Sugar-sweetened beverages consumption in relation to hypertension among Iranian university students: the MEPHASOUS study. Eat Weight Disord. 2020;25(4):973–82.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+3.
+Boutari C, Mantzoros CS. A 2022 update on the epidemiology of obesity and a call to action: as its twin COVID-19 pandemic appears to be receding, the obesity and dysmetabolism pandemic continues to rage on. Metabolism. 2022;133:155217.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+Pérez-Rodrigo C, Citores MG, Bárbara GH, Aranceta-Bartrina J. Prevalence of obesity and abdominal obesity in Spanish population aged 65 years and over: ENPE study. Med Clin. 2022;158(2):49–57.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Vaisi-Raygani A, Mohammadi M, Jalali R, Ghobadi A, Salari N. The prevalence of obesity in older adults in Iran: a systematic review and meta-analysis. BMC Geriatr. 2019;19(1):371.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+6.
+Bouillon R, Norman AW, Lips P. Vitamin D. deficiency. N Engl J Med. 2007;357(19):1980-1; author reply 1–2.
+[
+DOI
+] [
+PubMed
+]
+7.
+Cominacini M, Fumaneri A, Ballerini L, Braggio M, Valenti MT, Carbonare LD. Unraveling the connection: visceral adipose tissue and vitamin D levels in obesity. Nutrients. 2023;15(19):4259.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+8.
+Boucher B. J. The problems of vitamin d insufficiency in older people. Aging and disease. 2012;3(4):313–329.
+[
+PMC free article
+] [
+PubMed
+]
+9.
+Holick MF, Tai C, Chen Z, Lu, Sauter E. Vitamin D and skin physiology: AD-lightful story. J Bone Miner Res. 2007;22:V28–33.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Chalcraft JR, Cardinal LM, Wechsler PJ, Hollis BW, Gerow KG, Alexander BM, et al. Vitamin D synthesis following a single bout of sun exposure in older and younger men and women. Nutrients. 2020;12(8):2237.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+de Jongh RT, van Schoor NM, Lips P. Changes in vitamin D endocrinology during aging in adults. Mol Cell Endocrinol. 2017;453:144–50.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+van Schoor N, de Jongh R, Lips P. Worldwide vitamin D status. Feldman Pike’s Vitam D. 2024;47:75.
+[
+Google Scholar
+]
+13.
+Rontoyanni VG, Avila JC, Kaul S, Wong R, Veeranki SP. Association between obesity and serum 25 (OH) D concentrations in older Mexican adults. Nutrients. 2017;9(2):97.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+14.
+Vimaleswaran KS, Berry DJ, Lu C, Tikkanen E, Pilz S, Hiraki LT, et al. Causal relationship between obesity and vitamin D status: bi-directional Mendelian randomization analysis of multiple cohorts. PLoS Med. 2013;10(2):e1001383.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+15.
+Mansouri M, Miri A, Varmaghani M, Abbasi R, Taha P, Ramezani S, et al. Vitamin D deficiency in relation to general and abdominal obesity among high educated adults. Eat Weight Disord. 2019;24:83–90.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+16.
+Afzal S, Brøndum-Jacobsen P, Bojesen SE, Nordestgaard BG. Vitamin D concentration, obesity, and risk of diabetes: a Mendelian randomisation study. Lancet Diabetes Endocrinol. 2014;2(4):298–306.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+Khan AH, Iqbal R, Naureen G, Dar FJ, Ahmed FN. Prevalence of vitamin D deficiency and its correlates: results of a community-based study conducted in Karachi, Pakistan. Arch Osteoporos. 2012;7:275.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri MR, et al. Birjand longitudinal aging study (BLAS): the objectives, study protocol and design (wave I: baseline data gathering). J Diabetes Metab Disord. 2020;19:551–9.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Nazari T, Moodi M, Fakhrzadeh H, Khodabakhshi H, Khorashadizadeh M, Arzaghi SM, et al. The association of depressive symptoms with handgrip strength and gait speed in community-dwelling older adults: data from the baseline phase of Birjand longitudinal aging study. BMC Geriatr. 2024;24(1):393.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Mohammadi M, Mohammadnabizadeh S, Varmaghani M, Moodi M, Shrifi F, Shirazinia M, Fakhrzadeh H, Payab M. Masoumeh Khorashadizadeh, and Shohreh Naderimagham. Analyzing the association of social capital and sleep quality of the elderly community. Health Sci Rep. 2025;8(5):e70766.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Nikkhah A, Fakhrzadeh H, Moodi M, Khodabakhshi H, Khorashadizadeh M, Arzaghi SM, Varmaghani M. Hanieh-Sadat Ejtahed, and Farshad Sharifi. Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study. Geriatr Nurs. 2025;63:280–7.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Tajik A, Varmaghani M, Shirazinia M, Sharifi F, Honari S, Moodi M, Barekati H, Khorashadizadeh M, Naderimagham S. Association between individual social capital and depressed mood in older adults in Iran: results from baseline data of Birjand Longitudinal Aging Study. BMJ Open 2025;15(8):e096145. 10.1136/bmjopen-2024-096145
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+23.
+Forak M, Cheki R, Dostan, Minaei M. Identification of dust centers in Birjand City. Geogr Territorial Spat Arrangement. 2023;13(46):61–84.
+[
+Google Scholar
+]
+24.
+Niroumandfard F, Khashei A, Hashemi R, Ghorbani K. Investigation of climate change projection on temperature and precipitation parameters using CMIP6 models (case study: Birjand station). Iran J Soil Water Res. 2022;53(9):2009–26.
+[
+Google Scholar
+]
+25.
+Rezaei OM, Sharifi F, Moodi M, Zarban A, Tahergorabi R, Tahergorabi Z. The prevalence and determinants of vitamin D status among older adults: data from a longitudinal aging study. Int J Prev Med. 2023;14(1):27.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+26.
+Ross AC, Manson JE, Abrams SA, Aloia JF, Brannon PM, Clinton SK, et al. The 2011 report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine: what clinicians need to know. J Clin Endocrinol Metab. 2011;96(1):53–8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+27.
+Centers for Disease Control and Prevention. U., National Health and Nutriton Examination Survey (NHNES) Anthropometry Procedures Manual, 2007. Available from:
+https://www.cdc.gov/nchs/data/nhanes/nhanes_07_08/manual_an.pdf
+28.
+World Health Organization a. A healthy lifestyle-WHO recommendations. Geneva: World Health Organization; 2010.
+[
+Google Scholar
+]
+29.
+Luo A, Tang Z, Xu X, Li C, Zhou D, Xiao D, et al. Cutoffs of different body measurement indexes of central obesity in patients with type 2 diabetes. Sci Rep. 2024;14(1):2154.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Alberti KGMM, Zimmet P, Shaw J. Metabolic syndrome—a new world-wide definition. A consensus statement from the international diabetes federation. Diabet Med. 2006;23(5):469–80.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+31.
+Azizi F, Khalili D, Aghajani H, Esteghamati A, Hosseinpanah F, Delavari A, et al. Appropriate waist circumference cut-off points among Iranian adults: the first report of the Iranian National Committee of Obesity; 2010.
+[
+PubMed
+]
+32.
+Amrein K, Scherkl M, Hoffmann M, Neuwersch-Sommeregger S, Köstenberger M, Tmava Berisha A, et al. Vitamin D deficiency 2.0: an update on the current status worldwide. Eur J Clin Nutr. 2020;74(11):1498–513.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+33.
+Jiang Z, Pu R, Li N, Chen C, Li J, Dai W, et al. High prevalence of vitamin D deficiency in Asia: a systematic review and meta-analysis. Crit Rev Food Sci Nutr. 2023;63(19):3602–11.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+34.
+Chakhtoura M, Rahme M, Chamoun N, Fuleihan GE-H. Vitamin D in the Middle East and North Africa. Bone Rep. 2018;8:135–46.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+35.
+Harinarayan C, Joshi SR. Vitamin D status in India–its implications and remedial measures. JAPI. 2009;57:40–8.
+[
+PubMed
+] [
+Google Scholar
+]
+36.
+Barmaki O, Mansour A, Moodi M, Mirahmad M, Fakhrzadeh H, Arzaghi M, et al. Serum vitamin D status and cognitive function in Iranian older adults: evidence from the Birjand longitudinal aging study. J Nutr. 2023;153(8):2312–9.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+37.
+Holick MF, Tian XQ, Allen M. Evolutionary importance for the membrane enhancement of the production of vitamin D3 in the skin of poikilothermic animals. Proc Natl Acad Sci U S A. 1995;92(8):3124–6.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+38.
+Nikooyeh B, Abdollahi Z, Hajifaraji M, Alavi-Majd H, Salehi F, Yarparvar AH, et al. Vitamin D status, latitude and their associations with some health parameters in children: national food and nutrition surveillance. J Trop Pediatr. 2017;63(1):57–64.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+39.
+Horton S, Mannar MV. Economics of food fortification. Food fortification in a globalized world. Elsevier; 2018. pp. 299–304.
+40.
+Tangestani H, Djafarian K, Shab-Bidar S. The effect of daily consumption of different doses of fortified lavash bread versus plain bread on serum vitamin-D status, body composition, metabolic and inflammatory biomarkers, and gut microbiota in apparently healthy adult: study protocol of a randomized clinical trial. Trials. 2019;20:1–8.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+41.
+Nikooyeh B, Neyestani T. Efficacy of food fortification with vitamin D in Iranian adults: a systematic review and meta-analysis. Nutr Food Sci Res. 2018;5(4):1–6.
+[
+Google Scholar
+]
+42.
+Nakhaee S, Yaghoubi MA, Zarban A, Amirabadizadeh A, Faghihi V, Javadmoosavi SY, et al. Vitamin D deficiency and its associated risk factors in normal adult population of Birjand, Iran. Clin Nutr ESPEN. 2019;32:113–7.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+43.
+Aghapour B, Kheirouri S, Alizadeh M, Khodayari-Zarnaq R. Vitamin D deficiency prevention policies in Iran: a retrospective policy analysis. Front Nutr. 2023;10:1249402.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+44.
+Zandieh N, Hemami MR, Darvishi A, Hasheminejad SM, Abdollahi Z, Zarei M, et al. The cost-effectiveness analysis of a nationwide vitamin D supplementation program among Iranian adolescents for adulthood cardiovascular diseases prevention. Public Health. 2021;198:340–7.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+45.
+Mba CM, Koulman A, Forouhi NG, Sharp SJ, Imamura F, Jones K, Meadows SR, Assah F, Mbanya JC, Nick J. Wareham. Association between Circulating 25-hydroxy vitamin D and Cardiometabolic Risk Factors in Adults in Rural and Urban Settings. Nutr Diabetes 2022;12(1):1–8. Accessed October 17, 2025. 10.1038/s41387-022-00215-1
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+46.
+Mai X, Chen Y, Camargo CA, Langhammer A. Cross-sectional and prospective cohort study of serum 25-Hydroxyvitamin D level and obesity in adults: The HUNT Study. Am J Epidemiol. 2012;175(10):1029–1036. Accessed October 17, 2025. 10.1093/aje/kwr456
+[
+DOI
+] [
+PubMed
+]
+47.
+Ren Z, Zhao A, Wang Y, Meng L, Szeto IM-Y, Yang C, Wang M et al. Association of serum 25-hydroxy vitamin D with obesity-related indices in Chinese adults: A cross-sectional study. Food Sci Nutr. 2021;9(4):2260–2268. Accessed October 17, 2025. 10.1002/fsn3.2201
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+48.
+Alharbi AF, Ali M, Alrefaey YI, Filimban HA, Abdulrhman S, Alhwaity A, Alamoudi, Khan MA. Association between serum vitamin D levels and body mass index status: A cross-sectional study at King Khalid Hospital, Jeddah, Saudi Arabia, from 2019 to 2020. Cureus 2023;15(10):e46927. Accessed October 17, 2025. 10.7759/cureus.46927
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+49.
+Patriota P, Rezzi S, Guessous I, Marques-Vidal P. No association between vitamin D and weight gain: A prospective, population-based study. Nutrients 2022;14(15):3185. Accessed October 17, 2025. 10.3390/nu14153185
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+50.
+Khorvash F, Mottaghi T, Askari G, Maracy MR, Ghiasvand R, Maghsoudi Z, Iraj B, Nejad MA. The association between serum vitamin D levels with general and abdominal obesity among patients with migraine. Int J Prevent Med. 4(Suppl 2 S313). Accessed October 17, 2025.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3678238/
+[
+PMC free article
+] [
+PubMed
+]
+51.
+Smith RJ, Nathan DM, Arslanian SA, Groop L, Rizza RA, Rotter JI. Individualizing therapies in type 2 diabetes mellitus based on patient characteristics: What we know and what we need to know. J Clin Endocrinol Metab. 2010;95(4):1566–1574. Accessed October 17, 2025. 10.1210/jc.2009-1966
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+52.
+Hajhashemy Z, Foshati S, Saneei P. Relationship between abdominal obesity (based on waist circumference) serum vitamin D levels: A systematic review meta-analysis of epidemiologic studies. Nutr Rev. 2022;80(5):1105–1117. Accessed October 17, 2025. 10.1093/nutrit/nuab070
+[
+DOI
+] [
+PubMed
+]
+53.
+Tamer G et al. Is vitamin D deficiency an independent risk factor for obesity and abdominal obesity in women? Endokrynol Pol. 2012;63(3):196–201. 10.5603/ep.25170
+[
+PubMed
+]
+54.
+Rezaei OM, Sharifi F, Moodi M, Zarban A, Tahergorabi R, Tahergorabi Z. The prevalence determinants of vitamin D status among older adults: Data from a Longitudinal Aging Study. Int J Prev Med. 2023;14:27. Accessed October 17, 2025. 10.4103/ijpvm.ijpvm_366_21
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+55.
+Moutzouri E, Beglinger S, Feller M, et al. Inappropriate vitamin D supplementation among multimorbid older patients: a multicountry analysis. BMC Geriatr. 2025;25(1):541. 10.1186/s12877-025-06189-w.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Data Availability Statement
+Data are available upon reasonable request. The datasets used and analysed during the current study are available from the corresponding author on reasonable request.

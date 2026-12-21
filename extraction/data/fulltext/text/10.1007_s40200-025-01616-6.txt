@@ -1,5 +1,1490 @@
-OBJECTIVES: Sarcopenia could be linked to abdominal obesity through various mechanisms. The aim of the current study was to evaluate the association between sarcopenia and abdominal obesity among community-dwelling aged population.
-METHODS: Data were collected from 1356 eligible older adults (≥ 60 years) who participated in the baseline phase of Birjand Longitudinal Aging Study (BLAS) in 2019. Body mass index (BMI), waist circumference (WC), hip circumference (HC), waist-to-height ratio (WHtR), waist-to-hip ratio (WHR), a body shape index (ABSI), body roundness index (BRI), and body adiposity index (BAI) were measured. Sarcopenia was assessed based on hand grip strength, appendicular skeletal muscle mass (ASMM) and gait speed.
-RESULTS: In the studied population, 834 individuals were sarcopenic. The best predictors of sarcopenia and low gait speed were BAI and WHtR (AUC = 0.61 to 0.65). All abdominal obesity indices were risk factors for sarcopenia, except for WHR. ABSI was significantly and directly associated with sarcopenia, only in the crude model (OR (95%CI): 1.14 (1.02; 1.28), P = 0.02). WHR, WHtR, BMI, and WC increased and ABSI decreased the odds of low handgrip strength.
-CONCLUSIONS: Most abdominal obesity indices were identified as risk factors for sarcopenia except for WHR. Anthropometric indices can be considered for evaluating the risk of sarcopenia in the elderly.
-SUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s40200-025-01616-6.
+J Diabetes Metab Disord
+. 2025 Apr 5;24(1):95. doi:
+10.1007/s40200-025-01616-6
+Abdominal obesity as a risk factor for sarcopenia among the community-dwelling older adults: data from baseline phase of Birjand longitudinal aging study
+Niusha Amirani
+Niusha Amirani
+1
+Faculty of Medicine, Alborz University of Medical Sciences, Karaj, Iran
+Find articles by
+Niusha Amirani
+1
+,
+Kian Goudarzi
+Kian Goudarzi
+2
+Faculty of Medicine, Shahid Beheshti University of Medical Sciences, Tehran, Iran
+Find articles by
+Kian Goudarzi
+2
+,
+Zohreh Sajadi Hezaveh
+Zohreh Sajadi Hezaveh
+3
+Sydney School of Health Sciences, Faculty of Medicine and Health, The University of Sydney, Sydney, NSW Australia
+Find articles by
+Zohreh Sajadi Hezaveh
+3
+,
+Mitra Moodi
+Mitra Moodi
+4
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+5
+School of Health, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Mitra Moodi
+4,
+5
+,
+Hossein Fakhrzadeh
+Hossein Fakhrzadeh
+6
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Hossein Fakhrzadeh
+6
+,
+Masoumeh Khorashadizadeh
+Masoumeh Khorashadizadeh
+4
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Masoumeh Khorashadizadeh
+4
+,
+Huriye Khodabakhshi
+Huriye Khodabakhshi
+4
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+Find articles by
+Huriye Khodabakhshi
+4
+,
+Shohreh Naderimagham
+Shohreh Naderimagham
+6
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Shohreh Naderimagham
+6
+,
+Akam Ramezani
+Akam Ramezani
+7
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Akam Ramezani
+7
+,
+Hanieh-Sadat Ejtahed
+Hanieh-Sadat Ejtahed
+8
+Obesity and Eating Habits Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Hanieh-Sadat Ejtahed
+8,
+✉
+,
+Farshad Sharifi
+Farshad Sharifi
+6
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+Find articles by
+Farshad Sharifi
+6,
+✉
+Author information
+Article notes
+Copyright and License information
+1
+Faculty of Medicine, Alborz University of Medical Sciences, Karaj, Iran
+2
+Faculty of Medicine, Shahid Beheshti University of Medical Sciences, Tehran, Iran
+3
+Sydney School of Health Sciences, Faculty of Medicine and Health, The University of Sydney, Sydney, NSW Australia
+4
+Geriatric Health Research Center, Birjand University of Medical Sciences, Birjand, Iran
+5
+School of Health, Birjand University of Medical Sciences, Birjand, Iran
+6
+Elderly Health Research Center, Endocrinology and Metabolism Population Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+7
+Endocrinology and Metabolism Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+8
+Obesity and Eating Habits Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran
+✉
+Corresponding author.
+Received 2024 Nov 26; Accepted 2025 Mar 28; Collection date 2025 Jun.
+© The Author(s), under exclusive licence to Tehran University of Medical Sciences 2025. Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+PMC Copyright notice
+PMCID: PMC11972270  PMID:
+40196180
+Abstract
+Objectives
+Sarcopenia could be linked to abdominal obesity through various mechanisms. The aim of the current study was to evaluate the association between sarcopenia and abdominal obesity among community-dwelling aged population.
+Methods
+Data were collected from 1356 eligible older adults (≥ 60 years) who participated in the baseline phase of Birjand Longitudinal Aging Study (BLAS) in 2019. Body mass index (BMI), waist circumference (WC), hip circumference (HC), waist-to-height ratio (WHtR), waist-to-hip ratio (WHR), a body shape index (ABSI), body roundness index (BRI), and body adiposity index (BAI) were measured. Sarcopenia was assessed based on hand grip strength, appendicular skeletal muscle mass (ASMM) and gait speed.
+Results
+In the studied population, 834 individuals were sarcopenic. The best predictors of sarcopenia and low gait speed were BAI and WHtR (AUC = 0.61 to 0.65). All abdominal obesity indices were risk factors for sarcopenia, except for WHR. ABSI was significantly and directly associated with sarcopenia, only in the crude model (OR (95%CI): 1.14 (1.02; 1.28),
+P
+= 0.02). WHR, WHtR, BMI, and WC increased and ABSI decreased the odds of low handgrip strength.
+Conclusions
+Most abdominal obesity indices were identified as risk factors for sarcopenia except for WHR. Anthropometric indices can be considered for evaluating the risk of sarcopenia in the elderly.
+Supplementary Information
+The online version contains supplementary material available at 10.1007/s40200-025-01616-6.
+Keywords:
+Sarcopenia, Anthropometrics, Hand grip, Gait speed
+Introduction
+Sarcopenia is a geriatric syndrome which is characterized by a progressive involuntary loss of skeletal muscle mass and function [
+1
+]. Prevalence of sarcopenia varies from 1 to 29% among community-dwelling older adults [
+2
+], which is even higher among elderly aged 80 years or more [
+3
+]. Given the potential impact of sarcopenia on the elderly’ overall health and wellbeing, it is imperative to accurately identify and effectively manage this condition in order to mitigate its associated risks [
+4
+,
+5
+].
+Abdominal obesity and sarcopenia are connected to each other and often coexist in older adults [
+4
+]. Some studies indicated that higher body mass index (BMI) and central obesity protects against sarcopenia by countering loss of lean mass [
+6
+,
+7
+]. However, according to some other evidence, excess adiposity could reduce lean body mass and create a condition known as “sarcopenic obesity” [
+8
+]. This could mainly be due to inflammation and insulin resistance [
+9
+]. Pro-inflammatory cytokines are released from excess fat tissue in individuals with abdominal obesity. This inflammation can negatively impact muscle health and contribute to the development of sarcopenia, as it causes deterioration of skeletal muscle fiber diameter and protein content, as well as disrupting muscle force production and fatigue resistance [
+9
+,
+10
+]. Insulin resistance caused by central obesity in older adults also deprives the body of anabolic effect of insulin to suppress protein breakdown and stimulate muscle synthesis, resulting in a progressive decrease in skeletal muscle mass [
+11
+].
+A clearer understanding of the association between sarcopenia and obesity will help us to better treat sarcopenia and associated problems with aging. Due to the inconsistency between the results of previous studies, and the growing prevalence of sarcopenia among older adults, we aimed to focused on the association between abdominal obesity measured by a range of traditional and novel anthropometric indicators with sarcopenia among the community-dwelling Iranian elderly (≥ 60 y).
+Methods
+Design and population
+The present study is a cross-sectional population-based study using data from the enrollment phase of the Birjand longitudinal aging study (BLAS) which was conducted from 2018 to 2019 in Birjand, Iran.
+The participants of this research are community-dwelling older adults aged 60 years or above, residing in both urban and rural regions of Birjand county [
+4
+]. The study was approved by the research ethics committee of the Endocrinology Metabolism Research Institute of Tehran University of Medical Sciences (code: IR.TUMS.EMRI.REC.1396.00158) and written informed consent was obtained from all participants prior to their participation.
+Pretested and validated questionnaires were utilized by trained interviewers to collect data on lifestyle habits, dietary habits, cognitive function, sociodemographic characteristics, as well as chronic illness history and medication usage.
+Information and details regarding the attributes of both the population and the sample, along with the methodology employed for data gathering and measurements, can be sourced from a document that has been previously published [
+4
+].
+Exclusion criteria for non-participation included anatomical defects or reduced strength that could potentially hinder test performance, temporary confinement to a chair or bed, and advanced Parkinson’s disease. Additionally, individuals with incomplete anthropometric data were not included in the analysis.
+Anthropometric assessment
+Weight was measured with the least amount of clothing and without shoes by calibrated SECA digital scale at the nearest 0.1 kg (SECA, Germany). Height was measured with participants standing straight, at the nearest 0.1 cm (SECA, Germany). Waist circumference (WC) was recorded to the nearest 0.5 cm using non-stretch tape placed midway between the iliac crest and lowest rib while participants were in the standing position. Hip circumference (HC) was measured at the distance around the largest part of the hips (the widest part of the buttocks).
+Waist-to-height ratio (WHtR) and waist-to-hip ratio (WHR) were measured by dividing WC into height and hip circumference, respectively.
+Body mass index (BMI), body roundness index (BRI), body adiposity index (BAI) and a body shape index (ABSI) were computed utilizing the following formulas:
+[
+12
+]
+[
+13
+]
+[
+13
+]
+[
+14
+]
+As values of WHtR and ABSI were too small, the Z-score was used for analysis ((value-mean)/SD).
+Cutoff point for diagnosis of sarcopenia
+The cutoff point used for diagnosis of sarcopenia in this study was according to the recommendation of the updated European Working Group on Sarcopenia in Older People (EWGSOP2) in 2018.
+In the revised guidelines, muscle strength has become a more significant predictor of adverse effects [
+4
+]. Based on A. J. Cruz-Jentoft et al. 2019 [
+4
+], probable sarcopenia is identified by low muscle strength, while sarcopenia diagnosis is confirmed by both low muscle strength and documentation of low muscle quantity or quality. If there are both low muscle strength and low muscle quantity, in addition to low physical performance, sarcopenia is considered severe.
+Muscle strength was evaluated by grip strength and was measured the handgrip force of both hands three times while participants were sitting and with an arm-forearm angle of 90 degrees. An Electronic Hand Dynamometer from SIHAN Seoul, Korea was used for the measurements, which were calibrated prior to testing. The interval between measurements for each hand was at least two minutes.
+The 4.57 m usual gait speed was utilized for physical performance assessment. The participants performed three trials with their maximum walking paces, and the durations of walking were recorded [
+15
+].
+For the skeletal muscle mass quality or skeletal muscle mass quality assessment, appendicular skeletal muscle mass (ASMM) was predicted by bioelectrical impedance analysis (BIA).
+According to the EWGSOP2 sarcopenia cut-off points, low muscle mass was defined as an ASM value of < 20 kg for men and < 15 kg for women, ASM/height
+2
+value of < 7·00 kg/m2 for men and < 5.50 kg/m
+2
+for women; low muscle strength was defined as a grip strength of < 27 kg for men and < 16 kg for women; physical performance was defined as a gait speed of ≤ 0.8 m/s for both sexes [
+4
+].
+Statistical analysis
+The statistical analysis of the study data was performed using SPSS version 26 (SPSS Inc., Chicago, IL, USA) and STATA version 14.2 (StataCorp. 2015. Stata Statistical Software: Release 14, College Station, TX: StataCorp LP). Continuous variables were reported as means and standard deviations (SD), while categorical variables were presented as absolute numbers and relative frequencies (percentage). Results were reported separately for sarcopenic and non-sarcopenic individuals. Subjects at risk of sarcopenia, sarcopenic, and severe sarcopenic cases were defined as the sarcopenia group. For the categorical variables, differences between the two groups were evaluated using either Chi-square or Fisher’s exact tests and for the continuous variables, the Independent samples t test was used. ROC curve analysis has been done to test the accuracy of body composition indices for predicting sarcopenia and results were reported as area under the curve (AUC). Spearman correlation has been done between body composition indices and gait speed and hand grip strength.
+The association between anthropometric indices and sarcopenia was evaluated through binary logistic regression analysis, with the results presented as odds ratios (OR) with 95% confidence intervals (CI). A P-value ≤ 0.05 was considered statistically significant for all tests. To perform the sensitivity analysis, individuals were reclassified and the binary logistic regression was repeated. This time, sarcopenic and severe sarcopenic cases were defined as the sarcopenia group.
+Results
+For the present study, after data cleaning (
+n
+= 53) and excluding the participants with missing data (
+n
+= 8), data from 1356 individuals who participated in the first wave of BLAS were utilized out of a total of 1417 participants (Fig.
+1
+).
+Fig. 1.
+Open in a new tab
+Flowchart of the participant selection
+Table
+1
+shows that overall, the mean age of the elderly was 69.76 (7.66) years, and they were mostly married (81.3%) and non-smokers (93.1%). Women constituted 51.9% of the participants (
+n
+= 704). The majorities of the participants were illiterate (45.8%), housewife or self-employed (55.2%), and used less than 3 drugs/day (65.1%). The prevalence of diabetes and hypertension was low among the participants (24.8% and 11.7% respectively).
+Table 1.
+General characteristics of the participants
+Variables
+Overall (
+n
+= 1356)
+Sarcopenia
+P
+-value
+Non-sarcopenic (
+n
+= 522)
+Sarcopenic (
+n
+= 834)
+Age (years)
+69.76 (7.66)
+67.18 (5.80)
+71.38 (8.22)
+˂0.001
+Height (cm)
+157.46 (10.26)
+160.90 (10.10)
+155.31 (9.77)
+˂0.001
+Weight (kg)
+65.39 (13.39)
+66.61 (12.66)
+64.62 (13.77)
+0.01
+HC (cm)
+99.81 (10.95)
+99.17 (10.48)
+100.21 (11.22)
+0.09
+BMI
+26.42 (5.35)
+25.78 (4.95)
+26.83 (5.54)
+˂0.001
+WC (cm)
+95.29 (11.91)
+94.23 (10.69)
+95.96 (12.58)
+0.01
+WHR
+0.96 (0.16)
+0.96 (0.15)
+0.97 (0.08)
+0.35
+WHtR
+0.61 (0.09)
+0.59 (0.08)
+0.62 (0.09)
+˂0.001
+ABSI
+0.09 (0.01)
+0.08 (0.01)
+0.09 (0.01)
+0.01
+BRI
+4.66 (1.72)
+4.54 (1.57)
+4.74 (1.80)
+0.04
+BAI
+32.95 (7.85)
+30.99 (7.38)
+34.17 (7.90)
+˂0.001
+Total calorie intake
+662.13 (245.07)
+690.16 (253.15)
+644.49 (238.31)
+0.001
+Gait speed
+0.96 (0.41)
+1.13 (0.44)
+0.85 (0.35)
+˂0.001
+Hand grip strength
+22.57 (10.11)
+30.25 (9.67)
+6.90 (6.90)
+˂0.001
+Physical activity
+Inactive
+502 (37.0%)
+146 (28.0%)
+356 (42.7%)
+˂0.001
+Low
+180 (13.3%)
+71 (13.6%)
+109 (13.1%)
+Moderate
+674 (49.7%)
+305 (58.4%)
+369 (44.2%)
+sex
+Female
+704 (51.9%)
+227 (43.5%)
+477 (57.2%)
+˂0.001
+Male
+652 (48.1%)
+295 (56.5%)
+357 (42.8%)
+Marital status
+Single, divorced or widowed
+253 (18.7%)
+72 (13.8%)
+181 (21.7%)
+˂0.001
+Married
+1103 (81.3%)
+450 (86.2%)
+653 (78.3%)
+Smoking status
+Yes
+94 (6.9%)
+44 (8.4%)
+50 (6.0%)
+0.09
+No
+1262 (93.1%)
+478 (91.6%)
+784 (94.0%)
+Education
+Illiterate
+621 (45.8%)
+173 (33.1%)
+448 (53.7%)
+˂0.001
+School
+501 (36.9%)
+205 (39.3%)
+296 (35.5%)
+Diploma
+129 (9.5%)
+82 (15.7%)
+47 (5.6%)
+University
+105 (7.7%)
+62 (11.9%)
+43 (5.2%)
+Job status
+Retired or unemployed
+562 (41.4%)
+274 (52.5%)
+288 (34.5%)
+˂0.001
+Housewife or freelancer
+749 (55.2%)
+235 (45.0%)
+514 (61.6%)
+Farmer or employed
+45 (3.3%)
+13 (2.5%)
+32 (3.8%)
+Diabetes
+Yes
+336 (24.8%)
+113 (21.6%)
+223 (26.7%)
+0.03
+No
+1020 (75.2%)
+409 (78.4%)
+611 (73.3%)
+Hypertension
+Yes
+159 (11.7%)
+70 (13.4%)
+89 (10.7%)
+0.13
+No
+1197 (88.3%)
+452 (86.6%)
+745 (89.3%)
+Malnutrition
+Well-nourished
+996 (73.5%)
+385 (73.9%)
+610 (73.1%)
+0.36
+At risk
+342 (25.2%)
+132 (25.3%)
+210 (25.2%)
+Malnourished
+18 (1.3%)
+4 (0.8%)
+14 (1.7%)
+Polypharmacy
+˂3 drugs
+883 (65.1%)
+359 (68.8%)
+524 (62.8%)
+0.02
+≥ 3 drugs
+473 (34.9%
+163 (31.2%)
+310 (37.2%)
+Gait speed
+Normal
+780 (57.7%)
+713 (66.1%)
+366 (64.0%)
+˂0.001
+Low
+572 (42.3%)
+67 (8.6%)
+206 (36.0%)
+Hand grip strength
+Normal
+786 (58.0%)
+638 (58.9%)
+148 (54.2%)
+0.16
+Low
+570 (42.0%)
+445 (41.1%)
+125 (45.8%)
+Open in a new tab
+Data represented as mean (SD) or n (%)
+HC: hip circumference; BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio; ABSI: A Body Shape Index; BRI: Body Roundness Index; BAI: body adiposity index
+Comparing sarcopenic (
+n
+= 834) and non-sarcopenic subjects (
+n
+= 522), it was observed that sarcopenic individuals tended to be older, less physically active, and less educated. There were significant differences between sarcopenic and non-sarcopenic older adults in terms of all body composition indices (
+P
+˂ 0.05), except for WHR (
+P
+= 0.35). Also, as expected, lower handgrip strength (6.90 (6.90) vs. 30.25 (9.67)) and gait speed (0.85 (0.35) vs. 1.13 (0.44)) were observed among the elderly with sarcopenia compared to non-sarcopenic participants.
+Table
+2
+represents the area under the curve (AUC) of body composition indices for sarcopenia, and the curves are shown in Fig.
+2
+. The best predictors of sarcopenia and low gait speed were BAI and WHtR (AUC = 0.61 to 0.65). However, body composition indices failed to predict low handgrip strength (0.50 ≤ AUC ≥ 0.60).
+Table 2.
+Areas under the receiver-operating characteristic curves (AUC) of body composition indices for sarcopenia
+Obesity indices
+Sarcopenia
+Low Hand grip strength
+Low Gait speed
+AUC
+95% CI
+AUC
+95% CI
+AUC
+95% CI
+BMI
+0.56
+0.53; 0.59
+0.54
+0.51; 0.57
+0.53
+0.50; 0.56
+WC
+0.55
+0.52; 0.58
+0.54
+0.50; 0.57
+0.54
+0.50; 0.57
+WHR
+0.52
+0.48; 0.55
+0.54
+0.51; 0.58
+0.52
+0.49; 0.55
+WHtR
+0.61
+0.58; 0.64
+0.53
+0.50; 0.56
+0.64
+0.61; 0.67
+ABSI
+0.56
+0.53; 0.59
+0.48
+0.45; 0.51
+0.62
+0.59; 0.65
+BRI
+0.53
+0.49; 0.56
+0.49
+0.47; 0.53
+0.49
+0.46; 0.52
+BAI
+0.62
+0.59; 0.65
+0.48
+0.45; 0.51
+0.65
+0.62; 0.68
+Open in a new tab
+BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio; ABSI: A Body Shape Index; BRI: Body Roundness Index; BAI: body adiposity index
+Fig. 2.
+Open in a new tab
+Receiver-operating characteristic curves (AUC) of body composition indices for sarcopenia among the elderly
+Correlation between sarcopenia and body composition indices is represented in Table
+3
+. Although the Pearson correlation coefficients are negligible, it is apparent that this correlation is positive among men, but is negative among women and in total population regarding most of the body composition indices. In other words, as the elderly becomes overweight/ obese, handgrip strength and walking speed enhances in women, but they aggravate in men.
+Table 3.
+Correlation between body composition indices and gait speed and hand grip strength
+Gait speed
+Hand grip strength
+r
+P
+-value
+r
+P
+-value
+Men
+BMI
+0.08
+0.03
+0.20
+˂0.001
+WC
+0.10
+0.01
+0.21
+˂0.001
+WHR
+0.05
+0.16
+0.15
+˂0.001
+WHtR
+0.01
+0.89
+0.07
+0.06
+ABSI
+-0.09
+0.03
+-0.09
+0.01
+BRI
+0.06
+0.11
+0.005
+0.90
+BAI
+-0.12
+0.002
+-0.20
+˂0.001
+Women
+BMI
+0.01
+0.70
+0.07
+0.06
+WC
+-0.03
+0.45
+0.06
+0.13
+WHR
+0.02
+0.66
+0.11
+0.004
+WHtR
+-0.09
+0.01
+-0.05
+0.14
+ABSI
+-0.14
+˂0.001
+-0.16
+˂0.001
+BRI
+-0.01
+0.86
+-0.11
+0.005
+BAI
+-0.13
+˂0.001
+-0.24
+˂0.001
+Total
+BMI
+-0.09
+0.001
+-0.11
+˂0.001
+WC
+-0.07
+0.01
+-0.06
+0.03
+WHR
+-0.05
+0.05
+-0.04
+0.14
+WHtR
+-0.29
+˂0.001
+-0.37
+˂0.001
+ABSI
+-0.22
+˂0.001
+-0.26
+˂0.001
+BRI
+0.02
+0.38
+-0.03
+0.21
+BAI
+-0.37
+˂0.001
+-0.45
+˂0.001
+Open in a new tab
+r: Spearman correlation coefficient
+BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio; ABSI: A Body Shape Index; BRI: Body Roundness Index; BAI: body adiposity index
+We investigating the association between body composition indices (continuous variables) and sarcopenia, low gait speed and low handgrip strength (binary variables) and represented the results in Table
+4
+. Regarding the gait speed, the all the body composition indices were significantly associated with lower walking speed only in the crude model, except for BRI which was not associated with the gait speed (OR (95%CI): 1.00 (0.93; 1.06),
+P
+= 0.89). WHR, WHtR, BMI, and WC (OR > 1,
+P
+≤ 0.05) increased and ABSI decreased (OR˂ 1,
+P
+≤ 0.05) the risk of low handgrip strength in both the crude and the adjusted models. However, BRI, and BAI were not significantly associated with the handgrip strength (
+P
+> 0.05). All body composition indices were risk factors for sarcopenia, except for WHR. ABSI was also significantly and directly associated with sarcopenia, only in the crude model (OR (95%CI): 1.14 (1.02; 1.28),
+P
+= 0.02). The statistical significance was disappeared after adjustment.
+Table 4.
+Association between body composition indices (continuous) and sarcopenia, low gait speed and low handgrip strength (binary) in the elderly participants
+Sarcopenia
+Low hand grip strength
+Low gait speed
+OR (95% CI)
+P-value
+OR (95% CI)
+P-value
+OR (95% CI)
+P-value
+BMI
+Crude
+1.04 (1.01; 1.06)
+0.001
+1.04 (1.02; 1.06)
+˂0.001
+1.03 (1.01; 1.05)
+0.005
+Model 1
+1.05 (1.03; 1.08)
+˂0.001
+1.04 (1.02; 1.07)
+˂0.001
+1.02 (0.99; 1.05)
+0.16
+Model 2
+1.06 (1.03; 1.09)
+˂0.001
+1.04 (1.02; 1.06)
+˂0.001
+1.02 (0.99; 1.05)
+0.16
+Model 3
+1.06 (1.03; 1.09)
+˂0.001
+1.04 (1.02; 1.06)
+0.001
+1.02 (0.99; 1.05)
+0.21
+WC
+Crude
+1.01 (1.00; 1.02)
+0.02
+1.01 (1.00; 1.02)
+0.02
+1.01 (1.00; 1.02)
+0.01
+Model 1
+1.01 (1.00; 1.03)
+0.004
+1.01 (1.00; 1.02)
+0.01
+1.01 (1.00; 1.02)
+0.13
+Model 2
+1.02 (1.01; 1.03)
+0.002
+1.01 (1.00; 1.02)
+0.02
+1.01 (1.00; 1.02)
+0.14
+Model 3
+1.02 (1.00; 1.03)
+0.005
+1.01 (1.00; 1.02)
+0.03
+1.01 (0.99; 1.02)
+0.23
+WHR
+Z-score
+Crude
+1.04 (0.93; 1.16)
+0.46
+1.17 (1.04; 1.30)
+0.01
+1.08 (0.97; 1.21)
+0.17
+Model 1
+1.06 (0.94; 1.20)
+0.33
+1.17 (1.05; 1.31)
+0.01
+1.01 (0.88; 1.15)
+0.89
+Model 2
+1.09 (0.96; 1.23)
+0.17
+1.17 (1.04; 1.31)
+0.01
+1.03 (0.90; 1.18)
+0.68
+Model 3
+1.07 (0.95; 1.22)
+0.26
+1.16 (1.04; 1.31)
+0.01
+1.01 (0.87; 1.16)
+0.93
+WHtR
+Z-score
+Crude
+1.45 (1.29; 1.62)
+˂0.001
+1.13 (1.02; 1.26)
+0.02
+1.64 (1.46; 1.84)
+˂0.001
+Model 1
+1.43 (1.24; 1.64)
+˂0.001
+1.16 (1.02; 1.31)
+0.02
+1.18 (1.02; 1.37)
+0.03
+Model 2
+1.43 (1.24; 1.66)
+˂0.001
+1.16 (1.02; 1.31)
+0.02
+1.14 (0.98; 1.33)
+0.08
+Model 3
+1.41 (1.22; 1.64)
+˂0.001
+1.15 (1.01; 1.31)
+0.03
+1.12 (0.96; 1.31)
+0.15
+ABSI
+Z-score
+Crude
+1.14 (1.02; 1.28)
+0.02
+0.90 (0.81; 1.01)
+0.07
+1.44 (1.28; 1.63)
+˂0.001
+Model 1
+0.98 (0.87; 1.11)
+0.76
+0.88 (0.79; 0.99)
+0.03
+1.08 (0.94; 1.25)
+0.25
+Model 2
+0.95 (0.83; 1.08)
+0.40
+0.89 (0.79; 1.00)
+0.04
+1.04 (0.90; 1.20)
+0.57
+Model 3
+0.94 (0.82; 1.07)
+0.33
+0.88 (0.79; 0.99)
+0.04
+1.02 (0.89; 1.18)
+0.75
+BRI
+Crude
+1.07 (1.01; 1.15)
+0.03
+0.98 (0.92; 1.05)
+0.62
+1.00 (0.93; 1.06)
+0.89
+Model 1
+1.10 (1.03; 1.18)
+0.01
+0.99 (0.92; 1.05)
+0.65
+1.01 (0.94; 1.09)
+0.72
+Model 2
+1.09 (1.02; 1.18)
+0.01
+0.99 (0.92; 1.05)
+0.68
+0.99(0.91; 1.07)
+0.78
+Model 3
+1.09 (1.02; 1.18)
+0.01
+0.98 (0.92; 1.05)
+0.65
+0.99 (0.92; 1.08)
+0.90
+BAI
+Crude
+1.06 (1.04; 1.08)
+˂0.001
+0.99 (0.98; 1.01)
+0.39
+1.08 (1.06; 1.09)
+˂0.001
+Model 1
+1.04 (1.02; 1.06)
+˂0.001
+0.99 (0.97; 1.00)
+0.16
+1.02 (1.00; 1.04)
+0.03
+Model 2
+1.04 (1.02; 1.06)
+˂0.001
+0.99 (0.97; 1.01)
+0.20
+1.01 (0.99; 1.03)
+0.25
+Model 3
+1.04 (1.02; 1.06)
+˂0.001
+0.99 (0.97; 1.01)
+0.22
+1.01 (0.99; 1.03)
+0.20
+Open in a new tab
+Binary logistic regression
+Model 1: adjusted for age & sex
+Model 2: adjusted for age, sex, physical activity, job, and education
+Model 3: adjusted for age, sex, physical activity, job, education, calorie intake, polypharmacy, and diabetes mellitus
+BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio; ABSI: A Body Shape Index; BRI: Body Roundness Index; BAI: body adiposity index
+Same analysis was performed separately in men and women (Supplementary Tables 1&2). In women, reverse associations between BAI, BRI, WHtR, WC, and BMI with sarcopenia were observed to be significant both in the crude and adjusted models. Also, BAI, ABSI and WHR were significant risk factors for low gait speed in women. On the other hand, in men the association between anthropometric indices and sarcopenia or gait speed were only significant in the crude model, except for BAI which increased the risk of sarcopenia in both the adjusted and crude models. It was also observed that BMI and WC were protective of low gait speed, and WHR and WC were protective of sarcopenia among the male elderly. Grip strength was not significantly related to any of the abdominal obesity indices in either of the sexes.
+As a sensitivity analysis, we re-categorized our participants and created a new binary variable, in which healthy and pre-sarcopenic individuals were considered as “healthy”, and sarcopenic and severe sarcopenic individuals were considered “sarcopenic”. Regression analysis showed that except for BRI, all the other body composition indices were risk factors for sarcopenia (OR > 1,
+P
+≤ 0.05) (Table
+5
+). Although, it should be noted that for some indicators, only the raw model became significant and upon adjusting for confounding variables, this significance was no longer observed.
+Table 5.
+Association between body composition indices (continuous) and sarcopenia (binary) in the elderly participants
+Sarcopenia (sarcopenic & severe sarcopenic cases)
+(
+n
+= 273)
+OR (95% CI)
+P-value
+BMI
+Crude
+1.10 (1.07; 1.13)
+˂0.001
+Model 1
+1.11 (1.08; 1.15)
+˂0.001
+Model 2
+1.11 (1.07; 1.15)
+˂0.001
+Model 3
+1.11 (1.07; 1.14)
+˂0.001
+WC
+Crude
+1.02 (1.01; 1.03)
+˂0.001
+Model 1
+1.02 (1.00; 1.03)
+0.03
+Model 2
+1.01 (1.00; 1.03)
+0.04
+Model 3
+1.01 (1.00; 1.03)
+0.10
+WHR
+Z-score
+Crude
+1.23 (1.08; 1.41)
+0.002
+Model 1
+1.16 (0.98; 1.37)
+0.08
+Model 2
+1.17 (0.99; 1.38)
+0.07
+Model 3
+1.15 (0.97; 1.37)
+0.11
+WHtR
+Z-score
+Crude
+2.86 (2.42; 3.39)
+˂0.001
+Model 1
+2.29 (1.88; 2.81)
+˂0.001
+Model 2
+2.24 (1.83; 2.76)
+˂0.001
+Model 3
+2.26 (1.83; 2.78)
+˂0.001
+ABSI Z-score
+Crude
+1.24 (1.09; 1.42)
+0.001
+Model 1
+0.82 (0.70; 0.97)
+0.02
+Model 2
+0.80 (0.68; 0.95)
+0.01
+Model 3
+0.80 (0.68; 0.95)
+0.01
+BRI
+Crude
+1.03 (0.95; 1.11)
+0.44
+Model 1
+1.05 (0.96; 1.14)
+0.31
+Model 2
+1.02 (0.93; 1.12)
+0.62
+Model 3
+1.01 (0.93; 1.11)
+0.76
+BAI
+Crude
+1.15 (1.13; 1.18)
+˂0.001
+Model 1
+1.11 (1.08; 1.13)
+˂0.001
+Model 2
+1.10 (1.07; 1.13)
+˂0.001
+Model 3
+1.10 (1.08; 1.13)
+˂0.001
+Open in a new tab
+Binary logistic regression
+Model 1: adjusted for age & sex
+Model 2: adjusted for age, sex, physical activity, job, and education
+Model 3: adjusted for age, sex, physical activity, job, education, calorie intake, polypharmacy, and diabetes mellitus
+BMI: body mass index; WC: waist circumference; WHR: waist to hip ratio; WHtR: waist to height ratio; ABSI: A Body Shape Index; BRI: Body Roundness Index; BAI: body adiposity index
+Discussion
+The present study was conducted to assess the association between abdominal obesity assessed by various anthropometric indices, and sarcopenia measured by gait speed and handgrip strength. Regarding the gait speed, all the body composition indices were significantly associated with lower gait speed only in the crude model. However, in terms of handgrip strength, WHR, WHtR, BMI, and WC were directly and ABSI was inversely associated with handgrip strength in both the crude and the adjusted models. All body composition indices were risk factors for sarcopenia, except for WHR. ABSI was also significantly and directly associated with sarcopenia, only in the crude model.
+Since sarcopenia is associated with deleterious health conditions, it is important for researchers and practitioners to be able to easily and quickly diagnose sarcopenic obesity in community-dwelling older adults. Based on the results of the present study, BAI, ABSI and WHtR were determined as the best predictors of sarcopenia and gait speed (AUC > 60), and BMI and WC as best predictors of handgrip strength. A cohort study including Japanese-American older men determined WC, but not BMI, as the best predictor of sarcopenia [
+16
+]. EpiFloripa ageing study introduced BMI, WHtR and WC as the proper screening tools for sarcopenia [
+17
+]. A more recent study indicated that ABSI could be a cost-effective and reliable measure for muscle mass [
+18
+]. The high AUC observed for ABSI could be due to the inclusion of BMI, WC and height in its calculation. BAI also adds hip circumference to the equasion, which is neglected in other anthropometric indices such as BMI and WHtR.
+According to the current results, all abdominal obesity indices including BMI, WC, WHtR, BRI, BAI, ABSI were risk factors for sarcopenia except WHR. Similar results were reported by Wang et al. who reported that among 1191 healthy subjects, the prevalence of sarcopenia was gradually higher in adults with higher BMI. Moreover, weight, BMI, and WC were higher in the sarcopenia group compared with the control group [
+19
+]. Another study conducted in Iran identified increased body fat mass as a risk factor for sarcopenia [
+20
+]. Another study used the data from the U.S. National Health and Nutrition Examination Survey (U.S. NHANES) 1999–2006 and Korea NHANES (KNHANES) 2008–2011 and found that muscle mass was negatively associated with ABSI, however, a positive association was found in terms of BRI and WHtR [
+18
+]. Also, on the contrary to the result of the current study, a Brazilian investigation indicated that BMI ≥ 27 kg/m2 was a protective factor against sarcopenia [
+21
+]. Such contradictory results have been reported for WC [
+22
+,
+23
+] in the literature as well.
+Plenty of mechanisms can explain the link between abdominal obesity and sarcopenia. Accumulation of fat may result in decreased skeletal muscle function by increasing the pro-inflammatory cytokines [
+24
+]. Evidence also suggests that markers of oxidative stress are elevated in sarcopenic older adults [
+25
+]. Oxidative metabolism in skeletal muscle cells produces potentially toxic free radicals which can accelerate muscle tissue damage and hinder muscle regeneration [
+26
+]. On the other hand, sarcopenia could lead to central obesity in the elderly through declined physical activity and decreased resting metabolic rates [
+27
+].
+Reverse association between ABSI and low handgrip strength was found in the current research. In other words, older adults with higher abdominal adiposity have stronger handgrip, even though they might have aggravated gait speed and sarcopenia. A cross-sectional study indicated that ABSI may serve as an index of reduced muscle mass in addition to being a marker for visceral obesity and hence, it may be useful in diagnosing first degree sarcopenic obesity. However, they assessed fat and fat-free by bioelectrical impedance analysis [
+28
+]. Another research emphasized that although obese individuals appear to be weaker, measurement protocol contributing to muscle strength capacity could remarkably affect the results [
+29
+]. Hence, further studies are needed to reject or approve the result of the current research.
+In this study, it was surprising to find that central obesity was only associated with a low prevalence of sarcopenia in women. Chen et al. [
+30
+] and Choi et al. [
+31
+], previously reported that central obesity (high BMI and WC) is linked to a decreased risk of muscle mass loss in women. It is believed that abdominal fat stores high levels of sex hormones and has beneficial effects on skeletal muscle mass [
+32
+,
+33
+]. Adiponectin, which is secreted by healthy adipocytes, is an anti-inflammatory and insulin sensitizer that is positively correlated with muscle mass [
+34
+]. These findings support the notion that our results are only applicable to women.
+A previous research has demonstrated that men tend to have more visceral fat and less fat in their lower extremities compared to women [
+35
+,
+36
+], while women tend to have more subcutaneous fat and greater fat infiltration into lower extremity muscles than men [
+37
+,
+38
+]. It is possible that the sex-specific differences in WHR, WC, and WHtR are due to a lack of consideration for subcutaneous or intramuscular fat. In a previous study called the Health, Aging, and Body Composition Study, it was found that a higher amount of subcutaneous fat in the lower extremity area of women was independently associated with slower gait speed [
+39
+]. We observed a similar sex-specific difference in average gait speed in our own study population, as there was a higher proportion of women with lower gait speeds.
+Grip strength was not significantly related to any of the abdominal obesity indices in wither of the sexes in our study. In contrast to our findings, a study found a significant correlation between smaller WC and greater grip strength in elderly individuals of both genders, even after conducting ANOVA and post hoc analysis [
+40
+].
+Limitations and strengths
+The strength of this study was the large sample size which increases statistical power. Additionally, we performed a sensitivity analysis to ensure the accuracy of our observations. We also considered plenty of anthropometric indices of abdominal obesity in a single investigation. Furthermore, the variables employed were objective, valid, non-invasive, and cost-effective. Finally, some significant associations between variables were unique in our study and were not investigated before, such as BAI as a significant predictor for gait speed.
+Our study has some limitations that should be mentioned. First, due to cross-sectional design of this study, we were unable to draw any conclusions about causal relationships between the variables examined. Moreover, the reduction in the level of physical activity and our participants being overweight or obese may be primarily due to sarcopenia and muscle weakness, thus reverse causality bias is a concern.
+Conclusion
+The study findings indicate that in the population studies, the most effective predictors and screening tools of sarcopenia and low gait speed are BAI and WHtR. However, when it comes to handgrip strength, body composition indices were not found to be reliable predictors. Most of the body composition indices were identified as risk factors for sarcopenia, with the exception of WHR. Furthermore, WHR, WHtR, BMI, and WC were found to increase the risk of low handgrip strength while ABSI decreased this risk. In relation to low gait speed, body composition indices were found to be significantly associated with decreased walking speed only in the crude model. Future studies should replicate the observations and further explore the potential use of surrogate markers to identify sarcopenic obesity in the clinical setting.
+Electronic supplementary material
+Below is the link to the electronic supplementary material.
+Supplementary Material 1
+(23.3KB, docx)
+Acknowledgements
+The authors thank all the volunteers who participated in the study.
+Funding
+This research received no external funding.
+Data availability
+Data are available from the corresponding author upon reasonable request.
+Declarations
+Ethics approval and consent to participate
+This study is cross-sectional and population-based, utilizing data collected during the enrollment phase of the Birjand longitudinal aging study (BLAS). This study was approved by the research ethical committee of Endocrinology Metabolism Research Institute of Tehran University of Medical Sciences (code: IR.TUMS.EMRI.REC.1396.00158) and written informed consent was obtained from all participants prior to participation.
+Conflict of interest
+The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+Footnotes
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Contributor Information
+Hanieh-Sadat Ejtahed, Email: haniejtahed@yahoo.com.
+Farshad Sharifi, Email: farshad.sharifi@gmail.com.
+References
+1.
+Lera L, Angel B, Márquez C, Saguez R, Albala C. Software for the diagnosis of sarcopenia in community-dwelling older adults: design and validation study. JMIR Med Inf. 2020;8(4):e13657.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+2.
+Cruz-Jentoft AJ, Landi F, Schneider SM, Zúñiga C, Arai H, Boirie Y, et al. Prevalence of and interventions for sarcopenia in ageing adults: a systematic review. Report of the international sarcopenia initiative (EWGSOP and IWGS). Age Ageing. 2014;43(6):748–59.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+3.
+Iannuzzi-Sucich M, Prestwood KM, Kenny AM. Prevalence of sarcopenia and predictors of skeletal muscle mass in healthy, older men and women. Journals Gerontology: Ser A. 2002;57(12):M772–7.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+4.
+Cruz-Jentoft AJ, Bahat G, Bauer J, Boirie Y, Bruyère O, Cederholm T, et al. Sarcopenia: revised European consensus on definition and diagnosis. Age Ageing. 2019;48(1):16–31.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Schaap LA, van Schoor NM, Lips P, Visser M. Associations of sarcopenia definitions, and their components, with the incidence of recurrent falling and fractures: the longitudinal aging study Amsterdam. Journals Gerontology: Ser A. 2018;73(9):1199–204.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+6.
+Han P, Kang L, Guo Q, Wang J, Zhang W, Shen S, et al. Prevalence and factors associated with sarcopenia in suburb-dwelling older Chinese using the Asian working group for sarcopenia definition. Journals Gerontol Ser A: Biomedical Sci Med Sci. 2016;71(4):529–35.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+7.
+Petermann-Rocha F, Chen M, Gray SR, Ho FK, Pell JP, Celis-Morales C. Factors associated with sarcopenia: A cross-sectional analysis using UK biobank. Maturitas. 2020;133:60–7.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+8.
+Prado C, Wells J, Smith S, Stephan B, Siervo M. Sarcopenic obesity: a critical appraisal of the current evidence. Clin Nutr. 2012;31(5):583–601.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Levine ME, Crimmins EM. The impact of insulin resistance and inflammation on the association between sarcopenic obesity and physical functioning. Obesity. 2012;20(10):2101–6.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+10.
+Jackman RW, Kandarian SC. The molecular basis of skeletal muscle atrophy. Am J Physiology-Cell Physiol. 2004;287(4):C834–43.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+11.
+Chevalier S, Gougeon R, Choong N, Lamarche M, Morais JA. Influence of adiposity in the blunted whole-body protein anabolic response to insulin with aging. Journals Gerontol Ser A: Biol Sci Med Sci. 2006;61(2):156–64.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+12.
+Garrow JS, Webster J. Quetelet’s index (W/H2) as a measure of fatness. Int J Obes. 1985;9(2):147–53.
+[
+PubMed
+] [
+Google Scholar
+]
+13.
+Nkwana MR, Monyeki KD, Lebelo SL. Body roundness index, a body shape index, conicity index, and their association with nutritional status and cardiovascular risk factors in South African rural young adults. Int J Environ Res Public Health. 2021;18(1):281.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+14.
+Bergman RN, Stefanovski D, Buchanan TA, Sumner AE, Reynolds JC, Sebring NG, et al. A better index of body adiposity. Obesity. 2011;19(5):1083–9.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+15.
+Moodi M, Firoozabadi MD, Kazemi T, Payab M, Ghaemi K, Miri MR, et al. Birjand longitudinal aging study (BLAS): the objectives, study protocol and design (wave I: baseline data gathering). J Diabetes Metabolic Disorders. 2020;19:551–9.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+16.
+Sanada K, Chen R, Willcox B, Ohara T, Wen A, Takenaka C, et al. Association of sarcopenic obesity predicted by anthropometric measurements and 24-y all-cause mortality in elderly men: the Kuakini Honolulu heart program. Nutrition. 2018;46:97–102.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+17.
+Confortin SC, Meneghini V, Ono LM, Schneider IJC, Barbosa AR, D’ORSI E. Anthropometric indicators as a screening tool for sarcopenia in older adults from Florianópolis, Santa Catarina: EpiFloripa ageing study. Revista De Nutrição. 2017;30:287–96.
+[
+Google Scholar
+]
+18.
+Moon S, Kim YJ, Yu JM, Kang JG, Chung HS. Z-score of the log-transformed A body shape index predicts low muscle mass in population with abdominal obesity: the US and Korea National health and nutrition examination survey. PLoS ONE. 2020;15(11):e0242557.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Wang Y, Jiang M, XU Q, WU M, Zhou Y, Dong X et al. Correlation of sarcopenia and metabolic risk factors. J Med Postgraduates. 2017;30(2):181–5.
+20.
+Nasimi N, Dabbaghmanesh MH, Sohrabi Z. Nutritional status and body fat mass: determinants of sarcopenia in community-dwelling older adults. Exp Gerontol. 2019;122:67–73.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Sato PHR, Ferreira AA, Rosado EL. The prevalence and risk factors for sarcopenia in older adults and long-living older adults. Arch Gerontol Geriatr. 2020;89:104089.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+22.
+Wu CH, Chen KT, Hou MT, Chang YF, Chang CS, Liu PY, et al. Prevalence and associated factors of sarcopenia and severe sarcopenia in older T Aiwanese living in rural community: the T Ianliao O Ld P Eople study 04. Geriatr Gerontol Int. 2014;14:69–75.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+23.
+Yoo MC, Won CW, Soh Y. Association of high body mass index, waist circumference, and body fat percentage with sarcopenia in older women. BMC Geriatr. 2022;22(1):1–10.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+24.
+Hong S-h, Choi KM. Sarcopenic obesity, insulin resistance, and their implications in cardiovascular and metabolic consequences. Int J Mol Sci. 2020;21(2):494.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+25.
+Tournadre A, Vial G, Capel F, Soubrier M, Boirie Y, Sarcopenia. Joint Bone Spine. 2019;86(3):309–14.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+26.
+Bellanti F, Romano AD, Buglio AL, Castriotta V, Guglielmi G, Greco A, et al. Oxidative stress is increased in sarcopenia and associated with cardiovascular disease risk in sarcopenic obesity. Maturitas. 2018;109:6–12.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+27.
+Batsis JA, Villareal DT. Sarcopenic obesity in older adults: aetiology, epidemiology and treatment strategies. Nat Reviews Endocrinol. 2018;14(9):513–37.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+28.
+Biolo G, Di Girolamo FG, Breglia A, Chiuc M, Baglio V, Vinci P, et al. Inverse relationship between a body shape index(ABSI) and fat-free mass in women and men: insights into mechanisms of sarcopenic obesity. Clin Nutr. 2015;34(2):323–7.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+29.
+Tomlinson D, Erskine R, Morse C, Winwood K, Onambélé-Pearson G. The impact of obesity on skeletal muscle strength and structure through adolescence to old age. Biogerontology. 2016;17:467–83.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Chen Y-C, Lin W-C, Cheng T-T, Chen J-F, Yu S-F, Hsu C-Y. Lower central fat increase risk of one-year muscle mass loss in menopausal women. Mediators of Inflammation. 2020;2020.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+]
+31.
+Choi S, Chon J, Lee SA, Yoo MC, Yun Y, Chung SJ, et al. Central obesity is associated with lower prevalence of sarcopenia in older women, but not in men: a cross-sectional study. BMC Geriatr. 2022;22(1):406.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+32.
+Hansen M. Female hormones: do they influence muscle and tendon protein metabolism? Proc Nutr Soc. 2018;77(1):32–41.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+33.
+McTiernan A, Wu L, Chen C, Chlebowski R, Mossavar-Rahmani Y, Modugno F, et al. Relation of BMI and physical activity to sex hormones in postmenopausal women. Obesity. 2006;14(9):1662–77.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+34.
+Ouchi N, Walsh K. Adiponectin as an anti-inflammatory factor. Clin Chim Acta. 2007;380(1–2):24–30.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+35.
+Ley CJ, Lees B, Stevenson JC. Sex-and menopause-associated changes in body-fat distribution. Am J Clin Nutr. 1992;55(5):950–4.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+36.
+Schorr M, Dichtel LE, Gerweck AV, Valera RD, Torriani M, Miller KK, et al. Sex differences in body composition and association with cardiometabolic risk. Biology Sex Differences. 2018;9:1–10.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+37.
+Goodpaster BH, Carlson CL, Visser M, Kelley DE, Scherzinger A, Harris TB, et al. Attenuation of skeletal muscle and strength in the elderly: the health ABC study. J Appl Physiol. 2001;90(6):2157–65.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+38.
+Visser M, Goodpaster BH, Kritchevsky SB, Newman AB, Nevitt M, Rubin SM, et al. Muscle mass, muscle strength, and muscle fat infiltration as predictors of incident mobility limitations in well-functioning older persons. Journals Gerontol Ser A: Biol Sci Med Sci. 2005;60(3):324–33.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+39.
+Beavers KM, Beavers DP, Houston DK, Harris TB, Hue TF, Koster A, et al. Associations between body composition and gait-speed decline: results from the health, aging, and body composition study. Am J Clin Nutr. 2013;97(3):552–60.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+40.
+Lin M-H, Chang C-Y, Lu C-H, Wu D-M, Kuo F-C, Kuo C-C, et al. Association between grip strength and anthropometric characteristics in the community-dwelling elderly population in Taiwan. PLoS ONE. 2021;16(12):e0260763.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+Associated Data
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+Supplementary Materials
+Supplementary Material 1
+(23.3KB, docx)
+Data Availability Statement
+Data are available from the corresponding author upon reasonable request.

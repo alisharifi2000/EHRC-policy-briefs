@@ -7,18 +7,18 @@
   "journal": "Current Psychology",
   "is_oa": false,
   "oa_status": "closed",
-  "extraction_status": "METADATA_ONLY",
+  "extraction_status": "ABSTRACT_ONLY",
   "is_fulltext": false,
-  "source_used": "",
-  "source_url": "https://doi.org/10.1007/s12144-024-05740-z",
+  "source_used": "springer_page",
+  "source_url": "https://link.springer.com/article/10.1007/s12144-024-05740-z",
   "binary_file": "",
-  "text_file": "",
-  "word_count": 0,
+  "text_file": "data\\fulltext\\text\\10.1007_s12144-024-05740-z.txt",
+  "word_count": 150,
   "page_count": null,
   "tables_count": 0,
-  "sections_found": [],
-  "sections": {},
-  "tables": [],
+  "sections_found": [
+    "abstract"
+  ],
   "attempts": [
     {
       "kind": "pdf",
@@ -31,7 +31,18 @@
       "source": "doi_landing",
       "url": "https://doi.org/10.1007/s12144-024-05740-z",
       "result": "HTTP_403"
+    },
+    {
+      "kind": "browser_abstract",
+      "source": "springer_page",
+      "url": "https://link.springer.com/article/10.1007/s12144-024-05740-z",
+      "result": "OK_ABSTRACT_1032chars"
     }
   ],
-  "extracted_at": "2026-12-19T10:59:00.474622+00:00"
+  "extracted_at": "2026-12-21T18:19:44.496050+00:00",
+  "sections": {
+    "abstract": "This study investigates the association between loneliness, depression, and cognitive function between two genders in older Iranian adults. This study was part of a community-based prospective cohort study of the Birjand Longitudinal Aging Study (BLAS). Individuals over 60 years of age (1224) and their families were assessed for loneliness, mood, cognitive function status, physical activity, and social contribution using specific and valid measures. Among the participants, 762 (62.3%) had cognitive impairment. Based on the findings of path analysis, the most critical determinants of cognitive dysfunction in older people were education (total effect = 0.57, P = 0.01), and depression (total effect = -0.15, P-value = 0.01). Physical activity and social participation during the life span could affect aged cognitive function, especially in women living in underdeveloped contexts. Reducing the onset or progress of depression and the prognosis of cognitive dysfunction could be investigated in longitudinal clinical research."
+  },
+  "tables": [],
+  "abstract_sha256": "b286444fd9ac4ae42203f4fe89ce9f48ee70e76958f85d928e3600c7d0134a31"
 }

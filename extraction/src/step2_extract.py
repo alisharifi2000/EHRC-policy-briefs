@@ -409,7 +409,12 @@ def extract_single_article(art: dict[str, Any], force: bool = False) -> dict[str
             if xml_text:
                 try:
                     parsed = parse_jats_xml(xml_text)
-                    if parsed["word_count"] >= MIN_FULLTEXT_WORDS:
+                    section_keys = set(parsed.get("sections_found", []))
+                    substantive = {"introduction", "methods", "results", "discussion", "conclusion", "limitations"}
+                    has_body = bool(section_keys & substantive) or (
+                        "other" in section_keys and parsed["word_count"] >= 1500
+                    )
+                    if parsed["word_count"] >= MIN_FULLTEXT_WORDS and has_body:
                         xml_path = XML_DIR / f"{safe_id}.xml"
                         xml_path.write_text(xml_text, encoding="utf-8")
                         extracted = parsed
@@ -418,6 +423,10 @@ def extract_single_article(art: dict[str, Any], force: bool = False) -> dict[str
                         source_url = url
                         saved_binary_path = str(xml_path.relative_to(FULLTEXT_DIR.parent.parent))
                         break
+                    elif not has_body:
+                        attempts.append({"kind": "xml_parse", "source": cand["source"], "url": url, "result": f"ABSTRACT_ONLY_XML_{parsed['word_count']}w"})
+                    else:
+                        attempts.append({"kind": "xml_parse", "source": cand["source"], "url": url, "result": f"TOO_SHORT_{parsed['word_count']}w"})
                 except Exception as exc:
                     attempts.append({"kind": "xml_parse", "source": cand["source"], "url": url, "result": f"PARSE_ERR_{type(exc).__name__}"})
 

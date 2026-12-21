@@ -26,7 +26,7 @@ A **general, reusable, source-traceable pipeline** that takes **any Excel/CSV li
      - Thematic policy domains (auto-tagged from MeSH terms, OpenAlex topics/concepts, keywords, and text)
      - Author-stated conclusions & policy/clinical recommendations
    - Every single statistic, theme count, and policy brief claim links directly to its exact **Article ID, DOI, full APA citation, source section, and verbatim snippet**.
-   - Outputs: `data/analysis/policy_brief_materials.xlsx`, `data/analysis/articles_without_fulltext.xlsx` (all 30 records whose full text was not retrieved), `data/analysis/policy_brief_data.json`, and `data/analysis/policy_brief_summary.md`.
+   - Outputs: `data/analysis/policy_brief_materials.xlsx`, `data/analysis/articles_without_fulltext.xlsx` (all 21 records whose full text was not retrieved), `data/analysis/policy_brief_data.json`, and `data/analysis/policy_brief_summary.md`.
    - Data contract (schema 2.0) keeps DOI records (68) and unique studies (64) explicit; see `definitions` in the JSON and `../DESIGN.md`.
 
 4. **Step 4 — Interactive Policy Brief Dashboard** (`src/step4_build_dashboard.py`)
@@ -58,18 +58,20 @@ python scripts/verify_policy_brief.py
 
 - `data/analysis/policy_brief_data.json` — canonical data contract (schema 2.0)
 - `data/analysis/policy_brief_materials.xlsx` — KPI scorecard, prevalence, forest data, findings, takeaways, article master, data-quality log, missing-fulltext sheet
-- `data/analysis/articles_without_fulltext.xlsx` — **30 records** with Name, DOI, DOI link, status, links, last-attempt summary and next step (24 abstract-only + 6 metadata-only)
+- `data/analysis/articles_without_fulltext.xlsx` — **21 records** with Name, DOI, DOI link, status, links, last-attempt summary and next step (19 abstract-only + 2 metadata-only)
 - `data/analysis/policy_brief_summary.md` — concise policy brief summary
 - `data/analysis/source_crosscheck_report.md` — OpenAlex/Crossref/PubMed audit of metadata, citations, missing full text and numeric claims (plus raw `openalex_crosscheck.json` and `crossref_crosscheck_missing.json`)
+- `data/analysis/retrieval_upgrade_report.md` — round-2 browser/PMC/local-journal retrieval log and reclassification audit
 - `../dashboard/index.html` — open directly; `../dashboard/data.js` is generated
 
 ## Data semantics (short)
 
 - **DOI records = 68**, **unique studies = 64** after merging 4 duplicate preprint pairs. Study-level charts use the 64 unique studies; record-level figures are labelled separately.
-- **Full text:** 34/64 unique studies (53.1%) — record level 38/68 (55.9%). **Abstract only:** 24; **metadata only:** 6.
-- **Quantitative findings:** 253 from unique studies (243 local cohort + 10 literature context); 23 findings from duplicate preprints are excluded from the evidence table/forest plot.
+- **Full text:** 43/64 unique studies (67.2%) — record level 47/68 (69.1%). **Abstract only:** 19; **metadata only:** 2.
+- **Quantitative findings:** 299 from unique studies (286 local cohort + 13 literature context); 23 findings from duplicate preprints are excluded from the evidence table/forest plot.
 - **Evidence tiers** are an evidence-coverage heuristic based on dedicated-study count and full-text availability — not GRADE, not a quality score.
 - **Recommendations** are proposed policy actions (expert judgement); unmeasured burdens are `null`, not invented numbers.
+- **Retrieval round 2 (2026-12-21):** 10 PMC HTML full texts imported through Playwright, 3 local-journal PDFs imported over HTTPS, 4 Springer abstracts captured; 4 body-less XML records reclassified as abstract-only. See `data/analysis/retrieval_upgrade_report.md`.
 - **“Full text not retrieved”** means the automated pipeline did not retrieve it — not proof that the article is unavailable elsewhere.
 
 See `../DESIGN.md` for the complete data/visual contract and `../AGENTS.md` for change rules and verification.

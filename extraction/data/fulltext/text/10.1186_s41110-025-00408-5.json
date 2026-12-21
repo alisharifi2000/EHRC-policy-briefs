@@ -7,18 +7,18 @@
   "journal": "Nutrire",
   "is_oa": false,
   "oa_status": "closed",
-  "extraction_status": "METADATA_ONLY",
+  "extraction_status": "ABSTRACT_ONLY",
   "is_fulltext": false,
-  "source_used": "",
-  "source_url": "https://doi.org/10.1186/s41110-025-00408-5",
+  "source_used": "springer_page",
+  "source_url": "https://link.springer.com/article/10.1186/s41110-025-00408-5",
   "binary_file": "",
-  "text_file": "",
-  "word_count": 0,
+  "text_file": "data\\fulltext\\text\\10.1186_s41110-025-00408-5.txt",
+  "word_count": 255,
   "page_count": null,
   "tables_count": 0,
-  "sections_found": [],
-  "sections": {},
-  "tables": [],
+  "sections_found": [
+    "abstract"
+  ],
   "attempts": [
     {
       "kind": "pdf",
@@ -31,7 +31,18 @@
       "source": "doi_landing",
       "url": "https://doi.org/10.1186/s41110-025-00408-5",
       "result": "HTTP_403"
+    },
+    {
+      "kind": "browser_abstract",
+      "source": "springer_page",
+      "url": "https://link.springer.com/article/10.1186/s41110-025-00408-5",
+      "result": "OK_ABSTRACT_1607chars"
     }
   ],
-  "extracted_at": "2026-12-19T10:58:32.519925+00:00"
+  "extracted_at": "2026-12-21T18:19:44.489604+00:00",
+  "sections": {
+    "abstract": "Purpose\n\nThe current research aimed to assess whether different types of bread, such as whole-grain and white, which vary in fiber and nutrients, are associated with depression in older adults.\n\nMethods\n\nIn this cross-sectional study, depression was assessed using the Patient Health Questionnaire (PHQ-9) in 1,336 older adults from the first wave of the Birjand Longitudinal Aging Study (BLAS) between September 2018 and April 2019. Bread consumption was measured via a food frequency questionnaire (FFQ), and bread consumption patterns including the whole-grain and white bread were identified through factor analysis, transformed it into energy-adjusted variable and ranked into quartiles.\n\nResults\n\nIn total, 46.3% of the sample size suffered from depression. A significant U-shaped trend was observed for total (P = 0.02) and whole-grain bread consumption (P = 0.04) across depression severities. Energy-adjusted white bread pattern was linked to an increased odds of depression (OR: 1.79; 95%CI: 1.31–2.43, P˂0.001). The strength of this association increased from mild (OR: 1.70; P = 0.005) to moderate (OR: 2.26; P˂0.001) and moderately severe depression (OR: 2.43; P = 0.03) groups, even after adjusting for confounders. However, whole-grain bread pattern showed no significant association.\n\nConclusions\n\nIt could be concluded that although higher consumption of white bread could be linked to an increased risk of depression, whole-grain bread displayed no significant association. These results suggest that bread type may be associated with depressive symptoms, warranting further investigation."
+  },
+  "tables": [],
+  "abstract_sha256": "7f56fc215649dc05d781b727f5c285fa7ca1da62c17fcf0e68b293bf6d6e9c5e"
 }
