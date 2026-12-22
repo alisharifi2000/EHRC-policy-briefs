@@ -2,7 +2,7 @@
 
 **مرکز تحقیقات سلامت سالمندان دانشگاه علوم پزشکی تهران** · Elderly Health Research Center, Tehran University of Medical Sciences
 
-*Generated: 2026-12-21 | DOI records: **68** | Unique studies: **64** (after merging 4 duplicate preprint pairs) | Full text: **43/64 unique studies (67.2%)** — record level 47/68 (69.1%) | Quantitative findings: **299** from unique studies (286 local cohort + 13 literature context; 23 findings from duplicate records excluded)*
+*Generated: 2026-12-22 | DOI records: **68** | Unique studies: **64** (after merging 4 duplicate preprint pairs) | Full text: **43/64 unique studies (67.2%)** — record level 47/68 (69.1%) | Quantitative findings: **299** from unique studies (286 local cohort + 13 literature context; 23 findings from duplicate records excluded)*
 
 > **Population rule:** study-level figures use the 64 unique studies. Record-level figures use all 68 DOI records. The two denominators are shown explicitly and are not interchangeable.
 

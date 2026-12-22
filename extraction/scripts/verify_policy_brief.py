@@ -130,6 +130,9 @@ def main() -> int:
         check(len(set(dois)) == 21, "missing-fulltext DOIs must be distinct")
         statuses = [r[idx["Access Status"]] for r in rows]
         check(statuses.count("ABSTRACT_ONLY") == 19 and statuses.count("METADATA_ONLY") == 2, "missing workbook status counts mismatch")
+        _manifest_missing = {r["article_id"] for r in json.loads(read(EXTRACTION / "data" / "fulltext" / "fulltext_manifest.json")) if not r["is_fulltext"]}
+        _workbook_ids = {str(r[idx["Article ID"]]) for r in rows}
+        check(_workbook_ids == _manifest_missing, f"missing workbook IDs must equal the manifest's not-fulltext IDs: {sorted(_workbook_ids ^ _manifest_missing)}")
         summary_text = " ".join(str(c.value or "") for row in wb["Summary"].iter_rows() for c in row)
         check(ORG_FA in summary_text and ORG_EN in summary_text, "missing workbook Summary must include institution names")
         check("not retrieved" in summary_text.lower(), "missing workbook Summary must define 'not retrieved'")
@@ -177,6 +180,8 @@ def main() -> int:
     check((EXTRACTION / "data" / "analysis" / "source_crosscheck_report.md").exists(), "source crosscheck report missing")
     check((EXTRACTION / "data" / "analysis" / "retrieval_upgrade_report.md").exists(), "retrieval upgrade report missing")
     check((DASH / "downloads" / "retrieval_upgrade_report.md").exists(), "retrieval report missing from dashboard downloads")
+    check((EXTRACTION / "data" / "analysis" / "accuracy_audit_2026-12-22.md").exists(), "accuracy audit report missing")
+    check((DASH / "downloads" / "accuracy_audit_2026-12-22.md").exists(), "accuracy audit report missing from dashboard downloads")
     manifest = json.loads(read(EXTRACTION / "data" / "fulltext" / "fulltext_manifest.json"))
     check(sum(1 for r in manifest if r["is_fulltext"]) == 47, "full-text manifest must have 47 full-text records")
     check(sum(1 for r in manifest if r["extraction_status"] == "ABSTRACT_ONLY") == 19, "full-text manifest must have 19 abstract-only records")
