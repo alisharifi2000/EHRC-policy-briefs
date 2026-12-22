@@ -188,6 +188,7 @@ def main() -> int:
     check("tabCohort" in i18n_add and "cohortTitle" in i18n_add and "cohortTimelineTitle" in i18n_add, "cohort i18n keys missing")
     check("landingOwnersLabel" in i18n_add and "tumsLogoAlt" in i18n_add and "emriLogoAlt" in i18n_add, "landing owner logo i18n keys missing")
     check("cohortIntroTitle" in i18n_add and "cohortIntroP2" in i18n_add and "cohortStatusMentioned" in i18n_add and "cohortSamplingTitle" in i18n_add, "cohort intro/wave i18n keys missing")
+    check("cohortManagedBy" in i18n_add and "cohortProtocolLink" in i18n_add and "cohortManagedByLabel" in i18n_add, "cohort management/protocol link i18n keys missing")
     check((DASH / "flags" / "ir.svg").exists() and (DASH / "flags" / "gb.svg").exists(), "Iran/UK flag assets missing")
     check(index.count("data:image/svg+xml;base64,") >= 4 and (DASH / "flags" / "SOURCES.md").exists(), "language flags must be inlined with attribution")
     check(read(DASH / "birjand-geo.js").startswith("window.BIRJAND_GEOJSON = "), "Birjand boundary data missing")
