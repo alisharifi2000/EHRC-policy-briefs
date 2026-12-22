@@ -2183,6 +2183,18 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
     ];
     const hs = document.getElementById("cohort-hero-stats");
     if (hs) hs.innerHTML = heroStats.map((x) => `<div class="cohort-stat"><span class="cohort-stat-icon">${icon(x.icon)}</span><div class="cohort-stat-val">${esc(x.value)}</div><div class="cohort-stat-lbl">${esc(x.label)}</div></div>`).join("");
+    const sampling = document.getElementById("cohort-sampling");
+    if (sampling) {
+      sampling.setAttribute("role", "group");
+      sampling.setAttribute("aria-label", T("cohortSamplingTitle"));
+      const sampleNodes = [
+        { icon: "building-community", title: T("cohortSampleUrbanTitle"), desc: T("cohortSampleUrbanDesc"), total: false },
+        { icon: "walk", title: T("cohortSampleRuralTitle"), desc: T("cohortSampleRuralDesc"), total: false },
+        { icon: "users-group", value: fmtInt(1420), desc: T("cohortSampleTotalDesc"), total: true },
+      ];
+      sampling.innerHTML = `<p class="cohort-sampling-title">${esc(T("cohortSamplingTitle"))}</p>` + sampleNodes.map((n) => `<div class="cohort-sample-node${n.total ? " cohort-sample-node-total" : ""}"><span class="cohort-sample-icon">${icon(n.icon)}</span><div>${n.total ? `<strong class="cohort-sample-value">${esc(n.value)}</strong>` : `<strong>${esc(n.title)}</strong>`}<span>${esc(n.desc)}</span></div></div>`).join("");
+    }
+
 
     const facts = isFa ? [
       ["طراحی", "کوهورت آینده‌نگر مبتنی بر جامعه", "پروتکل"],
@@ -2204,19 +2216,17 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
     const factsEl = document.getElementById("cohort-facts");
     if (factsEl) factsEl.innerHTML = `<table class="method-table cohort-facts-table"><tbody>${facts.map(([k, v, src]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td><td><span class="source-badge">${esc(src)}</span></td></tr>`).join("")}</tbody></table>`;
 
-    const waves = isFa ? [
-      { cls: "phase1", year: "۲۰۱۸–۲۰۱۹", title: "موج اول — خط پایه", body: "گردآوری داده‌ها از سپتامبر/اکتبر ۲۰۱۸ تا آوریل ۲۰۱۹؛ ۱٬۴۲۰ شرکت‌کننده؛ نرخ پاسخ ۶۵٪؛ نمونه شهری و روستایی.", note: "پروتکل + مطالعات همراه", ids: ["ART-001", "ART-011", "ART-014", "ART-041"] },
-      { cls: "phase2", year: "۲۰۲۱–۲۰۲۲", title: "موج دوم — پیگیری", body: "بر اساس مطالعات همراه، ۲۰۲۱–۲۰۲۲ (برخی زیرمطالعات نوامبر ۲۰۲۱–مه ۲۰۲۲). ارزیابی مجدد در بیمارستان‌های وابسته؛ نمونه: معاینه دهان و دندان ۱٬۰۲۵ نفر / ۱٬۰۱۷ رکورد تحلیل‌شده؛ زیرمطالعه میکروبیوتا ۲۹۳ نفر. یک پیش‌چاپ از بازفراخوانی موج دوم در ۲۰۲۳ گزارش می‌دهد.", note: "گزارش مطالعات همراه؛ تاریخ‌ها یکسان نیستند", ids: ["ART-025", "ART-026", "ART-049", "ART-048"] },
-      { cls: "phase3 unclear", year: "۲۰۲۲", title: "موج سوم — فقط اشاره‌شده", body: "یک مطالعه همراه به Wave 3 اشاره دارد (استاتین و LDL؛ ART-009)؛ تاریخ و نمونه آن در این مخزن گزارش نشده است.", note: "نامطمئن / بدون جزئیات", ids: ["ART-009"] },
-      { cls: "ongoing", year: isFa ? "≥ ۱۰ سال" : "≥ 10 years", title: "پیگیری مستمر", body: "پروتکل، پیگیری دست‌کم ۱۰ ساله را برنامه‌ریزی کرده است؛ بعضی تحلیل‌ها پیگیری ۵ ساله را گزارش می‌کنند.", note: "پروتکل", ids: ["ART-004"] },
-    ] : [
-      { cls: "phase1", year: "2018–2019", title: "Wave I — Baseline", body: "Data collected September/October 2018 to April 2019; 1,420 participants; 65% response rate; urban and rural sample.", note: "Protocol + included studies", ids: ["ART-001", "ART-011", "ART-014", "ART-041"] },
-      { cls: "phase2", year: "2021–2022", title: "Wave II — Follow-up", body: "Reported by included studies as 2021–2022 (some sub-studies November 2021–May 2022). Re-assessment at affiliated hospitals; examples: 1,025 oral-health examinations / 1,017 records analysed; gut-microbiota sub-study n=293. One preprint reports second-wave recruitment in 2023.", note: "Reported by corpus studies; dates differ", ids: ["ART-025", "ART-026", "ART-049", "ART-048"] },
-      { cls: "phase3 unclear", year: "2022", title: "Wave III — Mentioned only", body: "One included study refers to Wave 3 (statin/LDL; ART-009); its dates and sample are not reported in this corpus.", note: "Uncertain / undocumented", ids: ["ART-009"] },
-      { cls: "ongoing", year: "≥ 10 years", title: "Ongoing follow-up", body: "The protocol plans at least 10 years of follow-up; some analyses report 5-year follow-up data.", note: "Protocol", ids: ["ART-004"] },
+    const waves = [
+      { cls: "phase1", status: "confirmed", year: isFa ? "۲۰۱۸–۲۰۱۹" : "2018–2019", title: isFa ? "موج اول — خط پایه" : "Wave I — Baseline", body: isFa ? "گردآوری داده‌ها از سپتامبر/اکتبر ۲۰۱۸ تا آوریل ۲۰۱۹؛ ۱٬۴۲۰ شرکت‌کننده؛ نرخ پاسخ ۶۵٪؛ نمونه شهری و روستایی." : "Data collected September/October 2018 to April 2019; 1,420 participants; 65% response rate; urban and rural sample.", note: isFa ? "پروتکل + مطالعات همراه" : "Protocol + included studies", ids: ["ART-001", "ART-011", "ART-014", "ART-041"] },
+      { cls: "phase2", status: "reported", year: isFa ? "۲۰۲۱–۲۰۲۲" : "2021–2022", title: isFa ? "موج دوم — پیگیری" : "Wave II — Follow-up", body: isFa ? "بر اساس مطالعات همراه، ۲۰۲۱–۲۰۲۲ (برخی زیرمطالعات نوامبر ۲۰۲۱–مه ۲۰۲۲). ارزیابی مجدد در بیمارستان‌های وابسته؛ نمونه: معاینه دهان و دندان ۱٬۰۲۵ نفر / ۱٬۰۱۷ رکورد تحلیل‌شده؛ زیرمطالعه میکروبیوتا ۲۹۳ نفر. یک پیش‌چاپ از بازفراخوانی موج دوم در ۲۰۲۳ گزارش می‌دهد." : "Reported by included studies as 2021–2022 (some sub-studies November 2021–May 2022). Re-assessment at affiliated hospitals; examples: 1,025 oral-health examinations / 1,017 records analysed; gut-microbiota sub-study n=293. One preprint reports second-wave recruitment in 2023.", note: isFa ? "گزارش مطالعات همراه؛ تاریخ‌ها یکسان نیستند" : "Reported by corpus studies; dates differ", ids: ["ART-025", "ART-026", "ART-049", "ART-048"] },
+      { cls: "phase3 unclear", status: "mentioned", year: isFa ? "بدون تاریخ مشخص" : "Date not reported", title: isFa ? "موج سوم — فقط اشاره‌شده" : "Wave III — Mentioned only", body: isFa ? "یک مطالعه همراه به Wave 3 اشاره دارد (استاتین و LDL؛ ART-009)؛ تاریخ و نمونه آن در این مخزن گزارش نشده است." : "One included study refers to Wave 3 (statin/LDL; ART-009); its dates and sample are not reported in this corpus.", note: isFa ? "نامطمئن / بدون جزئیات" : "Uncertain / undocumented", ids: ["ART-009"] },
+      { cls: "ongoing", status: "planned", year: isFa ? "≥ ۱۰ سال" : "≥ 10 years", title: isFa ? "پیگیری مستمر" : "Ongoing follow-up", body: isFa ? "پروتکل، پیگیری دست‌کم ۱۰ ساله را برنامه‌ریزی کرده است؛ بعضی تحلیل‌ها پیگیری ۵ ساله را گزارش می‌کنند." : "The protocol plans at least 10 years of follow-up; some analyses report 5-year follow-up data.", note: isFa ? "پروتکل" : "Protocol", ids: ["ART-004"] },
     ];
+    const statusKey = (status) => "cohortStatus" + status.charAt(0).toUpperCase() + status.slice(1);
+    const legendEl = document.getElementById("cohort-wave-legend");
+    if (legendEl) legendEl.innerHTML = ["confirmed", "reported", "mentioned", "planned"].map((status) => `<span class="wave-legend-item wave-legend-${status}"><i aria-hidden="true"></i>${esc(T("cohortWaveLegend" + status.charAt(0).toUpperCase() + status.slice(1)))}</span>`).join("");
     const tl = document.getElementById("cohort-timeline");
-    if (tl) tl.innerHTML = waves.map((w, i) => `<article class="cohort-step ${w.cls}"><div class="cohort-step-top"><span class="cohort-step-year">${esc(w.year)}</span><span class="cohort-step-index">${esc(isFa ? faNum(String(i + 1).padStart(2, "0")) : String(i + 1).padStart(2, "0"))}</span></div><h3>${esc(w.title)}</h3><p>${esc(w.body)}</p><div class="cohort-step-foot"><span class="source-badge">${esc(w.note)}</span><button class="btn-link" type="button" data-cohort-wave="${i}">${esc(isFa ? "منابع" : "Sources")} (${fmtInt(w.ids.length)}) →</button></div></article>`).join("");
+    if (tl) tl.innerHTML = waves.map((w, i) => `<li class="wave-item wave-${w.status}" data-status="${w.status}"><div class="wave-node" aria-hidden="true"><span>${esc(isFa ? faNum(String(i + 1).padStart(2, "0")) : String(i + 1).padStart(2, "0"))}</span></div><div class="wave-card"><div class="wave-top"><span class="wave-year">${esc(w.year)}</span><span class="wave-status wave-status-${w.status}">${esc(T(statusKey(w.status)))}</span></div><h3>${esc(w.title)}</h3><p>${esc(w.body)}</p><div class="wave-foot"><span class="source-badge">${esc(w.note)}</span><button class="btn-link" type="button" data-cohort-wave="${i}">${esc(isFa ? "منابع" : "Sources")} (${fmtInt(w.ids.length)}) →</button></div></div></li>`).join("");
     if (tl) tl.querySelectorAll("[data-cohort-wave]").forEach((b) => b.addEventListener("click", () => { const w = waves[Number(b.dataset.cohortWave)]; if (w && w.ids.length) openRefDrawer(`${w.title} (${w.ids.length})`, w.ids); }));
 
     const assess = isFa ? [

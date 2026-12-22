@@ -159,7 +159,7 @@ def main() -> int:
 
     # ---- dashboard static assets ----------------------------------------
     index = read(DASH / "index.html")
-    for asset in ["tokens.css", "styles.css", "redesign.css", "i18n.js", "i18n-additions.js", "icons.js", "birjand-geo.js", "recommendations.js", "app.js", "vendor/echarts.min.js", "vendor/d3.min.js", "data.js", "images/7.jpg", "images/1.jpg", "images/logos/tums.png", "images/logos/emri.png"]:
+    for asset in ["tokens.css", "styles.css", "redesign.css", "i18n.js", "i18n-additions.js", "icons.js", "birjand-geo.js", "recommendations.js", "app.js", "vendor/echarts.min.js", "vendor/d3.min.js", "data.js", "images/7.jpg", "images/1.jpg", "images/logos/tums.png", "images/logos/emri.png", "images/south-khorasan-birjand.png"]:
         check(asset in index, f"index.html must load {asset}")
     check("cdn.jsdelivr.net" not in index and "fonts.googleapis.com" not in index, "dashboard must not depend on CDN assets")
     for asset in ["echarts.min.js", "d3.min.js", "fonts/IRANSansWeb.woff2", "fonts/plus-jakarta-sans-latin-wght-normal.woff2", "fonts/fraunces-latin-wght-normal.woff2", "fonts/jetbrains-mono-latin-wght-normal.woff2"]:
@@ -187,6 +187,7 @@ def main() -> int:
     check('id="tab-cohort"' in index and 'id="birjand-map"' in index and 'id="chart-cohort-years"' in index and 'id="cohort-timeline"' in index, "Birjand cohort page containers missing")
     check("tabCohort" in i18n_add and "cohortTitle" in i18n_add and "cohortTimelineTitle" in i18n_add, "cohort i18n keys missing")
     check("landingOwnersLabel" in i18n_add and "tumsLogoAlt" in i18n_add and "emriLogoAlt" in i18n_add, "landing owner logo i18n keys missing")
+    check("cohortIntroTitle" in i18n_add and "cohortIntroP2" in i18n_add and "cohortStatusMentioned" in i18n_add and "cohortSamplingTitle" in i18n_add, "cohort intro/wave i18n keys missing")
     check((DASH / "flags" / "ir.svg").exists() and (DASH / "flags" / "gb.svg").exists(), "Iran/UK flag assets missing")
     check(index.count("data:image/svg+xml;base64,") >= 4 and (DASH / "flags" / "SOURCES.md").exists(), "language flags must be inlined with attribution")
     check(read(DASH / "birjand-geo.js").startswith("window.BIRJAND_GEOJSON = "), "Birjand boundary data missing")

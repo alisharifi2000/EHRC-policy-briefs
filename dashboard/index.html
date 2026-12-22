@@ -9,9 +9,9 @@
 <meta content="#F7F3EA" name="theme-color"/>
 <title>خلاصه سیاستی سلامت سالمندان — داشبورد شاخص‌های کلیدی اپیدمیولوژیک</title>
 <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="tokens.css?v=20261238" rel="stylesheet"/>
-<link href="styles.css?v=20261238" rel="stylesheet"/>
-<link href="redesign.css?v=20261238" rel="stylesheet"/>
+<link href="tokens.css?v=20261243" rel="stylesheet"/>
+<link href="styles.css?v=20261243" rel="stylesheet"/>
+<link href="redesign.css?v=20261243" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip-link" data-i18n="skipToContent" href="#main-content">پرش به محتوای اصلی</a>
@@ -484,11 +484,25 @@
 <div class="cohort-hero-stats" id="cohort-hero-stats"></div>
 </div>
 
+<section aria-labelledby="cohort-intro-title" class="cohort-intro">
+<div class="cohort-intro-copy">
+<p class="hero-kicker" data-i18n="cohortIntroKicker">جایگاه جغرافیایی و جمعیت مطالعه</p>
+<h2 class="card-title" data-i18n="cohortIntroTitle" id="cohort-intro-title">بیرجند؛ شهرستان میزبان کوهورت</h2>
+<p data-i18n="cohortIntroP1">شهرستان بیرجند در شرق ایران و در استان خراسان جنوبی قرار دارد و شهر بیرجند مرکز این استان است. کوهورت BLAS در شهر و شهرستان بیرجند برای مطالعه سالمندی سالم در سالمندان ۶۰ سال و بالاتر طراحی شده است.</p>
+<p data-i18n="cohortIntroP2">جامعهٔ مطالعه ساکنان شهری و روستایی است: نمونهٔ شهری با نمونه‌گیری تصادفی طبقه‌ای چندمرحله‌ای وزن‌دار با گروه سنی، و نمونهٔ روستایی با نمونه‌گیری تصادفی ساده از ۱۰ منطقهٔ روستایی انتخاب شده است. این ترکیب، سالمندی را در بافت شهری و روستایی بیرجند بررسی می‌کند.</p>
+<p data-i18n="cohortIntroP3">موج اول خط پایه در ۲۰۱۸–۲۰۱۹ با ۱٬۴۲۰ شرکت‌کننده و نرخ پاسخ ۶۵٪ انجام شد. پروتکل، پیگیری دست‌کم ۱۰ ساله را برنامه‌ریزی کرده است؛ این صفحه موج‌های گزارش‌شده در مقالات همراه را با تاریخ‌ها و درجهٔ اطمینان همان منابع نشان می‌دهد.</p>
+<div class="cohort-sample-flow" id="cohort-sampling"></div>
+</div>
+<figure class="cohort-locator">
+<a class="cohort-locator-link" href="images/south-khorasan-birjand.png" rel="noopener" target="_blank"><img alt="نقشهٔ استان خراسان جنوبی با شهرستان بیرجند پررنگ‌شده و نقشهٔ کوچک موقعیت ایران" data-i18n-alt="cohortLocatorAlt" decoding="async" height="1248" loading="lazy" src="images/south-khorasan-birjand.png" width="832"/><span class="sr-only" data-i18n="cohortLocatorOpen">بزرگ‌نمایی نقشه (باز شدن در زبانهٔ جدید)</span></a>
+<figcaption><span data-i18n="cohortLocatorCaption">موقعیت استان خراسان جنوبی و شهرستان بیرجند؛ نقشهٔ ارائه‌شده توسط پروژه.</span><span data-i18n="cohortLocatorSource">برچسب‌های روی نقشه فارسی هستند.</span></figcaption>
+</figure>
+</section>
 <div class="cohort-grid">
 <article class="card cohort-map-card">
 <div class="card-head">
 <div>
-<h2 class="card-title" data-i18n="cohortMapTitle">شکل سه‌بعدی شهر بیرجند</h2>
+<h2 class="card-title" data-i18n="cohortMapTitle">شکل سه‌بعدی مرز شهری بیرجند</h2>
 <p class="card-subtitle" data-i18n="cohortMapSub">مرز شهری بیرجند (OpenStreetMap)؛ این نقشه فقط مرز شهر را نشان می‌دهد و مناطق روستایی نمونه‌گیری را پوشش نمی‌دهد.</p>
 </div>
 </div>
@@ -513,7 +527,8 @@
 <p class="card-subtitle" data-i18n="cohortTimelineSub">موارد قطعی پروتکل از گزارش‌های مطالعات تفکیک شده‌اند؛ شماره‌گذاری و تاریخ موج‌ها بین منابع متفاوت است و در اینجا همان‌گونه که گزارش شده نمایش داده می‌شود.</p>
 </div>
 </div>
-<div class="cohort-timeline" id="cohort-timeline"></div>
+<div class="wave-legend" id="cohort-wave-legend"></div>
+  <ol class="wave-flow" id="cohort-timeline"></ol>
 </article>
 
 <article class="card">
@@ -668,14 +683,14 @@
 <div class="drawer-body" id="drawer-body"></div>
 </aside>
 <div class="d3-tooltip" id="d3-tooltip"></div>
-<script src="data.js?v=20261238"></script>
-<script src="vendor/echarts.min.js?v=20261238"></script>
-<script src="vendor/d3.min.js?v=20261238"></script>
-  <script src="i18n.js?v=20261238"></script>
-  <script src="i18n-additions.js?v=20261238"></script>
-  <script src="icons.js?v=20261238"></script>
-  <script src="birjand-geo.js?v=20261238"></script>
-  <script src="recommendations.js?v=20261238"></script>
-<script src="app.js?v=20261238"></script>
+<script src="data.js?v=20261243"></script>
+<script src="vendor/echarts.min.js?v=20261243"></script>
+<script src="vendor/d3.min.js?v=20261243"></script>
+  <script src="i18n.js?v=20261243"></script>
+  <script src="i18n-additions.js?v=20261243"></script>
+  <script src="icons.js?v=20261243"></script>
+  <script src="birjand-geo.js?v=20261243"></script>
+  <script src="recommendations.js?v=20261243"></script>
+<script src="app.js?v=20261243"></script>
 </body>
 </html>
