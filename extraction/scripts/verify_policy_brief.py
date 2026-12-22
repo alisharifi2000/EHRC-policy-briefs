@@ -191,6 +191,10 @@ def main() -> int:
     check((DASH / "flags" / "ir.svg").exists() and (DASH / "flags" / "gb.svg").exists(), "Iran/UK flag assets missing")
     check(index.count("data:image/svg+xml;base64,") >= 4 and (DASH / "flags" / "SOURCES.md").exists(), "language flags must be inlined with attribution")
     check(read(DASH / "birjand-geo.js").startswith("window.BIRJAND_GEOJSON = "), "Birjand boundary data missing")
+    _geo = json.loads(read(DASH / "birjand-geo.js").split("=", 1)[1].strip().rstrip(";"))
+    _ring = _geo["geometry"]["coordinates"][0]
+    _signed = sum(_ring[i][0] * _ring[(i + 1) % len(_ring)][1] - _ring[(i + 1) % len(_ring)][0] * _ring[i][1] for i in range(len(_ring))) / 2
+    check(len(_ring) == 63 and _signed < 0, "Birjand boundary must be clockwise (rewound) for D3 spherical rendering")
     check("32550207" in app_text and "10.1007/s40200-020-00504-5" in app_text, "BLAS protocol citation missing from cohort page")
     for key in ["orgNameFull", "tabOverview", "tabActions", "tabLandscape", "tabEvidence", "tabLibrary", "tabMethods", "noticeTitle", "noticeFooter"]:
         check(key in i18n_add, f"i18n-additions missing key {key}")
