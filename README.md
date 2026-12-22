@@ -21,7 +21,7 @@ Interactive, bilingual (Persian RTL / English) healthy-aging policy-brief dashbo
 │   │   ├── step4_build_dashboard.py# embeds data + copies dashboard downloads
 │   │   └── run_pipeline.py         # one-command CLI
 │   ├── scripts/
-│   │   └── verify_policy_brief.py  # 164-check data/exports/dashboard contract verification
+│   │   └── verify_policy_brief.py  # 175-check data/exports/dashboard contract verification
 │   ├── data/
 │   │   ├── metadata/               # OpenAlex/PubMed/etc. metadata + raw cached responses
 │   │   ├── fulltext/               # PDFs, JATS XML, HTML, extracted text, full-text manifest
@@ -93,7 +93,7 @@ From the repository root:
 python extraction/scripts/verify_policy_brief.py
 ```
 
-Expected: `PASS: 164 contract checks succeeded`.
+Expected: `PASS: 175 contract checks succeeded`.
 
 ---
 

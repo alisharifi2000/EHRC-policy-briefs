@@ -162,6 +162,9 @@ def main() -> int:
     for asset in ["tokens.css", "styles.css", "redesign.css", "i18n.js", "i18n-additions.js", "icons.js", "birjand-geo.js", "recommendations.js", "app.js", "vendor/echarts.min.js", "vendor/d3.min.js", "data.js", "images/7.jpg", "images/1.jpg", "images/logos/tums.png", "images/logos/emri.png", "images/south-khorasan-birjand.png"]:
         check(asset in index, f"index.html must load {asset}")
     check("cdn.jsdelivr.net" not in index and "fonts.googleapis.com" not in index, "dashboard must not depend on CDN assets")
+    check(not re.search(r'<(?:script|link)\b[^>]*(?:src|href)=["\'](?:https?:)?//', index, re.I), "dashboard must not load external JS/CSS resources")
+    _css_all = " ".join(read(DASH / name) for name in ("tokens.css", "styles.css", "redesign.css"))
+    check(not re.search(r'@import\s+(?:url\()?["\']?(?:https?:)?//|url\(\s*["\']?(?:https?:)?//', _css_all, re.I), "dashboard CSS must not import external resources")
     for asset in ["echarts.min.js", "d3.min.js", "fonts/IRANSansWeb.woff2", "fonts/plus-jakarta-sans-latin-wght-normal.woff2", "fonts/fraunces-latin-wght-normal.woff2", "fonts/jetbrains-mono-latin-wght-normal.woff2"]:
         check((DASH / "vendor" / asset).exists(), f"vendored asset missing: {asset}")
     check((DASH / "data.js").read_text(encoding="utf-8").startswith("window.POLICY_BRIEF_DATA = "), "data.js must be generated as a JS assignment")
