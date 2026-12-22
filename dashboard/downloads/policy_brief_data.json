@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T12:06:49.486212+00:00",
+  "generated_at": "2026-12-22T12:20:49.105674+00:00",
   "corpus_label": "BLAS Healthy Aging Corpus",
   "definitions": {
     "schema_version": "2.0",
@@ -45,7 +45,8 @@
       "local_cohort": "Findings about the study's own cohort/sample.",
       "literature_context": "Findings quoting external literature; shown separately and not treated as local burden."
     },
-    "recommendations": "Priority phases, action wording and target groups are editorial policy interpretation, not measured effects. burden_pct values are taken from local prevalence benchmarks; null means no local prevalence estimate is available. Subjective evidence scores were removed in schema 2.0."
+    "recommendations": "Priority phases, action wording and target groups are editorial policy interpretation, not measured effects. burden_pct values are taken from local prevalence benchmarks; null means no local prevalence estimate is available. Subjective evidence scores were removed in schema 2.0.",
+    "retrieval_round3": "Dated external retrieval check (2026-12-22) of records without retrieved full text. Routes: pmc_green_embargo (confirmed PMC release date), publisher_oa_blocked (OA/free-to-read per Unpaywall/OpenAlex but HTTP 403 in this environment), closed_no_oa (no open-access location found). This is a search-status snapshot, not an evidence tier or quality score."
   },
   "summary": {
     "total_articles": 68,
@@ -8385,21 +8386,6 @@
         ]
       },
       {
-        "id": "kw:vitamin d",
-        "label": "Vitamin D",
-        "group": "keyword",
-        "color": "#5C6F7E",
-        "count": 6,
-        "article_ids": [
-          "ART-003",
-          "ART-028",
-          "ART-042",
-          "ART-057",
-          "ART-061",
-          "ART-067"
-        ]
-      },
-      {
         "id": "kw:iranian older adults",
         "label": "Iranian Older Adults",
         "group": "keyword",
@@ -8412,6 +8398,21 @@
           "ART-036",
           "ART-042",
           "ART-049"
+        ]
+      },
+      {
+        "id": "kw:vitamin d",
+        "label": "Vitamin D",
+        "group": "keyword",
+        "color": "#5C6F7E",
+        "count": 6,
+        "article_ids": [
+          "ART-003",
+          "ART-028",
+          "ART-042",
+          "ART-057",
+          "ART-061",
+          "ART-067"
         ]
       },
       {
@@ -10765,51 +10766,6 @@
       },
       {
         "source": "kpi:cognition_dementia",
-        "target": "kw:vitamin d",
-        "weight": 2,
-        "kind": "kpi-keyword",
-        "article_ids": [
-          "ART-057",
-          "ART-061"
-        ]
-      },
-      {
-        "source": "kpi:diabetes_metabolic",
-        "target": "kw:vitamin d",
-        "weight": 3,
-        "kind": "kpi-keyword",
-        "article_ids": [
-          "ART-028",
-          "ART-061",
-          "ART-067"
-        ]
-      },
-      {
-        "source": "kpi:hypertension_cvd",
-        "target": "kw:vitamin d",
-        "weight": 2,
-        "kind": "kpi-keyword",
-        "article_ids": [
-          "ART-028",
-          "ART-061"
-        ]
-      },
-      {
-        "source": "kpi:vitamin_d_anemia",
-        "target": "kw:vitamin d",
-        "weight": 6,
-        "kind": "kpi-keyword",
-        "article_ids": [
-          "ART-003",
-          "ART-028",
-          "ART-042",
-          "ART-057",
-          "ART-061",
-          "ART-067"
-        ]
-      },
-      {
-        "source": "kpi:cognition_dementia",
         "target": "kw:iranian older adults",
         "weight": 2,
         "kind": "kpi-keyword",
@@ -10857,6 +10813,51 @@
           "ART-003",
           "ART-036",
           "ART-042"
+        ]
+      },
+      {
+        "source": "kpi:cognition_dementia",
+        "target": "kw:vitamin d",
+        "weight": 2,
+        "kind": "kpi-keyword",
+        "article_ids": [
+          "ART-057",
+          "ART-061"
+        ]
+      },
+      {
+        "source": "kpi:diabetes_metabolic",
+        "target": "kw:vitamin d",
+        "weight": 3,
+        "kind": "kpi-keyword",
+        "article_ids": [
+          "ART-028",
+          "ART-061",
+          "ART-067"
+        ]
+      },
+      {
+        "source": "kpi:hypertension_cvd",
+        "target": "kw:vitamin d",
+        "weight": 2,
+        "kind": "kpi-keyword",
+        "article_ids": [
+          "ART-028",
+          "ART-061"
+        ]
+      },
+      {
+        "source": "kpi:vitamin_d_anemia",
+        "target": "kw:vitamin d",
+        "weight": 6,
+        "kind": "kpi-keyword",
+        "article_ids": [
+          "ART-003",
+          "ART-028",
+          "ART-042",
+          "ART-057",
+          "ART-061",
+          "ART-067"
         ]
       },
       {
@@ -31711,5 +31712,326 @@
       "raw_value": "http://doi.org/10.",
       "reason": "Malformed or incomplete DOI"
     }
-  ]
+  ],
+  "retrieval_round3": {
+    "checked_on": "2026-12-22",
+    "summary": "Round 3 legitimate-source retrieval check for the 21 missing-fulltext records. No new full text or abstract was retrieved; corpus counts unchanged.",
+    "records": {
+      "ART-002": {
+        "article_id": "ART-002",
+        "doi": "10.1016/j.maturitas.2023.107905",
+        "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS)",
+        "journal": "Maturitas",
+        "year": 2024,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "bronze",
+        "route": "publisher_oa_blocked",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+        "round3_result": "Unpaywall/OpenAlex list a free-to-read publisher PDF (bronze OA); direct PDF and landing page returned HTTP 403 (Cloudflare bot check) on 2026-12-22.",
+        "next_step": "Open the publisher PDF in a normal browser or via the library."
+      },
+      "ART-005": {
+        "article_id": "ART-005",
+        "doi": "10.1007/s40200-025-01852-w",
+        "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+        "journal": "Journal of Diabetes & Metabolic Disorders",
+        "year": 2026,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "green",
+        "route": "pmc_green_embargo",
+        "pmcid": "PMC12876493",
+        "pmc_release": "2027-02-05",
+        "oa_url": "",
+        "round3_result": "PMC page returned HTTP 403 with title 'This article will be available in PMC on February 05, 2027' (delayed release).",
+        "next_step": "Retry PMC after 2027-02-05."
+      },
+      "ART-006": {
+        "article_id": "ART-006",
+        "doi": "10.1007/s40200-026-01927-2",
+        "title": "Serum high-density lipoprotein cholesterol uptake capacity and cardiovascular risk in subjects from the Birjand longitudinal aging study",
+        "journal": "Journal of Diabetes & Metabolic Disorders",
+        "year": 2026,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "green",
+        "route": "pmc_green_embargo",
+        "pmcid": "PMC12957666",
+        "pmc_release": "2027-03-03",
+        "oa_url": "",
+        "round3_result": "PMC page returned HTTP 403 with title 'This article will be available in PMC on March 03, 2027' (delayed release).",
+        "next_step": "Retry PMC after 2027-03-03."
+      },
+      "ART-007": {
+        "article_id": "ART-007",
+        "doi": "10.1186/s41110-025-00408-5",
+        "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+        "journal": "Nutrire",
+        "year": 2025,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-008": {
+        "article_id": "ART-008",
+        "doi": "10.3233/mnm-230087",
+        "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+        "journal": "Mediterranean Journal of Nutrition and Metabolism",
+        "year": 2024,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-010": {
+        "article_id": "ART-010",
+        "doi": "10.2174/1567205019666220913114154",
+        "title": "Trace Element Concentration and Cognitive Dysfunction in Elderly Residents in Birjand",
+        "journal": "Current Alzheimer Research",
+        "year": 2022,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-013": {
+        "article_id": "ART-013",
+        "doi": "10.1016/j.gerinurse.2025.03.052",
+        "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study",
+        "journal": "Geriatric Nursing",
+        "year": 2025,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-016": {
+        "article_id": "ART-016",
+        "doi": "10.1093/ageing/afag226",
+        "title": "Ultra-processed foods and advanced stages of sarcopenia: multinomial evidence from the Birjand longitudinal ageing study",
+        "journal": "Age and Ageing",
+        "year": 2026,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-018": {
+        "article_id": "ART-018",
+        "doi": "10.3233/mnm-230096",
+        "title": "Association between whole egg consumption and cognitive function in older adults: Birjand longitudinal aging study",
+        "journal": "Mediterranean Journal of Nutrition and Metabolism",
+        "year": 2024,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-019": {
+        "article_id": "ART-019",
+        "doi": "10.2174/1573399818666220606143934",
+        "title": "Prevalence of Metabolic Syndrome and Its Associated Potential Factors among the Elderly in the East of Iran",
+        "journal": "Current Diabetes Reviews",
+        "year": 2022,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-020": {
+        "article_id": "ART-020",
+        "doi": "10.1186/s41110-026-00550-8",
+        "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+        "journal": "Nutrire",
+        "year": 2026,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; CORE has a metadata record but no public full text.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-021": {
+        "article_id": "ART-021",
+        "doi": "10.1007/s40200-026-01947-y",
+        "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+        "journal": "Journal of Diabetes & Metabolic Disorders",
+        "year": 2026,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "green",
+        "route": "pmc_green_embargo",
+        "pmcid": "PMC13282431",
+        "pmc_release": "2027-06-19",
+        "oa_url": "",
+        "round3_result": "PMC page returned HTTP 403 with title 'This article will be available in PMC on June 19, 2027' (delayed release).",
+        "next_step": "Retry PMC after 2027-06-19."
+      },
+      "ART-023": {
+        "article_id": "ART-023",
+        "doi": "10.1111/psyg.12809",
+        "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+        "journal": "Psychogeriatrics",
+        "year": 2022,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-024": {
+        "article_id": "ART-024",
+        "doi": "10.1016/j.vacun.2024.08.002",
+        "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+        "journal": "Vacunas (English Edition)",
+        "year": 2024,
+        "extraction_status": "METADATA_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no abstract found either.",
+        "next_step": "Verify DOI and request via library/document delivery or from the corresponding author."
+      },
+      "ART-029": {
+        "article_id": "ART-029",
+        "doi": "10.1007/s12144-024-05740-z",
+        "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+        "journal": "Current Psychology",
+        "year": 2024,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-030": {
+        "article_id": "ART-030",
+        "doi": "10.1007/s12126-025-09619-7",
+        "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+        "journal": "Ageing International",
+        "year": 2025,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no preprint found.",
+        "next_step": "Request via library/document delivery or from the corresponding author."
+      },
+      "ART-031": {
+        "article_id": "ART-031",
+        "doi": "10.1016/j.clnesp.2024.07.049",
+        "title": "Cognition and depression among the elderly might be associated with egg consumption",
+        "journal": "Clinical Nutrition ESPEN",
+        "year": 2024,
+        "extraction_status": "METADATA_ONLY",
+        "oa_status": "closed",
+        "route": "closed_no_oa",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "",
+        "round3_result": "No OA location in OpenAlex, Unpaywall, Semantic Scholar, Europe PMC, OpenAIRE, CORE or DOAJ; no abstract found either (OpenAlex type: conference-abstract).",
+        "next_step": "Verify DOI and request via library/document delivery or from the corresponding author."
+      },
+      "ART-036": {
+        "article_id": "ART-036",
+        "doi": "10.1016/j.aggp.2024.100005",
+        "title": "Association of hemoglobin and vitamin D status with depression and cognitive function in Iranian older adults",
+        "journal": "Archives of Gerontology and Geriatrics Plus",
+        "year": 2024,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "gold",
+        "route": "publisher_oa_blocked",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "https://www.sciencedirect.com/science/article/pii/S295030782400002X",
+        "round3_result": "Gold OA (CC BY 4.0) per Unpaywall/OpenAlex; ScienceDirect article page and DOI landing returned HTTP 403 on 2026-12-22. Unpaywall lists no direct PDF URL.",
+        "next_step": "Open the open-access ScienceDirect article in a normal browser or via the library."
+      },
+      "ART-056": {
+        "article_id": "ART-056",
+        "doi": "10.1016/j.nutos.2024.10.004",
+        "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+        "journal": "Clinical Nutrition Open Science",
+        "year": 2024,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "gold",
+        "route": "publisher_oa_blocked",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+        "round3_result": "Gold OA (CC BY-NC-ND 4.0) per Unpaywall/OpenAlex; direct PDF and landing page returned HTTP 403 (Cloudflare bot check) on 2026-12-22.",
+        "next_step": "Open the open-access publisher PDF in a normal browser or via the library."
+      },
+      "ART-057": {
+        "article_id": "ART-057",
+        "doi": "10.1016/j.tjnut.2023.06.033",
+        "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study",
+        "journal": "Journal of Nutrition",
+        "year": 2023,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "bronze",
+        "route": "publisher_oa_blocked",
+        "pmcid": "",
+        "pmc_release": "",
+        "oa_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+        "round3_result": "Bronze OA per Unpaywall/OpenAlex; DOI landing and ScienceDirect page returned HTTP 403 on 2026-12-22. Unpaywall lists no direct PDF URL.",
+        "next_step": "Open the free-to-read publisher article in a normal browser or via the library."
+      },
+      "ART-067": {
+        "article_id": "ART-067",
+        "doi": "10.1007/s40200-026-01962-z",
+        "title": "Relationship of vitamin D deficiency with prediabetes and diabetes in older adults",
+        "journal": "Journal of Diabetes & Metabolic Disorders",
+        "year": 2026,
+        "extraction_status": "ABSTRACT_ONLY",
+        "oa_status": "green",
+        "route": "pmc_green_embargo",
+        "pmcid": "PMC13216449",
+        "pmc_release": "2027-05-27",
+        "oa_url": "",
+        "round3_result": "PMC page returned HTTP 403 with title 'This article will be available in PMC on May 27, 2027' (delayed release).",
+        "next_step": "Retry PMC after 2027-05-27."
+      }
+    }
+  }
 }

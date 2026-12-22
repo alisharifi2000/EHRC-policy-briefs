@@ -121,7 +121,7 @@ Evidence-strength scale (one meaning everywhere): Strong = teal, Moderate = navy
 - Subtabs are a pill segmented control; each subpanel is a real `role="tabpanel"` with hidden state.
 
 ### 4.4 Methods page
-- Six cards: population reconciliation table (68 records vs 64 unique studies), key definitions, tier heuristic + counts, data quality/limitations, institution/attribution, citation + local downloads.
+- Seven cards: population reconciliation table (68 records vs 64 unique studies), key definitions, tier heuristic + counts, data quality/limitations, a dated round-3 missing-fulltext follow-up (21 records: 4 PMC release dates, 4 publisher-OA links, 13 closed; links to the report/CSV/audit), institution/attribution, citation + local downloads.
 - Exact institution names (FA and EN) and data contract version.
 
 ### 4.5 Iranian visual identity & older-adult representation
@@ -274,7 +274,7 @@ Canonical definitions live in `policy_brief_data.json → definitions` and are r
 
 - Evidence tiers and KPI matching are automated heuristics; they can miss or misclassify studies.
 - Prevalence benchmarks are single-study estimates from different outcomes/definitions; the dashboard explicitly avoids ranking them as burden.
-- 21 of 68 records lack retrieved full text (19 abstract-only, 2 metadata-only). This is a retrieval limitation, not proof of unavailability.
+- 21 of 68 records lack retrieved full text (19 abstract-only, 2 metadata-only). This is a retrieval limitation, not proof of unavailability. The round-3 legitimate-source check (2026-12-22) retrieved no new full text: 4 PMC records have 2027 release dates, 4 publisher-OA/free-to-read records were blocked by HTTP 403 here, and 13 are closed with no OA copy found. The Methods tab renders this snapshot.
 - Recommendations and phasing are editorial judgement; the source studies are observational.
 - `fulltext` means the pipeline retrieved and validated a PDF/XML. It is not an independent quality appraisal.
 - Fonts and libraries are vendored; the dashboard has no runtime network dependency. Opening from `file://` works.

@@ -75,6 +75,16 @@ def main() -> int:
     check(len({a["doi"].lower() for a in arts}) == 68, "DOIs must be unique in articles")
     check(len({a["article_id"] for a in arts}) == 68, "article IDs must be unique")
 
+    # ---- round-3 retrieval snapshot -------------------------------------
+    r3 = data.get("retrieval_round3") or {}
+    r3_records = r3.get("records") or {}
+    missing_ids = {a["article_id"] for a in arts if not a["is_fulltext"]}
+    check(r3.get("checked_on") == "2026-12-22", "round-3 retrieval snapshot must be embedded in policy_brief_data.json")
+    check(len(r3_records) == 21 and set(r3_records) == missing_ids, "round-3 retrieval snapshot must cover the 21 missing-fulltext records")
+    check(sum(1 for r in r3_records.values() if r.get("route") == "pmc_green_embargo") == 4, "round-3 snapshot must record 4 PMC-embargo routes")
+    check(sum(1 for r in r3_records.values() if r.get("route") == "publisher_oa_blocked") == 4, "round-3 snapshot must record 4 publisher-OA-blocked routes")
+    check(sum(1 for r in r3_records.values() if r.get("route") == "closed_no_oa") == 13, "round-3 snapshot must record 13 closed records")
+
     # ---- KPI scorecard & tier rules -------------------------------------
     kpis = data["kpi_scorecard"]
     check(len(kpis) == 14, "14 KPI pillars expected")
@@ -160,6 +170,8 @@ def main() -> int:
     app_text = read(DASH / "app.js")
     check(not re.search(r"#[0-9a-fA-F]{3,8}\b", app_text), "app.js must not contain raw hex colors")
     check(app_text.count(".setOption(") == 1, "only setOpt may call chart.setOption directly")
+    check("DATA.retrieval_round3" in app_text, "Methods tab must render the round-3 retrieval snapshot")
+    check("downloads/retrieval_round3_report.md" in app_text and "downloads/retrieval_round3_status.csv" in app_text, "Methods tab must link the round-3 report and status CSV")
     check("radar" not in app_text.lower() or "radarTitle" in app_text, "radar chart should be replaced by same-unit bars")
     i18n_add = read(DASH / "i18n-additions.js")
     check("%%" not in i18n_add, "i18n must not double percent signs")

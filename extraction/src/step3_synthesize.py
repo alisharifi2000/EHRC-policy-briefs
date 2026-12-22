@@ -1621,6 +1621,7 @@ def run_step3() -> dict[str, Any]:
             "literature_context": "Findings quoting external literature; shown separately and not treated as local burden.",
         },
         "recommendations": "Priority phases, action wording and target groups are editorial policy interpretation, not measured effects. burden_pct values are taken from local prevalence benchmarks; null means no local prevalence estimate is available. Subjective evidence scores were removed in schema 2.0.",
+        "retrieval_round3": "Dated external retrieval check (2026-12-22) of records without retrieved full text. Routes: pmc_green_embargo (confirmed PMC release date), publisher_oa_blocked (OA/free-to-read per Unpaywall/OpenAlex but HTTP 403 in this environment), closed_no_oa (no open-access location found). This is a search-status snapshot, not an evidence tier or quality score.",
     }
 
     data = {
@@ -1667,6 +1668,10 @@ def run_step3() -> dict[str, Any]:
         "preprint_duplicates": preprint_duplicates,
         "invalid_rows": invalid_rows,
     }
+
+    round3_path = ANALYSIS_DIR / "retrieval_round3_status.json"
+    if round3_path.exists():
+        data["retrieval_round3"] = json.loads(round3_path.read_text(encoding="utf-8"))
 
     json_path = ANALYSIS_DIR / "policy_brief_data.json"
     with json_path.open("w", encoding="utf-8") as fh:

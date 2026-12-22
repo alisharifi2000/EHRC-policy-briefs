@@ -2048,6 +2048,32 @@
           ["Metadata-only records", `${fmtInt(RC.metadata_only)} / ${fmtInt(RC.total)}`],
         ];
     const qualityHtml = qualityRows.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="mono">${esc(v)}</td></tr>`).join("");
+    const R3 = DATA.retrieval_round3 || null;
+    const r3Records = R3 ? Object.values(R3.records || {}) : [];
+    const r3Pmc = r3Records.filter((r) => r.route === "pmc_green_embargo");
+    const r3Oa = r3Records.filter((r) => r.route === "publisher_oa_blocked");
+    const r3Closed = r3Records.filter((r) => r.route === "closed_no_oa");
+    const r3PmcHtml = r3Pmc.map((r) => `<li><span class="mono" dir="ltr">${esc(r.article_id)}</span> — <a href="https://pmc.ncbi.nlm.nih.gov/articles/${esc(r.pmcid)}/" target="_blank" rel="noopener" dir="ltr">${esc(r.pmcid)}</a> — ${esc(fmtDate(r.pmc_release))}</li>`).join("");
+    const r3OaHtml = r3Oa.map((r) => {
+      const href = r.oa_url || `https://doi.org/${r.doi}`;
+      return `<li><span class="mono" dir="ltr">${esc(r.article_id)}</span> <span class="badge badge-navy">${esc(r.oa_status)}</span> — <a href="${esc(href)}" target="_blank" rel="noopener">${esc(T("methodsRetrievalOpen"))}</a></li>`;
+    }).join("");
+    const r3ClosedHtml = r3Closed.map((r) => `<span class="mono" dir="ltr">${esc(r.article_id)}</span>`).join(", ");
+    const r3Card = R3 ? `
+      <article class="method-card method-wide" id="methods-retrieval">
+        <h3>${esc(T("methodsRetrievalTitle", { date: fmtDate(R3.checked_on) }))}</h3>
+        <p>${esc(T("methodsRetrievalNote", { date: fmtDate(R3.checked_on), total: fmtInt(r3Records.length), pmc: fmtInt(r3Pmc.length), oa: fmtInt(r3Oa.length), closed: fmtInt(r3Closed.length) }))}</p>
+        <ul>
+          <li><strong>${esc(T("methodsRetrievalPmc"))}:</strong><ul>${r3PmcHtml}</ul></li>
+          <li><strong>${esc(T("methodsRetrievalOa"))}:</strong><ul>${r3OaHtml}</ul></li>
+          <li><strong>${esc(T("methodsRetrievalClosed"))}:</strong> ${r3ClosedHtml}</li>
+        </ul>
+        <div class="method-badges">
+          <a class="btn" href="downloads/retrieval_round3_report.md" download>${esc(T("methodsRetrievalReport"))}</a>
+          <a class="btn" href="downloads/retrieval_round3_status.csv" download>${esc(T("methodsRetrievalStatus"))}</a>
+          <a class="btn" href="downloads/accuracy_audit_2026-12-22.md" download>${esc(T("methodsRetrievalAudit"))}</a>
+        </div>
+      </article>` : "";
     const citeText = T("methodsCiteText", { date });
     const orgFa = "مرکز تحقیقات سلامت سالمندان دانشگاه علوم پزشکی تهران";
     const orgEn = "Elderly Health Research Center, Tehran University of Medical Sciences";
@@ -2089,6 +2115,7 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
           <a class="btn" href="downloads/policy_brief_summary.md" download>${esc(isFa ? "خلاصه سیاستی (Markdown)" : "Policy brief summary (Markdown)")}</a>
         </div>
       </article>
+      ${r3Card}
       <article class="method-card method-wide">
         <h3>${esc(T("methodsOrgTitle"))}</h3>
         <p class="method-org" dir="rtl">${esc(orgFa)}</p>
