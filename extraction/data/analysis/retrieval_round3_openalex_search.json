@@ -1,0 +1,1735 @@
+{
+ "ART-002": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4391036359",
+    "doi": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "date": "2024-01-21",
+    "type": "article",
+    "oa": "bronze",
+    "best_oa": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W7249720016",
+    "doi": "https://doi.org/10.22034/joge.11.2.101",
+    "title": "Social Frailty and Cognitive Health in Community-Dwelling Older Adults: A Scoping Review",
+    "year": 2026,
+    "date": "2026-04-01",
+    "type": "article",
+    "oa": "diamond",
+    "best_oa": "https://joge.ir/files/site1/user_files_ca2e0c/mahsaandmahour-A-10-948-1-915041e.pdf",
+    "overlap": 0.38
+   },
+   {
+    "id": "https://openalex.org/W4400795585",
+    "doi": "https://doi.org/10.3389/fpubh.2024.1424791",
+    "title": "Profiles of physical frailty, social frailty, and cognitive impairment among older adults in rural areas of China: a latent profile analysis",
+    "year": 2024,
+    "date": "2024-07-18",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.33
+   },
+   {
+    "id": "https://openalex.org/W4417447770",
+    "doi": "https://doi.org/10.3389/fpubh.2025.1742570",
+    "title": "Prevalence and associated factors of social frailty among older adults in nursing homes: a cross-sectional study",
+    "year": 2025,
+    "date": "2025-12-18",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://public-pages-files-2025.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1742570/pdf",
+    "overlap": 0.33
+   },
+   {
+    "id": "https://openalex.org/W4400078993",
+    "doi": "https://doi.org/10.21203/rs.3.rs-4851434/v1",
+    "title": "Social Vulnerability of Different Dimensions and Physical Frailty in Older Chinese Adults: A National Cross-Sectional Study",
+    "year": 2024,
+    "date": "2024-08-30",
+    "type": "preprint",
+    "oa": "green",
+    "best_oa": "https://www.researchsquare.com/article/rs-4851434/latest.pdf",
+    "overlap": 0.33
+   },
+   {
+    "id": "https://openalex.org/W7240049335",
+    "doi": "https://doi.org/10.1016/j.ijnsa.2026.100771",
+    "title": "Social determinants of health and social frailty in older adults: A scoping review",
+    "year": 2026,
+    "date": "2026-11-27",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.25
+   },
+   {
+    "id": "https://openalex.org/W7130935818",
+    "doi": "https://doi.org/10.3390/healthcare14040537",
+    "title": "Frailty Trajectories and Their Predictors in Chinese Empty-Nest Older Adults: An 8-Year Longitudinal Study",
+    "year": 2026,
+    "date": "2026-02-22",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2227-9032/14/4/537/pdf?version=1771747183",
+    "overlap": 0.29
+   },
+   {
+    "id": "https://openalex.org/W7223574645",
+    "doi": "https://doi.org/10.18502/npt.v13i4.23016",
+    "title": "Frailty assessment instruments used among Iranian older adults: A scoping review",
+    "year": 2026,
+    "date": "2026-10-25",
+    "type": "article",
+    "oa": "diamond",
+    "best_oa": "https://publish.kne-publishing.com/index.php/NPT/article/download/23016/21321",
+    "overlap": 0.12
+   }
+  ]
+ },
+ "ART-005": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W7127882181",
+    "doi": "https://doi.org/10.1007/s40200-025-01852-w",
+    "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+    "year": 2026,
+    "date": "2026-02-05",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4390228050",
+    "doi": "https://doi.org/10.1007/s40200-023-01373-4",
+    "title": "The association between frailty and body composition among the elderly: Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2023,
+    "date": "2023-12-26",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196472/pdf/40200_2023_Article_1373.pdf",
+    "overlap": 0.33
+   },
+   {
+    "id": "https://openalex.org/W4393139466",
+    "doi": "https://doi.org/10.1007/s40200-024-01404-8",
+    "title": "The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study",
+    "year": 2024,
+    "date": "2024-03-25",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196492/pdf/40200_2024_Article_1404.pdf",
+    "overlap": 0.3
+   },
+   {
+    "id": "https://openalex.org/W3209713407",
+    "doi": "https://doi.org/10.1186/s12877-021-02518-x",
+    "title": "Nutrition assessment and geriatric associated conditions among free living elderly people in Birjand, East of Iran: a cross-sectional study",
+    "year": 2021,
+    "date": "2021-10-30",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-021-02518-x",
+    "overlap": 0.3
+   },
+   {
+    "id": "https://openalex.org/W7147418843",
+    "doi": "https://doi.org/10.1186/s12877-026-07416-8",
+    "title": "Frailty and malnutrition mediate the relationship between fall risk and activities of daily living in community-dwelling older women: a community-based cross-sectional study in Zunyi, China",
+    "year": 2026,
+    "date": "2026-04-01",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.44
+   },
+   {
+    "id": "https://openalex.org/W4384077903",
+    "doi": "https://doi.org/10.5001/omj.2023.124",
+    "title": "Healthy Aging and its Determinants Among Community-dwelling Older Persons in East Coast, Malaysia: A Multidimensional Assessment",
+    "year": 2023,
+    "date": "2023-11-30",
+    "type": "article",
+    "oa": "diamond",
+    "best_oa": null,
+    "overlap": 0.26
+   },
+   {
+    "id": "https://openalex.org/W7204250225",
+    "doi": "https://doi.org/10.1038/s41598-026-59836-6",
+    "title": "A machine learning-based risk prediction model for sarcopenia among community-dwelling older adults",
+    "year": 2026,
+    "date": "2026-08-26",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.nature.com/articles/s41598-026-59836-6_reference.pdf",
+    "overlap": 0.19
+   },
+   {
+    "id": "https://openalex.org/W4394953820",
+    "doi": "https://doi.org/10.3390/jcm13082382",
+    "title": "Factors Associated with Frailty in Older Adults in Community and Nursing Home Settings: A Systematic Review with a Meta-Analysis",
+    "year": 2024,
+    "date": "2024-04-19",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2077-0383/13/8/2382/pdf?version=1713520256",
+    "overlap": 0.26
+   }
+  ]
+ },
+ "ART-006": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W7133363469",
+    "doi": "https://doi.org/10.1007/s40200-026-01927-2",
+    "title": "Serum high-density lipoprotein cholesterol uptake capacity and cardiovascular risk in subjects from the Birjand longitudinal aging study",
+    "year": 2026,
+    "date": "2026-03-03",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W2969362723",
+    "doi": null,
+    "title": "Literature-based discovery of known and potential new mechanisms for relating the status of cholesterol to the progression of breast cancer",
+    "year": 2019,
+    "date": "2019-04-17",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": "https://www.ideals.illinois.edu/items/111936/bitstreams/366688/data.pdf",
+    "overlap": 0.17
+   },
+   {
+    "id": "https://openalex.org/W4415358769",
+    "doi": "https://doi.org/10.1007/s44200-025-00089-5",
+    "title": "Machine Learning-Based Predictive Modeling of Factors Associated with Low HDL-C Levels: Insights from a Large-Scale Cohort Study",
+    "year": 2025,
+    "date": "2025-10-20",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://arteryresearch.biomedcentral.com/counter/pdf/10.1007/s44200-025-00089-5",
+    "overlap": 0.11
+   },
+   {
+    "id": "https://openalex.org/W4402896702",
+    "doi": "https://doi.org/10.3389/fphar.2024.1447890",
+    "title": "The onset and the development of cardiometabolic aging: an insight into the underlying mechanisms",
+    "year": 2024,
+    "date": "2024-09-26",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://public-pages-files-2025.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1447890/pdf",
+    "overlap": 0.17
+   },
+   {
+    "id": "https://openalex.org/W4416507817",
+    "doi": "https://doi.org/10.1016/j.psj.2025.106148",
+    "title": "Arginine amino acid, nano particles of zinc oxide, and stock density: Effect on growth performance, intestinal morphology, blood indices, and meat quality in broiler chickens",
+    "year": 2025,
+    "date": "2025-11-21",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.17
+   },
+   {
+    "id": "https://openalex.org/W7220891067",
+    "doi": null,
+    "title": "The association of BMI and blood pressure measurements with depressive and quality of life scores in university students",
+    "year": 2022,
+    "date": "2022-01-01",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": "https://uwcscholar.uwc.ac.za/bitstreams/52234a8c-4805-4e49-8832-4c2695ade198/download",
+    "overlap": 0.17
+   },
+   {
+    "id": "https://openalex.org/W4405924652",
+    "doi": "https://doi.org/10.1155/da/6651804",
+    "title": "Aerobic Exercise Improves the Overall Outcome of Type 2 Diabetes Mellitus Among People With Mental Disorders",
+    "year": 2024,
+    "date": "2024-01-01",
+    "type": "review",
+    "oa": "hybrid",
+    "best_oa": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/da/6651804",
+    "overlap": 0.06
+   }
+  ]
+ },
+ "ART-007": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4417279491",
+    "doi": "https://doi.org/10.1186/s41110-025-00408-5",
+    "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+    "year": 2025,
+    "date": "2025-12-12",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4416365108",
+    "doi": "https://doi.org/10.1097/md.0000000000045560",
+    "title": "The mediating role of dietary habits in the causal relationships between frailty, depression, and gastroesophageal reflux disease",
+    "year": 2025,
+    "date": "2025-10-31",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.22
+   },
+   {
+    "id": "https://openalex.org/W7249395172",
+    "doi": "https://doi.org/10.3389/978-2-8325-9166-6",
+    "title": "Nutrition and Aging: Multidisciplinary Approaches to Address Nutritional Deficiencies and their Impact on Health Outcomes",
+    "year": 2026,
+    "date": "2026-01-01",
+    "type": "book",
+    "oa": "hybrid",
+    "best_oa": "https://www.frontiersin.org/research-topics/70161/pdf",
+    "overlap": 0.17
+   }
+  ]
+ },
+ "ART-008": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4400582458",
+    "doi": "https://doi.org/10.3233/mnm-230087",
+    "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "date": "2024-07-12",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W7242118921",
+    "doi": "https://doi.org/10.1136/bmjopen-2025-111064",
+    "title": "Frequency of egg consumption and risk of depression: a systematic review and meta-analysis protocol",
+    "year": 2026,
+    "date": "2026-12-01",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://bmjopen.bmj.com/content/bmjopen/16/12/e111064.full.pdf",
+    "overlap": 0.27
+   },
+   {
+    "id": "https://openalex.org/W4416365108",
+    "doi": "https://doi.org/10.1097/md.0000000000045560",
+    "title": "The mediating role of dietary habits in the causal relationships between frailty, depression, and gastroesophageal reflux disease",
+    "year": 2025,
+    "date": "2025-10-31",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W4408591721",
+    "doi": "https://doi.org/10.1186/s12889-025-22245-x",
+    "title": "Association of dietary health indices with frailty",
+    "year": 2025,
+    "date": "2025-03-19",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.07
+   },
+   {
+    "id": "https://openalex.org/W7239673840",
+    "doi": null,
+    "title": "Genç yetişkin bireylerde diyet ve serum demir, selenyum, bakır seviyesinin, duygu durum düzeyi ile ilişkisi",
+    "year": 2025,
+    "date": "2025-06-30",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": "https://avesis.erciyes.edu.tr/file?id=160a0e4d-c92a-4030-b003-93237d0eb2d8",
+    "overlap": 0.0
+   }
+  ]
+ },
+ "ART-010": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4295752723",
+    "doi": "https://doi.org/10.2174/1567205019666220913114154",
+    "title": "Trace Element Concentration and Cognitive Dysfunction in Elderly Residents in Birjand",
+    "year": 2022,
+    "date": "2022-08-01",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4389257744",
+    "doi": "https://doi.org/10.1097/md.0000000000036375",
+    "title": "Copper neurotoxicity: Induction of cognitive dysfunction: A review",
+    "year": 2023,
+    "date": "2023-12-01",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W7138376449",
+    "doi": "https://doi.org/10.1186/s12889-026-27057-1",
+    "title": "Zinc and copper status, biological aging, and mild cognitive impairment: cross-sectional mediation analysis in a high-risk occupational population",
+    "year": 2026,
+    "date": "2026-03-17",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.3
+   },
+   {
+    "id": "https://openalex.org/W7161019214",
+    "doi": "https://doi.org/10.3389/fnagi.2026.1816702",
+    "title": "Nuclear accumulation of PANK4 in hippocampal astrocytes aggravates cuproptosis in association with mild cognitive impairment in aged mice",
+    "year": 2026,
+    "date": "2026-05-13",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1816702/pdf",
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W4409435407",
+    "doi": "https://doi.org/10.3390/ijms26083657",
+    "title": "Longitudinal Evaluation of the Detection Potential of Serum Oligoelements Cu, Se and Zn for the Diagnosis of Alzheimer’s Disease in the 3xTg-AD Animal Model",
+    "year": 2025,
+    "date": "2025-04-12",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/1422-0067/26/8/3657/pdf?version=1744451184",
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W4402557762",
+    "doi": "https://doi.org/10.54448/ijn24s401",
+    "title": "Major clinical outcomes of nutrology and lifestyle in the metabolic processes of healthy aging: a systematic review",
+    "year": 2024,
+    "date": "2024-09-14",
+    "type": "review",
+    "oa": "diamond",
+    "best_oa": "https://ijn.zotarellifilhoscientificworks.com/index.php/ijn/article/download/382/352",
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W4306936876",
+    "doi": "https://doi.org/10.3390/molecules27207084",
+    "title": "Natural Compounds and Products from an Anti-Aging Perspective",
+    "year": 2022,
+    "date": "2022-10-20",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/1420-3049/27/20/7084/pdf?version=1666262886",
+    "overlap": 0.1
+   },
+   {
+    "id": "https://openalex.org/W4365453369",
+    "doi": "https://doi.org/10.3390/biomedicines11041161",
+    "title": "Metals in Alzheimer’s Disease",
+    "year": 2023,
+    "date": "2023-04-12",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2227-9059/11/4/1161/pdf?version=1681303946",
+    "overlap": 0.1
+   }
+  ]
+ },
+ "ART-013": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4409382842",
+    "doi": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+    "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study",
+    "year": 2025,
+    "date": "2025-04-12",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4396610038",
+    "doi": "https://doi.org/10.1186/s12877-024-04944-z",
+    "title": "The association of depressive symptoms with handgrip strength and gait speed in community-dwelling older adults: data from the baseline phase of Birjand Longitudinal Aging Study",
+    "year": 2024,
+    "date": "2024-05-03",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.76
+   },
+   {
+    "id": "https://openalex.org/W7158912495",
+    "doi": "https://doi.org/10.1007/s40520-026-03403-6",
+    "title": "Association between gut microbiota and sarcopenia in older adults: a cross-sectional analysis from the second wave of the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2026,
+    "date": "2026-04-30",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://link.springer.com/content/pdf/10.1007/s40520-026-03403-6.pdf",
+    "overlap": 0.47
+   },
+   {
+    "id": "https://openalex.org/W7152380565",
+    "doi": "https://doi.org/10.1002/edm2.70196",
+    "title": "Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study",
+    "year": 2026,
+    "date": "2026-04-09",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.53
+   },
+   {
+    "id": "https://openalex.org/W4412986553",
+    "doi": "https://doi.org/10.1136/bmjopen-2024-096145",
+    "title": "Association between individual social capital and depressed mood in older adults in Iran: results from baseline data of Birjand Longitudinal Aging Study",
+    "year": 2025,
+    "date": "2025-08-01",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.47
+   },
+   {
+    "id": "https://openalex.org/W4413398889",
+    "doi": "https://doi.org/10.1007/s40520-025-03162-w",
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "date": "2025-08-21",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+    "overlap": 0.47
+   },
+   {
+    "id": "https://openalex.org/W4416268139",
+    "doi": "https://doi.org/10.1007/s40200-025-01784-5",
+    "title": "Association between vitamin D deficiency and general and abdominal obesity in older adults: insights from baseline data of the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "date": "2025-11-17",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623526/pdf/40200_2025_Article_1784.pdf",
+    "overlap": 0.47
+   },
+   {
+    "id": "https://openalex.org/W4411744399",
+    "doi": "https://doi.org/10.1007/s40520-025-03092-7",
+    "title": "Association between Dynapenic abdominal obesity and fall risk among older adults: a longitudinal study in Birjand",
+    "year": 2025,
+    "date": "2025-06-28",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://link.springer.com/content/pdf/10.1007/s40520-025-03092-7.pdf",
+    "overlap": 0.41
+   }
+  ]
+ },
+ "ART-016": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W7172335336",
+    "doi": "https://doi.org/10.1093/ageing/afag226",
+    "title": "Ultra-processed foods and advanced stages of sarcopenia: multinomial evidence from the Birjand longitudinal ageing study",
+    "year": 2026,
+    "date": "2026-08-01",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   }
+  ]
+ },
+ "ART-018": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4404182346",
+    "doi": "https://doi.org/10.3233/mnm-230096",
+    "title": "Association between whole egg consumption and cognitive function in older adults: Birjand longitudinal aging study",
+    "year": 2024,
+    "date": "2024-11-01",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4413398889",
+    "doi": "https://doi.org/10.1007/s40520-025-03162-w",
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "date": "2025-08-21",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+    "overlap": 0.67
+   },
+   {
+    "id": "https://openalex.org/W7242118921",
+    "doi": "https://doi.org/10.1136/bmjopen-2025-111064",
+    "title": "Frequency of egg consumption and risk of depression: a systematic review and meta-analysis protocol",
+    "year": 2026,
+    "date": "2026-12-01",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://bmjopen.bmj.com/content/bmjopen/16/12/e111064.full.pdf",
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W7236889847",
+    "doi": null,
+    "title": "The role of diet and inflammation on frailty in Norwegian, home-dwelling older adults",
+    "year": 2025,
+    "date": "2025-01-01",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": null,
+    "overlap": 0.27
+   },
+   {
+    "id": "https://openalex.org/W7166087944",
+    "doi": "https://doi.org/10.3389/fnut.2026.1808784",
+    "title": "Dietary intake adequacy among Iranian older adults: evidence from national household survey data and two population-based cohorts",
+    "year": 2026,
+    "date": "2026-06-26",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W4408591721",
+    "doi": "https://doi.org/10.1186/s12889-025-22245-x",
+    "title": "Association of dietary health indices with frailty",
+    "year": 2025,
+    "date": "2025-03-19",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.07
+   },
+   {
+    "id": "https://openalex.org/W7226004187",
+    "doi": "https://doi.org/10.3389/fpubh.2026.1958511",
+    "title": "Dietary patterns and the prevention of non-communicable diseases in aging populations: a narrative review of evidence, mechanisms, and clinical implications",
+    "year": 2026,
+    "date": "2026-11-13",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1958511/pdf",
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W7225888893",
+    "doi": "https://doi.org/10.3389/fpubh.2026.1973962",
+    "title": "Sustainable food systems for nutrition equity and healthy aging: a critical narrative review of policy pathways, environmental trade-offs, and diet-related health disparities",
+    "year": 2026,
+    "date": "2026-11-12",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1973962/pdf",
+    "overlap": 0.13
+   }
+  ]
+ },
+ "ART-019": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4281615183",
+    "doi": "https://doi.org/10.2174/1573399818666220606143934",
+    "title": "Prevalence of Metabolic Syndrome and Its Associated Potential Factors among the Elderly in the East of Iran",
+    "year": 2022,
+    "date": "2022-06-07",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W2158411703",
+    "doi": "https://doi.org/10.2337/dc08-1800",
+    "title": "First Nationwide Study of the Prevalence of the Metabolic Syndrome and Optimal Cutoff Points of Waist Circumference in the Middle East: The national survey of risk factors for noncommunicable diseases of Iran",
+    "year": 2009,
+    "date": "2009-03-11",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://diabetesjournals.org/care/article-pdf/32/6/1092/601942/zdc00609001092.pdf",
+    "overlap": 0.67
+   },
+   {
+    "id": "https://openalex.org/W1964814063",
+    "doi": "https://doi.org/10.1371/journal.pone.0020259",
+    "title": "The Metabolic Syndrome: Prevalence, Associated Factors, and Impact on Survival among Older Persons in Rural Bangladesh",
+    "year": 2011,
+    "date": "2011-06-15",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0020259&type=printable",
+    "overlap": 0.6
+   },
+   {
+    "id": "https://openalex.org/W2225576186",
+    "doi": "https://doi.org/10.5812/ircmj.24723",
+    "title": "Prevalence of Metabolic Syndrome and Its Components in the Iranian Adult Population: A Systematic Review and Meta-Analysis",
+    "year": 2015,
+    "date": "2015-12-27",
+    "type": "review",
+    "oa": "hybrid",
+    "best_oa": "https://doi.org/10.5812/ircmj.24723",
+    "overlap": 0.53
+   },
+   {
+    "id": "https://openalex.org/W4414110887",
+    "doi": "https://doi.org/10.1371/journal.pone.0331601",
+    "title": "Over-time changes in the prevalence of metabolic syndrome and its components among elderly population in Iran from 2016 to 2021; A nation-wide study",
+    "year": 2025,
+    "date": "2025-09-10",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0331601&type=printable",
+    "overlap": 0.73
+   },
+   {
+    "id": "https://openalex.org/W2072014532",
+    "doi": "https://doi.org/10.1017/s1368980010003320",
+    "title": "The prevalence of metabolic syndrome in Latin America: a systematic review",
+    "year": 2011,
+    "date": "2011-04-13",
+    "type": "review",
+    "oa": "bronze",
+    "best_oa": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EE9A5A3E6AA2640D39968FCCFA3113BE/S1368980010003320a.pdf/div-class-title-the-prevalence-of-metabolic-syndrome-in-latin-america-a-systematic-review-div.pdf",
+    "overlap": 0.4
+   },
+   {
+    "id": "https://openalex.org/W3126518918",
+    "doi": "https://doi.org/10.1080/13685538.2021.1998432",
+    "title": "Prevalence and associated factors of metabolic syndrome in Chinese middle-aged and elderly population: a national cross-sectional study",
+    "year": 2021,
+    "date": "2021-01-01",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.6
+   },
+   {
+    "id": "https://openalex.org/W3096754912",
+    "doi": "https://doi.org/10.1186/s13098-020-00605-4",
+    "title": "The prevalence of metabolic syndrome in cardiovascular patients in Iran: a systematic review and meta-analysis",
+    "year": 2020,
+    "date": "2020-11-03",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://dmsjournal.biomedcentral.com/track/pdf/10.1186/s13098-020-00605-4",
+    "overlap": 0.53
+   }
+  ]
+ },
+ "ART-020": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W7221533328",
+    "doi": "https://doi.org/10.1186/s41110-026-00550-8",
+    "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+    "year": 2026,
+    "date": "2026-10-12",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4413177061",
+    "doi": "https://doi.org/10.2174/0118749445383873250804042644",
+    "title": "Analysis of Behavioral and Economic Factors Affecting Activities of Daily Living Among Older Adults in Thailand",
+    "year": 2025,
+    "date": "2025-08-06",
+    "type": "article",
+    "oa": "diamond",
+    "best_oa": "https://openpublichealthjournal.com/VOLUME/18/ELOCATOR/e18749445383873/PDF/",
+    "overlap": 0.38
+   },
+   {
+    "id": "https://openalex.org/W7236889847",
+    "doi": null,
+    "title": "The role of diet and inflammation on frailty in Norwegian, home-dwelling older adults",
+    "year": 2025,
+    "date": "2025-01-01",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": null,
+    "overlap": 0.38
+   },
+   {
+    "id": "https://openalex.org/W2464099637",
+    "doi": null,
+    "title": "Intake of Vitamin D in Relation to Cognition in the elderly",
+    "year": 2010,
+    "date": "2010-01-01",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": null,
+    "overlap": 0.25
+   },
+   {
+    "id": "https://openalex.org/W4319971262",
+    "doi": "https://doi.org/10.3390/nu15040889",
+    "title": "The Impact of Free Sugar on Human Health—A Narrative Review",
+    "year": 2023,
+    "date": "2023-02-10",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2072-6643/15/4/889/pdf?version=1676252007",
+    "overlap": 0.19
+   },
+   {
+    "id": "https://openalex.org/W3209026489",
+    "doi": null,
+    "title": "Eating disorders amongst young persons in Malta : a nationally representative study of the prevalence and effect of eating disorders among young persons in Malta",
+    "year": 2020,
+    "date": "2020-01-01",
+    "type": "report",
+    "oa": "green",
+    "best_oa": "https://www.um.edu.mt/library/oar/bitstream/123456789/76595/1/Eating_disorders_amongst_young%20_persons_in_Malta_a_nationally_representative_study_of_the_prevalence_and_effect_of_eating_disorders_among_young_persons_in_Malta_2020.pdf",
+    "overlap": 0.38
+   },
+   {
+    "id": "https://openalex.org/W1492846725",
+    "doi": null,
+    "title": "Design and pilot testing of a dietary assessment methodology for children at school",
+    "year": 2010,
+    "date": "2010-01-01",
+    "type": "report",
+    "oa": "green",
+    "best_oa": null,
+    "overlap": 0.19
+   },
+   {
+    "id": "https://openalex.org/W3035030660",
+    "doi": null,
+    "title": "Understanding, assessing and modelling sustainable eating behaviours",
+    "year": 2020,
+    "date": "2020-05-01",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": null,
+    "overlap": 0.06
+   }
+  ]
+ },
+ "ART-021": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W7165177056",
+    "doi": "https://doi.org/10.1007/s40200-026-01947-y",
+    "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+    "year": 2026,
+    "date": "2026-06-19",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W2471997980",
+    "doi": "https://doi.org/10.1177/1087054716659137",
+    "title": "The Association Between Metabolic Syndrome, Obesity-Related Outcomes, and ADHD in Adults With Comorbid Affective Disorders",
+    "year": 2016,
+    "date": "2016-07-14",
+    "type": "article",
+    "oa": "green",
+    "best_oa": null,
+    "overlap": 0.44
+   },
+   {
+    "id": "https://openalex.org/W4327722668",
+    "doi": "https://doi.org/10.1111/psyg.12953",
+    "title": "A community‐based cross‐sectional study of anxiety and metabolic syndrome",
+    "year": 2023,
+    "date": "2023-03-17",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 0.39
+   },
+   {
+    "id": "https://openalex.org/W3120630205",
+    "doi": "https://doi.org/10.1093/sleep/zsab003",
+    "title": "Association of objectively measured sleep with frailty and 5-year mortality in community-dwelling older adults",
+    "year": 2021,
+    "date": "2021-01-06",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://academic.oup.com/sleep/article-pdf/44/7/zsab003/38890419/zsab003.pdf",
+    "overlap": 0.39
+   },
+   {
+    "id": "https://openalex.org/W4411868042",
+    "doi": "https://doi.org/10.1186/s12877-025-06115-0",
+    "title": "Exploring the impact of sleep duration and sleep disorders on metabolic dysfunction-associated steatotic liver disease in older adults",
+    "year": 2025,
+    "date": "2025-07-02",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-025-06115-0",
+    "overlap": 0.39
+   },
+   {
+    "id": "https://openalex.org/W3004553263",
+    "doi": "https://doi.org/10.1186/s12966-020-0913-3",
+    "title": "Effects of physical activity programs on sleep outcomes in older adults: a systematic review",
+    "year": 2020,
+    "date": "2020-02-05",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://ijbnpa.biomedcentral.com/track/pdf/10.1186/s12966-020-0913-3.pdf",
+    "overlap": 0.28
+   },
+   {
+    "id": "https://openalex.org/W3194868324",
+    "doi": "https://doi.org/10.2147/nss.s320192",
+    "title": "Sex Differences in the Association Between Risk of Obstructive Sleep Apnea, Insomnia, and Frailty in Older Adults",
+    "year": 2021,
+    "date": "2021-08-01",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.dovepress.com/getfile.php?fileID=72859",
+    "overlap": 0.44
+   },
+   {
+    "id": "https://openalex.org/W4206027030",
+    "doi": "https://doi.org/10.1186/s12889-021-12441-w",
+    "title": "Association between social capital and sleep duration among rural older adults in China",
+    "year": 2022,
+    "date": "2022-01-05",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://bmcpublichealth.biomedcentral.com/counter/pdf/10.1186/s12889-021-12441-w",
+    "overlap": 0.39
+   }
+  ]
+ },
+ "ART-023": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4206814248",
+    "doi": "https://doi.org/10.1111/psyg.12809",
+    "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+    "year": 2022,
+    "date": "2022-01-19",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4410948069",
+    "doi": "https://doi.org/10.1186/s40359-025-02913-8",
+    "title": "Psychometric properties and cross-cultural adaptation of the UCLA loneliness scale, 6-item among older Iranian people",
+    "year": 2025,
+    "date": "2025-06-02",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://bmcpsychology.biomedcentral.com/counter/pdf/10.1186/s40359-025-02913-8",
+    "overlap": 0.5
+   },
+   {
+    "id": "https://openalex.org/W2981189536",
+    "doi": null,
+    "title": "Loneliness in later life : older people's experiences and responses to loneliness",
+    "year": 2019,
+    "date": "2019-04-28",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": "https://discovery.ucl.ac.uk/id/eprint/10072554/1/Kharicha_10072554_Thesis_redacted.pdf",
+    "overlap": 0.36
+   },
+   {
+    "id": "https://openalex.org/W3007542285",
+    "doi": "https://doi.org/10.1186/s12889-020-8251-6",
+    "title": "Loneliness and social isolation interventions for older adults: a scoping review of reviews",
+    "year": 2020,
+    "date": "2020-02-14",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-020-8251-6.pdf",
+    "overlap": 0.36
+   },
+   {
+    "id": "https://openalex.org/W4407584720",
+    "doi": "https://doi.org/10.1177/01492063241313320",
+    "title": "All the Lonely People: An Integrated Review and Research Agenda on Work and Loneliness",
+    "year": 2025,
+    "date": "2025-02-14",
+    "type": "review",
+    "oa": "hybrid",
+    "best_oa": null,
+    "overlap": 0.36
+   },
+   {
+    "id": "https://openalex.org/W4388527845",
+    "doi": "https://doi.org/10.1186/s12877-023-04418-8",
+    "title": "Social-ecological factors influencing loneliness and social isolation in older people: a scoping review",
+    "year": 2023,
+    "date": "2023-11-09",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://bmcgeriatr.biomedcentral.com/counter/pdf/10.1186/s12877-023-04418-8",
+    "overlap": 0.43
+   },
+   {
+    "id": "https://openalex.org/W1968963061",
+    "doi": "https://doi.org/10.1080/13607863.2011.630373",
+    "title": "Coping with loneliness: What do older adults suggest?",
+    "year": 2011,
+    "date": "2011-11-30",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://research.vu.nl/files/2966981/2012%20A&MH%20Schoenmakers%20vT%20Fokkema%20Coping%20with%20loneliness.pdf",
+    "overlap": 0.14
+   },
+   {
+    "id": "https://openalex.org/W4388502022",
+    "doi": "https://doi.org/10.34172/mj.2023.041",
+    "title": "Feeling Lonely among the Elderly in Iran: A Systematic Review",
+    "year": 2023,
+    "date": "2023-10-17",
+    "type": "review",
+    "oa": "diamond",
+    "best_oa": "https://mj.tbzmed.ac.ir/PDF/mj-45-389.pdf",
+    "overlap": 0.21
+   }
+  ]
+ },
+ "ART-024": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4403053340",
+    "doi": "https://doi.org/10.1016/j.vacune.2025.100373",
+    "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+    "year": 2024,
+    "date": "2024-10-02",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W2227093893",
+    "doi": "https://doi.org/10.4254/wjh.v7.i30.2955",
+    "title": "Hepatitis B virus infection in immigrant populations",
+    "year": 2015,
+    "date": "2015-12-28",
+    "type": "review",
+    "oa": "diamond",
+    "best_oa": "https://www.wjgnet.com/1948-5182/full/v7/i30/2955.htm",
+    "overlap": 0.36
+   },
+   {
+    "id": "https://openalex.org/W2117038859",
+    "doi": "https://doi.org/10.1186/1471-2334-12-265",
+    "title": "Hepatitis B and C infection in haemodialysis patients in Libya: prevalence, incidence and risk factors",
+    "year": 2012,
+    "date": "2012-10-20",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://bmcinfectdis.biomedcentral.com/counter/pdf/10.1186/1471-2334-12-265",
+    "overlap": 0.36
+   },
+   {
+    "id": "https://openalex.org/W2320237176",
+    "doi": "https://doi.org/10.2450/2014.0063-14",
+    "title": "Hepatitis E: an old infection with new implications.",
+    "year": 2015,
+    "date": "2015-01-01",
+    "type": "review",
+    "oa": "diamond",
+    "best_oa": "https://www.bloodtransfusion.it/public/pre2018archives/2015/BloodTransfus2015_Vol13_Issue_1_006-020_063-14.pdf",
+    "overlap": 0.18
+   },
+   {
+    "id": "https://openalex.org/W3007847150",
+    "doi": "https://doi.org/10.1128/cmr.00046-19",
+    "title": "Hepatitis B Virus: Advances in Prevention, Diagnosis, and Therapy",
+    "year": 2020,
+    "date": "2020-02-25",
+    "type": "review",
+    "oa": "bronze",
+    "best_oa": "https://cmr.asm.org/content/cmr/33/2/e00046-19.full.pdf",
+    "overlap": 0.27
+   },
+   {
+    "id": "https://openalex.org/W4322744190",
+    "doi": "https://doi.org/10.3389/fimmu.2023.1141956",
+    "title": "Hepatitis B virus infection: An insight into the clinical connection and molecular interaction between hepatitis B virus and host extrahepatic cancer risk",
+    "year": 2023,
+    "date": "2023-03-01",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://www.frontiersin.org/articles/10.3389/fimmu.2023.1141956/pdf",
+    "overlap": 0.36
+   },
+   {
+    "id": "https://openalex.org/W2395260843",
+    "doi": "https://doi.org/10.26719/2012.18.3.227",
+    "title": "Hepatitis C virus infection among multi-transfused patients and personnel in haemodialysis units in central Islamic Republic of Iran",
+    "year": 2012,
+    "date": "2012-03-01",
+    "type": "article",
+    "oa": "bronze",
+    "best_oa": "https://doi.org/10.26719/2012.18.3.227",
+    "overlap": 0.45
+   },
+   {
+    "id": "https://openalex.org/W1881009043",
+    "doi": "https://doi.org/10.1111/j.1469-0691.2010.03432.x",
+    "title": "Evolving epidemiology of hepatitis C virus",
+    "year": 2010,
+    "date": "2010-11-22",
+    "type": "review",
+    "oa": "bronze",
+    "best_oa": "https://www.clinicalmicrobiologyandinfection.org/article/S1198-743X(14)61648-7/pdf",
+    "overlap": 0.18
+   }
+  ]
+ },
+ "ART-029": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4391897785",
+    "doi": "https://doi.org/10.1007/s12144-024-05740-z",
+    "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+    "year": 2024,
+    "date": "2024-02-17",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W3041285566",
+    "doi": "https://doi.org/10.1159/000508626",
+    "title": "Depression and Cognitive Impairment in Institutionalized Older Adults",
+    "year": 2020,
+    "date": "2020-07-07",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://riuma.uma.es/bitstreams/01d80834-38d8-4f43-9d91-16f3941c95f7/download",
+    "overlap": 0.42
+   },
+   {
+    "id": "https://openalex.org/W4224243940",
+    "doi": "https://doi.org/10.3390/ijerph19084911",
+    "title": "Prevalence of Loneliness and Associated Factors among Community-Dwelling Older Adults in Indonesia: A Cross-Sectional Study",
+    "year": 2022,
+    "date": "2022-04-18",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/1660-4601/19/8/4911/pdf?version=1650281828",
+    "overlap": 0.42
+   },
+   {
+    "id": "https://openalex.org/W7170182696",
+    "doi": "https://doi.org/10.3389/fragi.2026.1821466",
+    "title": "Loneliness and depression among older adults with cancer: an exploratory analysis of psychosocial constructs",
+    "year": 2026,
+    "date": "2026-07-23",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.frontiersin.org/journals/aging/articles/10.3389/fragi.2026.1821466/pdf",
+    "overlap": 0.5
+   },
+   {
+    "id": "https://openalex.org/W4413720294",
+    "doi": "https://doi.org/10.3390/bs15091157",
+    "title": "The Moderating Effect of Social Capital on the Relationship Between Loneliness and Depression in Older Adults",
+    "year": 2025,
+    "date": "2025-08-25",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2076-328X/15/9/1157/pdf?version=1756197701",
+    "overlap": 0.42
+   },
+   {
+    "id": "https://openalex.org/W4319963715",
+    "doi": "https://doi.org/10.3390/bs13020153",
+    "title": "Mobile Phone Addiction and Sleep Quality among Older People: The Mediating Roles of Depression and Loneliness",
+    "year": 2023,
+    "date": "2023-02-10",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2076-328X/13/2/153/pdf?version=1676018179",
+    "overlap": 0.42
+   },
+   {
+    "id": "https://openalex.org/W4402254339",
+    "doi": "https://doi.org/10.1093/geront/gnae128",
+    "title": "A Systematic Review and Meta-Analysis of the Association Between Physical Capability, Social Support, Loneliness, Depression, Anxiety, and Life Satisfaction in Older Adults",
+    "year": 2024,
+    "date": "2024-09-05",
+    "type": "review",
+    "oa": "hybrid",
+    "best_oa": "https://academic.oup.com/gerontologist/article-pdf/64/11/gnae128/60105420/gnae128.pdf",
+    "overlap": 0.42
+   },
+   {
+    "id": "https://openalex.org/W4252830888",
+    "doi": "https://doi.org/10.21203/rs.3.rs-26446/v1",
+    "title": "Concept analysis of loneliness in older adults: A hybrid model",
+    "year": 2020,
+    "date": "2020-05-07",
+    "type": "preprint",
+    "oa": "green",
+    "best_oa": "https://www.researchsquare.com/article/rs-26446/v1.pdf",
+    "overlap": 0.25
+   }
+  ]
+ },
+ "ART-030": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4414590648",
+    "doi": "https://doi.org/10.1007/s12126-025-09619-7",
+    "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+    "year": 2025,
+    "date": "2025-09-29",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4244100887",
+    "doi": "https://doi.org/10.1007/s12603-020-1511-4",
+    "title": "Association Between Oral Frailty and Nutritional Status Among Community-Dwelling Older Adults: The Takashimadaira Study",
+    "year": 2020,
+    "date": "2020-07-03",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": null,
+    "overlap": 0.75
+   },
+   {
+    "id": "https://openalex.org/W2107865212",
+    "doi": "https://doi.org/10.1093/gerona/gls204",
+    "title": "Dietary Quality Is Related to Frailty in Community-Dwelling Older Adults",
+    "year": 2012,
+    "date": "2012-10-12",
+    "type": "article",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 0.31
+   },
+   {
+    "id": "https://openalex.org/W3114611019",
+    "doi": "https://doi.org/10.3390/ijerph18010213",
+    "title": "A Two-Year Longitudinal Study of the Association between Oral Frailty and Deteriorating Nutritional Status among Community-Dwelling Older Adults",
+    "year": 2020,
+    "date": "2020-12-30",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/1660-4601/18/1/213/pdf",
+    "overlap": 0.75
+   },
+   {
+    "id": "https://openalex.org/W3024075148",
+    "doi": "https://doi.org/10.1016/j.archger.2020.104105",
+    "title": "Association between oral, social, and physical frailty in community-dwelling older adults",
+    "year": 2020,
+    "date": "2020-05-16",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/82114/Arch%20Gerontol%20Geriatr_2020_89_104105.pdf",
+    "overlap": 0.5
+   },
+   {
+    "id": "https://openalex.org/W3202823205",
+    "doi": "https://doi.org/10.14283/jfa.2021.42",
+    "title": "Association of Dietary Intake with the Transitions of Frailty among Japanese Community-Dwelling Older Adults",
+    "year": 2021,
+    "date": "2021-09-30",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://link.springer.com/content/pdf/10.14283/jfa.2021.42.pdf",
+    "overlap": 0.56
+   },
+   {
+    "id": "https://openalex.org/W3146786155",
+    "doi": "https://doi.org/10.1177/11786388211006447",
+    "title": "Associations between Food Group Intake and Physical Frailty in Irish Community-Dwelling Older Adults",
+    "year": 2021,
+    "date": "2021-01-01",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://journals.sagepub.com/doi/pdf/10.1177/11786388211006447",
+    "overlap": 0.56
+   },
+   {
+    "id": "https://openalex.org/W2615179878",
+    "doi": "https://doi.org/10.1186/s12877-017-0496-2",
+    "title": "Nutritional determinants of frailty in older adults: A systematic review",
+    "year": 2017,
+    "date": "2017-05-15",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://bmcgeriatr.biomedcentral.com/track/pdf/10.1186/s12877-017-0496-2",
+    "overlap": 0.25
+   }
+  ]
+ },
+ "ART-031": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4402639953",
+    "doi": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+    "title": "Cognition and depression among the elderly might be associated with egg consumption",
+    "year": 2024,
+    "date": "2024-09-19",
+    "type": "conference-abstract",
+    "oa": "closed",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4316812956",
+    "doi": "https://doi.org/10.1186/s12888-023-04540-2",
+    "title": "Egg consumption reduces the risk of depressive symptoms in the elderly: findings from a 6-year cohort study",
+    "year": 2023,
+    "date": "2023-01-17",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://bmcpsychiatry.biomedcentral.com/counter/pdf/10.1186/s12888-023-04540-2",
+    "overlap": 0.33
+   },
+   {
+    "id": "https://openalex.org/W2063755418",
+    "doi": "https://doi.org/10.4103/0019-5545.42391",
+    "title": "Understanding nutrition, depression and mental illnesses",
+    "year": 2008,
+    "date": "2008-04-01",
+    "type": "article",
+    "oa": "diamond",
+    "best_oa": null,
+    "overlap": 0.17
+   },
+   {
+    "id": "https://openalex.org/W2172067916",
+    "doi": "https://doi.org/10.1017/s1368980011002977",
+    "title": "Frequent consumption of vegetables predicts lower risk of depression in older Taiwanese – results of a prospective population-based study",
+    "year": 2011,
+    "date": "2011-12-16",
+    "type": "article",
+    "oa": "bronze",
+    "best_oa": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D5DB8C8A3D7B5194C160001262CA1AD2/S1368980011002977a.pdf/div-class-title-frequent-consumption-of-vegetables-predicts-lower-risk-of-depression-in-older-taiwanese-results-of-a-prospective-population-based-study-div.pdf",
+    "overlap": 0.17
+   },
+   {
+    "id": "https://openalex.org/W4206876099",
+    "doi": null,
+    "title": "Blood expression patterns of retinoic and fatty acids receptors are associated with cognition in elderly",
+    "year": 2011,
+    "date": "2011-01-01",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://hal.inrae.fr/hal-02642379v1/file/Pallet%202011_1.pdf",
+    "overlap": 0.42
+   },
+   {
+    "id": "https://openalex.org/W4384301630",
+    "doi": "https://doi.org/10.1016/j.heliyon.2023.e18306",
+    "title": "Impact of probiotics on cognition and constipation in the elderly: A meta-analysis",
+    "year": 2023,
+    "date": "2023-07-01",
+    "type": "review",
+    "oa": "gold",
+    "best_oa": "https://www.cell.com/article/S2405844023055147/pdf",
+    "overlap": 0.33
+   },
+   {
+    "id": "https://openalex.org/W2464099637",
+    "doi": null,
+    "title": "Intake of Vitamin D in Relation to Cognition in the elderly",
+    "year": 2010,
+    "date": "2010-01-01",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": null,
+    "overlap": 0.25
+   },
+   {
+    "id": "https://openalex.org/W7163181327",
+    "doi": "https://doi.org/10.3389/fnut.2026.1839722",
+    "title": "Consumption of ultra-processed foods is associated with cognitive status in elderly patients",
+    "year": 2026,
+    "date": "2026-06-02",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1839722/pdf",
+    "overlap": 0.33
+   }
+  ]
+ },
+ "ART-036": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4390511361",
+    "doi": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "title": "Association of hemoglobin and vitamin D status with depression and cognitive function in Iranian older adults",
+    "year": 2024,
+    "date": "2024-01-02",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W2523253377",
+    "doi": "https://doi.org/10.2174/0929867323666160920110810",
+    "title": "The Effects of Vitamin B in Depression",
+    "year": 2016,
+    "date": "2016-09-23",
+    "type": "review",
+    "oa": "bronze",
+    "best_oa": "https://vuir.vu.edu.au/32892/1/01052017124229-0001.pdf",
+    "overlap": 0.27
+   },
+   {
+    "id": "https://openalex.org/W2910160771",
+    "doi": null,
+    "title": "The Prevalence of Anemia and its Association with Depressive Symptoms among Older Adults in North of Iran.",
+    "year": 2018,
+    "date": "2018-12-03",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941631/pdf/",
+    "overlap": 0.47
+   },
+   {
+    "id": "https://openalex.org/W2744773703",
+    "doi": "https://doi.org/10.3390/nu9080831",
+    "title": "Vitamin C Status Correlates with Markers of Metabolic and Cognitive Health in 50-Year-Olds: Findings of the CHALICE Cohort Study",
+    "year": 2017,
+    "date": "2017-08-03",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2072-6643/9/8/831/pdf?version=1501769966",
+    "overlap": 0.47
+   },
+   {
+    "id": "https://openalex.org/W4401712585",
+    "doi": "https://doi.org/10.59613/global.v2i8.277",
+    "title": "Is It True That Vitamin D is Related to Depression? A Literature Study",
+    "year": 2024,
+    "date": "2024-08-19",
+    "type": "article",
+    "oa": "diamond",
+    "best_oa": "https://global-us.mellbaou.com/index.php/global/article/download/277/377",
+    "overlap": 0.2
+   },
+   {
+    "id": "https://openalex.org/W7211944331",
+    "doi": "https://doi.org/10.3390/nu18182942",
+    "title": "Amyloid Beta Biomarkers and Their Association with Cognitive Impairment Across Vitamin D Strata: A Cross-Sectional Study in an Older Adult South Indian Population",
+    "year": 2026,
+    "date": "2026-09-08",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.53
+   },
+   {
+    "id": "https://openalex.org/W4411174260",
+    "doi": "https://doi.org/10.3390/jcm14124120",
+    "title": "Mental Health and Kidneys: The Interplay Between Cognitive Decline, Depression, and Kidney Dysfunction in Hospitalized Older Adults",
+    "year": 2025,
+    "date": "2025-06-10",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2077-0383/14/12/4120/pdf?version=1749568084",
+    "overlap": 0.4
+   },
+   {
+    "id": "https://openalex.org/W2216127403",
+    "doi": "https://doi.org/10.25148/etd.fidc000148",
+    "title": "Correlates of Vitamin D Status in Healthy Older Adults Living in Miami-Dade and its Association with Non-Skeletal Outcomes: A Cross-Sectional Study",
+    "year": 2015,
+    "date": "2015-11-03",
+    "type": "dissertation",
+    "oa": "gold",
+    "best_oa": "https://digitalcommons.fiu.edu/cgi/viewcontent.cgi?article=3436&context=etd",
+    "overlap": 0.67
+   }
+  ]
+ },
+ "ART-056": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4403330037",
+    "doi": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "date": "2024-10-11",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4405674630",
+    "doi": "https://doi.org/10.1007/s40520-024-02904-6",
+    "title": "The evaluation of depression prevalence and its association with obesity phenotypes in a community-dwelling aged population",
+    "year": 2024,
+    "date": "2024-12-21",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://link.springer.com/content/pdf/10.1007/s40520-024-02904-6.pdf",
+    "overlap": 0.22
+   },
+   {
+    "id": "https://openalex.org/W7223097057",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10666544/v1",
+    "title": "Cohort profile: Bushehr Elderly Health (BEH) Program, Phase III",
+    "year": 2026,
+    "date": "2026-10-22",
+    "type": "preprint",
+    "oa": "green",
+    "best_oa": "https://www.researchsquare.com/article/rs-10666544/latest.pdf",
+    "overlap": 0.0
+   },
+   {
+    "id": "https://openalex.org/W7249395172",
+    "doi": "https://doi.org/10.3389/978-2-8325-9166-6",
+    "title": "Nutrition and Aging: Multidisciplinary Approaches to Address Nutritional Deficiencies and their Impact on Health Outcomes",
+    "year": 2026,
+    "date": "2026-01-01",
+    "type": "book",
+    "oa": "hybrid",
+    "best_oa": "https://www.frontiersin.org/research-topics/70161/pdf",
+    "overlap": 0.09
+   }
+  ]
+ },
+ "ART-057": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W4381885324",
+    "doi": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study",
+    "year": 2023,
+    "date": "2023-06-24",
+    "type": "article",
+    "oa": "bronze",
+    "best_oa": null,
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W4416268139",
+    "doi": "https://doi.org/10.1007/s40200-025-01784-5",
+    "title": "Association between vitamin D deficiency and general and abdominal obesity in older adults: insights from baseline data of the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "date": "2025-11-17",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623526/pdf/40200_2025_Article_1784.pdf",
+    "overlap": 0.67
+   },
+   {
+    "id": "https://openalex.org/W4403330037",
+    "doi": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "date": "2024-10-11",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "overlap": 0.72
+   },
+   {
+    "id": "https://openalex.org/W7141408695",
+    "doi": "https://doi.org/10.3390/nu18071078",
+    "title": "Vitamin D Deficiency in Institutionalized Older Adults: Associations with Supplementation Practices but Not with Cognitive Decline or Dementia",
+    "year": 2026,
+    "date": "2026-03-27",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.mdpi.com/2072-6643/18/7/1078/pdf?version=1774622394",
+    "overlap": 0.33
+   },
+   {
+    "id": "https://openalex.org/W4413398889",
+    "doi": "https://doi.org/10.1007/s40520-025-03162-w",
+    "title": "Food as medicine: white and whole-grain bread consumption in relation to sarcopenia among older adults, insights from the Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2025,
+    "date": "2025-08-21",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://link.springer.com/content/pdf/10.1007/s40520-025-03162-w.pdf",
+    "overlap": 0.56
+   },
+   {
+    "id": "https://openalex.org/W4403584858",
+    "doi": "https://doi.org/10.1007/s40200-024-01501-8",
+    "title": "Dynapenia-abdominal obesity and mortality risk, is independent effect obscured by age and frailty?:Birjand Longitudinal Aging Study (BLAS)",
+    "year": 2024,
+    "date": "2024-10-21",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599648/pdf/40200_2024_Article_1501.pdf",
+    "overlap": 0.28
+   },
+   {
+    "id": "https://openalex.org/W7211944331",
+    "doi": "https://doi.org/10.3390/nu18182942",
+    "title": "Amyloid Beta Biomarkers and Their Association with Cognitive Impairment Across Vitamin D Strata: A Cross-Sectional Study in an Older Adult South Indian Population",
+    "year": 2026,
+    "date": "2026-09-08",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": null,
+    "overlap": 0.39
+   },
+   {
+    "id": "https://openalex.org/W7166087944",
+    "doi": "https://doi.org/10.3389/fnut.2026.1808784",
+    "title": "Dietary intake adequacy among Iranian older adults: evidence from national household survey data and two population-based cohorts",
+    "year": 2026,
+    "date": "2026-06-26",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1808784/pdf",
+    "overlap": 0.33
+   }
+  ]
+ },
+ "ART-067": {
+  "status": 200,
+  "results": [
+   {
+    "id": "https://openalex.org/W7162526776",
+    "doi": "https://doi.org/10.1007/s40200-026-01962-z",
+    "title": "Relationship of vitamin D deficiency with prediabetes and diabetes in older adults",
+    "year": 2026,
+    "date": "2026-05-27",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+    "overlap": 1.0
+   },
+   {
+    "id": "https://openalex.org/W932612463",
+    "doi": null,
+    "title": "Association of vitamin D deficiency with prediabetes among elderly New Mexicans",
+    "year": 2013,
+    "date": "2013-01-01",
+    "type": "dissertation",
+    "oa": "green",
+    "best_oa": "https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1073&context=biom_etds",
+    "overlap": 0.5
+   },
+   {
+    "id": "https://openalex.org/W2939377558",
+    "doi": "https://doi.org/10.2337/dci19-0014",
+    "title": "Nutrition Therapy for Adults With Diabetes or Prediabetes: A Consensus Report",
+    "year": 2019,
+    "date": "2019-04-15",
+    "type": "review",
+    "oa": "bronze",
+    "best_oa": "https://care.diabetesjournals.org/content/diacare/42/5/731.full.pdf",
+    "overlap": 0.33
+   },
+   {
+    "id": "https://openalex.org/W4402996306",
+    "doi": "https://doi.org/10.1093/ageing/afae178.191",
+    "title": "Vitamin D Deficiency Is Associated With An Increased Risk of Diabetes In Older Irish Adults: Results From The TUDA Study",
+    "year": 2024,
+    "date": "2024-09-01",
+    "type": "conference-abstract",
+    "oa": "bronze",
+    "best_oa": "https://academic.oup.com/ageing/article-pdf/53/Supplement_4/afae178.191/59429941/afae178.191.pdf",
+    "overlap": 0.75
+   },
+   {
+    "id": "https://openalex.org/W2272300233",
+    "doi": "https://doi.org/10.1111/apa.13363",
+    "title": "Vitamin D deficiency is associated with prediabetes in obese Swedish children",
+    "year": 2016,
+    "date": "2016-04-05",
+    "type": "article",
+    "oa": "hybrid",
+    "best_oa": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apa.13363",
+    "overlap": 0.5
+   },
+   {
+    "id": "https://openalex.org/W2262265521",
+    "doi": "https://doi.org/10.1186/s12889-016-2758-x",
+    "title": "Vitamin D deficiency is associated with high prevalence of diabetes in Kuwaiti adults: results from a national survey",
+    "year": 2016,
+    "date": "2016-02-01",
+    "type": "article",
+    "oa": "gold",
+    "best_oa": "https://bmcpublichealth.biomedcentral.com/counter/pdf/10.1186/s12889-016-2758-x",
+    "overlap": 0.67
+   },
+   {
+    "id": "https://openalex.org/W2072670367",
+    "doi": "https://doi.org/10.1001/archophthalmol.2011.2749",
+    "title": "Vitamin D and Retinopathy in Adults With Diabetes Mellitus",
+    "year": 2012,
+    "date": "2012-06-01",
+    "type": "article",
+    "oa": "bronze",
+    "best_oa": "https://jamanetwork.com/journals/jamaophthalmology/articlepdf/1182263/eeb110005_756_760.pdf",
+    "overlap": 0.58
+   },
+   {
+    "id": "https://openalex.org/W2148635225",
+    "doi": null,
+    "title": "Serum vitamin-D predicts insulin resistance in individuals with prediabetes.",
+    "year": 2013,
+    "date": "2013-12-01",
+    "type": "article",
+    "oa": "green",
+    "best_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3978972/pdf/",
+    "overlap": 0.42
+   }
+  ]
+ }
+}

@@ -34,6 +34,8 @@ def run_step4() -> Path:
         "policy_brief_data.json",
         "source_crosscheck_report.md",
         "retrieval_upgrade_report.md",
+        "retrieval_round3_report.md",
+        "retrieval_round3_status.csv",
         "accuracy_audit_2026-12-22.md",
         "openalex_crosscheck.json",
         "crossref_crosscheck_missing.json",

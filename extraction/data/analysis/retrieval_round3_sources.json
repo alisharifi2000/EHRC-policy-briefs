@@ -1,0 +1,4496 @@
+{
+ "ART-002": {
+  "doi": "10.1016/j.maturitas.2023.107905",
+  "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS)",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4391036359",
+   "doi": "https://doi.org/10.1016/j.maturitas.2023.107905",
+   "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS)",
+   "publication_date": "2024-01-21",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": {
+    "id": "doi:10.1016/j.maturitas.2023.107905",
+    "doi": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "pdf_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "source": {
+     "id": "https://openalex.org/S127492747",
+     "display_name": "Maturitas",
+     "issn_l": "0378-5122",
+     "issn": [
+      "0378-5122",
+      "1873-4111"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Maturitas",
+    "raw_type": "journal-article"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1016/j.maturitas.2023.107905",
+     "doi": "https://doi.org/10.1016/j.maturitas.2023.107905",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+     "pdf_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+     "source": {
+      "id": "https://openalex.org/S127492747",
+      "display_name": "Maturitas",
+      "issn_l": "0378-5122",
+      "issn": [
+       "0378-5122",
+       "1873-4111"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-c",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Maturitas",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmid:38237276",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38237276",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Maturitas",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.maturitas.2023.107905",
+    "doi": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "pdf_url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "source": {
+     "id": "https://openalex.org/S127492747",
+     "display_name": "Maturitas",
+     "issn_l": "0378-5122",
+     "issn": [
+      "0378-5122",
+      "1873-4111"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Maturitas",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4391036359",
+    "doi": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/38237276"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "bronze",
+   "best_oa_location": {
+    "endpoint_id": null,
+    "evidence": "deprecated",
+    "host_type": "publisher",
+    "is_best": true,
+    "license": null,
+    "oa_date": "2024-01-21",
+    "pmh_id": null,
+    "repository_institution": null,
+    "updated": "deprecated",
+    "url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "url_for_landing_page": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "url_for_pdf": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "version": "publishedVersion"
+   },
+   "oa_locations": [
+    {
+     "endpoint_id": null,
+     "evidence": "deprecated",
+     "host_type": "publisher",
+     "is_best": true,
+     "license": null,
+     "oa_date": "2024-01-21",
+     "pmh_id": null,
+     "repository_institution": null,
+     "updated": "deprecated",
+     "url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+     "url_for_landing_page": "https://doi.org/10.1016/j.maturitas.2023.107905",
+     "url_for_pdf": "https://www.maturitas.org/article/S037851222300511X/pdf",
+     "version": "publishedVersion"
+    }
+   ],
+   "updated": "2026-11-29T10:34:30Z",
+   "published_date": "2024-01-21",
+   "journal_name": "Maturitas"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "4e08e28faa2e8541a1c6f8a9343b4af413ed25f0",
+   "externalIds": {
+    "DOI": "10.1016/j.maturitas.2023.107905",
+    "CorpusId": 267040164,
+    "PubMed": "38237276"
+   },
+   "url": "https://www.semanticscholar.org/paper/4e08e28faa2e8541a1c6f8a9343b4af413ed25f0",
+   "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS).",
+   "isOpenAccess": true,
+   "openAccessPdf": {
+    "url": "https://www.maturitas.org/article/S037851222300511X/pdf",
+    "status": "BRONZE",
+    "license": null
+   },
+   "publicationDate": "2024-01-15"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "38237276",
+    "source": "MED",
+    "pmid": "38237276",
+    "pmcid": null,
+    "title": "Demographic and biological factors in interrelationships between physical, cognitive, psychological, and social frailty in community-dwelling older adults: Data from the Birjand Longitudinal Aging Study (BLAS).",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1016/j.maturitas.2023.107905"
+      }
+     ]
+    },
+    "firstPublicationDate": "2024-01-15",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-005": {
+  "doi": "10.1007/s40200-025-01852-w",
+  "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W7127882181",
+   "doi": "https://doi.org/10.1007/s40200-025-01852-w",
+   "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+   "publication_date": "2026-02-05",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "best_oa_location": {
+    "id": "pmh:oai:pubmedcentral.nih.gov:12876493",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "source": {
+     "id": "https://openalex.org/S2764455111",
+     "display_name": "PubMed Central",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "J Diabetes Metab Disord",
+    "raw_type": "Text"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1007/s40200-025-01852-w",
+     "doi": "https://doi.org/10.1007/s40200-025-01852-w",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/s40200-025-01852-w",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764684460",
+      "display_name": "Journal of Diabetes & Metabolic Disorders",
+      "issn_l": "2251-6581",
+      "issn": [
+       "2251-6581"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-3",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Diabetes &amp; Metabolic Disorders",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:pubmedcentral.nih.gov:12876493",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+     "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+     "source": {
+      "id": "https://openalex.org/S2764455111",
+      "display_name": "PubMed Central",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "J Diabetes Metab Disord",
+     "raw_type": "Text"
+    },
+    {
+     "id": "pmid:41657367",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41657367",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of diabetes and metabolic disorders",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s40200-025-01852-w",
+    "doi": "https://doi.org/10.1007/s40200-025-01852-w",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s40200-025-01852-w",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764684460",
+     "display_name": "Journal of Diabetes & Metabolic Disorders",
+     "issn_l": "2251-6581",
+     "issn": [
+      "2251-6581"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Diabetes &amp; Metabolic Disorders",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7127882181",
+    "doi": "https://doi.org/10.1007/s40200-025-01852-w",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/41657367",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12876493"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "green",
+   "best_oa_location": {
+    "endpoint_id": "ac9de7698155b820de7",
+    "evidence": "deprecated",
+    "host_type": "repository",
+    "is_best": true,
+    "license": null,
+    "oa_date": "2026-02-05",
+    "pmh_id": "oai:pubmedcentral.nih.gov:12876493",
+    "repository_institution": "National Institutes of Health",
+    "updated": "deprecated",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+    "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "version": "publishedVersion"
+   },
+   "oa_locations": [
+    {
+     "endpoint_id": "ac9de7698155b820de7",
+     "evidence": "deprecated",
+     "host_type": "repository",
+     "is_best": true,
+     "license": null,
+     "oa_date": "2026-02-05",
+     "pmh_id": "oai:pubmedcentral.nih.gov:12876493",
+     "repository_institution": "National Institutes of Health",
+     "updated": "deprecated",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+     "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/",
+     "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+     "version": "publishedVersion"
+    }
+   ],
+   "updated": "2026-12-17T07:23:23Z",
+   "published_date": "2026-02-05",
+   "journal_name": "Journal of Diabetes & Metabolic Disorders"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "8afa7356ff3cdbfbb5f28f576b2c206b87168e3e",
+   "externalIds": {
+    "PubMedCentral": "12876493",
+    "DOI": "10.1007/s40200-025-01852-w",
+    "CorpusId": 285298281,
+    "PubMed": "41657367"
+   },
+   "url": "https://www.semanticscholar.org/paper/8afa7356ff3cdbfbb5f28f576b2c206b87168e3e",
+   "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS)",
+   "isOpenAccess": true,
+   "openAccessPdf": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876493/pdf/40200_2025_Article_1852.pdf",
+    "status": "GREEN",
+    "license": null
+   },
+   "publicationDate": "2026-02-05"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "41657367",
+    "source": "MED",
+    "pmid": "41657367",
+    "pmcid": null,
+    "title": "Association between depression, nutritional status, and dietary intake in community-dwelling older adults: a cross-sectional analysis on baseline data of the Birjand longitudinal aging study (BLAS).",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1007/s40200-025-01852-w"
+      }
+     ]
+    },
+    "firstPublicationDate": "2026-02-05",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-006": {
+  "doi": "10.1007/s40200-026-01927-2",
+  "title": "Serum high-density lipoprotein cholesterol uptake capacity and cardiovascular risk in subjects from the Birjand longitudinal aging study",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W7133363469",
+   "doi": "https://doi.org/10.1007/s40200-026-01927-2",
+   "title": "Serum high-density lipoprotein cholesterol uptake capacity and cardiovascular risk in subjects from the Birjand longitudinal aging study",
+   "publication_date": "2026-03-03",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "best_oa_location": {
+    "id": "pmh:oai:pubmedcentral.nih.gov:12957666",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+    "source": {
+     "id": "https://openalex.org/S2764455111",
+     "display_name": "PubMed Central",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "J Diabetes Metab Disord",
+    "raw_type": "Text"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1007/s40200-026-01927-2",
+     "doi": "https://doi.org/10.1007/s40200-026-01927-2",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/s40200-026-01927-2",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764684460",
+      "display_name": "Journal of Diabetes & Metabolic Disorders",
+      "issn_l": "2251-6581",
+      "issn": [
+       "2251-6581"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-3",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Diabetes &amp; Metabolic Disorders",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:pubmedcentral.nih.gov:12957666",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/",
+     "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+     "source": {
+      "id": "https://openalex.org/S2764455111",
+      "display_name": "PubMed Central",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "J Diabetes Metab Disord",
+     "raw_type": "Text"
+    },
+    {
+     "id": "pmid:41788320",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41788320",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of diabetes and metabolic disorders",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s40200-026-01927-2",
+    "doi": "https://doi.org/10.1007/s40200-026-01927-2",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s40200-026-01927-2",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764684460",
+     "display_name": "Journal of Diabetes & Metabolic Disorders",
+     "issn_l": "2251-6581",
+     "issn": [
+      "2251-6581"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Diabetes &amp; Metabolic Disorders",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7133363469",
+    "doi": "https://doi.org/10.1007/s40200-026-01927-2",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/41788320",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12957666"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "green",
+   "best_oa_location": {
+    "endpoint_id": "ac9de7698155b820de7",
+    "evidence": "deprecated",
+    "host_type": "repository",
+    "is_best": true,
+    "license": null,
+    "oa_date": "2026-03-03",
+    "pmh_id": "oai:pubmedcentral.nih.gov:12957666",
+    "repository_institution": "National Institutes of Health",
+    "updated": "deprecated",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+    "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/",
+    "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+    "version": "publishedVersion"
+   },
+   "oa_locations": [
+    {
+     "endpoint_id": "ac9de7698155b820de7",
+     "evidence": "deprecated",
+     "host_type": "repository",
+     "is_best": true,
+     "license": null,
+     "oa_date": "2026-03-03",
+     "pmh_id": "oai:pubmedcentral.nih.gov:12957666",
+     "repository_institution": "National Institutes of Health",
+     "updated": "deprecated",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+     "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/",
+     "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+     "version": "publishedVersion"
+    }
+   ],
+   "updated": "2026-12-17T07:23:23Z",
+   "published_date": "2026-03-03",
+   "journal_name": "Journal of Diabetes & Metabolic Disorders"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "48081f4e3bf12f7f4ded120b22759c0566d850a0",
+   "externalIds": {
+    "PubMedCentral": "12957666",
+    "DOI": "10.1007/s40200-026-01927-2",
+    "CorpusId": 286215620,
+    "PubMed": "41788320"
+   },
+   "url": "https://www.semanticscholar.org/paper/48081f4e3bf12f7f4ded120b22759c0566d850a0",
+   "title": "Serum high-density lipoprotein cholesterol uptake capacity and cardiovascular risk in subjects from the Birjand longitudinal aging study",
+   "isOpenAccess": true,
+   "openAccessPdf": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957666/pdf/40200_2026_Article_1927.pdf",
+    "status": "GREEN",
+    "license": null
+   },
+   "publicationDate": "2026-03-03"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "41788320",
+    "source": "MED",
+    "pmid": "41788320",
+    "pmcid": null,
+    "title": "Serum high-density lipoprotein cholesterol uptake capacity and cardiovascular risk in subjects from the Birjand longitudinal aging study.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1007/s40200-026-01927-2"
+      }
+     ]
+    },
+    "firstPublicationDate": "2026-03-03",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-007": {
+  "doi": "10.1186/s41110-025-00408-5",
+  "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4417279491",
+   "doi": "https://doi.org/10.1186/s41110-025-00408-5",
+   "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+   "publication_date": "2025-12-12",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1186/s41110-025-00408-5",
+     "doi": "https://doi.org/10.1186/s41110-025-00408-5",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1186/s41110-025-00408-5",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2736946578",
+      "display_name": "Nutrire",
+      "issn_l": "1519-8928",
+      "issn": [
+       "1519-8928",
+       "2316-7874"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "poland-20",
+       "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Nutrire",
+     "raw_type": "journal-article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1186/s41110-025-00408-5",
+    "doi": "https://doi.org/10.1186/s41110-025-00408-5",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1186/s41110-025-00408-5",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2736946578",
+     "display_name": "Nutrire",
+     "issn_l": "1519-8928",
+     "issn": [
+      "1519-8928",
+      "2316-7874"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "poland-20",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nutrire",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4417279491",
+    "doi": "https://doi.org/10.1186/s41110-025-00408-5"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2025-12-13T00:32:06Z",
+   "published_date": "2025-12-12",
+   "journal_name": "Nutrire"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "31e2c53f9f81553e835b7280198ab780e425808d",
+   "externalIds": {
+    "DOI": "10.1186/s41110-025-00408-5",
+    "CorpusId": 283826768
+   },
+   "url": "https://www.semanticscholar.org/paper/31e2c53f9f81553e835b7280198ab780e425808d",
+   "title": "White and whole-grain bread consumption in relation to depression among the elderly: Birjand longitudinal aging study (BLAS)",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null
+   },
+   "publicationDate": "2025-12-01"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-008": {
+  "doi": "10.3233/mnm-230087",
+  "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4400582458",
+   "doi": "https://doi.org/10.3233/mnm-230087",
+   "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+   "publication_date": "2024-07-12",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.3233/mnm-230087",
+     "doi": "https://doi.org/10.3233/mnm-230087",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.3233/mnm-230087",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S174449530",
+      "display_name": "Mediterranean Journal of Nutrition and Metabolism",
+      "issn_l": "1973-798X",
+      "issn": [
+       "1973-798X",
+       "1973-7998"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "poland-20",
+       "russia-white-list-3"
+      ],
+      "host_organization": "https://openalex.org/P4310318577",
+      "host_organization_name": "IOS Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310318577",
+       "https://openalex.org/P4310320017"
+      ],
+      "host_organization_lineage_names": [
+       "IOS Press",
+       "SAGE Publishing"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Mediterranean Journal of Nutrition and Metabolism",
+     "raw_type": "journal-article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.3233/mnm-230087",
+    "doi": "https://doi.org/10.3233/mnm-230087",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.3233/mnm-230087",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S174449530",
+     "display_name": "Mediterranean Journal of Nutrition and Metabolism",
+     "issn_l": "1973-798X",
+     "issn": [
+      "1973-798X",
+      "1973-7998"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "poland-20",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4310318577",
+     "host_organization_name": "IOS Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310318577",
+      "https://openalex.org/P4310320017"
+     ],
+     "host_organization_lineage_names": [
+      "IOS Press",
+      "SAGE Publishing"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Mediterranean Journal of Nutrition and Metabolism",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4400582458",
+    "doi": "https://doi.org/10.3233/mnm-230087"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2025-05-22T18:42:22Z",
+   "published_date": "2024-07-12",
+   "journal_name": "Mediterranean Journal of Nutrition and Metabolism"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "312cf5cb9efcd80749f8c2a46abbaadbc80ae329",
+   "externalIds": {
+    "DOI": "10.3233/MNM-230087",
+    "CorpusId": 271194412
+   },
+   "url": "https://www.semanticscholar.org/paper/312cf5cb9efcd80749f8c2a46abbaadbc80ae329",
+   "title": "Association between whole egg consumption and depression among older adults: Birjand Longitudinal Aging Study (BLAS)",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null
+   },
+   "publicationDate": "2024-07-08"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-010": {
+  "doi": "10.2174/1567205019666220913114154",
+  "title": "Trace Element Concentration and Cognitive Dysfunction in Elderly Residents in Birjand",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4295752723",
+   "doi": "https://doi.org/10.2174/1567205019666220913114154",
+   "title": "Trace Element Concentration and Cognitive Dysfunction in Elderly Residents in Birjand",
+   "publication_date": "2022-08-01",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.2174/1567205019666220913114154",
+     "doi": "https://doi.org/10.2174/1567205019666220913114154",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.2174/1567205019666220913114154",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S188438558",
+      "display_name": "Current Alzheimer Research",
+      "issn_l": "1567-2050",
+      "issn": [
+       "1567-2050",
+       "1875-5828"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320079",
+      "host_organization_name": "Bentham Science Publishers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320079"
+      ],
+      "host_organization_lineage_names": [
+       "Bentham Science Publishers"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Current Alzheimer Research",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmid:36100996",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/36100996",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Current Alzheimer research",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.2174/1567205019666220913114154",
+    "doi": "https://doi.org/10.2174/1567205019666220913114154",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.2174/1567205019666220913114154",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S188438558",
+     "display_name": "Current Alzheimer Research",
+     "issn_l": "1567-2050",
+     "issn": [
+      "1567-2050",
+      "1875-5828"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320079",
+     "host_organization_name": "Bentham Science Publishers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320079"
+     ],
+     "host_organization_lineage_names": [
+      "Bentham Science Publishers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Current Alzheimer Research",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4295752723",
+    "doi": "https://doi.org/10.2174/1567205019666220913114154",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/36100996"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2026-08-21T15:25:14Z",
+   "published_date": "2022-08-01",
+   "journal_name": "Current Alzheimer Research"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "0c7f98ec6d375573fbd3447ea9964810a62c7f86",
+   "externalIds": {
+    "DOI": "10.2174/1567205019666220913114154",
+    "CorpusId": 252221356,
+    "PubMed": "36100996"
+   },
+   "url": "https://www.semanticscholar.org/paper/0c7f98ec6d375573fbd3447ea9964810a62c7f86",
+   "title": "Trace element concentration and cognitive dysfunction in elderly residents in Birjand.",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null
+   },
+   "publicationDate": "2022-09-13"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "36100996",
+    "source": "MED",
+    "pmid": "36100996",
+    "pmcid": null,
+    "title": "Trace Element Concentration and Cognitive Dysfunction in Elderly Residents in Birjand.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.2174/1567205019666220913114154"
+      }
+     ]
+    },
+    "firstPublicationDate": "2022-01-01",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-013": {
+  "doi": "10.1016/j.gerinurse.2025.03.052",
+  "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4409382842",
+   "doi": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+   "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study",
+   "publication_date": "2025-04-12",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1016/j.gerinurse.2025.03.052",
+     "doi": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S70907202",
+      "display_name": "Geriatric Nursing",
+      "issn_l": "0197-4572",
+      "issn": [
+       "0197-4572",
+       "1528-3984"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Geriatric Nursing",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmid:40222209",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40222209",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Geriatric nursing (New York, N.Y.)",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.gerinurse.2025.03.052",
+    "doi": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S70907202",
+     "display_name": "Geriatric Nursing",
+     "issn_l": "0197-4572",
+     "issn": [
+      "0197-4572",
+      "1528-3984"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Geriatric Nursing",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4409382842",
+    "doi": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/40222209"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2025-08-17T18:46:03Z",
+   "published_date": "2025-04-12",
+   "journal_name": "Geriatric Nursing"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "03ada7405c279e1d57fab90809b8a9a7c1fb8bb9",
+   "externalIds": {
+    "DOI": "10.1016/j.gerinurse.2025.03.052",
+    "CorpusId": 277760864,
+    "PubMed": "40222209"
+   },
+   "url": "https://www.semanticscholar.org/paper/03ada7405c279e1d57fab90809b8a9a7c1fb8bb9",
+   "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study.",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null
+   },
+   "publicationDate": "2025-04-12"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "40222209",
+    "source": "MED",
+    "pmid": "40222209",
+    "pmcid": null,
+    "title": "Handgrip strength and gait speed relationships with cognitive impairment in Iranian older adults: Birjand longitudinal aging study.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1016/j.gerinurse.2025.03.052"
+      }
+     ]
+    },
+    "firstPublicationDate": "2025-04-12",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-016": {
+  "doi": "10.1093/ageing/afag226",
+  "title": "Ultra-processed foods and advanced stages of sarcopenia: multinomial evidence from the Birjand longitudinal ageing study",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W7172335336",
+   "doi": "https://doi.org/10.1093/ageing/afag226",
+   "title": "Ultra-processed foods and advanced stages of sarcopenia: multinomial evidence from the Birjand longitudinal ageing study",
+   "publication_date": "2026-08-01",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1093/ageing/afag226",
+     "doi": "https://doi.org/10.1093/ageing/afag226",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1093/ageing/afag226",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S31768639",
+      "display_name": "Age and Ageing",
+      "issn_l": "0002-0729",
+      "issn": [
+       "0002-0729",
+       "1468-2834"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-2",
+       "medline",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310311648",
+      "host_organization_name": "Oxford University Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311648",
+       "https://openalex.org/P4310311647"
+      ],
+      "host_organization_lineage_names": [
+       "Oxford University Press",
+       "University of Oxford"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Age and Ageing",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmid:42544466",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42544466",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Age and ageing",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1093/ageing/afag226",
+    "doi": "https://doi.org/10.1093/ageing/afag226",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1093/ageing/afag226",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S31768639",
+     "display_name": "Age and Ageing",
+     "issn_l": "0002-0729",
+     "issn": [
+      "0002-0729",
+      "1468-2834"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "doyens",
+      "jufo-3",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310311648",
+     "host_organization_name": "Oxford University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311648",
+      "https://openalex.org/P4310311647"
+     ],
+     "host_organization_lineage_names": [
+      "Oxford University Press",
+      "University of Oxford"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Age and Ageing",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7172335336",
+    "doi": "https://doi.org/10.1093/ageing/afag226",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/42544466"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2026-11-20T13:44:49Z",
+   "published_date": "2026-08-01",
+   "journal_name": "Age and Ageing"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "554cab9eb663cf11e284a078c84872b75fe7a979",
+   "externalIds": {
+    "DOI": "10.1093/ageing/afag226",
+    "CorpusId": 290789696,
+    "PubMed": "42544466"
+   },
+   "url": "https://www.semanticscholar.org/paper/554cab9eb663cf11e284a078c84872b75fe7a979",
+   "title": "Ultra-processed foods and advanced stages of sarcopenia: multinomial evidence from the Birjand longitudinal ageing study.",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null
+   },
+   "publicationDate": "2026-08-03"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "42544466",
+    "source": "MED",
+    "pmid": "42544466",
+    "pmcid": null,
+    "title": "Ultra-processed foods and advanced stages of sarcopenia: multinomial evidence from the Birjand longitudinal ageing study.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/ageing/afag226"
+      }
+     ]
+    },
+    "firstPublicationDate": "2026-08-01",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-018": {
+  "doi": "10.3233/mnm-230096",
+  "title": "Association between whole egg consumption and cognitive function in older adults: Birjand longitudinal aging study",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4404182346",
+   "doi": "https://doi.org/10.3233/mnm-230096",
+   "title": "Association between whole egg consumption and cognitive function in older adults: Birjand longitudinal aging study",
+   "publication_date": "2024-11-01",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.3233/mnm-230096",
+     "doi": "https://doi.org/10.3233/mnm-230096",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.3233/mnm-230096",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S174449530",
+      "display_name": "Mediterranean Journal of Nutrition and Metabolism",
+      "issn_l": "1973-798X",
+      "issn": [
+       "1973-798X",
+       "1973-7998"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "poland-20",
+       "russia-white-list-3"
+      ],
+      "host_organization": "https://openalex.org/P4310318577",
+      "host_organization_name": "IOS Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310318577",
+       "https://openalex.org/P4310320017"
+      ],
+      "host_organization_lineage_names": [
+       "IOS Press",
+       "SAGE Publishing"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Mediterranean Journal of Nutrition and Metabolism",
+     "raw_type": "journal-article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.3233/mnm-230096",
+    "doi": "https://doi.org/10.3233/mnm-230096",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.3233/mnm-230096",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S174449530",
+     "display_name": "Mediterranean Journal of Nutrition and Metabolism",
+     "issn_l": "1973-798X",
+     "issn": [
+      "1973-798X",
+      "1973-7998"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "poland-20",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4310318577",
+     "host_organization_name": "IOS Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310318577",
+      "https://openalex.org/P4310320017"
+     ],
+     "host_organization_lineage_names": [
+      "IOS Press",
+      "SAGE Publishing"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Mediterranean Journal of Nutrition and Metabolism",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4404182346",
+    "doi": "https://doi.org/10.3233/mnm-230096"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2025-05-22T18:42:22Z",
+   "published_date": "2024-11-01",
+   "journal_name": "Mediterranean Journal of Nutrition and Metabolism"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "279439e76c47fca81d7013b94f8ec96545cf2f34",
+   "externalIds": {
+    "DOI": "10.3233/MNM-230096",
+    "CorpusId": 273927960
+   },
+   "url": "https://www.semanticscholar.org/paper/279439e76c47fca81d7013b94f8ec96545cf2f34",
+   "title": "Association between whole egg consumption and cognitive function in older adults: Birjand longitudinal aging study",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null
+   },
+   "publicationDate": "2024-11-01"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-019": {
+  "doi": "10.2174/1573399818666220606143934",
+  "title": "Prevalence of Metabolic Syndrome and Its Associated Potential Factors among the Elderly in the East of Iran",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4281615183",
+   "doi": "https://doi.org/10.2174/1573399818666220606143934",
+   "title": "Prevalence of Metabolic Syndrome and Its Associated Potential Factors among the Elderly in the East of Iran",
+   "publication_date": "2022-06-07",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.2174/1573399818666220606143934",
+     "doi": "https://doi.org/10.2174/1573399818666220606143934",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.2174/1573399818666220606143934",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S204739293",
+      "display_name": "Current Diabetes Reviews",
+      "issn_l": "1573-3998",
+      "issn": [
+       "1573-3998",
+       "1875-6417"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-3"
+      ],
+      "host_organization": "https://openalex.org/P4310320079",
+      "host_organization_name": "Bentham Science Publishers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320079"
+      ],
+      "host_organization_lineage_names": [
+       "Bentham Science Publishers"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Current Diabetes Reviews",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmid:35670353",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/35670353",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Current diabetes reviews",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.2174/1573399818666220606143934",
+    "doi": "https://doi.org/10.2174/1573399818666220606143934",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.2174/1573399818666220606143934",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S204739293",
+     "display_name": "Current Diabetes Reviews",
+     "issn_l": "1573-3998",
+     "issn": [
+      "1573-3998",
+      "1875-6417"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4310320079",
+     "host_organization_name": "Bentham Science Publishers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320079"
+     ],
+     "host_organization_lineage_names": [
+      "Bentham Science Publishers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Current Diabetes Reviews",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4281615183",
+    "doi": "https://doi.org/10.2174/1573399818666220606143934",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/35670353"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2026-08-21T15:25:14Z",
+   "published_date": "2022-06-07",
+   "journal_name": "Current Diabetes Reviews"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "51be40fabc1ed661955068de23f60f1d491c986e",
+   "externalIds": {
+    "DOI": "10.2174/1573399818666220606143934",
+    "CorpusId": 249434159,
+    "PubMed": "35670353"
+   },
+   "url": "https://www.semanticscholar.org/paper/51be40fabc1ed661955068de23f60f1d491c986e",
+   "title": "Prevalence of Metabolic Syndrome and Its Associated Potential Factors among the Elderly in the East of Iran.",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null
+   },
+   "publicationDate": "2022-06-06"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "35670353",
+    "source": "MED",
+    "pmid": "35670353",
+    "pmcid": null,
+    "title": "Prevalence of Metabolic Syndrome and Its Associated Potential Factors among the Elderly in the East of Iran.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.2174/1573399818666220606143934"
+      }
+     ]
+    },
+    "firstPublicationDate": "2023-01-01",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-020": {
+  "doi": "10.1186/s41110-026-00550-8",
+  "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W7221533328",
+   "doi": "https://doi.org/10.1186/s41110-026-00550-8",
+   "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+   "publication_date": "2026-10-12",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1186/s41110-026-00550-8",
+     "doi": "https://doi.org/10.1186/s41110-026-00550-8",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1186/s41110-026-00550-8",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2736946578",
+      "display_name": "Nutrire",
+      "issn_l": "1519-8928",
+      "issn": [
+       "1519-8928",
+       "2316-7874"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "poland-20",
+       "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Nutrire",
+     "raw_type": "journal-article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1186/s41110-026-00550-8",
+    "doi": "https://doi.org/10.1186/s41110-026-00550-8",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1186/s41110-026-00550-8",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2736946578",
+     "display_name": "Nutrire",
+     "issn_l": "1519-8928",
+     "issn": [
+      "1519-8928",
+      "2316-7874"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "poland-20",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nutrire",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7221533328",
+    "doi": "https://doi.org/10.1186/s41110-026-00550-8"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2026-10-13T10:22:35Z",
+   "published_date": "2026-10-12",
+   "journal_name": "Nutrire"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "2d8c9116e9dece35674a4fcb6c42b8aba33394d9",
+   "externalIds": {
+    "DOI": "10.1186/s41110-026-00550-8",
+    "CorpusId": 292843880
+   },
+   "url": "https://www.semanticscholar.org/paper/2d8c9116e9dece35674a4fcb6c42b8aba33394d9",
+   "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null
+   },
+   "publicationDate": "2026-10-12"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-021": {
+  "doi": "10.1007/s40200-026-01947-y",
+  "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W7165177056",
+   "doi": "https://doi.org/10.1007/s40200-026-01947-y",
+   "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+   "publication_date": "2026-06-19",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "best_oa_location": {
+    "id": "pmh:oai:pubmedcentral.nih.gov:13282431",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "source": {
+     "id": "https://openalex.org/S2764455111",
+     "display_name": "PubMed Central",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "J Diabetes Metab Disord",
+    "raw_type": "Text"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1007/s40200-026-01947-y",
+     "doi": "https://doi.org/10.1007/s40200-026-01947-y",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/s40200-026-01947-y",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764684460",
+      "display_name": "Journal of Diabetes & Metabolic Disorders",
+      "issn_l": "2251-6581",
+      "issn": [
+       "2251-6581"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-3",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Diabetes &amp; Metabolic Disorders",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:pubmedcentral.nih.gov:13282431",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+     "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+     "source": {
+      "id": "https://openalex.org/S2764455111",
+      "display_name": "PubMed Central",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "J Diabetes Metab Disord",
+     "raw_type": "Text"
+    },
+    {
+     "id": "pmid:42327988",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42327988",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of diabetes and metabolic disorders",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s40200-026-01947-y",
+    "doi": "https://doi.org/10.1007/s40200-026-01947-y",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s40200-026-01947-y",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764684460",
+     "display_name": "Journal of Diabetes & Metabolic Disorders",
+     "issn_l": "2251-6581",
+     "issn": [
+      "2251-6581"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Diabetes &amp; Metabolic Disorders",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7165177056",
+    "doi": "https://doi.org/10.1007/s40200-026-01947-y",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/42327988",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13282431"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "green",
+   "best_oa_location": {
+    "endpoint_id": "ac9de7698155b820de7",
+    "evidence": "deprecated",
+    "host_type": "repository",
+    "is_best": true,
+    "license": null,
+    "oa_date": "2026-06-19",
+    "pmh_id": "oai:pubmedcentral.nih.gov:13282431",
+    "repository_institution": "National Institutes of Health",
+    "updated": "deprecated",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+    "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "version": "publishedVersion"
+   },
+   "oa_locations": [
+    {
+     "endpoint_id": "ac9de7698155b820de7",
+     "evidence": "deprecated",
+     "host_type": "repository",
+     "is_best": true,
+     "license": null,
+     "oa_date": "2026-06-19",
+     "pmh_id": "oai:pubmedcentral.nih.gov:13282431",
+     "repository_institution": "National Institutes of Health",
+     "updated": "deprecated",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+     "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/",
+     "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+     "version": "publishedVersion"
+    }
+   ],
+   "updated": "2026-12-17T07:23:23Z",
+   "published_date": "2026-06-19",
+   "journal_name": "Journal of Diabetes & Metabolic Disorders"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "ef68b4fdc04769a18af43e9c4e133849a9b137a9",
+   "externalIds": {
+    "PubMedCentral": "13282431",
+    "DOI": "10.1007/s40200-026-01947-y",
+    "CorpusId": 289387455,
+    "PubMed": "42327988"
+   },
+   "url": "https://www.semanticscholar.org/paper/ef68b4fdc04769a18af43e9c4e133849a9b137a9",
+   "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study",
+   "isOpenAccess": true,
+   "openAccessPdf": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282431/pdf/40200_2026_Article_1947.pdf",
+    "status": "GREEN",
+    "license": null
+   },
+   "publicationDate": "2026-06-19"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "42327988",
+    "source": "MED",
+    "pmid": "42327988",
+    "pmcid": null,
+    "title": "Gender affects the association between sleep hygiene and metabolic syndrome in older adults: a community-based longitudinal study.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1007/s40200-026-01947-y"
+      }
+     ]
+    },
+    "firstPublicationDate": "2026-06-19",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-023": {
+  "doi": "10.1111/psyg.12809",
+  "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4206814248",
+   "doi": "https://doi.org/10.1111/psyg.12809",
+   "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+   "publication_date": "2022-01-19",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1111/psyg.12809",
+     "doi": "https://doi.org/10.1111/psyg.12809",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1111/psyg.12809",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S132103600",
+      "display_name": "Psychogeriatrics",
+      "issn_l": "1346-3500",
+      "issn": [
+       "1346-3500",
+       "1479-8301"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-c",
+       "doyens",
+       "jufo-1",
+       "medline",
+       "poland-40",
+       "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Psychogeriatrics",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmid:35048470",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/35048470",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1111/psyg.12809",
+    "doi": "https://doi.org/10.1111/psyg.12809",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1111/psyg.12809",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S132103600",
+     "display_name": "Psychogeriatrics",
+     "issn_l": "1346-3500",
+     "issn": [
+      "1346-3500",
+      "1479-8301"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "medline",
+      "poland-40",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Psychogeriatrics",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4206814248",
+    "doi": "https://doi.org/10.1111/psyg.12809",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/35048470"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2025-05-22T18:42:22Z",
+   "published_date": "2022-01-19",
+   "journal_name": "Psychogeriatrics"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "9ed14d8bcb97847cfd9260f69b26af7849d6acd2",
+   "externalIds": {
+    "DOI": "10.1111/psyg.12809",
+    "CorpusId": 246084311,
+    "PubMed": "35048470"
+   },
+   "url": "https://www.semanticscholar.org/paper/9ed14d8bcb97847cfd9260f69b26af7849d6acd2",
+   "title": "A perspective on the sense of loneliness and its determinants in Iranian older people",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null
+   },
+   "publicationDate": "2022-01-19"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "35048470",
+    "source": "MED",
+    "pmid": "35048470",
+    "pmcid": null,
+    "title": "A perspective on the sense of loneliness and its determinants in Iranian older people.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1111/psyg.12809"
+      }
+     ]
+    },
+    "firstPublicationDate": "2022-01-19",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-024": {
+  "doi": "10.1016/j.vacun.2024.08.002",
+  "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4403053340",
+   "doi": "https://doi.org/10.1016/j.vacune.2025.100373",
+   "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+   "publication_date": "2024-10-02",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1016/j.vacune.2025.100373",
+     "doi": "https://doi.org/10.1016/j.vacune.2025.100373",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.vacune.2025.100373",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210223524",
+      "display_name": "Vacunas (English Edition)",
+      "issn_l": "2445-1460",
+      "issn": [
+       "2445-1460"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Vacunas (English Edition)",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "doi:10.1016/j.vacun.2024.08.002",
+     "doi": "https://doi.org/10.1016/j.vacun.2024.08.002",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.vacun.2024.08.002",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S147453370",
+      "display_name": "Vacunas",
+      "issn_l": "1576-9887",
+      "issn": [
+       "1576-9887",
+       "1578-8857"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "poland-20",
+       "russia-white-list-3"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Vacunas",
+     "raw_type": "journal-article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.vacune.2025.100373",
+    "doi": "https://doi.org/10.1016/j.vacune.2025.100373",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.vacune.2025.100373",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210223524",
+     "display_name": "Vacunas (English Edition)",
+     "issn_l": "2445-1460",
+     "issn": [
+      "2445-1460"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Vacunas (English Edition)",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4403053340",
+    "doi": "https://doi.org/10.1016/j.vacune.2025.100373"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2026-11-08T12:29:57Z",
+   "published_date": "2024-10-02",
+   "journal_name": "Vacunas (English Edition)"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "6804d3008d52acd7fccabcc4a2b7c6ba2fd31468",
+   "externalIds": {
+    "DOI": "10.1016/j.vacun.2024.08.002",
+    "CorpusId": 273090205
+   },
+   "url": "https://www.semanticscholar.org/paper/6804d3008d52acd7fccabcc4a2b7c6ba2fd31468",
+   "title": "Monitoring of hepatitis B infection in the elderly population of eastern Iran",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null
+   },
+   "publicationDate": "2024-10-01"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-029": {
+  "doi": "10.1007/s12144-024-05740-z",
+  "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4391897785",
+   "doi": "https://doi.org/10.1007/s12144-024-05740-z",
+   "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+   "publication_date": "2024-02-17",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1007/s12144-024-05740-z",
+     "doi": "https://doi.org/10.1007/s12144-024-05740-z",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/s12144-024-05740-z",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S203585231",
+      "display_name": "Current Psychology",
+      "issn_l": "1046-1310",
+      "issn": [
+       "1046-1310",
+       "1936-4733"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Current Psychology",
+     "raw_type": "journal-article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s12144-024-05740-z",
+    "doi": "https://doi.org/10.1007/s12144-024-05740-z",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s12144-024-05740-z",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S203585231",
+     "display_name": "Current Psychology",
+     "issn_l": "1046-1310",
+     "issn": [
+      "1046-1310",
+      "1936-4733"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Current Psychology",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4391897785",
+    "doi": "https://doi.org/10.1007/s12144-024-05740-z"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2025-05-22T18:42:22Z",
+   "published_date": "2024-02-17",
+   "journal_name": "Current Psychology"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "4d90dbb2c7e179867c2f2c2b186a161ca0eecd37",
+   "externalIds": {
+    "DOI": "10.1007/s12144-024-05740-z",
+    "CorpusId": 267746315
+   },
+   "url": "https://www.semanticscholar.org/paper/4d90dbb2c7e179867c2f2c2b186a161ca0eecd37",
+   "title": "Loneliness, depression, and cognitive function among Iranian older adults: is gender important?",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null
+   },
+   "publicationDate": "2024-02-17"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-030": {
+  "doi": "10.1007/s12126-025-09619-7",
+  "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4414590648",
+   "doi": "https://doi.org/10.1007/s12126-025-09619-7",
+   "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+   "publication_date": "2025-09-29",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1007/s12126-025-09619-7",
+     "doi": "https://doi.org/10.1007/s12126-025-09619-7",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/s12126-025-09619-7",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S131338839",
+      "display_name": "Ageing International",
+      "issn_l": "0163-5158",
+      "issn": [
+       "0163-5158",
+       "1936-606X"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "jufo-1",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Ageing International",
+     "raw_type": "journal-article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s12126-025-09619-7",
+    "doi": "https://doi.org/10.1007/s12126-025-09619-7",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s12126-025-09619-7",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S131338839",
+     "display_name": "Ageing International",
+     "issn_l": "0163-5158",
+     "issn": [
+      "0163-5158",
+      "1936-606X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Ageing International",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4414590648",
+    "doi": "https://doi.org/10.1007/s12126-025-09619-7"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2025-09-30T02:39:23Z",
+   "published_date": "2025-09-29",
+   "journal_name": "Ageing International"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "63d49782aef3f4b4b46bd07bbeaa386a3b24ec59",
+   "externalIds": {
+    "DOI": "10.1007/s12126-025-09619-7",
+    "CorpusId": 281735682
+   },
+   "url": "https://www.semanticscholar.org/paper/63d49782aef3f4b4b46bd07bbeaa386a3b24ec59",
+   "title": "Investigating the Association between Frailty, Nutritional Status and Food Groups Intake among Community-Dwelling Older Adults",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null
+   },
+   "publicationDate": "2025-09-29"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-031": {
+  "doi": "10.1016/j.clnesp.2024.07.049",
+  "title": "Cognition and depression among the elderly might be associated with egg consumption",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4402639953",
+   "doi": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+   "title": "Cognition and depression among the elderly might be associated with egg consumption",
+   "publication_date": "2024-09-19",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": null,
+   "locations": [
+    {
+     "id": "doi:10.1016/j.clnesp.2024.07.049",
+     "doi": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764915710",
+      "display_name": "Clinical Nutrition ESPEN",
+      "issn_l": "2405-4577",
+      "issn": [
+       "2405-4577"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Clinical Nutrition ESPEN",
+     "raw_type": "journal-article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.clnesp.2024.07.049",
+    "doi": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764915710",
+     "display_name": "Clinical Nutrition ESPEN",
+     "issn_l": "2405-4577",
+     "issn": [
+      "2405-4577"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Clinical Nutrition ESPEN",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4402639953",
+    "doi": "https://doi.org/10.1016/j.clnesp.2024.07.049"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "best_oa_location": null,
+   "oa_locations": [],
+   "updated": "2025-05-22T18:42:22Z",
+   "published_date": "2024-09-19",
+   "journal_name": "Clinical Nutrition ESPEN"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "f802d07f50e48831fd67bdf8a18db447d429b7d2",
+   "externalIds": {
+    "DOI": "10.1016/j.clnesp.2024.07.049",
+    "CorpusId": 272822300
+   },
+   "url": "https://www.semanticscholar.org/paper/f802d07f50e48831fd67bdf8a18db447d429b7d2",
+   "title": "Cognition and depression among the elderly might be associated with egg consumption",
+   "isOpenAccess": false,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null
+   },
+   "publicationDate": "2024-10-01"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-036": {
+  "doi": "10.1016/j.aggp.2024.100005",
+  "title": "Association of hemoglobin and vitamin D status with depression and cognitive function in Iranian older adults",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4390511361",
+   "doi": "https://doi.org/10.1016/j.aggp.2024.100005",
+   "title": "Association of hemoglobin and vitamin D status with depression and cognitive function in Iranian older adults",
+   "publication_date": "2024-01-02",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": {
+    "id": "doi:10.1016/j.aggp.2024.100005",
+    "doi": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4389158024",
+     "display_name": "Archives of Gerontology and Geriatrics Plus",
+     "issn_l": "2950-3078",
+     "issn": [
+      "2950-3078"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Archives of Gerontology and Geriatrics Plus",
+    "raw_type": "journal-article"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1016/j.aggp.2024.100005",
+     "doi": "https://doi.org/10.1016/j.aggp.2024.100005",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.aggp.2024.100005",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4389158024",
+      "display_name": "Archives of Gerontology and Geriatrics Plus",
+      "issn_l": "2950-3078",
+      "issn": [
+       "2950-3078"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Archives of Gerontology and Geriatrics Plus",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:7016ffeb271445058fe60b2961dfade0",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/7016ffeb271445058fe60b2961dfade0",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Archives of Gerontology and Geriatrics Plus, Vol 1, Iss 1, Pp 100005- (2024)",
+     "raw_type": "article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.aggp.2024.100005",
+    "doi": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4389158024",
+     "display_name": "Archives of Gerontology and Geriatrics Plus",
+     "issn_l": "2950-3078",
+     "issn": [
+      "2950-3078"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Archives of Gerontology and Geriatrics Plus",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4390511361",
+    "doi": "https://doi.org/10.1016/j.aggp.2024.100005"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "best_oa_location": {
+    "endpoint_id": null,
+    "evidence": "deprecated",
+    "host_type": "publisher",
+    "is_best": true,
+    "license": "cc-by",
+    "oa_date": "2024-01-02",
+    "pmh_id": null,
+    "repository_institution": null,
+    "updated": "deprecated",
+    "url": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "url_for_landing_page": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "url_for_pdf": null,
+    "version": "publishedVersion"
+   },
+   "oa_locations": [
+    {
+     "endpoint_id": null,
+     "evidence": "deprecated",
+     "host_type": "publisher",
+     "is_best": true,
+     "license": "cc-by",
+     "oa_date": "2024-01-02",
+     "pmh_id": null,
+     "repository_institution": null,
+     "updated": "deprecated",
+     "url": "https://doi.org/10.1016/j.aggp.2024.100005",
+     "url_for_landing_page": "https://doi.org/10.1016/j.aggp.2024.100005",
+     "url_for_pdf": null,
+     "version": "publishedVersion"
+    }
+   ],
+   "updated": "2026-05-06T13:23:02Z",
+   "published_date": "2024-01-02",
+   "journal_name": "Archives of Gerontology and Geriatrics Plus"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "2457973fb8692a5f730b7a17dc713a82191af750",
+   "externalIds": {
+    "DOI": "10.1016/j.aggp.2024.100005",
+    "CorpusId": 266797414
+   },
+   "url": "https://www.semanticscholar.org/paper/2457973fb8692a5f730b7a17dc713a82191af750",
+   "title": "Association of Hemoglobin and Vitamin D status with Depression and Cognitive Function in Iranian Older Adults",
+   "isOpenAccess": true,
+   "openAccessPdf": {
+    "url": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "status": "GOLD",
+    "license": "CCBY"
+   },
+   "publicationDate": "2024-01-01"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-056": {
+  "doi": "10.1016/j.nutos.2024.10.004",
+  "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4403330037",
+   "doi": "https://doi.org/10.1016/j.nutos.2024.10.004",
+   "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+   "publication_date": "2024-10-11",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": {
+    "id": "doi:10.1016/j.nutos.2024.10.004",
+    "doi": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "pdf_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210227373",
+     "display_name": "Clinical Nutrition Open Science",
+     "issn_l": "2667-2685",
+     "issn": [
+      "2667-2685"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "doyens",
+      "jufo-1",
+      "norway-1",
+      "poland-20"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Clinical Nutrition Open Science",
+    "raw_type": "journal-article"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1016/j.nutos.2024.10.004",
+     "doi": "https://doi.org/10.1016/j.nutos.2024.10.004",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+     "pdf_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+     "source": {
+      "id": "https://openalex.org/S4210227373",
+      "display_name": "Clinical Nutrition Open Science",
+      "issn_l": "2667-2685",
+      "issn": [
+       "2667-2685"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "doyens",
+       "jufo-1",
+       "norway-1",
+       "poland-20"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Clinical Nutrition Open Science",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:0576298ecdd94d4f8240feee9a50fd6e",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/0576298ecdd94d4f8240feee9a50fd6e",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Clinical Nutrition Open Science, Vol 58, Iss , Pp 155-162 (2024)",
+     "raw_type": "article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.nutos.2024.10.004",
+    "doi": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "pdf_url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210227373",
+     "display_name": "Clinical Nutrition Open Science",
+     "issn_l": "2667-2685",
+     "issn": [
+      "2667-2685"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "doyens",
+      "jufo-1",
+      "norway-1",
+      "poland-20"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Clinical Nutrition Open Science",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4403330037",
+    "doi": "https://doi.org/10.1016/j.nutos.2024.10.004"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "best_oa_location": {
+    "endpoint_id": null,
+    "evidence": "deprecated",
+    "host_type": "publisher",
+    "is_best": true,
+    "license": "cc-by-nc-nd",
+    "oa_date": "2024-10-11",
+    "pmh_id": null,
+    "repository_institution": null,
+    "updated": "deprecated",
+    "url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "url_for_landing_page": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "url_for_pdf": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "version": "publishedVersion"
+   },
+   "oa_locations": [
+    {
+     "endpoint_id": null,
+     "evidence": "deprecated",
+     "host_type": "publisher",
+     "is_best": true,
+     "license": "cc-by-nc-nd",
+     "oa_date": "2024-10-11",
+     "pmh_id": null,
+     "repository_institution": null,
+     "updated": "deprecated",
+     "url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+     "url_for_landing_page": "https://doi.org/10.1016/j.nutos.2024.10.004",
+     "url_for_pdf": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+     "version": "publishedVersion"
+    }
+   ],
+   "updated": "2026-08-18T12:31:02Z",
+   "published_date": "2024-10-11",
+   "journal_name": "Clinical Nutrition Open Science"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "01782a726f930672c5e76f71000250a37da5048e",
+   "externalIds": {
+    "DOI": "10.1016/j.nutos.2024.10.004",
+    "CorpusId": 273302423
+   },
+   "url": "https://www.semanticscholar.org/paper/01782a726f930672c5e76f71000250a37da5048e",
+   "title": "Serum vitamin D levels in older adults with and without dyslipidemia: a comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+   "isOpenAccess": true,
+   "openAccessPdf": {
+    "url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(24)00099-8/pdf",
+    "status": "GOLD",
+    "license": "CCBYNCND"
+   },
+   "publicationDate": "2024-10-01"
+  },
+  "epmc_status": 200,
+  "epmc": []
+ },
+ "ART-057": {
+  "doi": "10.1016/j.tjnut.2023.06.033",
+  "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W4381885324",
+   "doi": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+   "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study",
+   "publication_date": "2023-06-24",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "any_repository_has_fulltext": false
+   },
+   "best_oa_location": {
+    "id": "doi:10.1016/j.tjnut.2023.06.033",
+    "doi": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S88153332",
+     "display_name": "Journal of Nutrition",
+     "issn_l": "0022-3166",
+     "issn": [
+      "0022-3166",
+      "1541-6100"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "doyens",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The Journal of Nutrition",
+    "raw_type": "journal-article"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1016/j.tjnut.2023.06.033",
+     "doi": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S88153332",
+      "display_name": "Journal of Nutrition",
+      "issn_l": "0022-3166",
+      "issn": [
+       "0022-3166",
+       "1541-6100"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "doyens",
+       "jufo-2",
+       "ki-jl-2",
+       "medline",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Journal of Nutrition",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmid:37356498",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/37356498",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Journal of nutrition",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.tjnut.2023.06.033",
+    "doi": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S88153332",
+     "display_name": "Journal of Nutrition",
+     "issn_l": "0022-3166",
+     "issn": [
+      "0022-3166",
+      "1541-6100"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "doyens",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The Journal of Nutrition",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W4381885324",
+    "doi": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/37356498"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "bronze",
+   "best_oa_location": {
+    "endpoint_id": null,
+    "evidence": "deprecated",
+    "host_type": "publisher",
+    "is_best": true,
+    "license": null,
+    "oa_date": "2023-06-24",
+    "pmh_id": null,
+    "repository_institution": null,
+    "updated": "deprecated",
+    "url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "url_for_landing_page": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "url_for_pdf": null,
+    "version": "publishedVersion"
+   },
+   "oa_locations": [
+    {
+     "endpoint_id": null,
+     "evidence": "deprecated",
+     "host_type": "publisher",
+     "is_best": true,
+     "license": null,
+     "oa_date": "2023-06-24",
+     "pmh_id": null,
+     "repository_institution": null,
+     "updated": "deprecated",
+     "url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+     "url_for_landing_page": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+     "url_for_pdf": null,
+     "version": "publishedVersion"
+    }
+   ],
+   "updated": "2026-09-16T18:26:05Z",
+   "published_date": "2023-06-24",
+   "journal_name": "Journal of Nutrition"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "194c9bbfc14c4cd624b3379491edbfe1b21a9e72",
+   "externalIds": {
+    "DOI": "10.1016/j.tjnut.2023.06.033",
+    "CorpusId": 259251146,
+    "PubMed": "37356498"
+   },
+   "url": "https://www.semanticscholar.org/paper/194c9bbfc14c4cd624b3379491edbfe1b21a9e72",
+   "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study (BLAS).",
+   "isOpenAccess": true,
+   "openAccessPdf": {
+    "url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "status": "BRONZE",
+    "license": null
+   },
+   "publicationDate": "2023-06-01"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "37356498",
+    "source": "MED",
+    "pmid": "37356498",
+    "pmcid": null,
+    "title": "Serum Vitamin D Status and Cognitive Function in Iranian Older Adults: Evidence from the Birjand Longitudinal Aging Study.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1016/j.tjnut.2023.06.033"
+      }
+     ]
+    },
+    "firstPublicationDate": "2023-06-24",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ },
+ "ART-067": {
+  "doi": "10.1007/s40200-026-01962-z",
+  "title": "Relationship of vitamin D deficiency with prediabetes and diabetes in older adults",
+  "openalex_status": 200,
+  "openalex": {
+   "id": "https://openalex.org/W7162526776",
+   "doi": "https://doi.org/10.1007/s40200-026-01962-z",
+   "title": "Relationship of vitamin D deficiency with prediabetes and diabetes in older adults",
+   "publication_date": "2026-05-27",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "best_oa_location": {
+    "id": "pmh:oai:pubmedcentral.nih.gov:13216449",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+    "source": {
+     "id": "https://openalex.org/S2764455111",
+     "display_name": "PubMed Central",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "J Diabetes Metab Disord",
+    "raw_type": "Text"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1007/s40200-026-01962-z",
+     "doi": "https://doi.org/10.1007/s40200-026-01962-z",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/s40200-026-01962-z",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764684460",
+      "display_name": "Journal of Diabetes & Metabolic Disorders",
+      "issn_l": "2251-6581",
+      "issn": [
+       "2251-6581"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-3",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Diabetes &amp; Metabolic Disorders",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:pubmedcentral.nih.gov:13216449",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/",
+     "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+     "source": {
+      "id": "https://openalex.org/S2764455111",
+      "display_name": "PubMed Central",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "J Diabetes Metab Disord",
+     "raw_type": "Text"
+    },
+    {
+     "id": "pmid:42220559",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42220559",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306525036",
+      "display_name": "PubMed",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1299303238",
+      "host_organization_name": "National Institutes of Health",
+      "host_organization_lineage": [
+       "https://openalex.org/I1299303238"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of diabetes and metabolic disorders",
+     "raw_type": "Journal Article"
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s40200-026-01962-z",
+    "doi": "https://doi.org/10.1007/s40200-026-01962-z",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s40200-026-01962-z",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764684460",
+     "display_name": "Journal of Diabetes & Metabolic Disorders",
+     "issn_l": "2251-6581",
+     "issn": [
+      "2251-6581"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-3",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Diabetes &amp; Metabolic Disorders",
+    "raw_type": "journal-article"
+   },
+   "ids": {
+    "openalex": "https://openalex.org/W7162526776",
+    "doi": "https://doi.org/10.1007/s40200-026-01962-z",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/42220559",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13216449"
+   }
+  },
+  "unpaywall_status": 200,
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "green",
+   "best_oa_location": {
+    "endpoint_id": "ac9de7698155b820de7",
+    "evidence": "deprecated",
+    "host_type": "repository",
+    "is_best": true,
+    "license": null,
+    "oa_date": "2026-05-27",
+    "pmh_id": "oai:pubmedcentral.nih.gov:13216449",
+    "repository_institution": "National Institutes of Health",
+    "updated": "deprecated",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+    "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/",
+    "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+    "version": "publishedVersion"
+   },
+   "oa_locations": [
+    {
+     "endpoint_id": "ac9de7698155b820de7",
+     "evidence": "deprecated",
+     "host_type": "repository",
+     "is_best": true,
+     "license": null,
+     "oa_date": "2026-05-27",
+     "pmh_id": "oai:pubmedcentral.nih.gov:13216449",
+     "repository_institution": "National Institutes of Health",
+     "updated": "deprecated",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+     "url_for_landing_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/",
+     "url_for_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+     "version": "publishedVersion"
+    }
+   ],
+   "updated": "2026-12-18T07:46:20Z",
+   "published_date": "2026-05-27",
+   "journal_name": "Journal of Diabetes & Metabolic Disorders"
+  },
+  "s2_status": 200,
+  "s2": {
+   "paperId": "6f78ba6195ebcdfa8cbea776a67dbad487760fc6",
+   "externalIds": {
+    "PubMedCentral": "13216449",
+    "DOI": "10.1007/s40200-026-01962-z",
+    "CorpusId": 288757247,
+    "PubMed": "42220559"
+   },
+   "url": "https://www.semanticscholar.org/paper/6f78ba6195ebcdfa8cbea776a67dbad487760fc6",
+   "title": "Relationship of vitamin D deficiency with prediabetes and diabetes in older adults",
+   "isOpenAccess": true,
+   "openAccessPdf": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216449/pdf/40200_2026_Article_1962.pdf",
+    "status": "GREEN",
+    "license": null
+   },
+   "publicationDate": "2026-05-27"
+  },
+  "epmc_status": 200,
+  "epmc": [
+   {
+    "id": "42220559",
+    "source": "MED",
+    "pmid": "42220559",
+    "pmcid": null,
+    "title": "&lt;i&gt;Relationship&lt;/i&gt; of &lt;i&gt;vitamin D deficiency&lt;/i&gt; with prediabetes and diabetes in older adults.",
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "hasPDF": "N",
+    "hasTextMinedTerms": "Y",
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1007/s40200-026-01962-z"
+      }
+     ]
+    },
+    "firstPublicationDate": "2026-05-27",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    }
+   }
+  ]
+ }
+}

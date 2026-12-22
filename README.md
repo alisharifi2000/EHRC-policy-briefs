@@ -137,7 +137,7 @@ The artifact root is `dashboard/`; no file inside the dashboard reaches outside 
 
 - Findings: 322 raw → 23 duplicate-preprint findings excluded → 299 unique-study findings (286 local cohort + 13 literature context).
 - Missing full text: **21 records** (19 abstract-only + 2 metadata-only) — [articles_without_fulltext.xlsx](extraction/data/analysis/articles_without_fulltext.xlsx).
-- Source audit: [source_crosscheck_report.md](extraction/data/analysis/source_crosscheck_report.md) — OpenAlex/Crossref/PubMed cross-check; [retrieval_upgrade_report.md](extraction/data/analysis/retrieval_upgrade_report.md) — round-2 PMC/local-journal/Springer retrieval log.
+- Source audit: [source_crosscheck_report.md](extraction/data/analysis/source_crosscheck_report.md) — OpenAlex/Crossref/PubMed cross-check; [retrieval_upgrade_report.md](extraction/data/analysis/retrieval_upgrade_report.md) — round-2 PMC/local-journal/Springer retrieval log; [retrieval_round3_report.md](extraction/data/analysis/retrieval_round3_report.md) — round-3 check of the 21 remaining missing texts (no new full text; PMC embargo dates and publisher-OA blocks documented).
 - Evidence tiers are a coverage heuristic, **not GRADE**; prevalence benchmarks are single-study estimates, **not pooled**; associations are observational, **not causal**.
 
 ---

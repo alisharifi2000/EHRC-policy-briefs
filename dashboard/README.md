@@ -10,6 +10,8 @@ The GitHub Actions workflow uploads this **entire folder** as the Pages artifact
 - `policy_brief_data.json`
 - `source_crosscheck_report.md`
 - `retrieval_upgrade_report.md`
+- `retrieval_round3_report.md`
+- `retrieval_round3_status.csv`
 - `openalex_crosscheck.json`
 - `crossref_crosscheck_missing.json`
 

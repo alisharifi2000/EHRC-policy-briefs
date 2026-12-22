@@ -136,6 +136,13 @@ def main() -> int:
         summary_text = " ".join(str(c.value or "") for row in wb["Summary"].iter_rows() for c in row)
         check(ORG_FA in summary_text and ORG_EN in summary_text, "missing workbook Summary must include institution names")
         check("not retrieved" in summary_text.lower(), "missing workbook Summary must define 'not retrieved'")
+        check("External Check 2026-12-22" in wb.sheetnames, "missing workbook must include the round-3 external-check sheet")
+        if "External Check 2026-12-22" in wb.sheetnames:
+            ws3 = wb["External Check 2026-12-22"]
+            round3_rows = list(ws3.iter_rows(min_row=2, values_only=True))
+            round3_ids = {str(r[0]) for r in round3_rows}
+            check(len(round3_rows) == 21, f"round-3 external-check sheet must have 21 rows, got {len(round3_rows)}")
+            check(round3_ids == _manifest_missing, "round-3 external-check IDs must equal the manifest's not-fulltext IDs")
     check(MAIN_XLSX.exists(), "main policy workbook missing")
     if MAIN_XLSX.exists():
         wb = openpyxl.load_workbook(MAIN_XLSX, data_only=True)
@@ -180,6 +187,10 @@ def main() -> int:
     check((EXTRACTION / "data" / "analysis" / "source_crosscheck_report.md").exists(), "source crosscheck report missing")
     check((EXTRACTION / "data" / "analysis" / "retrieval_upgrade_report.md").exists(), "retrieval upgrade report missing")
     check((DASH / "downloads" / "retrieval_upgrade_report.md").exists(), "retrieval report missing from dashboard downloads")
+    check((EXTRACTION / "data" / "analysis" / "retrieval_round3_report.md").exists(), "retrieval round-3 report missing")
+    check((DASH / "downloads" / "retrieval_round3_report.md").exists(), "retrieval round-3 report missing from dashboard downloads")
+    check((EXTRACTION / "data" / "analysis" / "retrieval_round3_status.json").exists(), "retrieval round-3 status JSON missing")
+    check((DASH / "downloads" / "retrieval_round3_status.csv").exists(), "retrieval round-3 status CSV missing from dashboard downloads")
     check((EXTRACTION / "data" / "analysis" / "accuracy_audit_2026-12-22.md").exists(), "accuracy audit report missing")
     check((DASH / "downloads" / "accuracy_audit_2026-12-22.md").exists(), "accuracy audit report missing from dashboard downloads")
     manifest = json.loads(read(EXTRACTION / "data" / "fulltext" / "fulltext_manifest.json"))

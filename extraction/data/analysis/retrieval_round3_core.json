@@ -1,0 +1,190 @@
+{
+ "ART-002": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-005": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-006": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-007": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-008": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-010": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-013": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-016": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-018": {
+  "status": 429
+ },
+ "ART-019": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-020": {
+  "status": 200,
+  "totalHits": 1,
+  "results": [
+   {
+    "id": 428688686,
+    "title": "Bread type consumption and cognition in older adults, a cross-sectional analysis of the BLAS study",
+    "doi": "10.1186/s41110-026-00550-8",
+    "downloadUrl": "",
+    "sourceFulltextUrls": [],
+    "links": [
+     {
+      "type": "display",
+      "url": "https://core.ac.uk/works/428688686"
+     }
+    ],
+    "outputs": [
+     "https://api.core.ac.uk/v3/outputs/762500319"
+    ],
+    "yearPublished": 2026,
+    "publisher": "Springer Science and Business Media LLC",
+    "dataProviders": [
+     {
+      "id": 4786,
+      "name": "Crossref",
+      "url": "https://api.core.ac.uk/v3/data-providers/4786",
+      "logo": "https://api.core.ac.uk/data-providers/4786/logo"
+     }
+    ],
+    "fullText_len": 35
+   }
+  ]
+ },
+ "ART-021": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-023": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-024": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-029": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-030": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-031": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-036": {
+  "status": 200,
+  "totalHits": 1,
+  "results": [
+   {
+    "id": 164863896,
+    "title": "Association of hemoglobin and vitamin D status with depression and cognitive function in Iranian older adults",
+    "doi": "10.1016/j.aggp.2024.100005",
+    "downloadUrl": "",
+    "sourceFulltextUrls": [],
+    "links": [
+     {
+      "type": "display",
+      "url": "https://core.ac.uk/works/164863896"
+     }
+    ],
+    "outputs": [
+     "https://api.core.ac.uk/v3/outputs/635701244"
+    ],
+    "yearPublished": 2024,
+    "publisher": "Elsevier",
+    "dataProviders": [
+     {
+      "id": 645,
+      "name": "Directory of Open Access Journals",
+      "url": "https://api.core.ac.uk/v3/data-providers/645",
+      "logo": "https://api.core.ac.uk/data-providers/645/logo"
+     }
+    ],
+    "fullText_len": 35
+   }
+  ]
+ },
+ "ART-056": {
+  "status": 200,
+  "totalHits": 1,
+  "results": [
+   {
+    "id": 165052294,
+    "title": "Serum vitamin D levels in older adults with and without dyslipidemia: A comparison using baseline data from the Birjand Longitudinal Aging Study (BLAS)",
+    "doi": "10.1016/j.nutos.2024.10.004",
+    "downloadUrl": "",
+    "sourceFulltextUrls": [],
+    "links": [
+     {
+      "type": "display",
+      "url": "https://core.ac.uk/works/165052294"
+     }
+    ],
+    "outputs": [
+     "https://api.core.ac.uk/v3/outputs/635997637"
+    ],
+    "yearPublished": 2024,
+    "publisher": "Elsevier",
+    "dataProviders": [
+     {
+      "id": 645,
+      "name": "Directory of Open Access Journals",
+      "url": "https://api.core.ac.uk/v3/data-providers/645",
+      "logo": "https://api.core.ac.uk/data-providers/645/logo"
+     }
+    ],
+    "fullText_len": 35,
+    "fullText_head": "Not available for public API users."
+   }
+  ]
+ },
+ "ART-057": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ },
+ "ART-067": {
+  "status": 200,
+  "totalHits": 0,
+  "results": []
+ }
+}

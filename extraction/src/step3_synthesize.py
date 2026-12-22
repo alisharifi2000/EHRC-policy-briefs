@@ -854,6 +854,41 @@ def export_missing_fulltext_excel(data: dict[str, Any], out_path: Path) -> int:
         r[1].alignment = Alignment(wrap_text=True, vertical="top")
         r[2].alignment = Alignment(wrap_text=True, vertical="top")
     ws2.freeze_panes = "A2"
+
+    # Optional dated external-check snapshot (round 3, 2026-12-22).
+    status_path = ANALYSIS_DIR / "retrieval_round3_status.json"
+    if status_path.exists():
+        status = json.loads(status_path.read_text(encoding="utf-8"))
+        ws3 = wb.create_sheet("External Check 2026-12-22")
+        ws3.append([
+            "Article ID", "DOI", "OA Status", "OA Route", "PMCID",
+            "PMC Release Date", "Result (2026-12-22)", "Next Step",
+        ])
+        _style_header(ws3, fill_hex="1F5F53")
+        for rec in status.get("records", {}).values():
+            ws3.append([
+                rec.get("article_id", ""),
+                rec.get("doi", ""),
+                rec.get("oa_status", ""),
+                rec.get("route", ""),
+                rec.get("pmcid", ""),
+                rec.get("pmc_release", ""),
+                rec.get("round3_result", ""),
+                rec.get("next_step", ""),
+            ])
+        for col, width in {
+            "A": 11, "B": 34, "C": 10, "D": 24, "E": 14,
+            "F": 16, "G": 76, "H": 56,
+        }.items():
+            ws3.column_dimensions[col].width = width
+        for r in ws3.iter_rows(min_row=2):
+            r[1].number_format = "@"
+            for cell in (r[6], r[7]):
+                cell.alignment = Alignment(wrap_text=True, vertical="top")
+        ws3.freeze_panes = "A2"
+        ws3.auto_filter.ref = ws3.dimensions
+        ws3.row_dimensions[1].height = 30
+
     wb.save(out_path)
     return len(rows)
 

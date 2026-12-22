@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T09:13:02.767759+00:00",
+  "generated_at": "2026-12-22T12:06:49.486212+00:00",
   "corpus_label": "BLAS Healthy Aging Corpus",
   "definitions": {
     "schema_version": "2.0",
@@ -8385,21 +8385,6 @@
         ]
       },
       {
-        "id": "kw:iranian older adults",
-        "label": "Iranian Older Adults",
-        "group": "keyword",
-        "color": "#5C6F7E",
-        "count": 6,
-        "article_ids": [
-          "ART-003",
-          "ART-026",
-          "ART-029",
-          "ART-036",
-          "ART-042",
-          "ART-049"
-        ]
-      },
-      {
         "id": "kw:vitamin d",
         "label": "Vitamin D",
         "group": "keyword",
@@ -8412,6 +8397,21 @@
           "ART-057",
           "ART-061",
           "ART-067"
+        ]
+      },
+      {
+        "id": "kw:iranian older adults",
+        "label": "Iranian Older Adults",
+        "group": "keyword",
+        "color": "#5C6F7E",
+        "count": 6,
+        "article_ids": [
+          "ART-003",
+          "ART-026",
+          "ART-029",
+          "ART-036",
+          "ART-042",
+          "ART-049"
         ]
       },
       {
@@ -10765,6 +10765,51 @@
       },
       {
         "source": "kpi:cognition_dementia",
+        "target": "kw:vitamin d",
+        "weight": 2,
+        "kind": "kpi-keyword",
+        "article_ids": [
+          "ART-057",
+          "ART-061"
+        ]
+      },
+      {
+        "source": "kpi:diabetes_metabolic",
+        "target": "kw:vitamin d",
+        "weight": 3,
+        "kind": "kpi-keyword",
+        "article_ids": [
+          "ART-028",
+          "ART-061",
+          "ART-067"
+        ]
+      },
+      {
+        "source": "kpi:hypertension_cvd",
+        "target": "kw:vitamin d",
+        "weight": 2,
+        "kind": "kpi-keyword",
+        "article_ids": [
+          "ART-028",
+          "ART-061"
+        ]
+      },
+      {
+        "source": "kpi:vitamin_d_anemia",
+        "target": "kw:vitamin d",
+        "weight": 6,
+        "kind": "kpi-keyword",
+        "article_ids": [
+          "ART-003",
+          "ART-028",
+          "ART-042",
+          "ART-057",
+          "ART-061",
+          "ART-067"
+        ]
+      },
+      {
+        "source": "kpi:cognition_dementia",
         "target": "kw:iranian older adults",
         "weight": 2,
         "kind": "kpi-keyword",
@@ -10812,51 +10857,6 @@
           "ART-003",
           "ART-036",
           "ART-042"
-        ]
-      },
-      {
-        "source": "kpi:cognition_dementia",
-        "target": "kw:vitamin d",
-        "weight": 2,
-        "kind": "kpi-keyword",
-        "article_ids": [
-          "ART-057",
-          "ART-061"
-        ]
-      },
-      {
-        "source": "kpi:diabetes_metabolic",
-        "target": "kw:vitamin d",
-        "weight": 3,
-        "kind": "kpi-keyword",
-        "article_ids": [
-          "ART-028",
-          "ART-061",
-          "ART-067"
-        ]
-      },
-      {
-        "source": "kpi:hypertension_cvd",
-        "target": "kw:vitamin d",
-        "weight": 2,
-        "kind": "kpi-keyword",
-        "article_ids": [
-          "ART-028",
-          "ART-061"
-        ]
-      },
-      {
-        "source": "kpi:vitamin_d_anemia",
-        "target": "kw:vitamin d",
-        "weight": 6,
-        "kind": "kpi-keyword",
-        "article_ids": [
-          "ART-003",
-          "ART-028",
-          "ART-042",
-          "ART-057",
-          "ART-061",
-          "ART-067"
         ]
       },
       {

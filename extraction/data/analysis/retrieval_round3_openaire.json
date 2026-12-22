@@ -1,0 +1,377 @@
+{
+ "ART-002": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1016/j.maturitas.2023.107905",
+    "urls": [
+     "https://doi.org/10.1016/j.maturitas.2023.107905"
+    ],
+    "hostedby": "Maturitas",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38237276",
+    "urls": [
+     "https://pubmed.ncbi.nlm.nih.gov/38237276"
+    ],
+    "hostedby": "Unknown Repository",
+    "collectedfrom": "Europe PubMed Central"
+   }
+  ]
+ },
+ "ART-005": {
+  "error": "AttributeError: 'list' object has no attribute 'get'"
+ },
+ "ART-006": {
+  "error": "AttributeError: 'list' object has no attribute 'get'"
+ },
+ "ART-007": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1186/s41110-025-00408-5",
+    "urls": [
+     "https://doi.org/10.1186/s41110-025-00408-5"
+    ],
+    "hostedby": "Nutrire",
+    "collectedfrom": "Crossref"
+   }
+  ]
+ },
+ "ART-008": {
+  "status": 200,
+  "bestaccess": "UNKNOWN",
+  "instances": [
+   {
+    "access": "UNKNOWN",
+    "url": "https://doi.org/10.3233/mnm-230087",
+    "urls": [
+     "https://doi.org/10.3233/mnm-230087"
+    ],
+    "hostedby": "Mediterranean Journal of Nutrition and Metabolism",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://doi.org/10.3233/mnm-230087",
+    "urls": [
+     "https://doi.org/10.3233/mnm-230087"
+    ],
+    "hostedby": "Mediterranean Journal of Nutrition and Metabolism",
+    "collectedfrom": "mEDRA"
+   }
+  ]
+ },
+ "ART-010": {
+  "status": 200,
+  "bestaccess": "UNKNOWN",
+  "instances": [
+   {
+    "access": "UNKNOWN",
+    "url": "https://doi.org/10.2174/1567205019666220913114154",
+    "urls": [
+     "https://doi.org/10.2174/1567205019666220913114154"
+    ],
+    "hostedby": "Current Alzheimer Research",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36100996",
+    "urls": [
+     "https://pubmed.ncbi.nlm.nih.gov/36100996"
+    ],
+    "hostedby": "Current Alzheimer Research",
+    "collectedfrom": "Europe PubMed Central"
+   }
+  ]
+ },
+ "ART-013": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1016/j.gerinurse.2025.03.052",
+    "urls": [
+     "https://doi.org/10.1016/j.gerinurse.2025.03.052"
+    ],
+    "hostedby": "Geriatric Nursing",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40222209",
+    "urls": [
+     "https://pubmed.ncbi.nlm.nih.gov/40222209"
+    ],
+    "hostedby": "Unknown Repository",
+    "collectedfrom": "Europe PubMed Central"
+   }
+  ]
+ },
+ "ART-016": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1093/ageing/afag226",
+    "urls": [
+     "https://doi.org/10.1093/ageing/afag226"
+    ],
+    "hostedby": "Age and Ageing",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42544466",
+    "urls": [
+     "https://pubmed.ncbi.nlm.nih.gov/42544466"
+    ],
+    "hostedby": "Age and Ageing",
+    "collectedfrom": "Europe PubMed Central"
+   }
+  ]
+ },
+ "ART-018": {
+  "status": 200,
+  "bestaccess": "UNKNOWN",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.3233/mnm-230096",
+    "urls": [
+     "https://doi.org/10.3233/mnm-230096"
+    ],
+    "hostedby": "Mediterranean Journal of Nutrition and Metabolism",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://doi.org/10.3233/mnm-230096",
+    "urls": [
+     "https://doi.org/10.3233/mnm-230096"
+    ],
+    "hostedby": "Mediterranean Journal of Nutrition and Metabolism",
+    "collectedfrom": "mEDRA"
+   }
+  ]
+ },
+ "ART-019": {
+  "status": 200,
+  "bestaccess": "UNKNOWN",
+  "instances": [
+   {
+    "access": "UNKNOWN",
+    "url": "https://doi.org/10.2174/1573399818666220606143934",
+    "urls": [
+     "https://doi.org/10.2174/1573399818666220606143934"
+    ],
+    "hostedby": "Current Diabetes Reviews",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35670353",
+    "urls": [
+     "https://pubmed.ncbi.nlm.nih.gov/35670353"
+    ],
+    "hostedby": "Current Diabetes Reviews",
+    "collectedfrom": "Europe PubMed Central"
+   }
+  ]
+ },
+ "ART-020": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1186/s41110-026-00550-8",
+    "urls": [
+     "https://doi.org/10.1186/s41110-026-00550-8"
+    ],
+    "hostedby": "Nutrire",
+    "collectedfrom": "Crossref"
+   }
+  ]
+ },
+ "ART-021": {
+  "error": "AttributeError: 'list' object has no attribute 'get'"
+ },
+ "ART-023": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1111/psyg.12809",
+    "urls": [
+     "https://doi.org/10.1111/psyg.12809"
+    ],
+    "hostedby": "Psychogeriatrics",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35048470",
+    "urls": [
+     "https://pubmed.ncbi.nlm.nih.gov/35048470"
+    ],
+    "hostedby": "Psychogeriatrics",
+    "collectedfrom": "Europe PubMed Central"
+   }
+  ]
+ },
+ "ART-024": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1016/j.vacune.2025.100373",
+    "urls": [
+     "https://doi.org/10.1016/j.vacune.2025.100373"
+    ],
+    "hostedby": "Vacunas (English Edition)",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1016/j.vacun.2024.08.002",
+    "urls": [
+     "https://doi.org/10.1016/j.vacun.2024.08.002"
+    ],
+    "hostedby": "Vacunas",
+    "collectedfrom": "Crossref"
+   }
+  ]
+ },
+ "ART-029": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1007/s12144-024-05740-z",
+    "urls": [
+     "https://doi.org/10.1007/s12144-024-05740-z"
+    ],
+    "hostedby": "Current Psychology",
+    "collectedfrom": "Crossref"
+   }
+  ]
+ },
+ "ART-030": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1007/s12126-025-09619-7",
+    "urls": [
+     "https://doi.org/10.1007/s12126-025-09619-7"
+    ],
+    "hostedby": "Ageing International",
+    "collectedfrom": "Crossref"
+   }
+  ]
+ },
+ "ART-031": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1016/j.clnesp.2024.07.049",
+    "urls": [
+     "https://doi.org/10.1016/j.clnesp.2024.07.049"
+    ],
+    "hostedby": "Clinical Nutrition ESPEN",
+    "collectedfrom": "Crossref"
+   }
+  ]
+ },
+ "ART-036": {
+  "status": 200,
+  "bestaccess": "OPEN",
+  "instances": [
+   {
+    "access": "OPEN",
+    "url": "https://doi.org/10.1016/j.aggp.2024.100005",
+    "urls": [
+     "https://doi.org/10.1016/j.aggp.2024.100005"
+    ],
+    "hostedby": "Archives of Gerontology and Geriatrics Plus",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "OPEN",
+    "url": "https://doaj.org/article/7016ffeb271445058fe60b2961dfade0",
+    "urls": [
+     "https://doaj.org/article/7016ffeb271445058fe60b2961dfade0"
+    ],
+    "hostedby": "Archives of Gerontology and Geriatrics Plus",
+    "collectedfrom": "DOAJ"
+   }
+  ]
+ },
+ "ART-056": {
+  "status": 200,
+  "bestaccess": "OPEN",
+  "instances": [
+   {
+    "access": "OPEN",
+    "url": "https://doi.org/10.1016/j.nutos.2024.10.004",
+    "urls": [
+     "https://doi.org/10.1016/j.nutos.2024.10.004"
+    ],
+    "hostedby": "Clinical Nutrition Open Science",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "OPEN",
+    "url": "https://doaj.org/article/0576298ecdd94d4f8240feee9a50fd6e",
+    "urls": [
+     "https://doaj.org/article/0576298ecdd94d4f8240feee9a50fd6e"
+    ],
+    "hostedby": "Clinical Nutrition Open Science",
+    "collectedfrom": "DOAJ"
+   }
+  ]
+ },
+ "ART-057": {
+  "status": 200,
+  "bestaccess": "CLOSED",
+  "instances": [
+   {
+    "access": "CLOSED",
+    "url": "https://doi.org/10.1016/j.tjnut.2023.06.033",
+    "urls": [
+     "https://doi.org/10.1016/j.tjnut.2023.06.033"
+    ],
+    "hostedby": "Journal of Nutrition",
+    "collectedfrom": "Crossref"
+   },
+   {
+    "access": "UNKNOWN",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37356498",
+    "urls": [
+     "https://pubmed.ncbi.nlm.nih.gov/37356498"
+    ],
+    "hostedby": "Journal of Nutrition",
+    "collectedfrom": "Europe PubMed Central"
+   }
+  ]
+ },
+ "ART-067": {
+  "error": "AttributeError: 'list' object has no attribute 'get'"
+ }
+}
