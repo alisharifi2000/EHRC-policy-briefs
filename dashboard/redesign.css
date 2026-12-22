@@ -1093,4 +1093,27 @@ html[lang="fa"] .landing-copy .landing-title { line-height: 1.45; }
 .cohort-affiliation > p[data-i18n="cohortManagedBy"] { margin: 0; font-size: var(--text-sm); line-height: 1.85; color: var(--ink); }
 .cohort-protocol-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .cohort-protocol-links .btn { font-size: var(--text-xs); padding: 7px 12px; min-height: 34px; }
+/* Cohort assessment forms */
+.cohort-forms-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.cohort-form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  background: var(--surface-tint);
+  border: 1px solid var(--border-soft);
+  border-inline-start: 3px solid var(--firoozeh);
+  border-radius: var(--radius);
+}
+.cohort-form-head { display: flex; align-items: flex-start; gap: 8px; }
+.cohort-form-icon { width: 22px; height: 22px; flex: none; color: var(--teal); margin-top: 1px; }
+.cohort-form-icon svg { width: 100%; height: 100%; display: block; }
+.cohort-form-head h3 { margin: 0; font-size: var(--text-sm); line-height: 1.55; color: var(--ink); }
+.cohort-form-domain { margin: 0; font-size: 12px; line-height: 1.7; color: var(--ink-secondary); }
+.cohort-form-sources { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 2px; }
+.cohort-form-sources .btn-link { font-size: 11px; padding: 0; }
+.cohort-forms-note { margin: 12px 0 0; font-size: 11.5px; line-height: 1.75; color: var(--ink-muted); }
+@media (max-width: 760px) {
+  .cohort-forms-grid { grid-template-columns: 1fr; }
+}
 

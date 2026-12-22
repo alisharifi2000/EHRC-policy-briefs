@@ -115,7 +115,7 @@ The artifact root is `dashboard/`; no file inside the dashboard reaches outside 
 - **Actions** — three-phase roadmap and 9 policy actions as compact bilingual accordions (editorial judgement clearly labelled).
 - **Evidence Landscape** — coverage table, same-unit coverage bars, tier distribution, KPI × design heatmap, epidemiology charts, network and scatter.
 - **Evidence Explorer** — forest plot (OR/aOR/HR/RR with 95% CI), filterable quantitative evidence table.
-- **Birjand Cohort** — county introduction with supplied South Khorasan/Birjand locator map, sampling flow, vertical wave flow (Wave I 2018–2019, Wave II 2021–2022, Wave III mentioned only, ≥10-year follow-up), 3D-extruded OSM urban boundary, assessment domains, corpus publication/design charts, protocol citation.
+- **Birjand Cohort** — county introduction with supplied South Khorasan/Birjand locator map, sampling flow, vertical wave flow (Wave I 2018–2019, Wave II 2021–2022, Wave III mentioned only, ≥10-year follow-up), 3D-extruded OSM urban boundary, assessment domains, a 17-card assessment-forms and domains list, corpus publication/design charts, protocol citation.
 - **Source Library** — all 68 DOI records, extracted takeaways, data hygiene log.
 - **Methods** — population reconciliation (68 records vs 64 unique studies), definitions, heuristic tiers, limitations, institution, citation, downloads.
 

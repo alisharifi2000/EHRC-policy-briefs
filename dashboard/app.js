@@ -2246,6 +2246,31 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
     ];
     const ag = document.getElementById("cohort-assessments");
     if (ag) ag.innerHTML = assess.map((a) => `<div class="cohort-assess-card"><span class="cohort-assess-icon">${icon(a.icon)}</span><h3>${esc(a.title)}</h3><p>${esc(a.body)}</p></div>`).join("");
+    const forms = [
+      { icon: "brain", name: isFa ? "آزمون کوتاه وضعیت ذهنی (MMSE)" : "Mini-Mental State Examination (MMSE)", domain: isFa ? "شناخت / غربالگری اختلال شناختی" : "Cognition / cognitive-impairment screening", ids: ["ART-014", "ART-038", "ART-061"] },
+      { icon: "brain", name: isFa ? "آزمون شش‌گزینه‌ای اختلال شناختی (6-CIT)" : "Six-Item Cognitive Impairment Test (6-CIT)", domain: isFa ? "شناخت / غربالگری دمانس" : "Cognition / dementia screening", ids: ["ART-014", "ART-044", "ART-041"] },
+      { icon: "brain", name: isFa ? "آزمون کوتاه ذهنی (AMT)" : "Abbreviated Mental Test (AMT)", domain: isFa ? "شناخت / وضعیت روانی" : "Cognition / mental status", ids: ["ART-051", "ART-038", "ART-018"] },
+      { icon: "mood-sad", name: isFa ? "پرسشنامهٔ سلامت بیمار-۹ (PHQ-9)" : "Patient Health Questionnaire-9 (PHQ-9)", domain: isFa ? "افسردگی و سلامت روان" : "Depressive symptoms & mental health", ids: ["ART-050", "ART-066", "ART-001"] },
+      { icon: "salad", name: isFa ? "ارزیابی مختصر تغذیه (MNA / MNA-SF)" : "Mini Nutritional Assessment (MNA / MNA-SF)", domain: isFa ? "وضعیت تغذیه و خطر سوءتغذیه" : "Nutritional status & malnutrition risk", ids: ["ART-044", "ART-046", "ART-051"] },
+      { icon: "notebook", name: isFa ? "پرسشنامهٔ بسامد غذایی (FFQ)" : "Food Frequency Questionnaire (FFQ)", domain: isFa ? "دریافت رژیم غذایی و گروه‌های غذایی" : "Dietary intake & food groups", ids: ["ART-042", "ART-011", "ART-062"] },
+      { icon: "calendar-time", name: isFa ? "شاخص کیفیت خواب پیتسبورگ (PSQI)" : "Pittsburgh Sleep Quality Index (PSQI)", domain: isFa ? "کیفیت و الگوی خواب" : "Sleep quality & patterns", ids: ["ART-021", "ART-038", "ART-050"] },
+      { icon: "activity", name: isFa ? "پرسشنامهٔ بین‌المللی فعالیت بدنی (IPAQ)" : "International Physical Activity Questionnaire (IPAQ)", domain: isFa ? "فعالیت بدنی" : "Physical activity", ids: ["ART-032"] },
+      { icon: "heart", name: isFa ? "پرسشنامهٔ سلامت ۱۲ سؤالی (SF-12)" : "12-Item Short Form Health Survey (SF-12)", domain: isFa ? "کیفیت زندگی مرتبط با سلامت (جسمی و روانی)" : "Health-related quality of life (physical & mental)", ids: ["ART-048", "ART-038"] },
+      { icon: "home", name: isFa ? "شاخص بارتل (Barthel Index)" : "Barthel Index (ADL)", domain: isFa ? "فعالیت‌های روزانه زندگی (ADL)" : "Basic activities of daily living (ADL)", ids: ["ART-051", "ART-050", "ART-048"] },
+      { icon: "users", name: isFa ? "مقیاس فعالیت‌های ابزاری روزانه زندگی لاوتون (Lawton IADL)" : "Lawton Instrumental Activities of Daily Living (IADL) Scale", domain: isFa ? "فعالیت‌های ابزاری روزانه زندگی (IADL)" : "Instrumental activities of daily living (IADL)", ids: ["ART-051", "ART-050", "ART-062"] },
+      { icon: "heart-handshake", name: isFa ? "پرسشنامهٔ سرمایهٔ اجتماعی" : "Social Capital Questionnaire", domain: isFa ? "سرمایه اجتماعی و شبکه‌های اجتماعی" : "Social capital & social networks", ids: ["ART-048", "ART-034", "ART-003"] },
+      { icon: "old", name: isFa ? "شاخص ضعف (Frailty Index)" : "Frailty Index (FI)", domain: isFa ? "ضعف چندبعدی / تجمع نقص‌ها" : "Multidimensional frailty / deficit accumulation", ids: ["ART-051", "ART-001", "ART-004"] },
+      { icon: "walk", name: isFa ? "فنوتیپ ضعف فرید (Fried phenotype)" : "Fried Frailty Phenotype", domain: isFa ? "ضعف جسمی (فنوتیپ فرید)" : "Physical frailty phenotype", ids: ["ART-051", "ART-001", "ART-004"] },
+      { icon: "activity", name: isFa ? "باتری کوتاه عملکرد جسمی (SPPB)" : "Short Physical Performance Battery (SPPB)", domain: isFa ? "عملکرد جسمی / تعادل و راه‌رفتن" : "Physical performance / balance & gait", ids: ["ART-012", "ART-050"] },
+      { icon: "walk", name: isFa ? "آزمون برخاستن و رفتن زمان‌دار (TUG)" : "Timed Up and Go (TUG)", domain: isFa ? "تحرک / خطر سقوط" : "Mobility / fall risk", ids: ["ART-050", "ART-044", "ART-012"] },
+      { icon: "dental", name: isFa ? "شاخص DMFT و معاینهٔ دهان و دندان" : "DMFT index & oral examination", domain: isFa ? "سلامت دهان و دندان" : "Oral health & dental status", ids: ["ART-025", "ART-026"] },
+    ];
+    const formsEl = document.getElementById("cohort-forms");
+    if (formsEl) {
+      formsEl.innerHTML = forms.map((f) => `<div class="cohort-form-card"><div class="cohort-form-head"><span class="cohort-form-icon">${icon(f.icon)}</span><h3>${esc(f.name)}</h3></div><p class="cohort-form-domain">${esc(f.domain)}</p><div class="cohort-form-sources">${f.ids.map((id) => `<button class="btn-link" type="button" data-cohort-form="${esc(id)}">${esc(id)}</button>`).join("")}</div></div>`).join("");
+      formsEl.querySelectorAll("[data-cohort-form]").forEach((b) => b.addEventListener("click", () => { const a = ARTICLE_MAP.get(b.dataset.cohortForm); if (a) openRefDrawer(`${a.article_id} — ${a.title}`, [a.article_id]); }));
+    }
+
 
     // Chart: publication years of related studies
     const cYears = initChart("chart-cohort-years");
