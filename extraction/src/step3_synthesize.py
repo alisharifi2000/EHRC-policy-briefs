@@ -307,6 +307,25 @@ def classify_study_design(title: str, abstract: str, pub_types: list[str], doi: 
     return "Observational / Other"
 
 
+# Reviewed analytic samples. Omit conflicting or multi-population totals.
+REVIEWED_SAMPLES = {
+    "10.1007/s40200-025-01784-5": (1278, '1278 participants'),
+    "10.1002/cre2.70170": (1017, '1017 participants'),
+    "10.1186/s43042-022-00366-x": None,
+    "10.34785/bums024.2022.026": (230, '230 older adults'),
+    "10.1186/s12877-024-04944-z": (1348, '1348 participants'),
+    "10.3389/fnut.2026.1808784": None,
+    "10.1007/s40520-025-03092-7": None,
+    "10.1007/s40520-025-03162-w": (1325, '1,325 older adults'),
+    "10.1186/s12877-023-04469-x": (1344, '1344 participants were analyzed'),
+    "10.47176/mjiri.35.86": (1396, '1396 people aged'),
+    "10.1016/j.tjnut.2023.06.033": (1219, '1219 participants'),
+    "10.1038/s41598-024-81551-3": (104, '40 participants were selected as controls, while 64 participants'),
+    "10.34785/bums024.2022.009": (186, '186 individuals'),
+    "10.1007/s40520-024-02904-6": (1344, '1344 eligible participants'),
+}
+
+
 def extract_sample_size(title: str, abstract: str, methods: str, results: str) -> tuple[int | None, str]:
     search_order = [
         ("Abstract", abstract),
@@ -569,8 +588,8 @@ def build_curated_prevalence_benchmarks(all_quant: list[dict[str, Any]], enriche
         ("vit_d_def", "Vitamin D Deficiency", "vitamin_d_anemia", re.compile(r"(\d{1,2}\.\d{1,3})%\)\s+of the participants had a deficient serum level of vitamin D", re.I)),
         ("anemia_age_std", "Anemia (Age-Standardized)", "vitamin_d_anemia", re.compile(r"age-standardized prevalence.*?(\d{1,2}\.\d{1,2})\s*%", re.I)),
         ("anemia_crude", "Anemia (Crude)", "vitamin_d_anemia", re.compile(r"crude prevalence of anemia was\s*(\d{1,2}\.\d{1,2})\s*%", re.I)),
-        ("periodontitis_oral", "Periodontitis (Oral Health)", "oral_dental", re.compile(r"prevalence of periodontitis.*?(\d{1,2}\.\d{1,2})%", re.I)),
-        ("tetanus_nonimmune", "Lack of Tetanus Immunity", "immunization_polypharmacy", re.compile(r"more than\s*(\d{1,2}(?:\.\d+)?)\s*%\s+of the elderly lacked immunity against tetanus", re.I)),
+        ("periodontitis_oral", "Periodontitis (without diabetes)", "oral_dental", re.compile(r"prevalence of periodontitis[^.]*?without DM[^.]*?(\d{1,2}\.\d{1,2})%", re.I)),
+        ("tetanus_nonimmune", "Lack of Tetanus Immunity", "immunization_polypharmacy", re.compile(r"\((\d{1,2}(?:\.\d+)?)%\) cases lacked immunity against tetanus", re.I)),
         ("illiteracy", "Illiteracy (Equity Indicator)", "loneliness_social", re.compile(r"\((\d{1,2}\.\d{1,2})%\)\s+were classified as illiterate", re.I)),
     ]
 
@@ -625,6 +644,17 @@ def build_curated_prevalence_benchmarks(all_quant: list[dict[str, Any]], enriche
                 "apa_citation": a["apa_citation"],
             }
         )
+    # ART-014 counts are from its linked preprint (ART-059, Table 1).
+    counts = {
+        ("ART-014", "cognitive_impairment_mmse"): (789, 1353),
+        ("ART-014", "cognitive_impairment_6cit"): (869, 1353),
+        ("ART-011", "t2dm_wave1"): (366, 1348),
+        ("ART-063", "tetanus_nonimmune"): (132, 186),
+    }
+    for item in out:
+        pair = counts.get((item["article_id"], item["id"]))
+        if pair:
+            item["numerator"], item["denominator"] = pair
     out.sort(key=lambda x: x["value_pct"], reverse=True)
     return out
 
@@ -1111,7 +1141,7 @@ def export_policy_markdown(data: dict[str, Any], out_path: Path) -> None:
         "## 5. Evidence Gaps & Caveats",
         "",
         "- Evidence tiers, KPI 'dedicated' labels (title regex match) and 'any mention' labels are automated screening aids; they are not clinical judgments.",
-        "- Headline prevalence values are single-study, overall local-cohort estimates — not pooled meta-analytic estimates. Check the quoted sentence and outcome definition before comparing.",
+        "- Headline prevalence values are single-study, local estimates for the stated sample or subgroup. No estimates are pooled. Check the quoted sentence and outcome definition before comparing.",
         "- Recommendations in the dashboard are editorial policy interpretation. Their `burden_pct` values come from local prevalence benchmarks; `null` means no local estimate exists.",
         "- 'Full text not retrieved' is not a claim that an article is unavailable elsewhere; the automated pipeline may have been blocked (HTTP 403 / challenge page).",
         "",
@@ -1196,6 +1226,17 @@ def run_step3() -> dict[str, Any]:
 
         design = classify_study_design(art.get("title") or "", art.get("abstract") or "", art.get("publication_types") or [], art.get("doi") or "")
         sample_n, sample_quote = extract_sample_size(art.get("title") or "", art.get("abstract") or "", sections.get("methods") or "", sections.get("results") or "")
+        doi_key = art["doi"].lower()
+        if doi_key in REVIEWED_SAMPLES:
+            sample_n, sample_quote = None, ""
+            reviewed = REVIEWED_SAMPLES[doi_key]
+            if reviewed:
+                total, anchor = reviewed
+                for section, source in (("Abstract", art.get("abstract")), ("Results", sections.get("results"))):
+                    match = next((s for s in split_sentences(source or "") if anchor in s), None)
+                    if match:
+                        sample_n, sample_quote = total, f"[{section}] {match}"
+                        break
         tools = detect_tools_in_text(f"{art.get('title') or ''} {art.get('abstract') or ''} {(sections.get('methods') or '')[:4000]}")
 
         age_match = AGE_PATTERN.search(f"{art.get('title') or ''} {art.get('abstract') or ''}")
@@ -1601,7 +1642,8 @@ def run_step3() -> dict[str, Any]:
             "fulltext_count": "Dedicated studies with is_fulltext=true (falls back to any matched studies only when dedicated=0).",
             "total_citations": "Sum of OpenAlex cited_by_count over dedicated studies at snapshot time.",
             "median_sample_size": "Median extracted sample size among dedicated studies (falls back to any matched).",
-            "headline_prevalence": "First curated overall local-cohort prevalence benchmark matching the KPI; not pooled across studies.",
+            "benchmark_counts": "When present, numerator and denominator refer to participants meeting the stated definition and the analysed sample. ART-014 counts come from ART-059 Table 1.",
+            "headline_prevalence": "Single local study estimate for the named sample or subgroup. No pooling across studies.",
         },
         "evidence_tier": {
             "type": "Evidence-coverage heuristic — NOT GRADE and not a formal risk-of-bias or certainty-of-evidence assessment.",

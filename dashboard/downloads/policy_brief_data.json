@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T12:20:49.105674+00:00",
+  "generated_at": "2026-12-26T11:17:32.845808+00:00",
   "corpus_label": "BLAS Healthy Aging Corpus",
   "definitions": {
     "schema_version": "2.0",
@@ -26,7 +26,8 @@
       "fulltext_count": "Dedicated studies with is_fulltext=true (falls back to any matched studies only when dedicated=0).",
       "total_citations": "Sum of OpenAlex cited_by_count over dedicated studies at snapshot time.",
       "median_sample_size": "Median extracted sample size among dedicated studies (falls back to any matched).",
-      "headline_prevalence": "First curated overall local-cohort prevalence benchmark matching the KPI; not pooled across studies."
+      "benchmark_counts": "When present, numerator and denominator refer to participants meeting the stated definition and the analysed sample. ART-014 counts come from ART-059 Table 1.",
+      "headline_prevalence": "Single local study estimate for the named sample or subgroup. No pooling across studies."
     },
     "evidence_tier": {
       "type": "Evidence-coverage heuristic — NOT GRADE and not a formal risk-of-bias or certainty-of-evidence assessment.",
@@ -67,8 +68,8 @@
     "total_citations": 324,
     "median_citations": 3.0,
     "max_citations": 52,
-    "median_cohort_n": 1345.5,
-    "max_cohort_n": 110765,
+    "median_cohort_n": 1344,
+    "max_cohort_n": 1820,
     "total_words_extracted": 356291,
     "total_quant_findings": 322,
     "local_quant_findings": 286,
@@ -936,8 +937,8 @@
       "fulltext_count": 10,
       "abstract_only_count": 2,
       "total_citations": 67,
-      "median_sample_size": 1344.0,
-      "max_sample_size": 1420,
+      "median_sample_size": 1344,
+      "max_sample_size": 1356,
       "has_longitudinal_or_review": true,
       "screening_tools_found": [
         "AWGS",
@@ -1244,8 +1245,8 @@
       "fulltext_count": 6,
       "abstract_only_count": 8,
       "total_citations": 77,
-      "median_sample_size": 1345.0,
-      "max_sample_size": 1420,
+      "median_sample_size": 1334.5,
+      "max_sample_size": 1418,
       "has_longitudinal_or_review": true,
       "screening_tools_found": [
         "6-CIT",
@@ -1267,7 +1268,9 @@
         "source_level": "FULL_TEXT",
         "section": "Abstract",
         "evidence_quote": "Results: According to the MMSE test, 58.3% of participants had cognitive impairment while this frequency was 64.2% based on 6-CIT test.",
-        "apa_citation": "Fatemeh Ramezani Kashal, Golnoush Nouredini, Zohreh Sajadi Hezaveh, Hossein Fakhrzadeh, Mitra Moodi, Masoumeh Khorashadizadeh, et al. (2024). The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study. Journal of Diabetes & Metabolic Disorders, 23(1), 1173-1182. https://doi.org/10.1007/s40200-024-01404-8"
+        "apa_citation": "Fatemeh Ramezani Kashal, Golnoush Nouredini, Zohreh Sajadi Hezaveh, Hossein Fakhrzadeh, Mitra Moodi, Masoumeh Khorashadizadeh, et al. (2024). The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study. Journal of Diabetes & Metabolic Disorders, 23(1), 1173-1182. https://doi.org/10.1007/s40200-024-01404-8",
+        "numerator": 869,
+        "denominator": 1353
       },
       "top_effect_sizes": [
         {
@@ -1450,8 +1453,8 @@
       "fulltext_count": 4,
       "abstract_only_count": 1,
       "total_citations": 40,
-      "median_sample_size": 1347,
-      "max_sample_size": 1420,
+      "median_sample_size": 1345.5,
+      "max_sample_size": 1348,
       "has_longitudinal_or_review": true,
       "screening_tools_found": [
         "TUG",
@@ -1625,7 +1628,7 @@
       "abstract_only_count": 6,
       "total_citations": 68,
       "median_sample_size": 1348,
-      "max_sample_size": 1420,
+      "max_sample_size": 1418,
       "has_longitudinal_or_review": true,
       "screening_tools_found": [
         "PHQ-9"
@@ -2164,7 +2167,7 @@
       "fulltext_count": 6,
       "abstract_only_count": 2,
       "total_citations": 13,
-      "median_sample_size": 420,
+      "median_sample_size": 888.0,
       "max_sample_size": 1400,
       "has_longitudinal_or_review": true,
       "screening_tools_found": [
@@ -2370,8 +2373,8 @@
       "fulltext_count": 6,
       "abstract_only_count": 7,
       "total_citations": 25,
-      "median_sample_size": 1344,
-      "max_sample_size": 110765,
+      "median_sample_size": 1340.0,
+      "max_sample_size": 1364,
       "has_longitudinal_or_review": true,
       "screening_tools_found": [
         "FFQ",
@@ -2575,8 +2578,8 @@
       "fulltext_count": 5,
       "abstract_only_count": 5,
       "total_citations": 65,
-      "median_sample_size": 1280.0,
-      "max_sample_size": 1420,
+      "median_sample_size": 1248.5,
+      "max_sample_size": 1418,
       "has_longitudinal_or_review": true,
       "screening_tools_found": [
         "25(OH)D",
@@ -2769,8 +2772,8 @@
       "fulltext_count": 2,
       "abstract_only_count": 0,
       "total_citations": 15,
-      "median_sample_size": 1215.5,
-      "max_sample_size": 1420,
+      "median_sample_size": 1014.0,
+      "max_sample_size": 1017,
       "has_longitudinal_or_review": true,
       "screening_tools_found": [
         "DMFT"
@@ -2778,7 +2781,7 @@
       "policy_focus": "Expand subsidized geriatric dental care and denture access, linking oral health screening with diabetes clinics to protect nutrition and glycemic control.",
       "headline_prevalence": {
         "id": "periodontitis_oral",
-        "label": "Periodontitis (Oral Health)",
+        "label": "Periodontitis (without diabetes)",
         "kpi_id": "oral_dental",
         "color": "#3D7A80",
         "value_pct": 32.84,
@@ -3071,8 +3074,8 @@
       "fulltext_count": 1,
       "abstract_only_count": 0,
       "total_citations": 1,
-      "median_sample_size": null,
-      "max_sample_size": null,
+      "median_sample_size": 186,
+      "max_sample_size": 186,
       "has_longitudinal_or_review": false,
       "screening_tools_found": [],
       "policy_focus": "Launch adult booster catch-up (notably tetanus where >70% lacked immunity) and hepatitis B surveillance; commission dedicated polypharmacy/deprescribing studies.",
@@ -3081,15 +3084,17 @@
         "label": "Lack of Tetanus Immunity",
         "kpi_id": "immunization_polypharmacy",
         "color": "#557A46",
-        "value_pct": 70.0,
-        "value_text": "70%",
+        "value_pct": 71.0,
+        "value_text": "71%",
         "article_id": "ART-063",
         "doi": "10.34785/bums024.2022.009",
         "year": 2022,
         "source_level": "FULL_TEXT",
         "section": "Abstract",
-        "evidence_quote": "In this study, more than 70% of the elderly lacked immunity against tetanus, indicating the need for more attention in providing more health services to the elderly.",
-        "apa_citation": "Habiballah  Ebrahimzade, Pouria  Mohammadparast_Tabas, Zabihullah Mohaqiq, Farshad Sharifi, Mitra Moodi, Mohsen Foadoddini, et al. (2022). Assessment of tetanus immunity in elderly people over 60 years old in Birjand, Iran, 2018-2019. DOAJ (DOAJ: Directory of Open Access Journals), 29(1), 73-79. https://doi.org/10.34785/bums024.2022.009"
+        "evidence_quote": "The mean level of tetanus antibody was estimated at 0.355±0.63 IU/ml, showing that 132 (71%) cases lacked immunity against tetanus (95% CI: 0.23-0.36).",
+        "apa_citation": "Habiballah  Ebrahimzade, Pouria  Mohammadparast_Tabas, Zabihullah Mohaqiq, Farshad Sharifi, Mitra Moodi, Mohsen Foadoddini, et al. (2022). Assessment of tetanus immunity in elderly people over 60 years old in Birjand, Iran, 2018-2019. DOAJ (DOAJ: Directory of Open Access Journals), 29(1), 73-79. https://doi.org/10.34785/bums024.2022.009",
+        "numerator": 132,
+        "denominator": 186
       },
       "top_effect_sizes": [],
       "sample_takeaway": "",
@@ -3118,7 +3123,7 @@
       "fulltext_count": 10,
       "total_citations": 67,
       "quant_findings_count": 5,
-      "median_sample_size": 1344.0,
+      "median_sample_size": 1344,
       "article_ids": [
         "ART-004",
         "ART-012",
@@ -3180,7 +3185,7 @@
       "fulltext_count": 6,
       "total_citations": 77,
       "quant_findings_count": 5,
-      "median_sample_size": 1345.0,
+      "median_sample_size": 1334.5,
       "article_ids": [
         "ART-002",
         "ART-010",
@@ -3210,7 +3215,7 @@
       "fulltext_count": 4,
       "total_citations": 40,
       "quant_findings_count": 5,
-      "median_sample_size": 1347,
+      "median_sample_size": 1345.5,
       "article_ids": [
         "ART-013",
         "ART-022",
@@ -3303,7 +3308,7 @@
       "fulltext_count": 6,
       "total_citations": 13,
       "quant_findings_count": 5,
-      "median_sample_size": 420,
+      "median_sample_size": 888.0,
       "article_ids": [
         "ART-006",
         "ART-009",
@@ -3326,7 +3331,7 @@
       "fulltext_count": 6,
       "total_citations": 25,
       "quant_findings_count": 5,
-      "median_sample_size": 1344,
+      "median_sample_size": 1340.0,
       "article_ids": [
         "ART-005",
         "ART-007",
@@ -3355,7 +3360,7 @@
       "fulltext_count": 5,
       "total_citations": 65,
       "quant_findings_count": 5,
-      "median_sample_size": 1280.0,
+      "median_sample_size": 1248.5,
       "article_ids": [
         "ART-003",
         "ART-010",
@@ -3380,7 +3385,7 @@
       "fulltext_count": 2,
       "total_citations": 15,
       "quant_findings_count": 3,
-      "median_sample_size": 1215.5,
+      "median_sample_size": 1014.0,
       "article_ids": [
         "ART-025",
         "ART-026"
@@ -3423,7 +3428,7 @@
       "fulltext_count": 1,
       "total_citations": 1,
       "quant_findings_count": 0,
-      "median_sample_size": null,
+      "median_sample_size": 186,
       "article_ids": [
         "ART-024",
         "ART-063"
@@ -3439,15 +3444,17 @@
       "label": "Lack of Tetanus Immunity",
       "kpi_id": "immunization_polypharmacy",
       "color": "#557A46",
-      "value_pct": 70.0,
-      "value_text": "70%",
+      "value_pct": 71.0,
+      "value_text": "71%",
       "article_id": "ART-063",
       "doi": "10.34785/bums024.2022.009",
       "year": 2022,
       "source_level": "FULL_TEXT",
       "section": "Abstract",
-      "evidence_quote": "In this study, more than 70% of the elderly lacked immunity against tetanus, indicating the need for more attention in providing more health services to the elderly.",
-      "apa_citation": "Habiballah  Ebrahimzade, Pouria  Mohammadparast_Tabas, Zabihullah Mohaqiq, Farshad Sharifi, Mitra Moodi, Mohsen Foadoddini, et al. (2022). Assessment of tetanus immunity in elderly people over 60 years old in Birjand, Iran, 2018-2019. DOAJ (DOAJ: Directory of Open Access Journals), 29(1), 73-79. https://doi.org/10.34785/bums024.2022.009"
+      "evidence_quote": "The mean level of tetanus antibody was estimated at 0.355±0.63 IU/ml, showing that 132 (71%) cases lacked immunity against tetanus (95% CI: 0.23-0.36).",
+      "apa_citation": "Habiballah  Ebrahimzade, Pouria  Mohammadparast_Tabas, Zabihullah Mohaqiq, Farshad Sharifi, Mitra Moodi, Mohsen Foadoddini, et al. (2022). Assessment of tetanus immunity in elderly people over 60 years old in Birjand, Iran, 2018-2019. DOAJ (DOAJ: Directory of Open Access Journals), 29(1), 73-79. https://doi.org/10.34785/bums024.2022.009",
+      "numerator": 132,
+      "denominator": 186
     },
     {
       "id": "cognitive_impairment_6cit",
@@ -3462,7 +3469,9 @@
       "source_level": "FULL_TEXT",
       "section": "Abstract",
       "evidence_quote": "Results: According to the MMSE test, 58.3% of participants had cognitive impairment while this frequency was 64.2% based on 6-CIT test.",
-      "apa_citation": "Fatemeh Ramezani Kashal, Golnoush Nouredini, Zohreh Sajadi Hezaveh, Hossein Fakhrzadeh, Mitra Moodi, Masoumeh Khorashadizadeh, et al. (2024). The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study. Journal of Diabetes & Metabolic Disorders, 23(1), 1173-1182. https://doi.org/10.1007/s40200-024-01404-8"
+      "apa_citation": "Fatemeh Ramezani Kashal, Golnoush Nouredini, Zohreh Sajadi Hezaveh, Hossein Fakhrzadeh, Mitra Moodi, Masoumeh Khorashadizadeh, et al. (2024). The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study. Journal of Diabetes & Metabolic Disorders, 23(1), 1173-1182. https://doi.org/10.1007/s40200-024-01404-8",
+      "numerator": 869,
+      "denominator": 1353
     },
     {
       "id": "frailty_any",
@@ -3492,7 +3501,9 @@
       "source_level": "FULL_TEXT",
       "section": "Abstract",
       "evidence_quote": "RESULTS: According to the MMSE test, 58.3% of participants had cognitive impairment, while this frequency was 64.2% based on the 6-CIT test.",
-      "apa_citation": "Fatemeh Ramezani Kashal, Golnoush Nouredini, Zohreh Sajadi Hezaveh, Hossein Fakhrzadeh, Mitra Moodi, Masoumeh Khorashadizadeh, et al. (2024). The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study. Journal of Diabetes & Metabolic Disorders, 23(1), 1173-1182. https://doi.org/10.1007/s40200-024-01404-8"
+      "apa_citation": "Fatemeh Ramezani Kashal, Golnoush Nouredini, Zohreh Sajadi Hezaveh, Hossein Fakhrzadeh, Mitra Moodi, Masoumeh Khorashadizadeh, et al. (2024). The Association between cognitive impairment and anthropometric indices among the elderly: birjand longitudinal aging study. Journal of Diabetes & Metabolic Disorders, 23(1), 1173-1182. https://doi.org/10.1007/s40200-024-01404-8",
+      "numerator": 789,
+      "denominator": 1353
     },
     {
       "id": "hypertension",
@@ -3526,7 +3537,7 @@
     },
     {
       "id": "periodontitis_oral",
-      "label": "Periodontitis (Oral Health)",
+      "label": "Periodontitis (without diabetes)",
       "kpi_id": "oral_dental",
       "color": "#3D7A80",
       "value_pct": 32.84,
@@ -3597,7 +3608,9 @@
       "source_level": "FULL_TEXT",
       "section": "Abstract",
       "evidence_quote": "Results Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%.",
-      "apa_citation": "Mahboubeh Darabi, A. Jamil Tajik, Mehraneh Movahedi Aliabadi, Zeinab Shakeri, Maryam Mohammadi, Hossein Fakhrzadeh, et al. (2026). Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study. Endocrinology Diabetes & Metabolism, 9(3), e70196-e70196. https://doi.org/10.1002/edm2.70196"
+      "apa_citation": "Mahboubeh Darabi, A. Jamil Tajik, Mehraneh Movahedi Aliabadi, Zeinab Shakeri, Maryam Mohammadi, Hossein Fakhrzadeh, et al. (2026). Dairy Intake and Type 2 Diabetes Mellitus in Iranian Older Adults: Insights From the Baseline Phase of the Birjand Longitudinal Aging Study. Endocrinology Diabetes & Metabolism, 9(3), e70196-e70196. https://doi.org/10.1002/edm2.70196",
+      "numerator": 366,
+      "denominator": 1348
     },
     {
       "id": "malnutrition_risk",
@@ -21030,8 +21043,8 @@
       "primary_domain_id": "vitamin_d_anemia",
       "primary_domain_label": "Vitamin D Deficiency, Trace Elements & Anemia",
       "primary_domain_color": "#2E8B7A",
-      "sample_size": 1420,
-      "sample_size_quote": "[Results] Population characteristics A total of 1420 individuals participated in the initial stage of the BLAS.",
+      "sample_size": 1278,
+      "sample_size_quote": "[Abstract] RESULTS: Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels.",
       "age_group": "",
       "followup": "",
       "screening_tools": [
@@ -24364,8 +24377,8 @@
       "primary_domain_id": "oral_dental",
       "primary_domain_label": "Oral Health, Tooth Loss & Periodontal Disease",
       "primary_domain_color": "#3D7A80",
-      "sample_size": 1420,
-      "sample_size_quote": "[Methods] BLAS included 1420 elderly (age above 60) residents of Birjand county, selected through random cluster sampling among urban residents.",
+      "sample_size": 1017,
+      "sample_size_quote": "[Abstract] Results Among the 1017 participants, the mean DMFT was 27.04.",
       "age_group": "",
       "followup": "",
       "screening_tools": [
@@ -26200,8 +26213,8 @@
       "primary_domain_id": "hypertension_cvd",
       "primary_domain_label": "Hypertension, Lipids & Cardiovascular Risk",
       "primary_domain_color": "#8C3B4A",
-      "sample_size": 128,
-      "sample_size_quote": "[Methods] A total of 359 samples of this project used, divided into two groups of cardiovascular patients (n = 128) and non-cardiovascular subjects (n = 231).",
+      "sample_size": null,
+      "sample_size_quote": "",
       "age_group": "",
       "followup": "",
       "screening_tools": [],
@@ -26689,8 +26702,8 @@
       "primary_domain_id": "hypertension_cvd",
       "primary_domain_label": "Hypertension, Lipids & Cardiovascular Risk",
       "primary_domain_color": "#8C3B4A",
-      "sample_size": 115,
-      "sample_size_quote": "[Abstract] A total of 115 older adults with at least one year of drug use history and 115 older adults without a history of addiction were included in the study.",
+      "sample_size": 230,
+      "sample_size_quote": "[Abstract] Therefore, the present study aimed to compare the level of common cardiac factors in addicted and non-addicted older adults.\\nMaterials and Methods: This case-control study was conducted on 230 older adults over 60 years in Birjnd, the capital of South Khorasan, Iran.",
       "age_group": "",
       "followup": "",
       "screening_tools": [],
@@ -26908,8 +26921,8 @@
       "primary_domain_id": "sarcopenia_muscle",
       "primary_domain_label": "Sarcopenia, Dynapenia & Muscle Health",
       "primary_domain_color": "#B84A32",
-      "sample_size": 1420,
-      "sample_size_quote": "[Results] A total of 1420 individuals were included in the first phase of the BLAS.",
+      "sample_size": 1348,
+      "sample_size_quote": "[Results] After excluding subjects with incom­ plete data, 1348 participants (mean age = 69.73 ± 7.53 years, 51.71% female) were analyzed in the present study.",
       "age_group": "",
       "followup": "",
       "screening_tools": [
@@ -27085,8 +27098,8 @@
       "primary_domain_id": "nutrition_malnutrition",
       "primary_domain_label": "Malnutrition, Diet Adequacy & Ultra-Processed Foods",
       "primary_domain_color": "#246B5E",
-      "sample_size": 110765,
-      "sample_size_quote": "[Abstract] METHODS: To comprehensively assess dietary intake patterns and nutrient adequacy among Iranian OAs, a multi-source analysis was conducted using: (1) the Iranian Household Expenditure and Income Survey (IHEIS, 2019-2022, n = 110,765 OAs) to estimate population-level intake via the Older Adult Male Equivalent (OAME) method; and (2) individual-level data from two cohorts, the Tehran Lipid and Glucose Study (TLGS, n = 1,839) and the Birjand Longitudinal Aging Study (BLAS, n = 1,325).",
+      "sample_size": null,
+      "sample_size_quote": "",
       "age_group": "",
       "followup": "",
       "screening_tools": [],
@@ -27507,8 +27520,8 @@
       "primary_domain_id": "falls_mobility",
       "primary_domain_label": "Falls, Balance & Mobility Risk",
       "primary_domain_color": "#C06C3A",
-      "sample_size": 45,
-      "sample_size_quote": "[Results] A total of 45 participants (3.3%) were lost to follow-up, primarily due to migration or loss of contact, and 28 participants (2.1%) died during the 6-year follow-up period.",
+      "sample_size": null,
+      "sample_size_quote": "",
       "age_group": "",
       "followup": "",
       "screening_tools": [],
@@ -27994,8 +28007,8 @@
       "primary_domain_id": "nutrition_malnutrition",
       "primary_domain_label": "Malnutrition, Diet Adequacy & Ultra-Processed Foods",
       "primary_domain_color": "#246B5E",
-      "sample_size": 372,
-      "sample_size_quote": "[Results] A total of 372 participants were affected by sarcopenia.",
+      "sample_size": 1325,
+      "sample_size_quote": "[Abstract] In this cross-sectional study, sarcopenia was assessed using three tests: appendicular skeletal muscle mass (ASMM), handgrip strength, and gait speed, in 1,325 older adults from the Birjand Longitudinal Aging Study (BLAS), conducted between September 2018 and April 2019.",
       "age_group": "",
       "followup": "",
       "screening_tools": [
@@ -28572,7 +28585,7 @@
       "primary_domain_id": "falls_mobility",
       "primary_domain_label": "Falls, Balance & Mobility Risk",
       "primary_domain_color": "#C06C3A",
-      "sample_size": 1418,
+      "sample_size": 1344,
       "sample_size_quote": "[Abstract] A total of 1418 participants were included in the study, and 1344 participants were analyzed according to the inclusion criteria.",
       "age_group": "",
       "followup": "",
@@ -29282,8 +29295,8 @@
       "primary_domain_id": "vitamin_d_anemia",
       "primary_domain_label": "Vitamin D Deficiency, Trace Elements & Anemia",
       "primary_domain_color": "#2E8B7A",
-      "sample_size": 1241,
-      "sample_size_quote": "[Methods] The MCV MCV <100f as macrocytic of n ta ts n d e d or c n g s, er eir w. ht d al I) e ta e, n: e ff l: 9 e d ll ), ar oe 1 an or e d e e0 d a V fl c 718) of the pa ce of anemia i I was lower i d Without Anem icipant Without A N = 1241 ean or umber SD 69.33 7 648 5 552 4 391 3 66 5 126 1 104 8 1,015 8 5 0 206 1 15 1 464 3 154 1 561 4 61 4 26.52 4 95.66 1 51 4 426 3 499 4 264 2 171 1 1000 8 69 5 98 7 1,054 88 7 270 2 421 3 339 2 480 3 147 1 186 1 907 7 83 6 872 7 285 2 261 2 566 4 412 3 260 2 62 5 1,211 9 ir Iran.",
+      "sample_size": 1396,
+      "sample_size_quote": "[Abstract] Methods: This was a cross-sectional approach to the baseline data of the Birjand longitudinal aging study (BLAS) in which 1396 people aged ≥ 60 years were screened for the presence of anemia based on the World Health Organization (WHO) criteria.",
       "age_group": "≥60 yrs",
       "followup": "",
       "screening_tools": [
@@ -29784,7 +29797,7 @@
       "primary_domain_id": "vitamin_d_anemia",
       "primary_domain_label": "Vitamin D Deficiency, Trace Elements & Anemia",
       "primary_domain_color": "#2E8B7A",
-      "sample_size": 1420,
+      "sample_size": 1219,
       "sample_size_quote": "[Abstract] Of 1420 participants in the BLAS, 1219 participants aged ≥60 y old were included in the present study.",
       "age_group": "",
       "followup": "",
@@ -30530,7 +30543,7 @@
       "primary_domain_id": "cognition_dementia",
       "primary_domain_label": "Cognitive Impairment, MCI & Dementia (MNCD)",
       "primary_domain_color": "#244B6E",
-      "sample_size": 40,
+      "sample_size": 104,
       "sample_size_quote": "[Abstract] A total of 40 participants were selected as controls, while 64 participants with cognitive impairment were identified as cases.",
       "age_group": "≥60 yrs",
       "followup": "",
@@ -30818,8 +30831,8 @@
       "primary_domain_id": "immunization_polypharmacy",
       "primary_domain_label": "Immunization, Infectious Disease & Polypharmacy",
       "primary_domain_color": "#557A46",
-      "sample_size": null,
-      "sample_size_quote": "",
+      "sample_size": 186,
+      "sample_size_quote": "[Abstract] In this cross-sectional descriptive study, the level of tetanus antibody was measured in serum samples of 186 individuals from the elderly population of Birjand in 2018-2019.",
       "age_group": "",
       "followup": "",
       "screening_tools": [],
@@ -31358,8 +31371,8 @@
       "primary_domain_id": "depression_mental",
       "primary_domain_label": "Depression & Psychological Wellbeing",
       "primary_domain_color": "#5E4366",
-      "sample_size": 710,
-      "sample_size_quote": "[Methods] The prevalence of abdominal obesity was 52.83% (N = 710).",
+      "sample_size": 1344,
+      "sample_size_quote": "[Abstract] Results Of 1344 eligible participants, 268 (19.94%) had depression.",
       "age_group": "",
       "followup": "",
       "screening_tools": [

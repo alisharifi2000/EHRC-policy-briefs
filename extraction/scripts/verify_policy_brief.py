@@ -110,6 +110,18 @@ def main() -> int:
 
     # ---- prevalence, forest, metric stats -------------------------------
     pb = data["prevalence_benchmarks"]
+    samples = {a["article_id"]: a["sample_size"] for a in arts}
+    reviewed = {'ART-003': 1278, 'ART-025': 1017, 'ART-037': None, 'ART-040': 230, 'ART-041': 1348, 'ART-042': None, 'ART-044': None, 'ART-047': 1325, 'ART-050': 1344, 'ART-054': 1396, 'ART-057': 1219, 'ART-061': 104, 'ART-063': 186, 'ART-066': 1344}
+    for aid, n in reviewed.items():
+        check(samples[aid] == n, f"reviewed sample mismatch for {aid}")
+    by_id = {b["id"]: b for b in pb}
+    for key, n, total, digits in [("cognitive_impairment_mmse",789,1353,1), ("cognitive_impairment_6cit",869,1353,1), ("t2dm_wave1",366,1348,2), ("tetanus_nonimmune",132,186,0)]:
+        b = by_id[key]
+        check((b["numerator"], b["denominator"], b["value_pct"]) == (n, total, round(n*100/total,digits)), f"source counts for {key}")
+    tet = by_id["tetanus_nonimmune"]
+    check(tet["article_id"] == "ART-063" and tet["value_pct"] == round(132 / 186 * 100) and "132 (71%)" in tet["evidence_quote"], "tetanus count and percentage")
+    oral = by_id["periodontitis_oral"]
+    check(oral["article_id"] == "ART-026" and "without diabetes" in oral["label"] and "without DM" in oral["evidence_quote"], "periodontitis subgroup")
     check(len(pb) == 19, "19 prevalence benchmarks expected")
     check(len({b["id"] for b in pb}) == 19, "prevalence benchmark ids must be unique")
     check(all(b["evidence_quote"] and 0 <= b["value_pct"] <= 100 for b in pb), "prevalence benchmark values/quotes invalid")

@@ -225,3 +225,10 @@ html[lang="en"] {
     scroll-behavior: auto !important;
   }
 }
+:root {
+  --girih: url("images/girih.svg");
+  --indigo: #102b45;
+  --peacock: #075450;
+  --gilt: #f5d397;
+  --tap: 44px;
+}

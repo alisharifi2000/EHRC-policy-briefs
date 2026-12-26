@@ -152,3 +152,11 @@ The artifact root is `dashboard/`; no file inside the dashboard reaches outside 
 - Birjand boundary: © OpenStreetMap contributors (ODbL).
 - Supplied Iranian photos: project-owner-provided local assets — `dashboard/images/SOURCES.md`.
 - Literature metadata/abstracts: OpenAlex, PubMed/NCBI, Europe PMC, Crossref, Unpaywall, Semantic Scholar; individual article licences apply.
+
+## Birjand decision briefs
+
+[Persian Word brief](dashboard/downloads/Birjand-FA.docx) · [English Word brief](dashboard/downloads/Birjand-EN.docx)
+
+The December 2026 edition focuses on cognitive screening, diabetes and tetanus immunity. Each document contains a decision summary, a proposed pilot and a source guide. The figures are local study estimates. The pilot has not been evaluated.
+
+After running Steps 3 and 4, run `python extraction/scripts/build_word_briefs.py` with python-docx and matplotlib available. The script checks the frozen counts against the local text and dashboard snapshot. Review the narrative and source versions before issuing a new edition. For Persian rendering, install licensed copies of B Titr and B Nazanin.

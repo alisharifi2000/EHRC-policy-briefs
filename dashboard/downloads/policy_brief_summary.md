@@ -2,7 +2,7 @@
 
 **مرکز تحقیقات سلامت سالمندان دانشگاه علوم پزشکی تهران** · Elderly Health Research Center, Tehran University of Medical Sciences
 
-*Generated: 2026-12-22 | DOI records: **68** | Unique studies: **64** (after merging 4 duplicate preprint pairs) | Full text: **43/64 unique studies (67.2%)** — record level 47/68 (69.1%) | Quantitative findings: **299** from unique studies (286 local cohort + 13 literature context; 23 findings from duplicate records excluded)*
+*Generated: 2026-12-26 | DOI records: **68** | Unique studies: **64** (after merging 4 duplicate preprint pairs) | Full text: **43/64 unique studies (67.2%)** — record level 47/68 (69.1%) | Quantitative findings: **299** from unique studies (286 local cohort + 13 literature context; 23 findings from duplicate records excluded)*
 
 > **Population rule:** study-level figures use the 64 unique studies. Record-level figures use all 68 DOI records. The two denominators are shown explicitly and are not interchangeable.
 
@@ -23,7 +23,7 @@
 | **Vitamin D Deficiency, Trace Elements & Anemia** | Strong | 10 | 15 | 5 / 10 | 65 | 30.28% (ART-003) | 25(OH)D, hemoglobin |
 | **Oral Health, Tooth Loss & Periodontal Disease** | Moderate | 2 | 2 | 2 / 2 | 15 | 32.84% (ART-026) | DMFT |
 | **CKD, Chronic Pain, Sleep & Biomarkers** | Strong | 11 | 14 | 10 / 11 | 44 | — | PSQI, eGFR |
-| **Immunization, Infectious Disease & Polypharmacy** | Emerging | 2 | 7 | 1 / 2 | 1 | 70% (ART-063) | — |
+| **Immunization, Infectious Disease & Polypharmacy** | Emerging | 2 | 7 | 1 / 2 | 1 | 71% (ART-063) | — |
 
 *Evidence tier is an evidence-coverage heuristic based on dedicated-study count and full-text availability — not GRADE or a formal quality assessment.*
 
@@ -33,13 +33,13 @@
 
 ## 3. Headline Local-Cohort Prevalence Benchmarks
 
-- **Lack of Tetanus Immunity**: **70%** — *[ART-063|FULL_TEXT]* "In this study, more than 70% of the elderly lacked immunity against tetanus, indicating the need for more attention in providing more health services to the elderly."
+- **Lack of Tetanus Immunity**: **71%** — *[ART-063|FULL_TEXT]* "The mean level of tetanus antibody was estimated at 0.355±0.63 IU/ml, showing that 132 (71%) cases lacked immunity against tetanus (95% CI: 0.23-0.36)."
 - **Cognitive Impairment (6-CIT)**: **64.20%** — *[ART-014|FULL_TEXT]* "Results: According to the MMSE test, 58.3% of participants had cognitive impairment while this frequency was 64.2% based on 6-CIT test."
 - **Any Frailty (Multi-domain)**: **62.27%** — *[ART-002|ABSTRACT]* "Some type of frailty had been experienced by 62.27 % of the older adults."
 - **Cognitive Impairment (MMSE)**: **58.30%** — *[ART-014|FULL_TEXT]* "RESULTS: According to the MMSE test, 58.3% of participants had cognitive impairment, while this frequency was 64.2% based on the 6-CIT test."
 - **Hypertension**: **56.53%** — *[ART-011|FULL_TEXT]* "Regarding medical conditions, 27.15% of participants were diagnosed with T2DM, and 56.53% had hypertension."
 - **Illiteracy (Equity Indicator)**: **44.96%** — *[ART-011|FULL_TEXT]* "Regarding educational attainment, a significant proportion of participants (44.96%) were classified as illiterate."
-- **Periodontitis (Oral Health)**: **32.84%** — *[ART-026|FULL_TEXT]* "The prevalence of periodontitis was higher among those without DM (110, 32.84%, p = 0.390 )."
+- **Periodontitis (without diabetes)**: **32.84%** — *[ART-026|FULL_TEXT]* "The prevalence of periodontitis was higher among those without DM (110, 32.84%, p = 0.390 )."
 - **Diabetes Mellitus (Wave 2)**: **32.04%** — *[ART-026|FULL_TEXT]* "RESULTS: Among the 1,011 participants, 324 (32.04%) had DM."
 - **Probable Sarcopenia**: **31.02%** — *[ART-046|FULL_TEXT]* "Results Data from 1344 elderly participants revealed that 136 individuals (10.11%) had sarcopenia, while 417 participants (31.02%) were identified with probable sarcopenia."
 - **Vitamin D Insufficiency**: **30.28%** — *[ART-003|FULL_TEXT]* "RESULTS: Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels."
@@ -70,7 +70,7 @@
 ## 5. Evidence Gaps & Caveats
 
 - Evidence tiers, KPI 'dedicated' labels (title regex match) and 'any mention' labels are automated screening aids; they are not clinical judgments.
-- Headline prevalence values are single-study, overall local-cohort estimates — not pooled meta-analytic estimates. Check the quoted sentence and outcome definition before comparing.
+- Headline prevalence values are single-study, local estimates for the stated sample or subgroup. No estimates are pooled. Check the quoted sentence and outcome definition before comparing.
 - Recommendations in the dashboard are editorial policy interpretation. Their `burden_pct` values come from local prevalence benchmarks; `null` means no local estimate exists.
 - 'Full text not retrieved' is not a claim that an article is unavailable elsewhere; the automated pipeline may have been blocked (HTTP 403 / challenge page).
 

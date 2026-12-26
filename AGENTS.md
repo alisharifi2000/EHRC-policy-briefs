@@ -155,3 +155,7 @@ It must appear in: landing top pill, landing “Prepared by”, header brand-org
 - CodeGraph: `.codegraph/` exists. Use `codegraph explore "<question>"` or MCP `codegraph_explore` before broad grep/read.
 - Graphify: `graphify-out/graph.json` exists (code-only). Query with `graphify query "..."`; rebuild with `graphify . --code-only` if needed.
 - Expert consultations used in this redesign (3+ calls, up to 10 allowed): architecture/data contract, UI/UX direction, complex frontend blueprint, design critique. Research sources included W3C ARIA APG tabs, Apache ECharts ARIA handbook, Plotly public-health dashboards, Decision-First dashboard governance (GitHub), digital-go-jp policy dashboard assets, WCAG 2.2 quick reference.
+
+### December 2026 brief checks
+
+Keep the 68-record / 64-study reconciliation above. ART-014 and its preprint ART-059 are one study. In the overview, check MMSE 789/1,353 (58.3%), type 2 diabetes 366/1,348 (27.15%, ART-011) and lack of tetanus immunity 132/186 (71%, ART-063). ART-026 periodontitis 32.84% applies to participants without diabetes. Verify both DOCX downloads after changing the synthesis or documents.

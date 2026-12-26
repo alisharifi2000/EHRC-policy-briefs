@@ -697,12 +697,24 @@
       unique: `<strong>${fmtInt(SC.total)}</strong>`,
       total: `<strong>${fmtInt(RC.total)}</strong>`,
       span: fmtSpan(S.year_span),
-      medN: `<strong>${fmtInt(S.median_cohort_n)}</strong>`,
       ft: `<strong>${fmtInt(SC.fulltext)}</strong>`,
       ftpct: `<strong>${fmtPctNum(S.study_fulltext_pct)}</strong>`,
       abs: `<strong>${fmtInt(SC.abstract_only)}</strong>`,
       meta: `<strong>${fmtInt(SC.metadata_only)}</strong>`,
     });
+
+    const sources = document.getElementById("brief-sources");
+    sources.replaceChildren();
+    for (const id of ["cognitive_impairment_mmse", "t2dm_wave1", "tetanus_nonimmune"]) {
+      const b = DATA.prevalence_benchmarks.find(item => item.id === id);
+      if (!b) continue;
+      const button = document.createElement("button");
+      const ratio = b.denominator ? fmtInt(b.numerator) + " / " + fmtInt(b.denominator) : "";
+      const title = trPrev(b) + " · " + fmtPctText(b.value_text) + " " + ratio;
+      button.innerHTML = `<strong>${esc(fmtPctText(b.value_text))}</strong> <span>${esc(trPrev(b))}<br><bdi dir="ltr">${ratio}</bdi></span> <small dir="ltr">${esc(b.article_id)} ↗</small>`;
+      button.onclick = () => openRefDrawer(title, [b.article_id], { quotes: { [b.article_id]: b.evidence_quote } });
+      sources.append(button);
+    }
 
     const hStats = [
       { num: fmtInt(SC.total), lbl: `${T("heroStudies")} · ${fmtInt(RC.total)} ${T("recordLabel")}`, act: "unique" },
@@ -712,7 +724,7 @@
     ];
     const hEl = document.getElementById("hero-highlights");
     hEl.innerHTML = hStats
-      .map((x) => `<div class="hero-stat" data-hact="${x.act}"><div class="hero-stat-num">${esc(x.num)}</div><div class="hero-stat-lbl">${esc(x.lbl)}</div></div>`)
+      .map((x) => `<button type="button" class="hero-stat" data-hact="${x.act}"><div class="hero-stat-num">${esc(x.num)}</div><div class="hero-stat-lbl">${esc(x.lbl)}</div></button>`)
       .join("");
     hEl.querySelectorAll("[data-hact]").forEach((el) => {
       el.addEventListener("click", () => {
@@ -1998,7 +2010,7 @@
           ["رکورد DOI", "هر DOI معتبر یکتا در فایل ورودی (N=68)."],
           ["مطالعه اختصاصی", "عنوان مقاله با الگوی KPI تطبیق دارد؛ شمارش‌ها میان محورها هم‌پوشانی دارند."],
           ["اشاره به محور", "عنوان یا متن مقاله با الگوی KPI تطبیق دارد."],
-          ["شیوع سرصفحه", "برآورد کلی یک مطالعه محلی برای یک پیامد مشخص؛ تجمیع فراتحلیلی نیست."],
+          ["شیوع سرصفحه", "هر برآورد مربوط به یک نمونه یا زیرگروه مشخص است. تعداد افراد در آزمون‌های شناختی از جدول ۱ پیش‌چاپ ART-059 گرفته شده و درصدها با ART-014 مطابقت دارد. نتایج تجمیع نشده‌اند."],
           ["یافته کوهورت محلی", "یافته مربوط به نمونه همان مطالعه، نه نقل از ادبیات دیگر."],
           ["زمینه ادبیات", "یافته نقل‌شده از مطالعات دیگر؛ در جدول شواهد از کوهورت محلی تفکیک شده است."],
           ["متن کامل به‌دست‌نیامده", "خط لوله خودکار متن کامل را دریافت نکرده است؛ نه اینکه مقاله در جای دیگری موجود نیست."],
@@ -2008,7 +2020,7 @@
           ["DOI record", "One unique valid DOI in the input workbook (N=68)."],
           ["Dedicated study", "The title matches a KPI pattern; counts overlap across KPIs."],
           ["Any mention", "The title or body matches a KPI pattern."],
-          ["Headline prevalence", "An overall estimate from one local study for one outcome; not a pooled meta-analysis."],
+          ["Headline prevalence", "Each estimate covers one sample or named subgroup. For cognition, counts come from ART-059 Table 1 and percentages agree with ART-014. No pooling."],
           ["Local-cohort finding", "A finding about the study's own sample, not a quote from external literature."],
           ["Literature context", "A finding quoted from other studies; separated from local cohort in the evidence table."],
           ["Full text not retrieved", "The automated pipeline did not retrieve the full text; this does not mean it is unavailable elsewhere."],

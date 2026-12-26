@@ -286,3 +286,9 @@ Canonical definitions live in `policy_brief_data.json → definitions` and are r
 - `python extraction/scripts/verify_policy_brief.py` checks counts, denominators, tiers, workbook rows, missing-fulltext rows, banned copy and required institution attribution.
 - Playwright desktop checks at 1440×900: all seven groups and sub-tabs render; canvases have non-zero size; no console errors; filters return rows; drawer focus trap/return; language switch updates `lang`/`dir` and chart labels; CSV exports contain filtered rows.
 - Screenshots live in `screenshots/` (landing, overview, actions, landscape, evidence, library, methods, English mode).
+
+## December 2026 policy edition
+
+The bilingual landing page and overview link to separate Word briefs. The decorative eight-point star is an original geometric pattern inspired by [Kashan star tiles](https://www.metmuseum.org/art/collection/search/450427). Keep it outside data panels. The overview buttons expose single-study counts and open the reference drawer. The layout follows [dashboard accessibility and testing guidance](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-testing-dashboards-for-design-and-accessibility/).
+
+Study denominators vary. For the featured benchmarks, `numerator` counts participants meeting the study definition and `denominator` counts participants analysed. ART-014 uses ART-059 Table 1 for counts and the published abstract for confirmation of the percentages. ART-011 uses Table 1. ART-063 reports 132 of 186 lacking immunity (71%). The ART-026 periodontitis estimate covers only the subgroup without diabetes. The Methods view explains the sample and subgroup distinction. Reviewed sample sizes override automated extraction in Step 3 and ambiguous sample totals are omitted.

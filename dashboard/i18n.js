@@ -451,7 +451,7 @@ window.DASHBOARD_I18N = {
       cognitive_impairment_mmse: "اختلال شناختی (آزمون MMSE)",
       hypertension: "پرفشاری خون",
       illiteracy: "بی‌سوادی (شاخص عدالت)",
-      periodontitis_oral: "پریودنتیت (سلامت دهان)",
+      periodontitis_oral: "پریودنتیت در افراد بدون دیابت",
       t2dm_wave2: "دیابت (موج دوم)",
       probable_sarcopenia: "سارکوپنی احتمالی",
       vit_d_insuff: "ناکافی بودن ویتامین D",
@@ -633,8 +633,8 @@ window.DASHBOARD_I18N.extra = {
       en: "8.43%–25.7% deficiency & 30.28% insufficiency of vitamin D across waves; age-standardized anemia reaches 16.78%.",
     },
     oral_dental: {
-      fa: "تقریباً ۱ از هر ۳ سالمند (۳۲٫۸۴٪ گروه غیردیابتی) پریودنتیت دارد و بیش از ۸۴٪ شاخص DMFT ناشی از دندان از دست رفته است که تغذیه سالمند را تهدید می‌کند.",
-      en: "~1 in 3 shows periodontitis (32.84%) and >84% of DMFT is missing teeth — directly impairing chewing & nutrition.",
+      fa: "در گروه بدون دیابت، شیوع پریودنتیت ۳۲٫۸۴٪ گزارش شد (ART-026).",
+      en: "Periodontitis was reported in 32.84% of the subgroup without diabetes (ART-026).",
     },
     ckd_pain_sleep: {
       fa: "درد مزمن، بی‌خوابی و افت عملکرد کلیه همگی با افزایش خطر سارکوپنی، افت شناختی و سقوط همراه‌اند و نیازمند مدیریت هم‌زمان هستند.",
