@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 144 48" width="144" height="48">
+<defs>
+ <g id="leaf"><path fill="#42beb7" stroke="#edca7e" stroke-width=".6" d="M0 0Q-8-7 0-17Q8-7 0 0Z"/><path d="M0-4V-13" stroke="#112f55"/></g>
+ <g id="blossom">
+ <path fill="#126c86" stroke="#e8bc69" d="M-21 0l6-6v-9h9L0-21l6 6h9v9l6 6-6 6v9H6l-6 6-6-6h-9V6Z"/>
+ <g fill="#f9e9bd"><path id="petal" d="M0-14Q-7-8 0-2Q7-8 0-14M0 14Q-7 8 0 2Q7 8 0 14"/><use xlink:href="#petal" transform="rotate(45)"/><use xlink:href="#petal" transform="rotate(90)"/><use xlink:href="#petal" transform="rotate(135)"/></g>
+ <circle r="4.6" fill="#c34a27" stroke="#edca7e"/><circle r="2" fill="#edca7e"/></g>
+ <g id="spray"><path d="M-28-6Q-16 7 0 0T28-6M-28 6Q-16-7 0 0T28 6" fill="none" stroke="#f4c368"/>
+ <use xlink:href="#leaf" transform="rotate(45)"/><use xlink:href="#leaf" transform="rotate(-45)"/><use xlink:href="#leaf" transform="rotate(135)"/><use xlink:href="#leaf" transform="rotate(225)"/>
+ <path d="M-7 0L0-7 7 0 0 7Z" fill="#bb402e" stroke="#edca7e"/><circle r="2" fill="#f9e9bd"/></g>
+</defs>
+<path fill="#102e50" d="M0 0h144v48H0z"/>
+<path fill="none" stroke="#22a7a3" stroke-width="2" d="M0 3H144M0 45H144M0 40 36 4 72 40 108 4 144 40M0 8 36 44 72 8 108 44 144 8"/>
+<path stroke="#f4c368" d="M0 .5H144M0 47.5H144"/>
+<use xlink:href="#blossom" x="36" y="24"/><use xlink:href="#blossom" x="108" y="24"/>
+<use xlink:href="#spray" y="24"/><use xlink:href="#spray" x="72" y="24"/><use xlink:href="#spray" x="144" y="24"/>
+</svg>

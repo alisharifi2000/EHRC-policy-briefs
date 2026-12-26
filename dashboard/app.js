@@ -612,16 +612,15 @@
 
   /* ================= LANDING COVER ================= */
   function renderLandingStats() {
-    const gapCount = DATA.kpi_scorecard.filter((k) => k.evidence_tier === "Evidence Gap").length;
     const stats = [
       { num: fmtInt(SC.total), lbl: T("landingStatStudies"), icon: "users-group" },
       { num: `${fmtInt(SC.fulltext)} / ${fmtInt(SC.total)}`, lbl: `${T("landingStatFT")} · ${fmtPctNum(S.study_fulltext_pct)}`, icon: "file-text" },
       { num: fmtInt(DATA.prevalence_benchmarks.length), lbl: T("landingStatPrev"), icon: "chart-bar" },
       { num: fmtInt(S.forest_plot_count), lbl: T("landingStatCI"), icon: "presentation-analytics" },
-      { num: fmtInt(gapCount), lbl: T("landingStatGap"), icon: "alert-triangle" },
+      { num: fmtInt(FC.reviewed), lbl: T("statReviewed"), icon: "clipboard-list" },
     ];
     document.getElementById("landing-stats").innerHTML = stats
-      .map((x) => `<div class="lstat-card"><div class="lstat-icon">${icon(x.icon)}</div><div class="lstat-num">${esc(x.num)}</div><div class="lstat-lbl">${esc(x.lbl)}</div></div>`)
+      .map((x) => `<div class="lstat-card"><div class="lstat-icon">${icon(x.icon)}</div><div class="lstat-num" dir="ltr">${esc(x.num)}</div><div class="lstat-lbl">${esc(x.lbl)}</div></div>`)
       .join("");
   }
 
@@ -692,6 +691,60 @@
     }));
   }
 
+  const topics = [
+    { key: "focusMind", icon: "brain", measures: ["cognitive_impairment_mmse", "cognitive_impairment_6cit"] },
+    { key: "focusDm", icon: "droplet", measures: ["t2dm_wave1"] },
+    { key: "focusTd", icon: "vaccine", measures: ["tetanus_nonimmune"] },
+  ];
+  let selectedTopic = topics[0];
+
+  function renderStudyFocus() {
+    const controls = document.getElementById("brief-sources");
+    const detail = document.getElementById("focus-detail");
+    function show(topic) {
+      selectedTopic = topic;
+      Array.from(controls.children).forEach((button, i) => button.setAttribute("aria-pressed", topics[i] === topic));
+      const measures = topic.measures.map(id => DATA.prevalence_benchmarks.find(b => b.id === id));
+      const first = measures[0];
+      const article = ARTICLE_MAP.get(first.article_id);
+      const title = T(topic.key + "Title");
+      detail.innerHTML = `
+        <div class="study-reading">
+          <h3>${esc(title)}</h3>
+          <p>${esc(T(topic.key + "Note"))}</p>
+          <button class="source-anchor" type="button">${icon("book-2")}${esc(T("focusRef"))}
+            <bdi dir="ltr">${esc(first.article_id)}</bdi> · ${esc(T(first.source_level === "FULL_TEXT" ? "badgeFT" : "sourceAbstract"))}
+          </button>
+        </div>
+        <div class="study-plot">
+          ${measures.map(b => `
+            <div class="measure">
+              <div class="measure-caption"><span>${esc(trPrev(b))}</span>
+                <bdi dir="ltr">${fmtInt(b.numerator)} / ${fmtInt(b.denominator)}</bdi>
+                <strong dir="ltr">${faNum(b.value_pct + "%")}</strong>
+              </div>
+              <div class="measure-track" aria-hidden="true"><div style="width:${b.value_pct}%"></div></div>
+            </div>`).join("")}
+          <div class="measure-axis" aria-hidden="true"><span>${faNum("0%")}</span><span>${faNum("50%")}</span><span>${faNum("100%")}</span></div>
+          <div class="measure-credit"><bdi dir="ltr">${esc(article.first_author)} · ${esc(article.year)}</bdi>
+            <a dir="ltr" href="${esc(article.doi_url)}" target="_blank" rel="noopener">${esc(article.doi)} ↗</a></div>
+        </div>`;
+      detail.querySelector("button").onclick = () => openRefDrawer(title, [first.article_id], {
+        quotes: { [first.article_id]: first.evidence_quote },
+      });
+    }
+    controls.replaceChildren();
+    for (const topic of topics) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.setAttribute("aria-controls", "focus-detail");
+      button.innerHTML = icon(topic.icon) + esc(T(topic.key));
+      button.onclick = () => show(topic);
+      controls.append(button);
+    }
+    show(selectedTopic);
+  }
+
   function renderKpisTab() {
     document.getElementById("hero-headline").textContent = T("heroTitle");
     document.getElementById("hero-description").innerHTML = T("heroDesc", {
@@ -704,18 +757,7 @@
       meta: `<strong>${fmtInt(SC.metadata_only)}</strong>`,
     });
 
-    const sources = document.getElementById("brief-sources");
-    sources.replaceChildren();
-    for (const id of ["cognitive_impairment_mmse", "t2dm_wave1", "tetanus_nonimmune"]) {
-      const b = DATA.prevalence_benchmarks.find(item => item.id === id);
-      if (!b) continue;
-      const button = document.createElement("button");
-      const ratio = b.denominator ? fmtInt(b.numerator) + " / " + fmtInt(b.denominator) : "";
-      const title = trPrev(b) + " · " + fmtPctText(b.value_text) + " " + ratio;
-      button.innerHTML = `<strong>${esc(fmtPctText(b.value_text))}</strong> <span>${esc(trPrev(b))}<br><bdi dir="ltr">${ratio}</bdi></span> <small dir="ltr">${esc(b.article_id)} ↗</small>`;
-      button.onclick = () => openRefDrawer(title, [b.article_id], { quotes: { [b.article_id]: b.evidence_quote } });
-      sources.append(button);
-    }
+    renderStudyFocus();
 
     const hStats = [
       { num: fmtInt(SC.total), lbl: `${T("heroStudies")} · ${fmtInt(RC.total)} ${T("recordLabel")}`, act: "unique" },
@@ -725,7 +767,7 @@
     ];
     const hEl = document.getElementById("hero-highlights");
     hEl.innerHTML = hStats
-      .map((x) => `<button type="button" class="hero-stat" data-hact="${x.act}"><div class="hero-stat-num">${esc(x.num)}</div><div class="hero-stat-lbl">${esc(x.lbl)}</div></button>`)
+      .map((x) => `<button type="button" class="hero-stat" data-hact="${x.act}"><div class="hero-stat-num" dir="ltr">${esc(x.num)}</div><div class="hero-stat-lbl">${esc(x.lbl)}</div></button>`)
       .join("");
     hEl.querySelectorAll("[data-hact]").forEach((el) => {
       el.addEventListener("click", () => {
@@ -746,6 +788,14 @@
     renderExecutiveBrief();
 
     // Prevalence Bar Chart (with Persian digits in fa mode!)
+    const sources = document.getElementById("estimate-sources");
+    sources.replaceChildren(...DATA.prevalence_benchmarks.map((b) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.innerHTML = `<span>${esc(trPrev(b))}</span><strong>${esc(fmtPctText(b.value_text))}</strong><bdi dir="ltr">${esc(b.article_id)}</bdi>`;
+      button.onclick = () => openRefDrawer(trPrev(b), [b.article_id], { quotes: { [b.article_id]: b.evidence_quote } });
+      return button;
+    }));
     const c = initChart("chart-prevalence");
     const items = [...DATA.prevalence_benchmarks].reverse();
     if (c) {
@@ -759,8 +809,8 @@
             return `<b>${esc(trPrev(b))}</b><br/><b>${esc(fmtPctText(b.value_text))}</b> · <span dir="ltr">${esc(b.article_id)}</span> (${b.source_level === "FULL_TEXT" ? T("badgeFT") : T("badgeAbs")})`;
           },
         },
-        grid: { left: LANG === "fa" ? 105 : 225, right: LANG === "fa" ? 238 : 88, top: 14, bottom: 32 },
-        xAxis: { type: "value", max: 85, inverse: LANG === "fa", axisLabel: { formatter: (v) => faNum(`${v}%`), fontFamily: LANG === "fa" ? "IRANSans" : "JetBrains Mono", fontSize: 11 }, splitLine: { lineStyle: { color: COL.grid } } },
+        grid: { left: LANG === "fa" ? 105 : 225, right: LANG === "fa" ? 238 : 115, top: 14, bottom: 32 },
+        xAxis: { type: "value", max: 100, inverse: LANG === "fa", axisLabel: { formatter: (v) => faNum(`${v}%`), fontFamily: LANG === "fa" ? "IRANSans" : "JetBrains Mono", fontSize: 11 }, splitLine: { lineStyle: { color: COL.grid } } },
         yAxis: { type: "category", position: LANG === "fa" ? "right" : "left", data: items.map((b) => trPrev(b)), axisLine: { show: false }, axisTick: { show: false }, axisLabel: { color: COL.ink, fontSize: 11.5, fontWeight: 600 } },
         series: [{
           type: "bar",
@@ -2517,6 +2567,7 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
       if (!s || !GROUPS[g].includes(s)) s = state.sub[g] || GROUPS[g][0];
       state.sub[g] = s;
     }
+    if (g !== state.group) window.scrollTo(0, 0);
     state.group = g;
     syncTabsUI();
     syncSubUI();
@@ -2566,8 +2617,22 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
 
   // Event wiring
   const cover = document.getElementById("landing-cover");
-  const hideCover = () => { cover.classList.add("hidden"); cover.setAttribute("aria-hidden", "true"); };
-  const showCover = () => { cover.classList.remove("hidden"); cover.removeAttribute("aria-hidden"); const b = document.getElementById("btn-enter-dashboard"); if (b) b.focus(); };
+  const navIcons = { overview: "layout-dashboard", actions: "clipboard-list", landscape: "chart-bar", evidence: "activity", cohort: "map-pin", library: "library", methods: "book-2" };
+  document.querySelectorAll("#main-nav [data-tab]").forEach(b => b.insertAdjacentHTML("afterbegin", icon(navIcons[b.dataset.tab])));
+  const hideCover = () => {
+    cover.classList.add("hidden");
+    cover.setAttribute("aria-hidden", "true");
+    setBackgroundInert(false);
+    appMain.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  };
+  const showCover = () => {
+    setBackgroundInert(true);
+    cover.classList.remove("hidden");
+    cover.removeAttribute("aria-hidden");
+    cover.scrollTop = 0;
+    document.getElementById("btn-enter-dashboard").focus({ preventScroll: true });
+  };
   document.getElementById("btn-enter-dashboard").addEventListener("click", () => { hideCover(); activateTab("overview"); });
   document.getElementById("btn-landing-recs").addEventListener("click", () => { hideCover(); activateTab("actions"); });
   document.getElementById("btn-landing-visuals").addEventListener("click", () => { hideCover(); activateTab("landscape", "visuals"); });
@@ -2690,6 +2755,7 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
   window.addEventListener("hashchange", () => {
     const parsed = readHash();
     if (!parsed) return;
+    if (!cover.classList.contains("hidden")) hideCover();
     if (parsed[0] !== state.group || (parsed[1] && parsed[1] !== state.sub[state.group])) activateTab(parsed[0], parsed[1]);
   });
 
@@ -2700,5 +2766,6 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
   renderLandingStats();
   const bootHash = readHash();
   if (bootHash) { hideCover(); activateTab(bootHash[0], bootHash[1]); }
+  else setBackgroundInert(true);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { resizeVisible(); });
 })();

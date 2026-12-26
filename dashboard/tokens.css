@@ -232,3 +232,20 @@ html[lang="en"] {
   --gilt: #f5d397;
   --tap: 44px;
 }
+
+:root {
+  --kashi: url("images/kashi.svg");
+  --paper: #fffaf0;
+  --midnight: #102e50;
+  --copper: #95371d;
+  --pool: #006e70;
+  --ceramic: #dcefee;
+  --ink: #122f48;
+  --teal: var(--pool);
+  --bg: #f6f5ef;
+  --shell-max: 1380px;
+  --plate-space: clamp(20px, 3vw, 44px);
+  --display-cover: clamp(2.7rem, 4.65vw, 4.7rem);
+  --plate-rule: 1px solid var(--border);
+  --tile-height: clamp(20px, 2.25vw, 36px);
+}
