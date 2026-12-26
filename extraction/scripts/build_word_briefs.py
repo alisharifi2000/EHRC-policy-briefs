@@ -23,6 +23,9 @@ for key,aid,n,total,precision,token in [
     ("cognitive_impairment_6cit","ART-014",869,1353,1,"869 (64.2%)"),
     ("t2dm_wave1","ART-011",366,1348,2,"366, 27.15%"),
     ("tetanus_nonimmune","ART-063",132,186,0,"132 (71%)")]:
+    fid={"cognitive_impairment_mmse":"F-0077","cognitive_impairment_6cit":"F-0078","t2dm_wave1":"F-0037","tetanus_nonimmune":"F-0301"}[key]
+    finding=next(row for row in data["quantitative_findings"] if row["finding_id"] == fid)
+    assert finding["article_id"] == aid and finding["numeric_value"] == round(100*n/total,precision)
     a = articles[aid]
     text = (root/"extraction/data/fulltext/text"/(a["doi"].replace("/","_")+".txt")).read_text("utf8")
     assert a["is_fulltext"] and token in text and str(total) in text
@@ -130,23 +133,26 @@ def build(fa):
     para(tr("Compare with a baseline audit using the same definitions. Consider expansion only if completion improves without longer waits or wider access gaps. Otherwise address the bottleneck first. No costs or effects have been estimated.","نتایج را با بررسی پیش از اجرا و با تعریف یکسان مقایسه کنید. تنها در صورت بهبود تکمیل ارجاع، بدون افزایش انتظار یا شکاف دسترسی، گسترش برنامه را بررسی کنید. در غیر این صورت ابتدا مانع را برطرف کنید. هزینه و اثر برنامه هنوز برآورد نشده است."))
     para(tr("Evidence and sources","شواهد و منابع"),1,new=True)
     para(tr("How the evidence was selected [5]","روش انتخاب شواهد [۵]"),2)
-    para(tr("The supplied list contained 68 DOI records. Merging 4 preprint pairs left 64 distinct studies. The project retrieved full text for 43, abstracts alone for 19 and metadata alone for 2. This is a targeted synthesis of the supplied material, not a systematic review.","فهرست ورودی شامل ۶۸ رکورد دارای شناسه دیجیتال بود. پس از ادغام ۴ جفت پیش‌چاپ و مقاله، ۶۴ مطالعه یکتا باقی ماند. برای ۴۳ مطالعه متن کامل، برای ۱۹ مطالعه فقط چکیده و برای ۲ مطالعه فقط فراداده در دسترس پروژه بود. این جمع‌بندی هدفمند از فهرست موجود است و مرور نظام‌مند محسوب نمی‌شود."))
+    para(tr("The supplied list contained 68 DOI records. Merging 4 preprint pairs left 64 distinct studies. The cache held 43 full texts (including preprints), 19 abstracts alone and 2 metadata-only records. This is a targeted synthesis of the supplied material, not a systematic review.","فهرست ورودی شامل ۶۸ رکورد دارای شناسه دیجیتال بود. پس از ادغام ۴ جفت پیش‌چاپ و مقاله، ۶۴ مطالعه یکتا باقی ماند. برای ۴۳ مطالعه متن کامل (شامل پیش‌چاپ‌ها)، برای ۱۹ مطالعه فقط چکیده و برای ۲ مطالعه فقط فراداده در دسترس پروژه بود. این جمع‌بندی هدفمند از فهرست موجود است و مرور نظام‌مند محسوب نمی‌شود."))
     para(tr("We selected local studies with traceable counts and a possible follow-up action in primary care. The selection reflects editorial judgement. Participants may overlap across papers. Each percentage uses its own sample. These cross-sectional estimates cannot establish cause, current district prevalence or intervention benefit.","مطالعات محلی دارای تعداد قابل ردیابی و امکان پیگیری در مراقبت اولیه با قضاوت تدوینگران انتخاب شدند. افراد ممکن است در چند مقاله مشترک باشند. هر درصد به نمونه همان مطالعه مربوط است. از این برآوردهای مقطعی نمی‌توان رابطه علّی، شیوع فعلی در شهرستان یا اثربخشی مداخله را نتیجه گرفت."))
+    fc=data["summary"]["finding_counts"]
+    para(tr(
+        f"AI reviewers checked {fc['reviewed']} extracted findings individually. They corrected {fc['corrected']}, retained {fc['unchanged']} unchanged and withheld {fc['excluded']}. Of {fc['unique_study_findings']} retained, {fc['abstract_evidence']} relied on abstracts alone. See the decision log [6].",
+        num(f"دستیاران هوش مصنوعی {fc['reviewed']} یافته را جداگانه بررسی کردند. {fc['corrected']} مورد اصلاح شد، {fc['unchanged']} مورد بدون تغییر ماند و {fc['excluded']} مورد کنار گذاشته شد. از {fc['unique_study_findings']} یافته باقی‌مانده، {fc['abstract_evidence']} مورد فقط بر چکیده متکی بود [۶].")))
     para(tr("Reading the estimates","تفسیر برآوردها"),2)
-    para(tr("For cognition, the published abstract agrees with the preprint table on both percentages. The counts come from that table. Diabetes was defined by fasting blood sugar of at least 126 mg/dL or previous physician diagnosis [2]. The tetanus estimate measures antibodies, not vaccination coverage [3].","در مطالعه شناخت، درصدهای چکیده منتشرشده با جدول پیش‌چاپ یکسان است و تعداد افراد از همان جدول گرفته شد. معیار دیابت، قند خون ناشتا دست‌کم ۱۲۶ میلی‌گرم در دسی‌لیتر یا تشخیص قبلی پزشک بود [۲]. برآورد کزاز به سنجش پادتن مربوط است و پوشش واکسیناسیون را نشان نمی‌دهد [۳]."))
+    para(tr("Table 1 of the published article confirms both cognitive screening counts [1]. Diabetes was defined by fasting blood sugar of at least 126 mg/dL or previous physician diagnosis [2]. The tetanus estimate measures antibodies, not vaccination coverage [3].","جدول ۱ مقاله منتشرشده تعداد افراد در هر دو آزمون شناختی را تأیید می‌کند [۱]. معیار دیابت، قند خون ناشتا دست‌کم ۱۲۶ میلی‌گرم در دسی‌لیتر یا تشخیص قبلی پزشک بود [۲]. برآورد کزاز به سنجش پادتن مربوط است و پوشش واکسیناسیون را نشان نمی‌دهد [۳]."))
     para(tr("Sources and verification links","منابع و پیوندهای بررسی"),2)
     for i,(aid,desc) in enumerate([
-        ("ART-014","Ramezani Kashal et al. (2024). Cognitive impairment and anthropometric indices. Abstract, Results."),
+        ("ART-014","Ramezani Kashal et al. (2024). Cognitive impairment and anthropometric indices. Table 1."),
         ("ART-011","Darabi et al. (2026). Dairy intake and type 2 diabetes in Iranian older adults. Methods and Table 1."),
-        ("ART-063","Ebrahimzade et al. (2022). Tetanus immunity in older adults in Birjand, 2018–2019. Abstract, p. 73.")],1):
+        ("ART-063","Ebrahimzade et al. (2022). Tetanus immunity in Birjand. J Birjand Univ Med Sci. 29(1), p. 73.")],1):
         para(f"[{i}] {aid}   {desc}",ltr=True,size=11)
         url="https://doi.org/"+articles[aid]["doi"]
         para(url,ltr=True,size=10,url=url)
-        if i==1:
-            url="https://doi.org/10.21203/rs.3.rs-3197321/v1"
-            para("ART-059   Preprint, Table 1   "+url,ltr=True,size=10,url=url)
+
     para(tr("[4] WHO. Integrated care for older people (ICOPE), 2nd ed. Framework for person-centred care.","[۴] سازمان جهانی بهداشت. راهنمای مراقبت یکپارچه سالمندان، ویرایش دوم. چارچوب مراقبت فردمحور."),url="https://www.who.int/publications/i/item/9789240103726")
     para(tr("[5] EHRC. Birjand evidence dashboard, Methods and study register, 26 December 2026.","[۵] مرکز تحقیقات سلامت سالمندان. روش‌شناسی و فهرست مطالعات بیرجند، ۲۶ دسامبر ۲۰۲۶."),url=site+"#g=methods")
+    para(tr("[6] Finding review log (CSV)  •  F-0077, F-0078, F-0037, F-0301","[۶] گزارش بررسی تک‌تک یافته‌ها و دلایل اصلاح یا حذف آن‌ها"),url=site+"downloads/finding_review.csv")
     doc.save(out/("Birjand-"+tr("EN","FA")+".docx"))
 
 if __name__ == "__main__":

@@ -131,11 +131,11 @@ The artifact root is `dashboard/`; no file inside the dashboard reaches outside 
 | Abstract only | 19 | 19 |
 | Metadata only | 2 | 2 |
 | Open access | 55 (80.9%) | 51 (79.7%) |
-| PubMed | 50 (73.5%) | 47 (73.4%) |
-| PMC | 43 (63.2%) | 40 (62.5%) |
+| PubMed | 47 (69.1%) | 47 (73.4%) |
+| PMC | 40 (58.8%) | 40 (62.5%) |
 | Citations | — | 324 |
 
-- Findings: 322 raw → 23 duplicate-preprint findings excluded → 299 unique-study findings (286 local cohort + 13 literature context).
+- Findings: 322 raw → 23 duplicate-preprint findings excluded → 299 candidates → 80 excluded → 219 retained (209 local + 10 context).
 - Missing full text: **21 records** (19 abstract-only + 2 metadata-only) — [articles_without_fulltext.xlsx](extraction/data/analysis/articles_without_fulltext.xlsx).
 - Source audit: [source_crosscheck_report.md](extraction/data/analysis/source_crosscheck_report.md) — OpenAlex/Crossref/PubMed cross-check; [retrieval_upgrade_report.md](extraction/data/analysis/retrieval_upgrade_report.md) — round-2 PMC/local-journal/Springer retrieval log; [retrieval_round3_report.md](extraction/data/analysis/retrieval_round3_report.md) — round-3 check of the 21 remaining missing texts (no new full text; PMC embargo dates and publisher-OA blocks documented).
 - Evidence tiers are a coverage heuristic, **not GRADE**; prevalence benchmarks are single-study estimates, **not pooled**; associations are observational, **not causal**.
@@ -160,3 +160,9 @@ The artifact root is `dashboard/`; no file inside the dashboard reaches outside 
 The December 2026 edition focuses on cognitive screening, diabetes and tetanus immunity. Each document contains a decision summary, a proposed pilot and a source guide. The figures are local study estimates. The pilot has not been evaluated.
 
 After running Steps 3 and 4, run `python extraction/scripts/build_word_briefs.py` with python-docx and matplotlib available. The script checks the frozen counts against the local text and dashboard snapshot. Review the narrative and source versions before issuing a new edition. For Persian rendering, install licensed copies of B Titr and B Nazanin.
+
+## Finding review · 26 December 2026
+
+Of 322 extracted rows, 23 were duplicate preprint rows. AI reviewers checked the remaining 299 against the available sources, corrected 168, kept 51 unchanged and excluded 80. The 219 retained rows include 194 full-text checks and 25 abstract-only checks. The forest plot contains 104 local estimates with usable confidence limits. Rounded CI endpoints do not determine the reported P value. Seven of the 43 cached study texts are preprints. The study register links to these versions.
+
+[Review decisions](dashboard/downloads/finding_review.csv) preserve the original finding IDs. Step 3 applies [the reviewed snapshot](extraction/finding_review.json) before aggregation and stops on extraction drift. Reconcile new source rows before updating the snapshot. Steps 3 and 4 do not regenerate Word documents. Run `python extraction/scripts/build_word_briefs.py` afterwards and inspect both documents.

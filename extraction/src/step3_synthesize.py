@@ -13,6 +13,7 @@ import openpyxl
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
+from src.finding_review import reconcile_reference, review_findings
 from src.config import ANALYSIS_DIR, FULLTEXT_DIR, METADATA_DIR, TEXT_DIR, ensure_directories
 
 # Institutional attribution used in every exported artifact.
@@ -309,6 +310,8 @@ def classify_study_design(title: str, abstract: str, pub_types: list[str], doi: 
 
 # Reviewed analytic samples. Omit conflicting or multi-population totals.
 REVIEWED_SAMPLES = {
+    "10.1186/s12877-021-02518-x": (1417, "1417 geriatric"),
+    "10.1007/s40200-026-01962-z": (1324, "1324 older"),
     "10.1007/s40200-025-01784-5": (1278, '1278 participants'),
     "10.1002/cre2.70170": (1017, '1017 participants'),
     "10.1186/s43042-022-00366-x": None,
@@ -552,7 +555,7 @@ def extract_policy_takeaways(art: dict[str, Any], ext: dict[str, Any], primary_k
                     "kpi_id": primary_kpi_id,
                     "domain": primary_kpi_label,
                     "section": sec_name,
-                    "source_level": source_level,
+                    "source_level": "ABSTRACT" if sec_name == "Abstract" else source_level,
                     "signal_score": score,
                     "signals": sorted(set(m.lower() for m in matches))[:6],
                     "statement": sent,
@@ -577,15 +580,15 @@ def build_curated_prevalence_benchmarks(all_quant: list[dict[str, Any]], enriche
         ("cognitive_impairment_6cit", "Cognitive Impairment (6-CIT)", "cognition_dementia", re.compile(r"(\d{1,2}\.\d{1,2})%\s+of the participants had cognitive impairment according to \(6-CIT|(\d{1,2}\.\d{1,2})%\s+based on 6-CIT", re.I)),
         ("cognitive_impairment_mmse", "Cognitive Impairment (MMSE)", "cognition_dementia", re.compile(r"MMSE test,\s*(\d{1,2}\.\d{1,2})%|(\d{1,2}\.\d{1,2})%\s+had cognitive decline based on \(MMSE", re.I)),
         ("frailty_any", "Any Frailty (Multi-domain)", "frailty", re.compile(r"Some type of frailty had been experienced by\s*(\d{1,2}\.\d{1,2})\s*%", re.I)),
-        ("frailty_index", "Frailty (Frailty Index)", "frailty", re.compile(r"(\d{1,2}\.\d{1,2})%\s+according to the frailty index", re.I)),
-        ("frailty_phenotype", "Frailty (Phenotype)", "frailty", re.compile(r"(\d{1,2}\.\d{1,2})%\s+according to the frailty phenotype", re.I)),
+        ("frailty_index", "Frailty index (age-standardized)", "frailty", re.compile(r"(\d{1,2}\.\d{1,2})%\s+according to the frailty index", re.I)),
+        ("frailty_phenotype", "Frailty phenotype (age-standardized)", "frailty", re.compile(r"(\d{1,2}\.\d{1,2})%\s+according to the frailty phenotype", re.I)),
         ("hypertension", "Hypertension", "hypertension_cvd", re.compile(r"(\d{1,2}\.\d{1,2})%\s+had hypertension", re.I)),
         ("t2dm_wave1", "Type 2 Diabetes (Wave 1)", "diabetes_metabolic", re.compile(r"T2DM prevalence of\s*(\d{1,2}\.\d{1,2})%|(\d{1,2}\.\d{1,2})%\s+of participants were diagnosed with T2DM", re.I)),
         ("t2dm_wave2", "Diabetes Mellitus (Wave 2)", "diabetes_metabolic", re.compile(r"(\d{1,2}\.\d{1,2})%\)\s+had DM\.", re.I)),
         ("depression_overall", "Depression (Overall, PHQ-9)", "depression_mental", re.compile(r"\((\d{1,2}\.\d{1,2})%\)\s+had depression|268\s*\((\d{1,2}(?:\.\d{1,2})?)%\)\s+were diagnosed with depression", re.I)),
         ("malnutrition_risk", "At Risk of Malnutrition (MNA)", "nutrition_malnutrition", re.compile(r"and\s+(\d{1,2}\.\d{1,2})\s*%\s+of the participants,\s*respectively", re.I)),
         ("vit_d_insuff", "Vitamin D Insufficiency", "vitamin_d_anemia", re.compile(r"\((\d{1,2}\.\d{1,2})%\)\s+were vitamin D insufficient", re.I)),
-        ("vit_d_def", "Vitamin D Deficiency", "vitamin_d_anemia", re.compile(r"(\d{1,2}\.\d{1,3})%\)\s+of the participants had a deficient serum level of vitamin D", re.I)),
+        ("vit_d_def", "Vitamin D deficiency (<12 ng/mL)", "vitamin_d_anemia", re.compile(r"(\d{1,2}\.\d{1,2})%\s*\(\s*n\s*=\s*111\) of the participants had VDD", re.I)),
         ("anemia_age_std", "Anemia (Age-Standardized)", "vitamin_d_anemia", re.compile(r"age-standardized prevalence.*?(\d{1,2}\.\d{1,2})\s*%", re.I)),
         ("anemia_crude", "Anemia (Crude)", "vitamin_d_anemia", re.compile(r"crude prevalence of anemia was\s*(\d{1,2}\.\d{1,2})\s*%", re.I)),
         ("periodontitis_oral", "Periodontitis (without diabetes)", "oral_dental", re.compile(r"prevalence of periodontitis[^.]*?without DM[^.]*?(\d{1,2}\.\d{1,2})%", re.I)),
@@ -638,18 +641,20 @@ def build_curated_prevalence_benchmarks(all_quant: list[dict[str, Any]], enriche
                 "article_id": a["article_id"],
                 "doi": a["doi"],
                 "year": a["year"],
-                "source_level": "FULL_TEXT" if a["is_fulltext"] else "ABSTRACT",
+                "source_level": "ABSTRACT" if sec_name == "Abstract" else "FULL_TEXT",
                 "section": sec_name,
                 "evidence_quote": s_txt,
                 "apa_citation": a["apa_citation"],
             }
         )
-    # ART-014 counts are from its linked preprint (ART-059, Table 1).
+    # ART-014 Table 1 confirms the counts also found in ART-059.
     counts = {
         ("ART-014", "cognitive_impairment_mmse"): (789, 1353),
         ("ART-014", "cognitive_impairment_6cit"): (869, 1353),
         ("ART-011", "t2dm_wave1"): (366, 1348),
         ("ART-063", "tetanus_nonimmune"): (132, 186),
+        ("ART-065", "vit_d_def"): (111, 1319),
+        ("ART-026", "periodontitis_oral"): (110, 335),
     }
     for item in out:
         pair = counts.get((item["article_id"], item["id"]))
@@ -966,7 +971,7 @@ def export_policy_excel(data: dict[str, Any], out_path: Path) -> None:
 
     # Sheet 3: Forest Plot Effect Sizes (OR/aOR/HR/RR with 95% CI)
     ws_f = wb.create_sheet("Forest Plot Effect Sizes")
-    ws_f.append(["Finding ID", "Article ID", "KPI Pillar", "Metric", "Estimate", "95% CI Low", "95% CI High", "p-value", "Origin", "Evidence Level", "Verbatim Quote", "APA Citation"])
+    ws_f.append(["Finding ID", "Article ID", "KPI Pillar", "Metric", "Estimate", "95% CI Low", "95% CI High", "p-value", "Origin", "Evidence Level", "Evidence excerpt", "APA Citation"])
     _style_header(ws_f, fill_hex="244B6E")
     for f in data["forest_plot_data"]:
         ws_f.append([f["finding_id"], f["article_id"], f["domain"], f["metric_type"], f["numeric_value"], f["ci_low"], f["ci_high"], f["p_value"], f["origin"], f["source_level"], f["evidence_quote"], f["apa_citation"]])
@@ -991,7 +996,7 @@ def export_policy_excel(data: dict[str, Any], out_path: Path) -> None:
         ("PubMed Indexed — Unique Studies", f"{s['study_pmid_count']}/{s['study_counts']['total']} ({s['study_pmid_pct']}%)", f"Record level: {s['pmid_count']}/{s['total_articles']} ({s['pmid_pct']}%)"),
         ("PMC Indexed — Unique Studies", f"{s['study_pmcid_count']}/{s['study_counts']['total']} ({s['study_pmcid_pct']}%)", f"Record level: {s['pmcid_count']}/{s['total_articles']} ({s['pmcid_pct']}%)"),
         ("Total Citations", s["total_citations"], f"Across {s['study_counts']['total']} unique studies | Median {s['median_citations']} | Max {s['max_citations']}"),
-        ("Quantitative Findings — Unique Studies", s["finding_counts"]["unique_study_findings"], f"{s['finding_counts']['local_cohort']} local cohort + {s['finding_counts']['literature_context']} literature context; {s['finding_counts']['duplicate_preprint_findings']} duplicate-record findings excluded"),
+        ("Retained findings", s["finding_counts"]["unique_study_findings"], f"{s['finding_counts']['local_cohort']} local cohort + {s['finding_counts']['literature_context']} literature context; {s['finding_counts']['duplicate_preprint_findings']} duplicate-record findings excluded"),
         ("Forest-Plot Ready Effect Sizes (with 95% CI)", len(data["forest_plot_data"]), "OR, aOR, HR, RR with numeric CI bounds"),
         ("Policy Takeaways Extracted", s["total_policy_takeaways"], "Verbatim author conclusions & recommendations"),
         ("Evidence Gaps Flagged", len(s["evidence_gap_kpis"]), ", ".join(s["evidence_gap_kpis"])),
@@ -1003,16 +1008,18 @@ def export_policy_excel(data: dict[str, Any], out_path: Path) -> None:
     ws1.freeze_panes = "A2"
     _auto_fit(ws1, 65)
 
+    for label in ("reviewed", "corrected", "unchanged", "excluded"):
+        ws1.append(["Source review — " + label, s["finding_counts"][label], "See finding_review.csv"])
     # Sheet 5: All Quantitative Findings
     ws3 = wb.create_sheet("All Quantitative Findings")
-    ws3.append(["Finding ID", "Article ID", "DOI", "Year", "KPI Pillar", "Metric Type", "Value", "95% CI", "p-value", "Origin", "Section", "Evidence Level", "Duplicate Study?", "Verbatim Evidence Quote", "APA Citation"])
+    ws3.append(["Finding ID", "Article ID", "DOI", "Year", "KPI Pillar", "Metric Type", "Value", "95% CI", "p-value", "Origin", "Section", "Evidence Level", "Duplicate Study?", "Evidence excerpt", "Citation", "Source review"])
     _style_header(ws3, fill_hex="8B3A3A")
     for f in data["quantitative_findings"]:
         ws3.append([
             f["finding_id"], f["article_id"], f["doi"], f["year"], f["domain"],
             f["metric_type"], f["value"], f["ci_95"], f["p_value"], f["origin"],
             f["section"], f["source_level"], "Yes" if f["is_duplicate_study"] else "No",
-            f["evidence_quote"], f["apa_citation"],
+            f["evidence_quote"], f["apa_citation"], f["review_note"],
         ])
     ws3.freeze_panes = "D2"
     ws3.auto_filter.ref = ws3.dimensions
@@ -1090,6 +1097,8 @@ def export_policy_markdown(data: dict[str, Any], out_path: Path) -> None:
         f"Quantitative findings: **{fc['unique_study_findings']}** from unique studies "
         f"({fc['local_cohort']} local cohort + {fc['literature_context']} literature context; "
         f"{fc['duplicate_preprint_findings']} findings from duplicate records excluded)*",
+        "",
+        f"**Source review:** {fc['reviewed']} candidates, {fc['corrected']} corrected, {fc['unchanged']} retained as extracted, {fc['excluded']} withheld. See [decision log](finding_review.csv).",
         "",
         "> **Population rule:** study-level figures use the 64 unique studies. Record-level figures use all 68 DOI records. "
         "The two denominators are shown explicitly and are not interchangeable.",
@@ -1247,6 +1256,11 @@ def run_step3() -> dict[str, Any]:
         q_findings = extract_quantitative_findings(art, ext, primary_kpi["id"], primary_kpi["label"], is_dup_study)
         takeaways = [] if is_dup_study else extract_policy_takeaways(art, ext, primary_kpi["id"], primary_kpi["label"])
 
+        reconcile_reference(art)
+        for item in q_findings + takeaways:
+            item.update(apa_citation=art["apa_citation"], year=art["year"])
+            if "journal" in item:
+                item["journal"] = art["journal"]
         all_quant.extend(q_findings)
         all_takeaways.extend(takeaways)
 
@@ -1256,6 +1270,7 @@ def run_step3() -> dict[str, Any]:
                 "doi": art["doi"],
                 "doi_url": art["doi_url"],
                 "title": art.get("title") or "(No title retrieved)",
+                "cached_preprint": art.get("cached_preprint"),
                 "first_author": art.get("first_author") or "",
                 "authors": art.get("authors") or [],
                 "year": art.get("year"),
@@ -1322,6 +1337,9 @@ def run_step3() -> dict[str, Any]:
         return s_nums[m] if len(s_nums) % 2 == 1 else round((s_nums[m - 1] + s_nums[m]) / 2, 1)
 
     unique_articles = [a for a in enriched_articles if not a["is_duplicate_study"]]
+    raw_count = len(all_quant)
+    duplicate_quant_count = sum(1 for f in all_quant if f["is_duplicate_study"])
+    all_quant, review = review_findings(all_quant, enriched_articles)
     prevalence_benchmarks = build_curated_prevalence_benchmarks(all_quant, enriched_articles)
 
     # Forest-plot ready effect sizes (unique, local-cohort, numeric OR/aOR/HR/RR with valid 95% CI bounds)
@@ -1495,8 +1513,7 @@ def run_step3() -> dict[str, Any]:
     gap_kpis = [k["short"] for k in kpi_scorecard if k["evidence_tier"] == "Evidence Gap"]
     local_quant_count = sum(1 for f in all_quant if not f["is_duplicate_study"] and f["origin"] == "LOCAL_COHORT")
     context_quant_count = sum(1 for f in all_quant if not f["is_duplicate_study"] and f["origin"] == "LITERATURE_CONTEXT")
-    duplicate_quant_count = sum(1 for f in all_quant if f["is_duplicate_study"])
-    unique_quant_count = len(all_quant) - duplicate_quant_count
+    unique_quant_count = len(all_quant)
 
     def _counts_for(arts: list[dict[str, Any]]) -> dict[str, int]:
         return {
@@ -1516,7 +1533,13 @@ def run_step3() -> dict[str, Any]:
     study_counts["policy_takeaways"] = len(all_takeaways)
     study_counts["quant_articles"] = len({f["article_id"] for f in all_quant if not f["is_duplicate_study"]})
     finding_counts = {
-        "all_record_findings": len(all_quant),
+        "all_record_findings": raw_count,
+        "reviewed": sum(review.values()),
+        "excluded": review["exclude"],
+        "corrected": review["correct"],
+        "unchanged": review["keep"],
+        "abstract_evidence": sum(f["source_level"] == "ABSTRACT" for f in all_quant),
+        "fulltext_evidence": sum(f["source_level"] == "FULL_TEXT" for f in all_quant),
         "duplicate_preprint_findings": duplicate_quant_count,
         "unique_study_findings": unique_quant_count,
         "local_cohort": local_quant_count,
@@ -1577,6 +1600,7 @@ def run_step3() -> dict[str, Any]:
         "record_counts": record_counts,
         "study_counts": study_counts,
         "finding_counts": finding_counts,
+        "cached_preprint_ids": [a["article_id"] for a in unique_articles if a["cached_preprint"]],
         "metadata_only_count": record_counts["metadata_only"],
         "metadata_only_pct": round(record_counts["metadata_only"] * 100.0 / total, 1),
         "nonfulltext_count": record_counts["total"] - record_counts["fulltext"],
@@ -1642,7 +1666,7 @@ def run_step3() -> dict[str, Any]:
             "fulltext_count": "Dedicated studies with is_fulltext=true (falls back to any matched studies only when dedicated=0).",
             "total_citations": "Sum of OpenAlex cited_by_count over dedicated studies at snapshot time.",
             "median_sample_size": "Median extracted sample size among dedicated studies (falls back to any matched).",
-            "benchmark_counts": "When present, numerator and denominator refer to participants meeting the stated definition and the analysed sample. ART-014 counts come from ART-059 Table 1.",
+            "benchmark_counts": "When present, numerator and denominator refer to participants meeting the stated definition and the analysed sample. ART-014 Table 1 confirms both screening counts.",
             "headline_prevalence": "Single local study estimate for the named sample or subgroup. No pooling across studies.",
         },
         "evidence_tier": {
@@ -1655,10 +1679,12 @@ def run_step3() -> dict[str, Any]:
                 "Limited: otherwise (1 dedicated study)",
             ],
         },
+        "cached_preprint_ids": "Study records with preprint full text in the local cache. A published version may also have been consulted in the finding review.",
         "quantitative_findings": {
             "all_record_findings": "All extracted findings including records later merged as duplicate preprints.",
             "duplicate_preprint_findings": "Findings belonging to duplicate preprint records; excluded from the evidence table and forest plot.",
-            "unique_study_findings": "Findings from unique studies; the dashboard evidence table and metric chart use this population.",
+            "reviewed": "All nonduplicate candidates examined individually. Corrected and unchanged rows are retained. Source-level labels reflect material checked. Exclusions remain in finding_review.csv.",
+            "unique_study_findings": "Retained findings from unique studies; the dashboard evidence table and metric chart use this population.",
             "local_cohort": "Findings about the study's own cohort/sample.",
             "literature_context": "Findings quoting external literature; shown separately and not treated as local burden.",
         },

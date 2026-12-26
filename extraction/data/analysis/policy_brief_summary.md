@@ -2,7 +2,9 @@
 
 **مرکز تحقیقات سلامت سالمندان دانشگاه علوم پزشکی تهران** · Elderly Health Research Center, Tehran University of Medical Sciences
 
-*Generated: 2026-12-26 | DOI records: **68** | Unique studies: **64** (after merging 4 duplicate preprint pairs) | Full text: **43/64 unique studies (67.2%)** — record level 47/68 (69.1%) | Quantitative findings: **299** from unique studies (286 local cohort + 13 literature context; 23 findings from duplicate records excluded)*
+*Generated: 2026-12-26 | DOI records: **68** | Unique studies: **64** (after merging 4 duplicate preprint pairs) | Full text: **43/64 unique studies (67.2%)** — record level 47/68 (69.1%) | Quantitative findings: **219** from unique studies (209 local cohort + 10 literature context; 23 findings from duplicate records excluded)*
+
+**Source review:** 299 candidates, 168 corrected, 51 retained as extracted, 80 withheld. See [decision log](finding_review.csv).
 
 > **Population rule:** study-level figures use the 64 unique studies. Record-level figures use all 68 DOI records. The two denominators are shown explicitly and are not interchangeable.
 
@@ -33,25 +35,25 @@
 
 ## 3. Headline Local-Cohort Prevalence Benchmarks
 
-- **Lack of Tetanus Immunity**: **71%** — *[ART-063|FULL_TEXT]* "The mean level of tetanus antibody was estimated at 0.355±0.63 IU/ml, showing that 132 (71%) cases lacked immunity against tetanus (95% CI: 0.23-0.36)."
-- **Cognitive Impairment (6-CIT)**: **64.20%** — *[ART-014|FULL_TEXT]* "Results: According to the MMSE test, 58.3% of participants had cognitive impairment while this frequency was 64.2% based on 6-CIT test."
+- **Lack of Tetanus Immunity**: **71%** — *[ART-063|ABSTRACT]* "The mean level of tetanus antibody was estimated at 0.355±0.63 IU/ml, showing that 132 (71%) cases lacked immunity against tetanus (95% CI: 0.23-0.36)."
+- **Cognitive Impairment (6-CIT)**: **64.20%** — *[ART-014|FULL_TEXT]* "According to the cut-off points, 64.2% of the participants had cognitive impairment according to (6-CIT) test, and 58.3% had cognitive decline based on (MMSE) test."
 - **Any Frailty (Multi-domain)**: **62.27%** — *[ART-002|ABSTRACT]* "Some type of frailty had been experienced by 62.27 % of the older adults."
-- **Cognitive Impairment (MMSE)**: **58.30%** — *[ART-014|FULL_TEXT]* "RESULTS: According to the MMSE test, 58.3% of participants had cognitive impairment, while this frequency was 64.2% based on the 6-CIT test."
+- **Cognitive Impairment (MMSE)**: **58.30%** — *[ART-014|ABSTRACT]* "RESULTS: According to the MMSE test, 58.3% of participants had cognitive impairment, while this frequency was 64.2% based on the 6-CIT test."
 - **Hypertension**: **56.53%** — *[ART-011|FULL_TEXT]* "Regarding medical conditions, 27.15% of participants were diagnosed with T2DM, and 56.53% had hypertension."
 - **Illiteracy (Equity Indicator)**: **44.96%** — *[ART-011|FULL_TEXT]* "Regarding educational attainment, a significant proportion of participants (44.96%) were classified as illiterate."
-- **Periodontitis (without diabetes)**: **32.84%** — *[ART-026|FULL_TEXT]* "The prevalence of periodontitis was higher among those without DM (110, 32.84%, p = 0.390 )."
-- **Diabetes Mellitus (Wave 2)**: **32.04%** — *[ART-026|FULL_TEXT]* "RESULTS: Among the 1,011 participants, 324 (32.04%) had DM."
-- **Probable Sarcopenia**: **31.02%** — *[ART-046|FULL_TEXT]* "Results Data from 1344 elderly participants revealed that 136 individuals (10.11%) had sarcopenia, while 417 participants (31.02%) were identified with probable sarcopenia."
-- **Vitamin D Insufficiency**: **30.28%** — *[ART-003|FULL_TEXT]* "RESULTS: Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels."
-- **Type 2 Diabetes (Wave 1)**: **27.15%** — *[ART-011|FULL_TEXT]* "Results Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%."
-- **At Risk of Malnutrition (MNA)**: **25.80%** — *[ART-052|FULL_TEXT]* "Malnourished (MNA score &lt; 17) and at high risk of malnutrition (MNA score: 17- 23.5) were constituted 0.9 % and 25.8 % of the participants, respectively."
-- **Frailty (Frailty Index)**: **23.97%** — *[ART-051|FULL_TEXT]* "Results The prevalence of frailty was 21.69% according to the frailty phenotype and 23.97% according to the frailty index."
-- **Frailty (Phenotype)**: **21.69%** — *[ART-051|FULL_TEXT]* "Results The prevalence of frailty was 21.69% according to the frailty phenotype and 23.97% according to the frailty index."
-- **Depression (Overall, PHQ-9)**: **19.94%** — *[ART-066|FULL_TEXT]* "Results Of 1344 eligible participants, 268 (19.94%) had depression."
-- **Anemia (Age-Standardized)**: **16.78%** — *[ART-054|FULL_TEXT]* "The crude prevalence of anemia was 11.10%, and the age-standardized prevalence based on the standard WHO population 2000-2025 was equal to 16.78% (12.81%-21.66%) (15.95% [10.41%-23.69%] in women and 17.32% (12.65%-23.25%"
-- **Anemia (Crude)**: **11.10%** — *[ART-054|FULL_TEXT]* "The crude prevalence of anemia was 11.10%, and the age-standardized prevalence based on the standard WHO population 2000-2025 was equal to 16.78% (12.81%-21.66%) (15.95% [10.41%-23.69%] in women and 17.32% (12.65%-23.25%"
-- **Confirmed Sarcopenia**: **10.11%** — *[ART-046|FULL_TEXT]* "Results Data from 1344 elderly participants revealed that 136 individuals (10.11%) had sarcopenia, while 417 participants (31.02%) were identified with probable sarcopenia."
-- **Vitamin D Deficiency**: **8.43%** — *[ART-065|FULL_TEXT]* "Only 111 (8.425%) of the participants had a deficient serum level of vitamin D, (60; 8.72% of women and 51; 8.08% of men), 225 (17.06%) of the participant had insufficient levels of vitamin D (96; 13.95% of women and 129"
+- **Periodontitis (without diabetes)**: **32.84%** — *[ART-026|ABSTRACT]* "The prevalence of periodontitis was higher among those without DM (110, 32.84%, p = 0.390 )."
+- **Diabetes Mellitus (Wave 2)**: **32.04%** — *[ART-026|ABSTRACT]* "RESULTS: Among the 1,011 participants, 324 (32.04%) had DM."
+- **Probable Sarcopenia**: **31.02%** — *[ART-046|ABSTRACT]* "Results Data from 1344 elderly participants revealed that 136 individuals (10.11%) had sarcopenia, while 417 participants (31.02%) were identified with probable sarcopenia."
+- **Vitamin D Insufficiency**: **30.28%** — *[ART-003|ABSTRACT]* "RESULTS: Of the 1278 participants, 387 (30.28%) were vitamin D insufficient, 329 (25.74%) were deficient, and 562 (43.97%) had adequate 25(OH)D levels."
+- **Type 2 Diabetes (Wave 1)**: **27.15%** — *[ART-011|ABSTRACT]* "Results Data from 1348 participants were analysed, with an overall T2DM prevalence of 27.15%."
+- **At Risk of Malnutrition (MNA)**: **25.80%** — *[ART-052|ABSTRACT]* "Malnourished (MNA score &lt; 17) and at high risk of malnutrition (MNA score: 17- 23.5) were constituted 0.9 % and 25.8 % of the participants, respectively."
+- **Frailty index (age-standardized)**: **23.97%** — *[ART-051|ABSTRACT]* "Results The prevalence of frailty was 21.69% according to the frailty phenotype and 23.97% according to the frailty index."
+- **Frailty phenotype (age-standardized)**: **21.69%** — *[ART-051|ABSTRACT]* "Results The prevalence of frailty was 21.69% according to the frailty phenotype and 23.97% according to the frailty index."
+- **Depression (Overall, PHQ-9)**: **19.94%** — *[ART-066|ABSTRACT]* "Results Of 1344 eligible participants, 268 (19.94%) had depression."
+- **Anemia (Age-Standardized)**: **16.78%** — *[ART-054|ABSTRACT]* "The crude prevalence of anemia was 11.10%, and the age-standardized prevalence based on the standard WHO population 2000-2025 was equal to 16.78% (12.81%-21.66%) (15.95% [10.41%-23.69%] in women and 17.32% (12.65%-23.25%"
+- **Anemia (Crude)**: **11.10%** — *[ART-054|ABSTRACT]* "The crude prevalence of anemia was 11.10%, and the age-standardized prevalence based on the standard WHO population 2000-2025 was equal to 16.78% (12.81%-21.66%) (15.95% [10.41%-23.69%] in women and 17.32% (12.65%-23.25%"
+- **Confirmed Sarcopenia**: **10.11%** — *[ART-046|ABSTRACT]* "Results Data from 1344 elderly participants revealed that 136 individuals (10.11%) had sarcopenia, while 417 participants (31.02%) were identified with probable sarcopenia."
+- **Vitamin D deficiency (<12 ng/mL)**: **8.42%** — *[ART-065|ABSTRACT]* "A total of 8.42% ( n = 111) of the participants had VDD and 17.06% of them ( n = 225) had insufficient vitamin D levels."
 
 ## 4. Access & Extraction Reconciliation
 
@@ -62,8 +64,8 @@
 | Metadata only | 2 (2.9%) | 2 (3.1%) |
 
 - Open access: 55/68 records (80.9%) · 51/64 unique studies (79.7%).
-- PubMed: 50/68 records · 47/64 unique studies.
-- PMC: 43/68 records · 40/64 unique studies.
+- PubMed: 47/68 records · 47/64 unique studies.
+- PMC: 40/68 records · 40/64 unique studies.
 - Extracted words: 356,291 across all records · 324,722 across unique studies.
 - Missing-fulltext workbook: `articles_without_fulltext.xlsx` — 21 records (ABSTRACT_ONLY + METADATA_ONLY).
 

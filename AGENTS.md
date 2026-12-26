@@ -33,7 +33,7 @@ Do not run Steps 1/2 casually: they make external API calls and can overwrite ca
 - Metadata: `extraction/data/metadata/articles_metadata.json`, raw cache in `extraction/data/metadata/articles_raw_sources/`
 - Full text: `extraction/data/fulltext/` (pdfs/xml/html/text), `extraction/data/fulltext/fulltext_manifest.json`, `extraction/data/fulltext/step2_fulltext_manifest.xlsx`
 - Synthesis: `extraction/data/analysis/policy_brief_data.json` (canonical numbers), `policy_brief_materials.xlsx`, `policy_brief_summary.md`, **`articles_without_fulltext.xlsx`**
-- Source audit: `extraction/data/analysis/source_crosscheck_report.md`, `retrieval_upgrade_report.md` and raw `openalex_crosscheck.json` / `crossref_crosscheck_missing.json`; **ART-062** was enriched with PubMed PMID/PMCID (`43216046` / `PMC13888625`) and **ART-050** citation refreshed to 10 from OpenAlex on 2026-12-21. Current totals: PubMed 50/68 records and 47/64 studies; PMC 43/68 and 40/64; citations 324.
+- Source audit: `extraction/data/analysis/source_crosscheck_report.md`, `retrieval_upgrade_report.md` and raw `openalex_crosscheck.json` / `crossref_crosscheck_missing.json`; **ART-062** was enriched with PubMed PMID/PMCID (`43216046` / `PMC13888625`) and **ART-050** citation refreshed to 10 from OpenAlex on 2026-12-21. After removing article identifiers from duplicate preprints, PubMed 47/68 records and 47/64 studies; PMC 40/68 and 40/64; citations 324.
 - Retrieval round 2 (2026-12-21): reclassified **4 XML records without `<body>`** (ART-004, ART-006, ART-009, ART-026) from FULLTEXT_XML to ABSTRACT_ONLY; imported **10 PMC HTML full texts** via Playwright browser (`pmc_browser`); imported **3 local-journal PDFs** (ART-040, ART-063, ART-068 via `journal_bums_https`); captured **4 Springer abstracts** (ART-007, ART-020, ART-029, ART-030). New totals: fulltext 47/68 records, 43/64 studies; missing 21 (19 abstract-only + 2 metadata-only); findings 322 raw → 299 unique (286 local + 13 context); forest points 82; takeaways 87.
 - Retrieval round 3 (2026-12-22): legitimate-source check of all 21 missing records; **0 new full texts**, counts unchanged. 4 PMC green records have confirmed release dates in 2027 (ART-005 2027-02-05, ART-006 2027-03-03, ART-021 2027-06-19, ART-067 2027-05-27); 4 publisher OA/free-to-read records (ART-002, ART-036, ART-056, ART-057) were blocked by HTTP 403 bot checks; 13 are closed with no OA copy. See `extraction/data/analysis/retrieval_round3_report.md`, `retrieval_round3_status.json` / `.csv`; the missing-fulltext workbook gets a dated "External Check 2026-12-22" sheet from the status JSON. Step 3 also embeds the snapshot as `policy_brief_data.json → retrieval_round3`, and the Methods tab renders a dated follow-up card with counts, PMC dates, OA links and report/CSV downloads.
 - Dashboard data: `dashboard/data.js` — **generated; never edit by hand**. Edit `extraction/src/step3_synthesize.py` / `extraction/src/step4_build_dashboard.py` and rerun.
@@ -42,7 +42,7 @@ Do not run Steps 1/2 casually: they make external API calls and can overwrite ca
 
 The dataset mixes DOI records and unique studies. **Never silently mix denominators.**
 
-Audited snapshot (schema 2.0, 2026-12-21):
+Audited snapshot (schema 2.0, 2026-12-26):
 
 | Metric | DOI records (N=68) | Unique studies (N=64) |
 |---|---:|---:|
@@ -50,16 +50,16 @@ Audited snapshot (schema 2.0, 2026-12-21):
 | Abstract only | 19 (27.9%) | 19 (29.7%) |
 | Metadata only | 2 (2.9%) | 2 (3.1%) |
 | Open access | 55 (80.9%) | 51 (79.7%) |
-| PubMed | 50 (73.5%) | 47 (73.4%) |
-| PMC | 43 (63.2%) | 40 (62.5%) |
+| PubMed | 47 (69.1%) | 47 (73.4%) |
+| PMC | 40 (58.8%) | 40 (62.5%) |
 | Words extracted | 356,291 | 324,722 |
 | Citations | — | 324 across unique studies |
 
 - **Default analytical population for study-level charts: unique studies (N=64).** Record-level figures use all 68 DOI records and must be labelled as such.
 - 4 duplicate preprint pairs are merged (`ART-043→ART-022`, `ART-053→ART-032`, `ART-059→ART-014`, `ART-060→ART-033`). `preprint_dup_count=4`.
-- Findings: `all_record_findings=322`, `duplicate_preprint_findings=23`, `unique_study_findings=299`, `local_cohort=286`, `literature_context=13`. The evidence table and forest plot exclude duplicate-preprint findings.
+- Findings: `all_record_findings=322`, `duplicate_preprint_findings=23`, `reviewed=299`, `excluded=80`, `unique_study_findings=219`, `local_cohort=209`, `literature_context=10`. The evidence table and forest plot exclude duplicate-preprint findings.
 - Summary keys: legacy keys (`fulltext_count`, `abstract_only_count`, `oa_count`, etc.) are **record-level** for compatibility. Prefer `summary.record_counts`, `summary.study_counts`, `summary.finding_counts`, `summary.study_article_ids`.
-- `study_counts.total = 64`, `record_counts.total = 68`, `finding_counts.unique_study_findings = 299`.
+- `study_counts.total = 64`, `record_counts.total = 68`, `finding_counts.unique_study_findings = 219`.
 - KPI `unique_studies_dedicated` = title-regex match; `unique_studies_any` = title or body match. Counts overlap across KPIs and can exceed 64.
 - Evidence tiers are a **heuristic**: 0 dedicated → Evidence Gap; ≥6 dedicated and ≥3 full text → Strong; ≥4 dedicated or (≥2 with longitudinal/review and ≥1 full text) → Moderate; ≥2 → Emerging; else Limited. **Not GRADE, not risk of bias, not a quality score.** Label it wherever shown.
 - Prevalence benchmarks are single-study local-cohort estimates, not pooled. Never rank across outcome definitions as “burden”.
@@ -159,3 +159,9 @@ It must appear in: landing top pill, landing “Prepared by”, header brand-org
 ### December 2026 brief checks
 
 Keep the 68-record / 64-study reconciliation above. ART-014 and its preprint ART-059 are one study. In the overview, check MMSE 789/1,353 (58.3%), type 2 diabetes 366/1,348 (27.15%, ART-011) and lack of tetanus immunity 132/186 (71%, ART-063). ART-026 periodontitis 32.84% applies to participants without diabetes. Verify both DOCX downloads after changing the synthesis or documents.
+
+## Finding review · 26 December 2026
+
+Of 322 extracted rows, 23 were duplicate preprint rows. AI reviewers checked the remaining 299 against the available sources, corrected 168, kept 51 unchanged and excluded 80. The 219 retained rows include 194 full-text checks and 25 abstract-only checks. The forest plot contains 104 local estimates with usable confidence limits. Rounded CI endpoints do not determine the reported P value. Seven of the 43 cached study texts are preprints. The study register links to these versions.
+
+[Review decisions](dashboard/downloads/finding_review.csv) preserve the original finding IDs. Step 3 applies [the reviewed snapshot](extraction/finding_review.json) before aggregation and stops on extraction drift. Reconcile new source rows before updating the snapshot. Steps 3 and 4 do not regenerate Word documents. Run `python extraction/scripts/build_word_briefs.py` afterwards and inspect both documents.

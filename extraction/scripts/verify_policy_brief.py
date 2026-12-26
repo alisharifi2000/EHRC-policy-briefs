@@ -5,6 +5,7 @@ Run from the repository root:
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 import sys
@@ -48,14 +49,37 @@ def main() -> int:
     check(s["total_articles"] == 68 and rc["total"] == 68, "DOI records must total 68")
     check(s["unique_studies_count"] == 64 and sc["total"] == 64, "unique studies must total 64")
     check(s["preprint_dup_count"] == 4, "duplicate preprint pairs must be 4")
-    check(rc == {"total": 68, "fulltext": 47, "abstract_only": 19, "metadata_only": 2, "oa": 55, "pmid": 50, "pmc": 43, "words_extracted": 356291}, f"record_counts mismatch: {rc}")
+    check(rc == {"total": 68, "fulltext": 47, "abstract_only": 19, "metadata_only": 2, "oa": 55, "pmid": 47, "pmc": 40, "words_extracted": 356291}, f"record_counts mismatch: {rc}")
     check(sc["fulltext"] == 43 and sc["abstract_only"] == 19 and sc["metadata_only"] == 2, "study access counts mismatch")
     check(sc["oa"] == 51 and sc["pmid"] == 47 and sc["pmc"] == 40, "study OA/PMID/PMC counts mismatch")
     check(sc["words_extracted"] == 324722 and sc["citations"] == 324 and sc["policy_takeaways"] == 87, "study words/citations/takeaways mismatch")
     check(rc["fulltext"] + rc["abstract_only"] + rc["metadata_only"] == rc["total"], "record statuses must sum to 68")
     check(sc["fulltext"] + sc["abstract_only"] + sc["metadata_only"] == sc["total"], "study statuses must sum to 64")
-    check(fc == {"all_record_findings": 322, "duplicate_preprint_findings": 23, "unique_study_findings": 299, "local_cohort": 286, "literature_context": 13}, f"finding_counts mismatch: {fc}")
-    check(fc["all_record_findings"] - fc["duplicate_preprint_findings"] == fc["unique_study_findings"], "finding subtraction must reconcile")
+    check(fc == {"all_record_findings": 322, "duplicate_preprint_findings": 23, "reviewed": 299,
+                 "corrected": 168, "unchanged": 51, "excluded": 80, "unique_study_findings": 219,
+                 "local_cohort": 209, "literature_context": 10, "fulltext_evidence": 194,
+                 "abstract_evidence": 25}, f"finding_counts mismatch: {fc}")
+    check(fc["all_record_findings"] - fc["duplicate_preprint_findings"] == fc["reviewed"], "candidate reconciliation")
+    check(fc["reviewed"] - fc["excluded"] == fc["unique_study_findings"], "retained reconciliation")
+    with (DASH / "downloads/finding_review.csv").open(encoding="utf-8-sig") as audit:
+        log = list(csv.DictReader(audit))
+    findings = {f["finding_id"]: f for f in data["quantitative_findings"]}
+    check(len(log) == len({r["Finding ID"] for r in log}) == 299, "audit must cover all candidates once")
+    check(len(findings) == len(data["quantitative_findings"]) == 219, "retained IDs")
+    check(s["cached_preprint_ids"] == ["ART-014","ART-022","ART-032","ART-033","ART-038","ART-046","ART-048"], "preprint provenance")
+    for r in log:
+        fid = r["Finding ID"]
+        f = findings.get(fid)
+        if r["Decision"] == "exclude":
+            check(f is None and bool(r["Source locator and decision"]), f"excluded row leaked: {fid}")
+        else:
+            check(f is not None and f["article_id"] == r["Article"] and f["doi_url"] == r["Source"]
+                  and f["review_status"] == r["Decision"] and f["review_note"] == r["Source locator and decision"]
+                  and f["value"] == r["Retained Value"] and f["source_level"] == r["Retained Source level"]
+                  and f["doi"] in f["apa_citation"] and not f["is_duplicate_study"], f"review mismatch: {fid}")
+    check(findings["F-0161"]["numeric_value"] == 1.13 and "PMC13391442" in findings["F-0161"]["review_note"], "journal version of pain study")
+    check(all((DASH / "downloads" / name).read_bytes() == (DATA_PATH.parent / name).read_bytes()
+              for name in ["finding_review.csv","policy_brief_data.json","policy_brief_materials.xlsx"]), "published copies match analysis")
     check(fc["local_cohort"] + fc["literature_context"] == fc["unique_study_findings"], "finding origins must reconcile")
     check(abs(s["study_fulltext_pct"] - round(43 / 64 * 100, 1)) < 1e-9, "study full-text pct must be 67.2")
     check(abs(s["fulltext_pct"] - round(47 / 68 * 100, 1)) < 1e-9, "record full-text pct must be 69.1")
@@ -118,6 +142,7 @@ def main() -> int:
     for key, n, total, digits in [("cognitive_impairment_mmse",789,1353,1), ("cognitive_impairment_6cit",869,1353,1), ("t2dm_wave1",366,1348,2), ("tetanus_nonimmune",132,186,0)]:
         b = by_id[key]
         check((b["numerator"], b["denominator"], b["value_pct"]) == (n, total, round(n*100/total,digits)), f"source counts for {key}")
+    check(by_id["vit_d_def"]["value_pct"] == round(111 / 1319 * 100, 2), "vitamin D deficiency, ART-065")
     tet = by_id["tetanus_nonimmune"]
     check(tet["article_id"] == "ART-063" and tet["value_pct"] == round(132 / 186 * 100) and "132 (71%)" in tet["evidence_quote"], "tetanus count and percentage")
     oral = by_id["periodontitis_oral"]
@@ -126,10 +151,10 @@ def main() -> int:
     check(len({b["id"] for b in pb}) == 19, "prevalence benchmark ids must be unique")
     check(all(b["evidence_quote"] and 0 <= b["value_pct"] <= 100 for b in pb), "prevalence benchmark values/quotes invalid")
     fp = data["forest_plot_data"]
-    check(len(fp) == 82, "82 forest-plot estimates expected")
+    check(len(fp) == 104 and all(findings[f["finding_id"]] == f for f in fp), "104 reviewed forest estimates expected")
     check(all(not f["is_duplicate_study"] and f["origin"] == "LOCAL_COHORT" for f in fp), "forest data must be unique local cohort only")
     check(all(f["ci_low"] <= f["numeric_value"] <= f["ci_high"] for f in fp), "forest point must lie inside CI")
-    check(sum(m["findings_count"] for m in data["metric_stats"]) == 299, "metric stats must sum to 299 unique-study findings")
+    check(sum(m["findings_count"] for m in data["metric_stats"]) == 219, "metric stats must sum to 219 retained findings")
     check(sum(d["count"] for d in data["design_stats"]) == 64, "design stats must sum to 64 unique studies")
     check(sum(y["count"] for y in data["year_stats"]) == 64, "year stats must sum to 64 unique studies")
     check(sum(j["count"] for j in data["journal_stats"]) == 64, "journal stats must sum to 64 unique studies")

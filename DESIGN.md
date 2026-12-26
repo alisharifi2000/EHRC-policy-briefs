@@ -161,13 +161,13 @@ Evidence-strength scale (one meaning everywhere): Strong = teal, Moderate = navy
 | Tier distribution (replaces funnel) | ECharts horizontal bars | 14 KPI pillars | Count per heuristic tier; labels outside bars; click lists pillar sources. |
 | KPI × design heatmap | ECharts heatmap | Dedicated unique studies | Sequential single-hue scale; count in each cell; legend states unit; top 5 designs; short design labels; click opens sources. |
 | Forest plot | D3 whiskers + HTML rows | Local-cohort OR/aOR/HR/RR with valid 95% CI, unique studies | Log scale; null line at 1.0; filled = full text, hollow = abstract; color = risk/protective/non-significant; text says association, not causation. |
-| Evidence table | HTML table + filters | 299 unique-study findings (286 local + 13 context) | Duplicate-preprint findings excluded; origin/level/metric/domain filters; verbatim quote + Persian summary; sortable headers with aria-sort. |
+| Evidence table | HTML table + filters | 219 retained findings (209 local + 10 context) | Duplicate-preprint findings excluded; origin/level/metric/domain filters; source excerpt and review note; sortable headers with aria-sort. |
 | Timeline | ECharts stacked bars + line | 64 unique studies | Three status stacks (full text / abstract only / metadata only) + citations line. |
 | Extraction status | ECharts donut | 64 unique studies | PDF/XML vs abstract-only vs metadata-only; record-level 68 view is on Methods. |
 | Tools / designs / databases / journals | ECharts bars | 64 unique studies | Direct labels; RTL-aware axis position; three status stacks for designs/journals. |
 | Network | D3 force graph | KPI pillars (default) or pillars + top 12 keywords | Default KPI-only to reduce clutter; keyword toggle; edges = co-mentioned/co-studied, not causal; click opens sources. |
 | Sample vs citations | D3 scatter | Unique studies with n ≥ 30 | Log sample-size axis; circle = full text, hollow diamond = abstract; click opens source. |
-| Metric distribution | ECharts bars | 299 unique-study findings | Counts by metric type; click opens source articles. |
+| Metric distribution | ECharts bars | 219 retained findings | Counts by metric type; click opens source articles. |
 
 Removed/replaced from the original dashboard:
 - Radar chart of mixed normalized axes → same-unit grouped bars.
@@ -193,8 +193,8 @@ Canonical definitions live in `policy_brief_data.json → definitions` and are r
 - **Abstract only:** 19 unique studies / 19 records (29.7% / 27.9%).
 - **Metadata only:** 2 unique studies / 2 records (3.1% / 2.9%).
 - **Open access:** 51/64 studies (79.7%); record-level 55/68 (80.9%).
-- **PubMed:** 47/64 studies; record-level 50/68. **PMC:** 40/64; record-level 43/68.
-- **Findings:** 322 extracted across all records; 23 belong to duplicate preprints and are excluded from the evidence table/forest plot; 299 unique-study findings = 286 local cohort + 13 literature context.
+- **PubMed:** 47/64 studies; record-level 47/68. **PMC:** 40/64; record-level 40/68.
+- **Findings:** 322 extracted across all records; 23 belong to duplicate preprints and are excluded from the evidence table/forest plot; 299 candidates reviewed, 80 excluded and 219 retained (209 local cohort and 10 literature context).
 - **KPI “dedicated”:** title matches a KPI regex; **“any mention”:** title or body matches. Counts overlap across KPIs and can exceed 64.
 - **Evidence tier:** coverage heuristic only (rules on Methods). Not GRADE, not risk of bias, not a quality score.
 - **Prevalence headline:** first curated overall local-cohort benchmark for that KPI. Single-study estimate, not pooled.
@@ -291,4 +291,10 @@ Canonical definitions live in `policy_brief_data.json → definitions` and are r
 
 The bilingual landing page and overview link to separate Word briefs. The decorative eight-point star is an original geometric pattern inspired by [Kashan star tiles](https://www.metmuseum.org/art/collection/search/450427). Keep it outside data panels. The overview buttons expose single-study counts and open the reference drawer. The layout follows [dashboard accessibility and testing guidance](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-testing-dashboards-for-design-and-accessibility/).
 
-Study denominators vary. For the featured benchmarks, `numerator` counts participants meeting the study definition and `denominator` counts participants analysed. ART-014 uses ART-059 Table 1 for counts and the published abstract for confirmation of the percentages. ART-011 uses Table 1. ART-063 reports 132 of 186 lacking immunity (71%). The ART-026 periodontitis estimate covers only the subgroup without diabetes. The Methods view explains the sample and subgroup distinction. Reviewed sample sizes override automated extraction in Step 3 and ambiguous sample totals are omitted.
+Study denominators vary. For the featured benchmarks, `numerator` counts participants meeting the study definition and `denominator` counts participants analysed. Published ART-014 Table 1 confirms both counts. ART-011 uses Table 1. ART-063 reports 132 of 186 lacking immunity (71%). The ART-026 periodontitis estimate covers only the subgroup without diabetes. The Methods view explains the sample and subgroup distinction. Reviewed sample sizes override automated extraction in Step 3 and ambiguous sample totals are omitted.
+
+## Finding review · 26 December 2026
+
+Of 322 extracted rows, 23 were duplicate preprint rows. AI reviewers checked the remaining 299 against the available sources, corrected 168, kept 51 unchanged and excluded 80. The 219 retained rows include 194 full-text checks and 25 abstract-only checks. The forest plot contains 104 local estimates with usable confidence limits. Rounded CI endpoints do not determine the reported P value. Seven of the 43 cached study texts are preprints. The study register links to these versions.
+
+[Review decisions](dashboard/downloads/finding_review.csv) preserve the original finding IDs. Step 3 applies [the reviewed snapshot](extraction/finding_review.json) before aggregation and stops on extraction drift. Reconcile new source rows before updating the snapshot. Steps 3 and 4 do not regenerate Word documents. Run `python extraction/scripts/build_word_briefs.py` afterwards and inspect both documents.

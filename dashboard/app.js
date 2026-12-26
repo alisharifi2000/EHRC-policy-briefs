@@ -244,6 +244,7 @@
 
   function sourceLinksHtml(art) {
     const p = [];
+    if (art.cached_preprint) p.push(`<a class="link-pill" href="https://doi.org/${esc(art.cached_preprint)}" target="_blank" rel="noopener">${esc(T("cachedVersion"))} ↗</a>`);
     if (art.doi_url) p.push(`<a class="link-pill" href="${esc(art.doi_url)}" target="_blank" rel="noopener">DOI ↗</a>`);
     if (art.pubmed_url) p.push(`<a class="link-pill" href="${esc(art.pubmed_url)}" target="_blank" rel="noopener">PubMed ↗</a>`);
     if (art.pmc_url) p.push(`<a class="link-pill" href="${esc(art.pmc_url)}" target="_blank" rel="noopener">PMC ↗</a>`);
@@ -415,11 +416,11 @@
     drawerBody.innerHTML = items
       .map((a) => {
         const quote = state.drawer.quotes[a.article_id];
-        const quoteFa = quote && window.translateEvidenceFa ? window.translateEvidenceFa(quote) : "";
+        const reviewed = DATA.quantitative_findings.find(f => f.article_id === a.article_id && f.evidence_quote === quote);
         const quoteHtml = quote
           ? `<div class="ref-highlight-quote">
-               ${quoteFa ? `<div class="ev-fa-box"><strong>${LANG === "fa" ? "ترجمه فارسی" : "Persian translation"}:</strong> ${esc(quoteFa)}</div>` : ""}
-               <div dir="ltr" style="text-align:left;"><strong>${esc(T("drawerVerbatim"))}</strong> "${esc(quote)}"</div>
+               ${reviewed ? `<p dir="ltr" lang="en">${esc(reviewed.review_note)}</p>` : ""}
+               <div dir="ltr" style="text-align:left;"><strong>${esc(T("drawerVerbatim"))}</strong> ${esc(decodeEntities(quote))}</div>
              </div>`
           : "";
         const absSnippet = a.abstract ? esc(a.abstract.slice(0, 420)) + (a.abstract.length > 420 ? "…" : "") : `<em>${esc(T("drawerNoAbs"))}</em>`;
@@ -592,7 +593,7 @@
     const forestMetrics = Array.from(new Set(DATA.forest_plot_data.map((f) => f.metric_type)));
     fillSelect("f-metric", [["", T("allMetrics")], ...forestMetrics.map((m) => [m, metricShort[m] || m])]);
     fillSelect("f-level", [["", T("allLevels")], ["FULL_TEXT", T("ftOnly")], ["ABSTRACT", T("absOnly")]]);
-    fillSelect("f-limit", [["22", T("top22")], ["40", T("top40")], ["100", T("showAll")]]);
+    fillSelect("f-limit", [["22", T("top22")], ["40", T("top40")], [String(DATA.forest_plot_data.length), T("showAll")]]);
 
     fillSelect("q-domain", kpiOpts);
     fillSelect("q-metric", [["", T("allMetrics")], ...DATA.metric_stats.map((m) => [m.metric_type, `${m.metric_type} (${fmtInt(m.findings_count)})`])]);
@@ -1410,7 +1411,7 @@
     }
 
     const isFa = LANG === "fa";
-    const minX = Math.max(0.08, Math.min(0.6, d3.min(rows, (d) => d.ci_low) * 0.85));
+    const minX = Math.max(0.04, Math.min(0.6, d3.min(rows, (d) => d.ci_low) * 0.85));
     const maxX = Math.min(28, Math.max(1.8, d3.max(rows, (d) => d.ci_high) * 1.15));
     const svgW = 340;
     const padX = 12;
@@ -1426,8 +1427,8 @@
       <div class="fp-header-center">
         <div>${isFa ? "اندازه اثر با فاصله اطمینان ۹۵٪ (مقیاس لگاریتمی)" : "Effect Size & 95% CI (Log Scale)"}</div>
         <div class="fp-header-sub">
-          <span style="color:var(--teal-light);">${isFa ? "← اثر محافظ (< ۱)" : "← Protective (<1)"}</span>
-          <span style="color:var(--accent-light);">${isFa ? "عامل خطر (> ۱) →" : "Risk (>1) →"}</span>
+          <span style="color:var(--teal-light);">${isFa ? "← نسبت کمتر از یک" : "← Ratio below 1"}</span>
+          <span style="color:var(--accent-light);">${isFa ? "نسبت بیشتر از یک →" : "Ratio above 1 →"}</span>
         </div>
       </div>
       <div>${isFa ? "مقدار [CI 95%] · منبع" : "Estimate [95% CI] · Source"}</div>`;
@@ -1450,7 +1451,7 @@
         ? `${faNum(d.numeric_value.toFixed(2))} [${faNum(d.ci_low.toFixed(2))}–${faNum(d.ci_high.toFixed(2))}]`
         : `${d.numeric_value.toFixed(2)} [${d.ci_low.toFixed(2)}–${d.ci_high.toFixed(2)}]`;
       const excerpt = decodeEntities(d.evidence_quote).replace(/\s+/g, " ").trim();
-      const excerptFa = window.translateEvidenceFa ? window.translateEvidenceFa(excerpt, d) : "";
+      const reviewNote = d.review_note;
 
       const row = document.createElement("div");
       row.className = "fp-row";
@@ -1462,8 +1463,8 @@
             <span style="font-size:11px; font-weight:700; color:var(--navy);">${esc(kpiShort)}</span>
             <span style="font-size:10.5px; color:var(--ink-muted);">${esc(fmtYear(d.year))}</span>
           </div>
-          ${excerptFa ? `<div class="fp-excerpt-fa">${esc(excerptFa)}</div>` : ""}
-          <div class="fp-excerpt">"${esc(excerpt)}"</div>
+          ${reviewNote ? `<div class="fp-excerpt" lang="en" dir="ltr">${esc(reviewNote)}</div>` : ""}
+          <div class="fp-excerpt">${esc(excerpt)}</div>
         </div>
         <div class="fp-track"></div>
         <div class="fp-stats">
@@ -1513,12 +1514,12 @@
       // Tooltip + click to open full reference drawer
       row.addEventListener("mouseenter", (e) => {
         tooltip.style.display = "block";
-        const dirTxt = isRisk ? (isFa ? "عامل خطر معنادار" : "Significant Risk Factor") : (isProt ? (isFa ? "عامل محافظ معنادار" : "Significant Protective Factor") : (isFa ? "غیرمعنادار" : "Non-Significant"));
+        const dirTxt = T(isRisk ? "riskLabel" : isProt ? "protLabel" : "nullLabel");
         tooltip.innerHTML = `<div style="text-align:${isFa ? "right" : "left"}; direction:${isFa ? "rtl" : "ltr"};">
           <div style="font-weight:800; color:var(--gold-light); margin-bottom:3px;">${esc(kpiShort)} · ${esc(dirTxt)}</div>
-          ${excerptFa ? `<div style="background:rgba(255,255,255,0.10); border-radius:5px; padding:5px 7px; margin:4px 0; line-height:1.5;">${esc(excerptFa)}</div>` : ""}
+          ${reviewNote ? `<div style="background:rgba(255,255,255,0.10); border-radius:5px; padding:5px 7px; margin:4px 0; line-height:1.5;">${esc(reviewNote)}</div>` : ""}
           <div dir="ltr" style="font-family:JetBrains Mono,monospace; font-size:11px;"><b>${esc(d.article_id)}</b> | ${esc(shortM)} = ${d.numeric_value} (95% CI: ${d.ci_low}–${d.ci_high})${d.p_value ? ` | ${esc(d.p_value)}` : ""}</div>
-          <div dir="ltr" style="margin-top:5px; font-style:italic; opacity:.95; line-height:1.45;">"${esc(excerpt)}"</div>
+          <div dir="ltr" style="margin-top:5px; font-style:italic; opacity:.95; line-height:1.45;">${esc(excerpt)}</div>
         </div>`;
       });
       row.addEventListener("mousemove", (e) => {
@@ -1847,7 +1848,7 @@
       if (origin && f.origin !== origin) return false;
       if (lvl && f.source_level !== lvl) return false;
       if (!q) return true;
-      return `${f.finding_id} ${f.article_id} ${f.doi} ${f.domain} ${f.metric_type} ${f.value} ${f.evidence_quote}`.toLowerCase().includes(q);
+      return `${f.finding_id} ${f.article_id} ${f.doi} ${f.domain} ${f.review_note} ${f.metric_type} ${f.value} ${f.evidence_quote}`.toLowerCase().includes(q);
     });
     const mult = state.sort.quant.dir === "asc" ? 1 : -1;
     filtered.sort((a, b) => {
@@ -1872,8 +1873,8 @@
           <td class="mono" style="font-size:11px; white-space:nowrap;" dir="ltr">${f.ci_95 ? `CI: ${esc(f.ci_95)}<br/>` : ""}${f.p_value ? esc(f.p_value) : "—"}</td>
           <td><div style="font-size:11.5px; font-weight:600;">${esc(kpiLabel(f.kpi_id, "short"))}</div><div style="margin-top:4px; display:flex; gap:4px; flex-wrap:wrap;"><span class="badge ${f.origin === "LOCAL_COHORT" ? "badge-local" : "badge-ctx"}">${esc(f.origin === "LOCAL_COHORT" ? T("badgeLocal") : T("badgeCtx"))}</span><span class="badge ${f.source_level === "FULL_TEXT" ? "badge-ft" : "badge-abs"}">${esc(f.source_level === "FULL_TEXT" ? T("badgeFT") : T("badgeAbs"))}</span></div></td>
           <td class="quote-cell">
-            ${window.translateEvidenceFa ? `<div class="ev-fa-box"><strong>${LANG === "fa" ? "ترجمه فارسی" : "Persian translation"}:</strong> ${esc(window.translateEvidenceFa(f.evidence_quote, f))}</div>` : ""}
-            <div class="ev-en-orig">"${esc(f.evidence_quote)}"</div>
+            <div class="ev-en-orig" lang="en" dir="ltr"><strong>${esc(f.review_note)}</strong></div>
+            <div class="ev-en-orig">${esc(decodeEntities(f.evidence_quote))}</div>
           </td>
           <td><button class="ref-btn" data-fref="${esc(f.finding_id)}">${REF_ICON} ${esc(T("colRef"))}</button></td>
         </tr>`).join("")
@@ -2010,7 +2011,7 @@
           ["رکورد DOI", "هر DOI معتبر یکتا در فایل ورودی (N=68)."],
           ["مطالعه اختصاصی", "عنوان مقاله با الگوی KPI تطبیق دارد؛ شمارش‌ها میان محورها هم‌پوشانی دارند."],
           ["اشاره به محور", "عنوان یا متن مقاله با الگوی KPI تطبیق دارد."],
-          ["شیوع سرصفحه", "هر برآورد مربوط به یک نمونه یا زیرگروه مشخص است. تعداد افراد در آزمون‌های شناختی از جدول ۱ پیش‌چاپ ART-059 گرفته شده و درصدها با ART-014 مطابقت دارد. نتایج تجمیع نشده‌اند."],
+          ["شیوع سرصفحه", "هر برآورد مربوط به یک نمونه یا زیرگروه مشخص است. جدول ۱ مقاله ART-014 تعداد افراد در هر دو آزمون شناختی را تأیید می‌کند. نتایج تجمیع نشده‌اند."],
           ["یافته کوهورت محلی", "یافته مربوط به نمونه همان مطالعه، نه نقل از ادبیات دیگر."],
           ["زمینه ادبیات", "یافته نقل‌شده از مطالعات دیگر؛ در جدول شواهد از کوهورت محلی تفکیک شده است."],
           ["متن کامل به‌دست‌نیامده", "خط لوله خودکار متن کامل را دریافت نکرده است؛ نه اینکه مقاله در جای دیگری موجود نیست."],
@@ -2020,7 +2021,7 @@
           ["DOI record", "One unique valid DOI in the input workbook (N=68)."],
           ["Dedicated study", "The title matches a KPI pattern; counts overlap across KPIs."],
           ["Any mention", "The title or body matches a KPI pattern."],
-          ["Headline prevalence", "Each estimate covers one sample or named subgroup. For cognition, counts come from ART-059 Table 1 and percentages agree with ART-014. No pooling."],
+          ["Headline prevalence", "Each estimate covers one sample or named subgroup. ART-014 Table 1 confirms the cognitive screening counts. No pooling."],
           ["Local-cohort finding", "A finding about the study's own sample, not a quote from external literature."],
           ["Literature context", "A finding quoted from other studies; separated from local cohort in the evidence table."],
           ["Full text not retrieved", "The automated pipeline did not retrieve the full text; this does not mean it is unavailable elsewhere."],
@@ -2101,8 +2102,12 @@
           <p style="margin:0 0 4px;">${esc(isFa ? "تطبیق جمعیت‌ها (اعداد داخل کادر از چپ به راست خوانده می‌شوند):" : "Population reconciliation (numbers inside the box read left-to-right):")}</p>
           <pre class="eq-block" dir="ltr">${RC.fulltext} + ${RC.abstract_only} + ${RC.metadata_only} = ${RC.total} DOI records
 ${SC.fulltext} + ${SC.abstract_only} + ${SC.metadata_only} = ${SC.total} unique studies
-${FC.all_record_findings} raw findings - ${FC.duplicate_preprint_findings} duplicate-preprint findings = ${FC.unique_study_findings} unique-study findings
+${FC.all_record_findings} raw findings - ${FC.duplicate_preprint_findings} duplicate-preprint findings = ${FC.reviewed} reviewed
+${FC.reviewed} reviewed - ${FC.excluded} excluded = ${FC.unique_study_findings} retained
 ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = ${FC.unique_study_findings}</pre>
+          <p>${esc(T("reviewSummary", { corrected:fmtInt(FC.corrected), kept:fmtInt(FC.unchanged), excluded:fmtInt(FC.excluded), ft:fmtInt(FC.fulltext_evidence), abs:fmtInt(FC.abstract_evidence) }))}</p>
+          <p>${esc(T("cachedVersion"))} · <bdi dir="ltr">${S.cached_preprint_ids.map(esc).join(", ")}</bdi></p>
+          <a class="btn" href="downloads/finding_review.csv" download>${esc(T("reviewDownload"))}</a>
         </div>
       </article>
       <article class="method-card">
@@ -2604,8 +2609,8 @@ ${FC.local_cohort} local cohort + ${FC.literature_context} literature context = 
   document.getElementById("btn-export-kpi-csv").addEventListener("click", () => downloadCsv("elderly_kpi_scorecard.csv", ["Category", "KPI", "Tier (heuristic)", "Dedicated (unique studies)", "Any mention", "Full Text / Dedicated", "Citations", "Median n", "Prevalence", "Policy Action"], DATA.kpi_scorecard.map((k) => [k.category, k.label, k.evidence_tier, k.unique_studies_dedicated, k.unique_studies_any, `${k.fulltext_count}/${k.unique_studies_dedicated}`, k.total_citations, k.median_sample_size || "", k.headline_prevalence ? k.headline_prevalence.value_text : "", k.policy_focus])));
   document.getElementById("btn-export-all-csv").addEventListener("click", () => exportArticlesCsv(DATA.articles, "blas_all_articles.csv"));
   document.getElementById("btn-export-prev-csv").addEventListener("click", () => downloadCsv("prevalence_benchmarks.csv", ["Indicator", "KPI", "%", "Article ID", "Quote"], DATA.prevalence_benchmarks.map((b) => [b.label, b.kpi_id, b.value_pct, b.article_id, decodeEntities(b.evidence_quote)])));
-  document.getElementById("btn-export-forest-csv").addEventListener("click", () => downloadCsv("forest_plot_effects.csv", ["ID", "Article", "KPI", "Metric", "Estimate", "CI Low", "CI High", "p", "Quote"], lastFilteredForest.map((f) => [f.finding_id, f.article_id, f.domain, f.metric_type, f.numeric_value, f.ci_low, f.ci_high, f.p_value, decodeEntities(f.evidence_quote)])));
-  document.getElementById("btn-export-quant-csv").addEventListener("click", () => downloadCsv("quant_findings_filtered.csv", ["ID", "Article", "DOI", "KPI", "Metric", "Value", "CI", "p", "Origin", "Quote"], lastFilteredQuant.map((f) => [f.finding_id, f.article_id, f.doi, f.domain, f.metric_type, f.value, f.ci_95, f.p_value, f.origin, decodeEntities(f.evidence_quote)])));
+  document.getElementById("btn-export-forest-csv").addEventListener("click", () => downloadCsv("forest_plot_effects.csv", ["ID", "Article", "KPI", "Metric", "Estimate", "CI Low", "CI High", "p", "Excerpt", "DOI", "Review"], lastFilteredForest.map((f) => [f.finding_id, f.article_id, f.domain, f.metric_type, f.numeric_value, f.ci_low, f.ci_high, f.p_value, decodeEntities(f.evidence_quote), f.doi, f.review_note])));
+  document.getElementById("btn-export-quant-csv").addEventListener("click", () => downloadCsv("quant_findings_filtered.csv", ["ID", "Article", "DOI", "KPI", "Metric", "Value", "CI", "p", "Origin", "Excerpt", "Review", "Evidence level"], lastFilteredQuant.map((f) => [f.finding_id, f.article_id, f.doi, f.domain, f.metric_type, f.value, f.ci_95, f.p_value, f.origin, decodeEntities(f.evidence_quote), f.review_note, f.source_level])));
   document.getElementById("btn-export-lib-csv").addEventListener("click", () => exportArticlesCsv(lastFilteredLib, "articles_filtered.csv"));
 
   ["f-kpi", "f-metric", "f-level", "f-limit"].forEach((id) => document.getElementById(id).addEventListener("change", renderForestTab));

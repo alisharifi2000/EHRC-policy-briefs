@@ -28,6 +28,7 @@ def run_step4() -> Path:
     download_dir = DASHBOARD_DIR / "downloads"
     download_dir.mkdir(parents=True, exist_ok=True)
     downloads = [
+        "finding_review.csv",
         "articles_without_fulltext.xlsx",
         "policy_brief_materials.xlsx",
         "policy_brief_summary.md",

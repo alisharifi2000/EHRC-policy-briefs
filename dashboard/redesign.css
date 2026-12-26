@@ -1157,3 +1157,11 @@ html[lang="fa"] .landing-copy .landing-title { line-height: 1.45; }
   .brief-links strong { flex-basis:100%; }
   .landing-topbar { justify-content:center; }
 }
+
+@media (max-width: 640px) {
+  .method-card { overflow-wrap: anywhere; }
+  .method-table { table-layout: fixed; }
+  .method-table th, .method-table td { padding: var(--space-2) var(--space-1); white-space: normal; }
+  .method-card .btn { max-width: 100%; white-space: normal; }
+  .eq-block { white-space: pre-wrap; }
+}

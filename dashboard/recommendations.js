@@ -17,9 +17,9 @@ window.POLICY_RECOMMENDATIONS = [
     title_fa: "راه‌اندازی غربالگری شناختی ساده و متناسب با سطح سواد",
     title_en: "Deploy Literacy-Adapted Early Cognitive Screening",
     rec_fa:
-      "با توجه به بی‌سوادی ۴۴٫۹۶٪ سالمندان و شیوع بالای اختلال شناختی، آزمون‌های بومی‌سازی‌شده و سریع شناختی (6-CIT / MMSE تعدیل‌شده بر اساس سواد) باید در ویزیت سالانه سالمندان در مراکز جامع سلامت ادغام شود تا افت شناختی خفیف (MCI) پیش از پیشرفت به دمانس شناسایی گردد.",
+      "در مطالعه ART-014، نتیجه غربالگری با آزمون MMSE در ۵۸٫۳٪ و با آزمون 6-CIT در ۶۴٫۲٪ افراد مثبت بود. در تحلیل دیگری (ART-011)، ۴۴٫۹۶٪ بی‌سواد بودند. ارزیابی متناسب با سواد و پیگیری بالینی پیشنهاد می‌شود.",
     rec_en:
-      "Given 44.96% illiteracy and high positive-screen rates (58.3% MMSE; 64.2% 6-CIT), integrate literacy-adjusted brief cognitive screening into annual primary elder-care visits to detect mild neurocognitive disorder (MNCD) early and target modifiable pain, metabolic, and dietary risks.",
+      "In ART-014, 58.3% screened positive with MMSE and 64.2% with 6-CIT. A separate analysis (ART-011) reported 44.96% illiteracy. Test literacy-sensitive assessment and arrange clinical follow-up.",
     target_fa: "تمامی سالمندان ۶۰+ (اولویت: کم‌سواد و روستایی)",
     target_en: "All adults 60+ (priority: low-literacy & rural)",
     owner_fa: "وزارت بهداشت · معاونت بهداشتی دانشگاه‌ها",
@@ -27,7 +27,7 @@ window.POLICY_RECOMMENDATIONS = [
     tool: "6-CIT / MMSE (literacy-adjusted)",
     impact_fa: "تشخیص زودهنگام MNCD و کاهش بار دمانس",
     impact_en: "Earlier MNCD detection & delayed progression",
-    article_ids: ["ART-014", "ART-013", "ART-038", "ART-048", "ART-062"],
+    article_ids: ["ART-014", "ART-011", "ART-013", "ART-038", "ART-048", "ART-062"],
   },
   {
     code: "02",
@@ -75,9 +75,9 @@ window.POLICY_RECOMMENDATIONS = [
     title_fa: "بسته ملی غربالگری سارکوپنی، تغذیه پروتئینی و تمرین مقاومتی",
     title_en: "Institute Routine Sarcopenia Screening, Protein Support & Resistance Exercise",
     rec_fa:
-      "از هر ۳ سالمند، ۱ نفر سارکوپنی احتمالی و ۱ از ۱۰ نفر سارکوپنی قطعی دارد و سوءتغذیه شانس ابتلا را ۲٫۰۵ برابر می‌کند. سنجش ساده قدرت پنجه دست و سرعت راه رفتن (EWGSOP2)، حمایت از مصرف غلات کامل و پروتئین باکیفیت و کاهش غذاهای فوق‌فرآوری‌شده همراه با کلاس‌های تمرین مقاومتی توصیه می‌شود.",
+      "در ART-046 از ۱۳۴۴ نفر، ۴۱۷ مورد احتمالی و ۱۳۶ مورد قطعی سارکوپنی گزارش شد. پس از تعدیل سن و جنس، سوءتغذیه با سارکوپنی همراه بود (نسبت شانس ۲٫۰۵، فاصله اطمینان ۹۵٪ از ۱٫۳۳ تا ۳٫۱۵). ارزیابی هم‌زمان قدرت عضله و تغذیه پیشنهاد می‌شود.",
     rec_en:
-      "One in three older adults has probable sarcopenia (10.11% confirmed), and malnutrition doubles odds (aOR = 2.05, 95% CI 1.33–3.15). Embed low-cost handgrip and gait-speed checks (EWGSOP2) linked to whole-grain/protein nutrition counseling, UPF reduction, and community resistance training.",
+      "ART-046 reported 417 probable and 136 confirmed cases among 1,344 participants. Malnutrition was associated with sarcopenia after age and sex adjustment (aOR 2.05, 95% CI 1.33–3.15). Consider assessing strength and nutritional status together.",
     target_fa: "سالمندان کم‌وزن، دارای درد مزمن یا کم‌تحرک",
     target_en: "Older adults with low weight, chronic pain, or inactivity",
     owner_fa: "اداره سلامت سالمندان · دفاتر تغذیه",
@@ -104,9 +104,9 @@ window.POLICY_RECOMMENDATIONS = [
     title_fa: "غربالگری هم‌زمان افسردگی (PHQ-9) و خطر سوءتغذیه (MNA)",
     title_en: "Bundle Depression (PHQ-9) and Malnutrition (MNA) Co-Screening",
     rec_fa:
-      "سوءتغذیه شانس افسردگی را ۲٫۴۷ برابر می‌کند (aOR = ۲٫۴۷، CI: ۱٫۹۵–۳٫۱۴) و افسردگی در سارکوپنی شدید به ۳۴٫۷۲٪ می‌رسد. هر سالمند مراجعه‌کننده به کلینیک‌های تغذیه یا NCD باید هم‌زمان با PHQ-9 و MNA ارزیابی و به گروه‌های حمایتی اجتماعی ارجاع شود.",
+      "در ART-005 گروه مبتلا یا در معرض سوءتغذیه با گروه دارای تغذیه مناسب مقایسه شد. نسبت شانس تعدیل‌شده افسردگی ۲٫۴۷ بود (فاصله اطمینان ۹۵٪ از ۱٫۹۵ تا ۳٫۱۴). در ART-012 از ۷۲ نفر با سارکوپنی شدید، ۲۵ نفر علائم افسردگی داشتند. ارزیابی هم‌زمان خلق و تغذیه پیشنهاد می‌شود.",
     rec_en:
-      "Malnourished older adults face 2.47× higher odds of depression (aOR = 2.47, 95% CI 1.95–3.14), and depression reaches 34.72% in severe sarcopenia. Pair PHQ-9 and MNA screening in every NCD/nutrition visit and connect positive cases to psychosocial & social-support hubs.",
+      "ART-005 combined malnourished and at-risk participants. Compared with well-nourished participants, the adjusted odds ratio for depression was 2.47 (95% CI 1.95–3.14). ART-012 reported depressive symptoms in 25 of 72 participants with severe sarcopenia. Consider combining mood and nutrition assessment.",
     target_fa: "سالمندان در معرض سوءتغذیه، کم‌سواد و تنها",
     target_en: "Malnourished, low-literacy & socially isolated seniors",
     owner_fa: "واحدهای سلامت روان و تغذیه شبکه بهداشت",
@@ -114,7 +114,7 @@ window.POLICY_RECOMMENDATIONS = [
     tool: "PHQ-9 + MNA-SF",
     impact_fa: "شکستن چرخه معیوب افسردگی–سوءتغذیه–ضعف",
     impact_en: "Breaks the depression–malnutrition–frailty cycle",
-    article_ids: ["ART-005", "ART-066", "ART-041", "ART-035", "ART-052", "ART-023"],
+    article_ids: ["ART-005", "ART-012", "ART-066", "ART-041", "ART-035", "ART-052", "ART-023"],
   },
   {
     code: "05",
@@ -157,14 +157,14 @@ window.POLICY_RECOMMENDATIONS = [
     burden_pct: 62.27,
     stat_val_fa: "۲۴٫۰٪ شاخص · ۶۲٫۳٪ چندبُعدی",
     stat_val_en: "24.0% FI · 62.3% multi-domain",
-    stat_lbl_fa: "HR سقوط در CKD خفیف = ۲٫۲۲",
-    stat_lbl_en: "Mild CKD falls HR=2.22",
+    stat_lbl_fa: "HR خام سقوط در CKD خفیف = ۲٫۲۲",
+    stat_lbl_en: "Mild CKD • crude HR 2.22",
     title_fa: "برنامه جامع پیشگیری از ضعف (Frailty) و سقوط در جامعه",
     title_en: "Scale Community Multi-Domain Frailty & Fall-Prevention Programs",
     rec_fa:
-      "کم‌تحرکی قوی‌ترین عامل مرتبط با ضعف سالمندی و سقوط است و CKD خفیف نیز خطر سقوط را بالا می‌برد (HR خام = ۲٫۲۲). ایجاد پارک‌ها و باشگاه‌های دوستدار سالمند، ارزیابی خطر سقوط برای بیماران کلیوی/افسرده و آموزش ایمن‌سازی منزل پیشنهاد می‌شود.",
+      "در ART-022 نسبت مخاطره سقوط در بیماری خفیف کلیوی در مقایسه با عملکرد طبیعی کلیه، از ۲٫۲۲ در مدل خام به ۱٫۶۷ پس از تعدیل رسید (فاصله اطمینان ۹۵٪ از ۱٫۰۱ تا ۲٫۷۷). فاصله اطمینان نسبت شانس تعدیل‌شده شامل یک بود. بررسی تحرک و ایمنی منزل پیشنهاد می‌شود.",
     rec_en:
-      "Physical inactivity is the strongest correlate of frailty and falls, while mild CKD elevates crude fall hazard (HR = 2.22, 95% CI 1.38–3.58). Expand age-friendly community exercise programs, routine fall-risk triage for CKD/depressed seniors, and home-hazard modification kits.",
+      "In ART-022 the fall hazard ratio for mild kidney disease versus normal kidney function fell from 2.22 (crude) to 1.67 (adjusted, 95% CI 1.01–2.77). The adjusted odds ratio included the null in its interval. Consider mobility and home safety in the assessment.",
     target_fa: "سالمندان کم‌تحرک، دچار CKD یا سابقه سقوط",
     target_en: "Inactive seniors, CKD patients & prior fallers",
     owner_fa: "شهرداری‌ها · وزارت بهداشت · بهزیستی",
@@ -186,14 +186,14 @@ window.POLICY_RECOMMENDATIONS = [
     burden_pct: 30.28,
     stat_val_fa: "۳۰٫۳٪ ناکافی · ۱۶٫۸٪ کم‌خونی",
     stat_val_en: "30.3% insuff. · 16.8% anemia",
-    stat_lbl_fa: "کمبود ویتامین D: ۸٫۴٪ تا ۲۵٫۷٪",
-    stat_lbl_en: "Vit D deficiency: 8.4%–25.7%",
+    stat_lbl_fa: "کمبود ویتامین D در ART-065 برابر ۸٫۴۲٪",
+    stat_lbl_en: "Vit D deficiency 8.42% (ART-065)",
     title_fa: "پروتکل هدفمند ویتامین D و غربالگری سالانه کم‌خونی",
     title_en: "Target Vitamin D Supplementation & Annual Anemia Screening",
     rec_fa:
-      "با توجه به شیوع بالای ناکافی بودن ویتامین D (۳۰٫۲۸٪) و کم‌خونی استانداردشده سنی (۱۶٫۷۸٪)، سنجش و مکمل‌یاری فصلی ویتامین D و آزمایش CBC سالانه باید به‌ویژه در سالمندان چاق، دیابتی، ضعیف و سنین ۸۰+ اجرا شود.",
+      "در ART-065 کمبود ویتامین D با آستانه کمتر از ۱۲ نانوگرم در میلی‌لیتر در ۱۱۱ نفر از ۱۳۱۹ نفر مشاهده شد. در ART-003 ناکافی بودن ویتامین D در ۳۰٫۲۸٪ گزارش شد. تعریف‌ها متفاوت‌اند. شیوع استانداردشده سنی کم‌خونی در ART-054 برابر ۱۶٫۷۸٪ بود. بازبینی معیارهای ارزیابی پیشنهاد می‌شود.",
     rec_en:
-      "Given 30.28% vitamin D insufficiency (8.4%–25.7% deficiency across waves) and 16.78% age-standardized anemia, implement targeted seasonal vitamin D supplementation and annual CBC anemia screening for frail, obese, diabetic, and oldest-old adults.",
+      "ART-065 reported vitamin D deficiency (<12 ng/mL) in 111 of 1,319 people. ART-003 reported 30.28% insufficiency. Definitions differ. Age-standardized anemia prevalence was 16.78% in ART-054. Review testing criteria before planning services.",
     target_fa: "سالمندان چاق، دیابتی، کم‌تحرک و ۸۰+",
     target_en: "Obese, diabetic, housebound & 80+ adults",
     owner_fa: "معاونت بهداشتی · دفتر بهبود تغذیه",
