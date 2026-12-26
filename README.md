@@ -157,9 +157,9 @@ The artifact root is `dashboard/`; no file inside the dashboard reaches outside 
 
 [Persian Word brief](dashboard/downloads/Birjand-FA.docx) · [English Word brief](dashboard/downloads/Birjand-EN.docx)
 
-The December 2026 edition focuses on cognitive screening, diabetes and tetanus immunity. Each document contains a decision summary, a proposed pilot and a source guide. The figures are local study estimates. The pilot has not been evaluated.
+Both 28-page reports open with an introduction, a one-page executive summary and a linked contents page covering all 14 domains. The proposed pilot requires local evaluation.
 
-After running Steps 3 and 4, run `python extraction/scripts/build_word_briefs.py` with python-docx and matplotlib available. The script checks the frozen counts against the local text and dashboard snapshot. Review the narrative and source versions before issuing a new edition. For Persian rendering, install licensed copies of B Titr and B Nazanin.
+After running Steps 3 and 4, run `python extraction/scripts/build_word_briefs.py` with python-docx and Pillow available. The generator writes both Word reports to `ministry/` and copies them to the stable website download paths above. When releasing a new edition, update the download version in `dashboard/index.html`. The generator embeds the dashboard garden illustration and a print rendering of ten repeats of `dashboard/images/kashi.svg` from `extraction/scripts/kashi-print.png`. The chart strips use native Word cell widths proportional to the source counts. The script checks the frozen counts against the local text and dashboard snapshot. Review the narrative and source versions before issuing a new edition. For Persian rendering, install licensed copies of B Titr and B Nazanin.
 
 ## Finding review · 26 December 2026
 
